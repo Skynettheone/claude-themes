@@ -1,7 +1,7 @@
 """Writes each theme's icon (512px PNG) and README preview (SVG of the Claude desktop app in that theme).
 
 Usage: python -I scripts/make-art.py <repo-root>   (run after a build script)
-Reads <repo-root>/.theme-art.json, which a build script writes: {"family": ..., "themes": {...}}.
+Reads <repo-root>/.theme-art.json, which scripts/build-themes.py writes: {"themes": {name: {family, label, halves}}}.
 """
 import json
 import math
@@ -12,7 +12,6 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1])
 ART = json.loads((ROOT / ".theme-art.json").read_text(encoding="utf-8"))
-FAMILY = ART["family"]
 FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Consolas,Menlo,monospace"
 
@@ -257,7 +256,7 @@ def preview(theme, path):
 
 
 for name, theme in ART["themes"].items():
-    folder = ROOT / "themes" / FAMILY / name
+    folder = ROOT / "themes" / theme["family"] / name
     icon(theme["halves"], folder / ".claude-plugin" / "icon.png")
     preview(theme, folder / "preview.svg")
-    print("wrote", f"{FAMILY}/{name}")
+    print("wrote", f"{theme['family']}/{name}")

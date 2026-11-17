@@ -1,0 +1,353 @@
+{
+  "families": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "blurb": "The full GitHub color family, as in GitHub's own editor themes.",
+      "source": { "type": "openvsx", "id": "GitHub.github-vscode-theme", "version": "6.3.5" },
+      "repo": "https://github.com/primer/github-vscode-theme",
+      "license": "MIT",
+      "auto": { "plugin": "github-auto", "label": "GitHub Auto", "light": "github-light-default", "dark": "github-dark-default",
+                "note": "GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting." },
+      "themes": [
+        { "plugin": "github-dark-default", "label": "GitHub Dark Default", "file": "themes/dark-default.json", "code": "github-dark-default", "note": "GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents." },
+        { "plugin": "github-dark-dimmed", "label": "GitHub Dark Dimmed", "file": "themes/dark-dimmed.json", "code": "github-dark-dimmed", "note": "A slate-gray dark theme with lower contrast, easier on the eyes for long sessions.",
+          "text": ["#cdd9e5", "#909dab"] },
+        { "plugin": "github-dark-high-contrast", "label": "GitHub Dark High Contrast", "file": "themes/dark-high-contrast.json", "code": "github-dark-high-contrast", "note": "The strongest dark contrast in the family, with stronger borders and focus rings." },
+        { "plugin": "github-dark-colorblind", "label": "GitHub Dark Colorblind", "file": "themes/dark-colorblind.json", "code": "github-dark-colorblind", "note": "Made for red-green color blindness: blue marks what's added and orange marks what's removed." },
+        { "plugin": "github-dark", "label": "GitHub Dark", "file": "themes/dark.json", "code": "github-dark", "note": "GitHub's classic dark theme, with its warmer charcoal gray.", "warning": "editorWarning.foreground" },
+        { "plugin": "github-light-default", "label": "GitHub Light Default", "file": "themes/light-default.json", "code": "github-light-default", "note": "GitHub's current light theme: white cards on a soft gray page, with blue accents." },
+        { "plugin": "github-light-high-contrast", "label": "GitHub Light High Contrast", "file": "themes/light-high-contrast.json", "code": "github-light-high-contrast", "note": "The strongest light contrast in the family, with near-black text and stronger borders." },
+        { "plugin": "github-light-colorblind", "label": "GitHub Light Colorblind", "file": "themes/light-colorblind.json", "code": "github-light-colorblind", "note": "Made for red-green color blindness: blue marks what's added and orange marks what's removed." },
+        { "plugin": "github-light", "label": "GitHub Light", "file": "themes/light.json", "code": "github-light", "note": "GitHub's classic light theme.", "warning": "editorWarning.foreground" }
+      ]
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "blurb": "Soothing pastel themes in four flavors, from the light Latte to the deep Mocha.",
+      "source": { "type": "openvsx", "id": "catppuccin.catppuccin-vsc", "version": "3.19.0" },
+      "repo": "https://github.com/catppuccin/vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "catppuccin-mocha", "label": "Catppuccin Mocha", "file": "themes/mocha.json", "code": "catppuccin-mocha", "note": "The darkest flavor: warm pastels on a deep blue-black base." },
+        { "plugin": "catppuccin-macchiato", "label": "Catppuccin Macchiato", "file": "themes/macchiato.json", "code": "catppuccin-macchiato", "note": "A medium dark flavor with gentle contrast." },
+        { "plugin": "catppuccin-frappe", "label": "Catppuccin Frappé", "file": "themes/frappe.json", "code": "catppuccin-frappe", "note": "The softest dark flavor, muted and cool." },
+        { "plugin": "catppuccin-latte", "label": "Catppuccin Latte", "file": "themes/latte.json", "code": "catppuccin-latte", "note": "The light flavor: pastel accents on a creamy base." }
+      ]
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "blurb": "Clean dark themes inspired by the lights of downtown Tokyo at night.",
+      "source": { "type": "openvsx", "id": "enkia.tokyo-night", "version": "1.1.2" },
+      "repo": "https://github.com/tokyo-night/tokyo-night-vscode-theme",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "tokyo-night", "label": "Tokyo Night", "file": "themes/tokyo-night-color-theme.json", "code": "tokyo-night", "note": "Deep navy with soft neon blues and purples." },
+        { "plugin": "tokyo-night-storm", "label": "Tokyo Night Storm", "file": "themes/tokyo-night-storm-color-theme.json", "code": "tokyo-night", "note": "A lighter, stormy slate take on Tokyo Night." },
+        { "plugin": "tokyo-night-light", "label": "Tokyo Night Light", "file": "themes/tokyo-night-light-color-theme.json", "note": "The daylight version, with cool gray paper and inky blues." }
+      ]
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "blurb": "The classic dark theme with vivid pink, purple and green accents.",
+      "source": { "type": "openvsx", "id": "dracula-theme.theme-dracula", "version": "2.25.1" },
+      "repo": "https://github.com/dracula/visual-studio-code",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "dracula", "label": "Dracula", "file": "theme/dracula.json", "code": "dracula", "note": "The original: purple-gray base with bright, saturated accents." },
+        { "plugin": "dracula-soft", "label": "Dracula Soft", "file": "theme/dracula-soft.json", "code": "dracula-soft", "note": "Dracula with gentler, less saturated accents." }
+      ]
+    },
+    {
+      "id": "one-dark-pro",
+      "name": "One Dark Pro",
+      "blurb": "Atom's iconic One Dark theme, refined for VS Code and one of the most installed themes of all.",
+      "source": { "type": "openvsx", "id": "zhuangtongfa.material-theme", "version": "3.20.6" },
+      "repo": "https://github.com/Binaryify/OneDark-Pro",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "one-dark-pro", "label": "One Dark Pro", "file": "themes/OneDark-Pro.json", "code": "one-dark-pro", "note": "The original One Dark Pro." },
+        { "plugin": "one-dark-pro-flat", "label": "One Dark Pro Flat", "file": "themes/OneDark-Pro-flat.json", "code": "one-dark-pro", "note": "One Dark Pro with a flat, single-tone layout." },
+        { "plugin": "one-dark-pro-darker", "label": "One Dark Pro Darker", "file": "themes/OneDark-Pro-darker.json", "code": "one-dark-pro", "note": "A deeper, darker One Dark Pro." },
+        { "plugin": "one-dark-pro-mix", "label": "One Dark Pro Mix", "file": "themes/OneDark-Pro-mix.json", "code": "one-dark-pro", "note": "One Dark Pro with darker chrome around a classic editor." },
+        { "plugin": "one-dark-pro-night-flat", "label": "One Dark Pro Night Flat", "file": "themes/OneDark-Pro-night-flat.json", "code": "one-dark-pro", "note": "The darkest, flattest One Dark Pro." }
+      ]
+    },
+    {
+      "id": "atom-one",
+      "name": "Atom One",
+      "blurb": "Faithful ports of the Atom editor's One Dark and One Light themes.",
+      "source": [
+        { "type": "openvsx", "id": "akamud.vscode-theme-onedark", "version": "2.3.0" },
+        { "type": "openvsx", "id": "akamud.vscode-theme-onelight", "version": "2.3.0" }
+      ],
+      "repo": "https://github.com/akamud/vscode-theme-onedark",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "atom-one-dark", "label": "Atom One Dark", "source": "akamud.vscode-theme-onedark", "file": "themes/OneDark.json", "code": "one-dark-pro", "note": "Atom's One Dark, exactly as it was." },
+        { "plugin": "atom-one-light", "label": "Atom One Light", "source": "akamud.vscode-theme-onelight", "file": "themes/OneLight.json", "code": "one-light", "note": "Atom's One Light, exactly as it was." }
+      ]
+    },
+    {
+      "id": "ayu",
+      "name": "Ayu",
+      "blurb": "Simple, bright and elegant themes in three moods.",
+      "source": { "type": "openvsx", "id": "teabyii.ayu", "version": "1.6.0" },
+      "repo": "https://github.com/ayu-theme/vscode-ayu",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "ayu-dark", "label": "Ayu Dark", "file": "ayu-dark.json", "code": "ayu-dark", "note": "Near-black with warm orange and yellow accents." },
+        { "plugin": "ayu-mirage", "label": "Ayu Mirage", "file": "ayu-mirage.json", "note": "A softer, blue-gray dark Ayu." },
+        { "plugin": "ayu-light", "label": "Ayu Light", "file": "ayu-light.json", "note": "Bright white with warm orange accents." }
+      ]
+    },
+    {
+      "id": "night-owl",
+      "name": "Night Owl",
+      "blurb": "Made for night owls, with colors tuned for late-night coding and accessibility.",
+      "source": { "type": "openvsx", "id": "sdras.night-owl", "version": "2.1.1" },
+      "repo": "https://github.com/sdras/night-owl-vscode-theme",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "night-owl", "label": "Night Owl", "file": "themes/Night Owl-color-theme.json", "code": "night-owl", "note": "Deep ocean blue with bright, readable accents." },
+        { "plugin": "night-owl-light", "label": "Night Owl Light", "file": "themes/Night Owl-Light-color-theme.json", "note": "Light Owl: the daytime version." }
+      ]
+    },
+    {
+      "id": "winter-is-coming",
+      "name": "Winter is Coming",
+      "blurb": "Cool, wintry blues in dark and light.",
+      "source": { "type": "openvsx", "id": "johnpapa.winteriscoming", "version": "1.5.0" },
+      "repo": "https://github.com/johnpapa/vscode-winteriscoming",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "winter-is-coming-dark-blue", "label": "Winter is Coming Dark Blue", "file": "themes/WinterIsComing-dark-blue-color-theme.json", "note": "Midnight blue with icy accents." },
+        { "plugin": "winter-is-coming-dark-black", "label": "Winter is Coming Dark Black", "file": "themes/WinterIsComing-dark-color-theme.json", "note": "Pure dark with icy accents." },
+        { "plugin": "winter-is-coming-light", "label": "Winter is Coming Light", "file": "themes/WinterIsComing-light-color-theme.json", "note": "A crisp, snowy light theme." }
+      ]
+    },
+    {
+      "id": "synthwave-84",
+      "name": "SynthWave '84",
+      "blurb": "Retro neon straight out of the eighties.",
+      "source": { "type": "openvsx", "id": "RobbOwen.synthwave-vscode", "version": "0.1.20" },
+      "repo": "https://github.com/robb0wen/synthwave-vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "synthwave-84", "label": "SynthWave '84", "file": "themes/synthwave-color-theme.json", "code": "synthwave-84", "note": "Deep purple with hot pink and cyan neon." }
+      ]
+    },
+    {
+      "id": "shades-of-purple",
+      "name": "Shades of Purple",
+      "blurb": "Bold purple themes with bright, hand-picked accents.",
+      "source": { "type": "openvsx", "id": "ahmadawais.shades-of-purple", "version": "7.3.6" },
+      "repo": "https://github.com/ahmadawais/shades-of-purple-vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "shades-of-purple", "label": "Shades of Purple", "file": "themes/shades-of-purple-color-theme.json", "note": "Rich purple with gold and pink highlights." },
+        { "plugin": "shades-of-purple-super-dark", "label": "Shades of Purple Super Dark", "file": "themes/shades-of-purple-color-theme-super-dark.json", "note": "The same accents on a much darker base." }
+      ]
+    },
+    {
+      "id": "cobalt2",
+      "name": "Cobalt2",
+      "blurb": "Wes Bos's famous blue-and-yellow theme.",
+      "source": { "type": "openvsx", "id": "wesbos.theme-cobalt2", "version": "2.4.3" },
+      "repo": "https://github.com/wesbos/cobalt2-vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "cobalt2", "label": "Cobalt2", "file": "theme/cobalt2.json", "note": "Cobalt blue with bold yellow accents." }
+      ]
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "blurb": "An arctic, north-bluish palette that's calm and clean.",
+      "source": { "type": "openvsx", "id": "arcticicestudio.nord-visual-studio-code", "version": "0.19.0" },
+      "repo": "https://github.com/nordtheme/visual-studio-code",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "nord", "label": "Nord", "file": "themes/nord-color-theme.json", "code": "nord", "note": "Polar-night grays with frosty blue accents." }
+      ]
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "blurb": "Retro groove colors: warm, earthy and easy on the eyes.",
+      "source": { "type": "openvsx", "id": "jdinhlife.gruvbox", "version": "1.29.2" },
+      "repo": "https://github.com/jdinhify/vscode-theme-gruvbox",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "gruvbox-dark-medium", "label": "Gruvbox Dark Medium", "file": "themes/gruvbox-dark-medium.json", "code": "gruvbox-dark-medium", "note": "The classic dark Gruvbox." },
+        { "plugin": "gruvbox-dark-hard", "label": "Gruvbox Dark Hard", "file": "themes/gruvbox-dark-hard.json", "code": "gruvbox-dark-hard", "note": "Dark Gruvbox with a deeper, higher-contrast base." },
+        { "plugin": "gruvbox-dark-soft", "label": "Gruvbox Dark Soft", "file": "themes/gruvbox-dark-soft.json", "code": "gruvbox-dark-soft", "note": "Dark Gruvbox with a softer, lighter base." },
+        { "plugin": "gruvbox-light-medium", "label": "Gruvbox Light Medium", "file": "themes/gruvbox-light-medium.json", "code": "gruvbox-light-medium", "note": "The classic light Gruvbox, on warm parchment." },
+        { "plugin": "gruvbox-light-hard", "label": "Gruvbox Light Hard", "file": "themes/gruvbox-light-hard.json", "code": "gruvbox-light-hard", "note": "Light Gruvbox with a brighter, higher-contrast base." },
+        { "plugin": "gruvbox-light-soft", "label": "Gruvbox Light Soft", "file": "themes/gruvbox-light-soft.json", "code": "gruvbox-light-soft", "note": "Light Gruvbox with a softer, darker base." }
+      ]
+    },
+    {
+      "id": "rose-pine",
+      "name": "Rosé Pine",
+      "blurb": "All natural pine, faux fur and a bit of soho vibes.",
+      "source": { "type": "openvsx", "id": "mvllow.rose-pine", "version": "2.15.2" },
+      "repo": "https://github.com/rose-pine/vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "rose-pine", "label": "Rosé Pine", "file": "themes/rose-pine-color-theme.json", "code": "rose-pine", "note": "Dusky purple-black with rose and gold." },
+        { "plugin": "rose-pine-moon", "label": "Rosé Pine Moon", "file": "themes/rose-pine-moon-color-theme.json", "code": "rose-pine-moon", "note": "A lighter, moonlit Rosé Pine." },
+        { "plugin": "rose-pine-dawn", "label": "Rosé Pine Dawn", "file": "themes/rose-pine-dawn-color-theme.json", "code": "rose-pine-dawn", "note": "The light, dawn-pink Rosé Pine." }
+      ]
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "blurb": "Green-based, warm and soft forest colors for long sessions.",
+      "source": { "type": "openvsx", "id": "sainnhe.everforest", "version": "0.3.0" },
+      "repo": "https://github.com/sainnhe/everforest-vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "everforest-dark", "label": "Everforest Dark", "file": "themes/everforest-dark.json", "code": "everforest-dark", "note": "Mossy dark greens with warm accents." },
+        { "plugin": "everforest-light", "label": "Everforest Light", "file": "themes/everforest-light.json", "code": "everforest-light", "note": "A warm, sunlit forest light theme." }
+      ]
+    },
+    {
+      "id": "noctis",
+      "name": "Noctis",
+      "blurb": "A collection of carefully tuned themes, from deep blues to warm violets and soft lights.",
+      "source": { "type": "openvsx", "id": "liviuschera.noctis", "version": "10.43.3" },
+      "repo": "https://github.com/liviuschera/noctis",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "noctis", "label": "Noctis", "file": "themes/noctis.json", "note": "Deep teal-blue, the original Noctis." },
+        { "plugin": "noctis-azureus", "label": "Noctis Azureus", "file": "themes/azureus.json", "note": "A dark azure blue Noctis." },
+        { "plugin": "noctis-bordo", "label": "Noctis Bordo", "file": "themes/bordo.json", "note": "A deep wine-red Noctis." },
+        { "plugin": "noctis-obscuro", "label": "Noctis Obscuro", "file": "themes/obscuro.json", "note": "The darkest Noctis, almost black." },
+        { "plugin": "noctis-sereno", "label": "Noctis Sereno", "file": "themes/sereno.json", "note": "A calm, dark teal Noctis." },
+        { "plugin": "noctis-uva", "label": "Noctis Uva", "file": "themes/uva.json", "note": "A grape-purple Noctis." },
+        { "plugin": "noctis-viola", "label": "Noctis Viola", "file": "themes/viola.json", "note": "A violet Noctis." },
+        { "plugin": "noctis-minimus", "label": "Noctis Minimus", "file": "themes/minimus.json", "note": "A minimal, muted slate Noctis." },
+        { "plugin": "noctis-lux", "label": "Noctis Lux", "file": "themes/lux.json", "note": "A warm, light Noctis." },
+        { "plugin": "noctis-hibernus", "label": "Noctis Hibernus", "file": "themes/hibernus.json", "note": "A cool, wintry light Noctis." },
+        { "plugin": "noctis-lilac", "label": "Noctis Lilac", "file": "themes/lilac.json", "note": "A soft lilac light Noctis." }
+      ]
+    },
+    {
+      "id": "vitesse",
+      "name": "Vitesse",
+      "blurb": "Muted, minimal themes from Anthony Fu, with calm greens and warm accents.",
+      "source": { "type": "openvsx", "id": "antfu.theme-vitesse", "version": "1.0.1" },
+      "repo": "https://github.com/antfu/vscode-theme-vitesse",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "vitesse-dark", "label": "Vitesse Dark", "file": "themes/vitesse-dark.json", "code": "vitesse-dark", "note": "The calm, muted dark Vitesse." },
+        { "plugin": "vitesse-dark-soft", "label": "Vitesse Dark Soft", "file": "themes/vitesse-dark-soft.json", "code": "vitesse-dark", "note": "Vitesse Dark on a softer gray." },
+        { "plugin": "vitesse-black", "label": "Vitesse Black", "file": "themes/vitesse-black.json", "code": "vitesse-black", "note": "Vitesse on true black." },
+        { "plugin": "vitesse-light", "label": "Vitesse Light", "file": "themes/vitesse-light.json", "code": "vitesse-light", "note": "The calm, muted light Vitesse." },
+        { "plugin": "vitesse-light-soft", "label": "Vitesse Light Soft", "file": "themes/vitesse-light-soft.json", "code": "vitesse-light", "note": "Vitesse Light on a softer paper." }
+      ]
+    },
+    {
+      "id": "palenight",
+      "name": "Palenight",
+      "blurb": "The elegant, juicy Material Palenight colors.",
+      "source": { "type": "marketplace", "id": "whizkydee.material-palenight-theme", "version": "2.0.5" },
+      "repo": "https://github.com/whizkydee/vscode-material-palenight-theme",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "palenight", "label": "Palenight", "file": "themes/palenight.json", "note": "Soft indigo with juicy pastel accents." },
+        { "plugin": "palenight-mild-contrast", "label": "Palenight Mild Contrast", "file": "themes/palenight-mild-contrast.json", "note": "Palenight with a darker, framed sidebar." }
+      ]
+    },
+    {
+      "id": "one-monokai",
+      "name": "One Monokai",
+      "blurb": "A cross between Monokai and One Dark.",
+      "source": { "type": "marketplace", "id": "azemoh.one-monokai", "version": "0.5.2" },
+      "repo": "https://github.com/azemoh/vscode-one-monokai",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "one-monokai", "label": "One Monokai", "file": "themes/OneMonokai-color-theme.json", "note": "One Dark's base with Monokai's vivid accents." }
+      ]
+    },
+    {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "blurb": "A dark theme with a taste of the universe.",
+      "source": { "type": "marketplace", "id": "EliverLara.andromeda", "version": "1.10.0" },
+      "repo": "https://github.com/EliverLara/Andromeda",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "andromeda", "label": "Andromeda", "file": "themes/Andromeda-color-theme.json", "code": "andromeeda", "note": "Deep space gray with neon cyan, pink and yellow." }
+      ]
+    },
+    {
+      "id": "houston",
+      "name": "Houston",
+      "blurb": "The Astro team's dark theme, named after their mascot.",
+      "source": { "type": "openvsx", "id": "astro-build.houston", "version": "0.1.2" },
+      "repo": "https://github.com/withastro/houston-vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "houston", "label": "Houston", "file": "themes/houston.json", "code": "houston", "note": "Deep space blue with bright, playful accents." }
+      ]
+    },
+    {
+      "id": "darcula",
+      "name": "Darcula",
+      "blurb": "The JetBrains Darcula look, ported to VS Code.",
+      "source": { "type": "openvsx", "id": "rokoroku.vscode-theme-darcula", "version": "1.2.3" },
+      "repo": "https://github.com/rokoroku/vscode-theme-darcula",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "darcula", "label": "Darcula", "file": "themes/darcula.json", "note": "JetBrains' warm charcoal with orange and gold." }
+      ]
+    },
+    {
+      "id": "min",
+      "name": "Min",
+      "blurb": "Minimal themes that keep color for what matters.",
+      "source": { "type": "marketplace", "id": "miguelsolorio.min-theme", "version": "1.5.0" },
+      "repo": "https://github.com/miguelsolorio/min-theme",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "min-dark", "label": "Min Dark", "file": "themes/min-dark.json", "code": "min-dark", "note": "A minimal near-black theme." },
+        { "plugin": "min-light", "label": "Min Light", "file": "themes/min-light.json", "code": "min-light", "note": "A minimal white theme." }
+      ]
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "blurb": "The themes that ship with Visual Studio Code itself.",
+      "source": { "type": "vscode-repo", "id": "vscode.builtin", "ref": "main", "files": [
+        "theme-defaults/themes/dark_modern.json", "theme-defaults/themes/dark_plus.json", "theme-defaults/themes/dark_vs.json",
+        "theme-defaults/themes/light_modern.json", "theme-defaults/themes/light_plus.json", "theme-defaults/themes/light_vs.json",
+        "theme-defaults/themes/hc_black.json", "theme-defaults/themes/hc_light.json",
+        "theme-monokai/themes/monokai-color-theme.json", "theme-solarized-dark/themes/solarized-dark-color-theme.json",
+        "theme-solarized-light/themes/solarized-light-color-theme.json", "theme-abyss/themes/abyss-color-theme.json",
+        "theme-quietlight/themes/quietlight-color-theme.json", "theme-kimbie-dark/themes/kimbie-dark-color-theme.json",
+        "theme-tomorrow-night-blue/themes/tomorrow-night-blue-color-theme.json" ] },
+      "repo": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "themes": [
+        { "plugin": "vscode-dark-modern", "label": "Dark Modern", "file": "themes/dark_modern.json", "mode": "dark", "code": "dark-plus", "note": "VS Code's current default dark theme." },
+        { "plugin": "vscode-light-modern", "label": "Light Modern", "file": "themes/light_modern.json", "mode": "light", "code": "light-plus", "note": "VS Code's current default light theme." },
+        { "plugin": "vscode-dark-plus", "label": "Dark+", "file": "themes/dark_plus.json", "mode": "dark", "code": "dark-plus", "note": "VS Code's classic default dark theme." },
+        { "plugin": "vscode-light-plus", "label": "Light+", "file": "themes/light_plus.json", "mode": "light", "code": "light-plus", "note": "VS Code's classic default light theme." },
+        { "plugin": "vscode-monokai", "label": "Monokai", "file": "themes/monokai-color-theme.json", "mode": "dark", "code": "monokai", "note": "The timeless Monokai, as bundled with VS Code." },
+        { "plugin": "vscode-solarized-dark", "label": "Solarized Dark", "file": "themes/solarized-dark-color-theme.json", "mode": "dark", "code": "solarized-dark", "note": "Ethan Schoonover's Solarized, dark." },
+        { "plugin": "vscode-solarized-light", "label": "Solarized Light", "file": "themes/solarized-light-color-theme.json", "mode": "light", "code": "solarized-light", "note": "Ethan Schoonover's Solarized, light." },
+        { "plugin": "vscode-abyss", "label": "Abyss", "file": "themes/abyss-color-theme.json", "mode": "dark", "note": "A deep, ocean-floor navy." },
+        { "plugin": "vscode-kimbie-dark", "label": "Kimbie Dark", "file": "themes/kimbie-dark-color-theme.json", "mode": "dark", "note": "Warm, earthy browns." },
+        { "plugin": "vscode-tomorrow-night-blue", "label": "Tomorrow Night Blue", "file": "themes/tomorrow-night-blue-color-theme.json", "mode": "dark", "note": "Bright blue with pastel accents." },
+        { "plugin": "vscode-quiet-light", "label": "Quiet Light", "file": "themes/quietlight-color-theme.json", "mode": "light", "note": "A calm, soft light theme." },
+        { "plugin": "vscode-dark-high-contrast", "label": "Dark High Contrast", "file": "themes/hc_black.json", "mode": "dark", "contrast": true, "note": "VS Code's high-contrast dark theme." },
+        { "plugin": "vscode-light-high-contrast", "label": "Light High Contrast", "file": "themes/hc_light.json", "mode": "light", "contrast": true, "note": "VS Code's high-contrast light theme." }
+      ]
+    }
+  ]
+}
