@@ -1,0 +1,19 @@
+{
+  "name": "cobalt-next-dark",
+  "version": "0.4.0",
+  "description": "Cobalt Next Dark for the Claude desktop and mobile apps. A darker Cobalt Next.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "cobalt-next",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

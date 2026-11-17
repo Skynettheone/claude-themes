@@ -1,0 +1,19 @@
+{
+  "name": "aura-soft-dark",
+  "version": "0.4.0",
+  "description": "Aura Soft Dark for the Claude desktop and mobile apps. Aura on a softer, lighter dark.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "aura",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}
