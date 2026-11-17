@@ -1,0 +1,19 @@
+{
+  "name": "winter-is-coming-dark-black",
+  "version": "0.3.0",
+  "description": "Winter is Coming Dark Black for the Claude desktop and mobile apps. Pure dark with icy accents.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "winter-is-coming",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

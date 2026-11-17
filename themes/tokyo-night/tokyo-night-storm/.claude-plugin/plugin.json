@@ -1,0 +1,19 @@
+{
+  "name": "tokyo-night-storm",
+  "version": "0.3.0",
+  "description": "Tokyo Night Storm for the Claude desktop and mobile apps. A lighter, stormy slate take on Tokyo Night.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "tokyo-night",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

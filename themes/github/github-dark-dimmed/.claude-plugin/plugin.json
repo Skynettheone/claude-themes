@@ -1,7 +1,7 @@
 {
   "name": "github-dark-dimmed",
-  "version": "0.2.2",
-  "description": "GitHub Dark Dimmed for the Claude desktop and mobile apps. GitHub's softer, lower-contrast dark theme.",
+  "version": "0.3.0",
+  "description": "GitHub Dark Dimmed for the Claude desktop and mobile apps. A slate-gray dark theme with lower contrast, easier on the eyes for long sessions.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "dark"
   ]
 }

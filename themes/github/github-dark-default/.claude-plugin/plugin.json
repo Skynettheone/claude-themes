@@ -1,7 +1,7 @@
 {
   "name": "github-dark-default",
-  "version": "0.2.2",
-  "description": "GitHub Dark Default for the Claude desktop and mobile apps. GitHub's current dark theme.",
+  "version": "0.3.0",
+  "description": "GitHub Dark Default for the Claude desktop and mobile apps. GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "dark"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "github-light-default",
-  "version": "0.2.2",
-  "description": "GitHub Light Default for the Claude desktop and mobile apps. GitHub's current light theme.",
+  "version": "0.3.0",
+  "description": "GitHub Light Default for the Claude desktop and mobile apps. GitHub's current light theme: white cards on a soft gray page, with blue accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "light"
   ]
 }

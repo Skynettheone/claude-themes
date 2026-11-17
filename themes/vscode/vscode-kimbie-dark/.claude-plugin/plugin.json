@@ -1,0 +1,19 @@
+{
+  "name": "vscode-kimbie-dark",
+  "version": "0.3.0",
+  "description": "Kimbie Dark for the Claude desktop and mobile apps. Warm, earthy browns.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "vscode",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

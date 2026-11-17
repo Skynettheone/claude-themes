@@ -2,12 +2,14 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// GitHub Light Default and GitHub Dark Default, from GitHub's VS Code theme
-// (primer/github-vscode-theme 6.3.5), following the system's light or dark setting.
+// GitHub Auto: github-light-default and github-dark-default together, following the system's light or dark setting.
 const { theme } = makeColors({
   id: 'github-auto',
   label: 'GitHub Auto',
-  codeTheme: { light: 'github-light-default', dark: 'github-dark-default' },
+  codeTheme: {
+    light: 'github-light-default',
+    dark: 'github-dark-default',
+  },
   light: {
     roles: {
       accent: '#0969da',

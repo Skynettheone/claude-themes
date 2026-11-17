@@ -1,7 +1,7 @@
 {
   "name": "github-light",
-  "version": "0.2.2",
-  "description": "GitHub Light for the Claude desktop and mobile apps. GitHub's classic light theme, from before the Default themes.",
+  "version": "0.3.0",
+  "description": "GitHub Light for the Claude desktop and mobile apps. GitHub's classic light theme.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "light"
   ]
 }

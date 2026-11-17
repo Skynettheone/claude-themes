@@ -2,12 +2,11 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// GitHub Dark, from GitHub's VS Code theme (primer/github-vscode-theme 6.3.5, themes/dark.json).
+// GitHub Dark, from the GitHub VS Code theme (GitHub.github-vscode-theme, themes/dark.json).
 const { theme } = makeColors({
   id: 'github-dark',
   label: 'GitHub Dark',
   only: 'dark',
-  codeTheme: { dark: 'github-dark' },
   roles: {
     accent: '#79b8ff',
     danger: '#f97583',
@@ -36,6 +35,9 @@ const { theme } = makeColors({
       conflicting: '#ffab70',
       draft: '#6a737d',
     },
+  },
+  codeTheme: {
+    dark: 'github-dark',
   },
 })
 

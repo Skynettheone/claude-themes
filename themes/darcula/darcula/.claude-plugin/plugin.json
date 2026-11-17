@@ -1,0 +1,19 @@
+{
+  "name": "darcula",
+  "version": "0.3.0",
+  "description": "Darcula for the Claude desktop and mobile apps. JetBrains' warm charcoal with orange and gold.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "darcula",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

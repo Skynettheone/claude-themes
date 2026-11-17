@@ -1,0 +1,19 @@
+{
+  "name": "gruvbox-dark-hard",
+  "version": "0.3.0",
+  "description": "Gruvbox Dark Hard for the Claude desktop and mobile apps. Dark Gruvbox with a deeper, higher-contrast base.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "gruvbox",
+    "claude-code",
+    "desktop",
+    "dark"
+  ]
+}

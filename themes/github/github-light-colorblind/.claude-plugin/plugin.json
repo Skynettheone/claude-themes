@@ -1,7 +1,7 @@
 {
   "name": "github-light-colorblind",
-  "version": "0.2.2",
-  "description": "GitHub Light Colorblind for the Claude desktop and mobile apps. GitHub's light theme for red-green color blindness: blue for added, orange for removed.",
+  "version": "0.3.0",
+  "description": "GitHub Light Colorblind for the Claude desktop and mobile apps. Made for red-green color blindness: blue marks what's added and orange marks what's removed.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "light"
   ]
 }

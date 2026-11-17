@@ -1,0 +1,19 @@
+{
+  "name": "atom-one-light",
+  "version": "0.3.0",
+  "description": "Atom One Light for the Claude desktop and mobile apps. Atom's One Light, exactly as it was.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "atom-one",
+    "claude-code",
+    "desktop",
+    "light"
+  ]
+}

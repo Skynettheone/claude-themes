@@ -1,0 +1,19 @@
+{
+  "name": "noctis-hibernus",
+  "version": "0.3.0",
+  "description": "Noctis Hibernus for the Claude desktop and mobile apps. A cool, wintry light Noctis.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "noctis",
+    "claude-code",
+    "desktop",
+    "light"
+  ]
+}

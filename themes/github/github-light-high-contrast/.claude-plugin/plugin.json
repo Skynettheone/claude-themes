@@ -1,7 +1,7 @@
 {
   "name": "github-light-high-contrast",
-  "version": "0.2.2",
-  "description": "GitHub Light High Contrast for the Claude desktop and mobile apps. GitHub's light theme with the strongest contrast.",
+  "version": "0.3.0",
+  "description": "GitHub Light High Contrast for the Claude desktop and mobile apps. The strongest light contrast in the family, with near-black text and stronger borders.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -13,6 +13,7 @@
     "theme",
     "github",
     "claude-code",
-    "desktop"
+    "desktop",
+    "light"
   ]
 }
