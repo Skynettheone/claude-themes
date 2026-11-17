@@ -18,9 +18,9 @@ const { theme } = makeColors({
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#24292e',
-        'surface-1': '#2f363d',
-        'surface-2': '#2f363d',
+        'surface-0': '#1f2428',
+        'surface-1': '#24292e',
+        'surface-2': '#24292e',
         'surface-3': '#2f363d',
         'text-primary': '#e1e4e8',
         'text-secondary': '#bbc0c6',

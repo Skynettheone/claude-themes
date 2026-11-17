@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 SRC, ROOT, HELPER = (Path(a) for a in sys.argv[1:4])
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 
 # plugin name -> (VS Code file, VS Code label, mode, code theme, contrast, blurb)
 THEMES = {
@@ -42,7 +42,6 @@ AUTO = ("github-auto", "GitHub Auto", ("github-light-default", "github-dark-defa
 # Dark Dimmed's text (#adbac7 / #768390) is too faint for the desktop app to paint, so its
 # text moves one step brighter on GitHub's own Dark Dimmed gray scale.
 TEXT_OVERRIDES = {"dark-dimmed": ("#cdd9e5", "#909dab")}
-FLAT_CARDS = set()
 
 
 def full_hex(value):
@@ -78,11 +77,14 @@ def palette(file, mode):
         card = max((editor, side), key=lum)
         surfaces = {"surface-0": page, "surface-1": card, "surface-2": card, "surface-3": card}
     else:
-        # The page is the editor; cards and menus are the overlay color GitHub uses for widgets.
-        card = max((widget, c.get("dropdown.background", widget)), key=lum)
-        if lum(card) < lum(editor) or file in FLAT_CARDS:
-            card = editor
-        surfaces = {"surface-0": editor, "surface-1": card, "surface-2": card, "surface-3": card}
+        # Layered the way VS Code, Orca and T3 Code draw dark themes: the chrome (sidebar,
+        # title and status bars) is the darkest color, the chat and panels sit on the editor
+        # color, and only menus and popovers lift to the widget color.
+        chrome = min((side, c.get("activityBar.background", side), editor), key=lum)
+        menu = max((widget, c.get("dropdown.background", widget)), key=lum)
+        if lum(menu) <= lum(editor):
+            menu = mix(editor, c["editor.foreground"], 0.06)
+        surfaces = {"surface-0": chrome, "surface-1": editor, "surface-2": editor, "surface-3": menu}
     primary, muted = TEXT_OVERRIDES.get(file, (c["editor.foreground"], c["descriptionForeground"]))
     warning = c.get("editorWarning.foreground") if file in ("light", "dark") else c["gitDecoration.modifiedResourceForeground"]
     return {
