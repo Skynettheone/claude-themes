@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 - 2026-11-17
+
+- Themes now only set colors: they no longer write to the status line or show a
+  toast, such as "no attached desktop or mobile client" in a terminal session.
+- Show each theme in a preview of the Claude desktop app, centered in the README.
+
 ## 0.2.0 - 2026-11-17
 
 - Organize the library into theme families under `themes/<family>/<theme>/`.

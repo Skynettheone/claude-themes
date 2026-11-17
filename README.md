@@ -2,13 +2,15 @@
 <p align="center"><b>A library of color themes for Claude.</b><br>Restyle the Claude desktop and mobile apps with one command.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-0.2.0-blue" alt="Version 0.2.0">
+  <img src="https://img.shields.io/badge/version-0.2.1-blue" alt="Version 0.2.1">
   <img src="https://img.shields.io/badge/themes-10-238636" alt="10 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>
 <p align="center"><a href="#browse-the-library">Browse</a> · <a href="#install-a-theme">Install</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="CONTRIBUTING.md">Add a theme</a></p>
 
-![GitHub Dark Default theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box](themes/github/github-dark-default/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark-default/preview.svg" alt="GitHub Dark Default theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box" width="880">
+</p>
 
 **Claude Themes** is an open-source library of color themes for the **Claude desktop
 app** and the **Claude mobile apps**. Each theme is a small **Claude Code plugin**: install
@@ -62,7 +64,9 @@ The full GitHub color family, as in GitHub's own editor themes.
 GitHub Light Default by day and GitHub Dark Default by night: the app switches with your
 system's light or dark setting.
 
-![GitHub Auto theme for Claude in light and dark mode](themes/github/github-auto/preview.svg)
+<p align="center">
+  <img src="themes/github/github-auto/preview.svg" alt="GitHub Auto theme for Claude in light and dark mode" width="880">
+</p>
 
 ```bash
 claude plugin install github-auto --marketplace Skynettheone/claude-themes
@@ -77,7 +81,9 @@ claude plugin install github-auto --marketplace Skynettheone/claude-themes
 
 GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.
 
-![GitHub Dark Default theme for Claude](themes/github/github-dark-default/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark-default/preview.svg" alt="GitHub Dark Default theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-dark-default --marketplace Skynettheone/claude-themes
@@ -92,7 +98,9 @@ claude plugin install github-dark-default --marketplace Skynettheone/claude-them
 
 A slate-gray dark theme with lower contrast, easier on the eyes for long sessions.
 
-![GitHub Dark Dimmed theme for Claude](themes/github/github-dark-dimmed/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark-dimmed/preview.svg" alt="GitHub Dark Dimmed theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-dark-dimmed --marketplace Skynettheone/claude-themes
@@ -107,7 +115,9 @@ claude plugin install github-dark-dimmed --marketplace Skynettheone/claude-theme
 
 The strongest dark contrast in the family, with stronger borders and focus rings.
 
-![GitHub Dark High Contrast theme for Claude](themes/github/github-dark-high-contrast/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark-high-contrast/preview.svg" alt="GitHub Dark High Contrast theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-dark-high-contrast --marketplace Skynettheone/claude-themes
@@ -123,7 +133,9 @@ claude plugin install github-dark-high-contrast --marketplace Skynettheone/claud
 Made for red-green color blindness: blue marks what's added and orange marks what's
 removed.
 
-![GitHub Dark Colorblind theme for Claude](themes/github/github-dark-colorblind/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark-colorblind/preview.svg" alt="GitHub Dark Colorblind theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-dark-colorblind --marketplace Skynettheone/claude-themes
@@ -138,7 +150,9 @@ claude plugin install github-dark-colorblind --marketplace Skynettheone/claude-t
 
 GitHub's classic dark theme, with its warmer charcoal gray.
 
-![GitHub Dark classic theme for Claude](themes/github/github-dark/preview.svg)
+<p align="center">
+  <img src="themes/github/github-dark/preview.svg" alt="GitHub Dark classic theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-dark --marketplace Skynettheone/claude-themes
@@ -153,7 +167,9 @@ claude plugin install github-dark --marketplace Skynettheone/claude-themes
 
 GitHub's current light theme: white cards on a soft gray page, with blue accents.
 
-![GitHub Light Default theme for Claude](themes/github/github-light-default/preview.svg)
+<p align="center">
+  <img src="themes/github/github-light-default/preview.svg" alt="GitHub Light Default theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-light-default --marketplace Skynettheone/claude-themes
@@ -168,7 +184,9 @@ claude plugin install github-light-default --marketplace Skynettheone/claude-the
 
 The strongest light contrast in the family, with near-black text and stronger borders.
 
-![GitHub Light High Contrast theme for Claude](themes/github/github-light-high-contrast/preview.svg)
+<p align="center">
+  <img src="themes/github/github-light-high-contrast/preview.svg" alt="GitHub Light High Contrast theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-light-high-contrast --marketplace Skynettheone/claude-themes
@@ -184,7 +202,9 @@ claude plugin install github-light-high-contrast --marketplace Skynettheone/clau
 Made for red-green color blindness: blue marks what's added and orange marks what's
 removed.
 
-![GitHub Light Colorblind theme for Claude](themes/github/github-light-colorblind/preview.svg)
+<p align="center">
+  <img src="themes/github/github-light-colorblind/preview.svg" alt="GitHub Light Colorblind theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-light-colorblind --marketplace Skynettheone/claude-themes
@@ -199,7 +219,9 @@ claude plugin install github-light-colorblind --marketplace Skynettheone/claude-
 
 GitHub's classic light theme.
 
-![GitHub Light classic theme for Claude](themes/github/github-light/preview.svg)
+<p align="center">
+  <img src="themes/github/github-light/preview.svg" alt="GitHub Light classic theme for Claude" width="880">
+</p>
 
 ```bash
 claude plugin install github-light --marketplace Skynettheone/claude-themes
