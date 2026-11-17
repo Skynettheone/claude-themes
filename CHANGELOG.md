@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 - 2026-11-17
+
+- Grow the library to 87 themes in 25 families: Catppuccin, Tokyo Night, Dracula,
+  One Dark Pro, Atom One, Ayu, Night Owl, Winter is Coming, SynthWave '84, Shades of
+  Purple, Cobalt2, Nord, Gruvbox, Rosé Pine, Everforest, Noctis, Vitesse, Palenight,
+  One Monokai, Andromeda, Houston, Darcula, Min and VS Code's own themes, alongside GitHub.
+- Build every theme from one catalog of pinned VS Code theme sources, with the same
+  VS Code layering for all dark themes.
+- Brighten muted text only where a theme's own color is too faint for the app to accept.
+- Generate the README library, `llms.txt` and notices from the catalog.
+
 ## 0.2.2 - 2026-11-17
 
 - Layer dark themes the way VS Code draws them: the sidebar and window chrome use the

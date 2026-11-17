@@ -1,6 +1,6 @@
 # Claude Themes
 
-> An open-source library of color themes for the Claude desktop and mobile apps. Each theme is a Claude Code plugin that recolors the whole app (page, cards, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
+> An open-source library of 87 color themes for the Claude desktop and mobile apps, in 25 families. Each theme is a Claude Code plugin that recolors the whole app (page, chat, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
 
 Install any theme from the marketplace `Skynettheone/claude-themes`:
 
@@ -13,18 +13,217 @@ Use one theme at a time. Themes show in the Claude desktop and mobile apps, not 
 
 ## Themes
 
-### GitHub family
+### GitHub
 
-- `github-auto`: GitHub Light Default and GitHub Dark Default, following the system's light or dark setting.
-- `github-dark-default`: GitHub's current dark theme.
-- `github-dark-dimmed`: GitHub's softer, lower-contrast dark theme.
-- `github-dark-high-contrast`: GitHub's dark theme with the strongest contrast.
-- `github-dark-colorblind`: GitHub's dark theme for red-green color blindness (blue added, orange removed).
-- `github-dark`: GitHub's classic dark theme.
-- `github-light-default`: GitHub's current light theme.
-- `github-light-high-contrast`: GitHub's light theme with the strongest contrast.
-- `github-light-colorblind`: GitHub's light theme for red-green color blindness.
-- `github-light`: GitHub's classic light theme.
+The full GitHub color family, as in GitHub's own editor themes.
+
+- `github-auto`: GitHub Auto (light and dark, follows your system). GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting.
+- `github-dark-default`: GitHub Dark Default (dark). GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.
+- `github-dark-dimmed`: GitHub Dark Dimmed (dark). A slate-gray dark theme with lower contrast, easier on the eyes for long sessions.
+- `github-dark-high-contrast`: GitHub Dark High Contrast (dark, high contrast). The strongest dark contrast in the family, with stronger borders and focus rings.
+- `github-dark-colorblind`: GitHub Dark Colorblind (dark, colorblind-friendly). Made for red-green color blindness: blue marks what's added and orange marks what's removed.
+- `github-dark`: GitHub Dark (dark). GitHub's classic dark theme, with its warmer charcoal gray.
+- `github-light-default`: GitHub Light Default (light). GitHub's current light theme: white cards on a soft gray page, with blue accents.
+- `github-light-high-contrast`: GitHub Light High Contrast (light, high contrast). The strongest light contrast in the family, with near-black text and stronger borders.
+- `github-light-colorblind`: GitHub Light Colorblind (light, colorblind-friendly). Made for red-green color blindness: blue marks what's added and orange marks what's removed.
+- `github-light`: GitHub Light (light). GitHub's classic light theme.
+
+### Catppuccin
+
+Soothing pastel themes in four flavors, from the light Latte to the deep Mocha.
+
+- `catppuccin-mocha`: Catppuccin Mocha (dark). The darkest flavor: warm pastels on a deep blue-black base.
+- `catppuccin-macchiato`: Catppuccin Macchiato (dark). A medium dark flavor with gentle contrast.
+- `catppuccin-frappe`: Catppuccin Frappé (dark). The softest dark flavor, muted and cool.
+- `catppuccin-latte`: Catppuccin Latte (light). The light flavor: pastel accents on a creamy base.
+
+### Tokyo Night
+
+Clean dark themes inspired by the lights of downtown Tokyo at night.
+
+- `tokyo-night`: Tokyo Night (dark). Deep navy with soft neon blues and purples.
+- `tokyo-night-storm`: Tokyo Night Storm (dark). A lighter, stormy slate take on Tokyo Night.
+- `tokyo-night-light`: Tokyo Night Light (light). The daylight version, with cool gray paper and inky blues.
+
+### Dracula
+
+The classic dark theme with vivid pink, purple and green accents.
+
+- `dracula`: Dracula (dark). The original: purple-gray base with bright, saturated accents.
+- `dracula-soft`: Dracula Soft (dark). Dracula with gentler, less saturated accents.
+
+### One Dark Pro
+
+Atom's iconic One Dark theme, refined for VS Code and one of the most installed themes of all.
+
+- `one-dark-pro`: One Dark Pro (dark). The original One Dark Pro.
+- `one-dark-pro-flat`: One Dark Pro Flat (dark). One Dark Pro with a flat, single-tone layout.
+- `one-dark-pro-darker`: One Dark Pro Darker (dark). A deeper, darker One Dark Pro.
+- `one-dark-pro-mix`: One Dark Pro Mix (dark). One Dark Pro with darker chrome around a classic editor.
+- `one-dark-pro-night-flat`: One Dark Pro Night Flat (dark). The darkest, flattest One Dark Pro.
+
+### Atom One
+
+Faithful ports of the Atom editor's One Dark and One Light themes.
+
+- `atom-one-dark`: Atom One Dark (dark). Atom's One Dark, exactly as it was.
+- `atom-one-light`: Atom One Light (light). Atom's One Light, exactly as it was.
+
+### Ayu
+
+Simple, bright and elegant themes in three moods.
+
+- `ayu-dark`: Ayu Dark (dark). Near-black with warm orange and yellow accents.
+- `ayu-mirage`: Ayu Mirage (dark). A softer, blue-gray dark Ayu.
+- `ayu-light`: Ayu Light (light). Bright white with warm orange accents.
+
+### Night Owl
+
+Made for night owls, with colors tuned for late-night coding and accessibility.
+
+- `night-owl`: Night Owl (dark). Deep ocean blue with bright, readable accents.
+- `night-owl-light`: Night Owl Light (light). Light Owl: the daytime version.
+
+### Winter is Coming
+
+Cool, wintry blues in dark and light.
+
+- `winter-is-coming-dark-blue`: Winter is Coming Dark Blue (dark). Midnight blue with icy accents.
+- `winter-is-coming-dark-black`: Winter is Coming Dark Black (dark). Pure dark with icy accents.
+- `winter-is-coming-light`: Winter is Coming Light (light). A crisp, snowy light theme.
+
+### SynthWave '84
+
+Retro neon straight out of the eighties.
+
+- `synthwave-84`: SynthWave '84 (dark). Deep purple with hot pink and cyan neon.
+
+### Shades of Purple
+
+Bold purple themes with bright, hand-picked accents.
+
+- `shades-of-purple`: Shades of Purple (dark). Rich purple with gold and pink highlights.
+- `shades-of-purple-super-dark`: Shades of Purple Super Dark (dark). The same accents on a much darker base.
+
+### Cobalt2
+
+Wes Bos's famous blue-and-yellow theme.
+
+- `cobalt2`: Cobalt2 (dark). Cobalt blue with bold yellow accents.
+
+### Nord
+
+An arctic, north-bluish palette that's calm and clean.
+
+- `nord`: Nord (dark). Polar-night grays with frosty blue accents.
+
+### Gruvbox
+
+Retro groove colors: warm, earthy and easy on the eyes.
+
+- `gruvbox-dark-medium`: Gruvbox Dark Medium (dark). The classic dark Gruvbox.
+- `gruvbox-dark-hard`: Gruvbox Dark Hard (dark). Dark Gruvbox with a deeper, higher-contrast base.
+- `gruvbox-dark-soft`: Gruvbox Dark Soft (dark). Dark Gruvbox with a softer, lighter base.
+- `gruvbox-light-medium`: Gruvbox Light Medium (light). The classic light Gruvbox, on warm parchment.
+- `gruvbox-light-hard`: Gruvbox Light Hard (light). Light Gruvbox with a brighter, higher-contrast base.
+- `gruvbox-light-soft`: Gruvbox Light Soft (light). Light Gruvbox with a softer, darker base.
+
+### Rosé Pine
+
+All natural pine, faux fur and a bit of soho vibes.
+
+- `rose-pine`: Rosé Pine (dark). Dusky purple-black with rose and gold.
+- `rose-pine-moon`: Rosé Pine Moon (dark). A lighter, moonlit Rosé Pine.
+- `rose-pine-dawn`: Rosé Pine Dawn (light). The light, dawn-pink Rosé Pine.
+
+### Everforest
+
+Green-based, warm and soft forest colors for long sessions.
+
+- `everforest-dark`: Everforest Dark (dark). Mossy dark greens with warm accents.
+- `everforest-light`: Everforest Light (light). A warm, sunlit forest light theme.
+
+### Noctis
+
+A collection of carefully tuned themes, from deep blues to warm violets and soft lights.
+
+- `noctis`: Noctis (dark). Deep teal-blue, the original Noctis.
+- `noctis-azureus`: Noctis Azureus (dark). A dark azure blue Noctis.
+- `noctis-bordo`: Noctis Bordo (dark). A deep wine-red Noctis.
+- `noctis-obscuro`: Noctis Obscuro (dark). The darkest Noctis, almost black.
+- `noctis-sereno`: Noctis Sereno (dark). A calm, dark teal Noctis.
+- `noctis-uva`: Noctis Uva (dark). A grape-purple Noctis.
+- `noctis-viola`: Noctis Viola (dark). A violet Noctis.
+- `noctis-minimus`: Noctis Minimus (dark). A minimal, muted slate Noctis.
+- `noctis-lux`: Noctis Lux (light). A warm, light Noctis.
+- `noctis-hibernus`: Noctis Hibernus (light). A cool, wintry light Noctis.
+- `noctis-lilac`: Noctis Lilac (light). A soft lilac light Noctis.
+
+### Vitesse
+
+Muted, minimal themes from Anthony Fu, with calm greens and warm accents.
+
+- `vitesse-dark`: Vitesse Dark (dark). The calm, muted dark Vitesse.
+- `vitesse-dark-soft`: Vitesse Dark Soft (dark). Vitesse Dark on a softer gray.
+- `vitesse-black`: Vitesse Black (dark). Vitesse on true black.
+- `vitesse-light`: Vitesse Light (light). The calm, muted light Vitesse.
+- `vitesse-light-soft`: Vitesse Light Soft (light). Vitesse Light on a softer paper.
+
+### Palenight
+
+The elegant, juicy Material Palenight colors.
+
+- `palenight`: Palenight (dark). Soft indigo with juicy pastel accents.
+- `palenight-mild-contrast`: Palenight Mild Contrast (dark). Palenight with a darker, framed sidebar.
+
+### One Monokai
+
+A cross between Monokai and One Dark.
+
+- `one-monokai`: One Monokai (dark). One Dark's base with Monokai's vivid accents.
+
+### Andromeda
+
+A dark theme with a taste of the universe.
+
+- `andromeda`: Andromeda (dark). Deep space gray with neon cyan, pink and yellow.
+
+### Houston
+
+The Astro team's dark theme, named after their mascot.
+
+- `houston`: Houston (dark). Deep space blue with bright, playful accents.
+
+### Darcula
+
+The JetBrains Darcula look, ported to VS Code.
+
+- `darcula`: Darcula (dark). JetBrains' warm charcoal with orange and gold.
+
+### Min
+
+Minimal themes that keep color for what matters.
+
+- `min-dark`: Min Dark (dark). A minimal near-black theme.
+- `min-light`: Min Light (light). A minimal white theme.
+
+### VS Code
+
+The themes that ship with Visual Studio Code itself.
+
+- `vscode-dark-modern`: Dark Modern (dark). VS Code's current default dark theme.
+- `vscode-light-modern`: Light Modern (light). VS Code's current default light theme.
+- `vscode-dark-plus`: Dark+ (dark). VS Code's classic default dark theme.
+- `vscode-light-plus`: Light+ (light). VS Code's classic default light theme.
+- `vscode-monokai`: Monokai (dark). The timeless Monokai, as bundled with VS Code.
+- `vscode-solarized-dark`: Solarized Dark (dark). Ethan Schoonover's Solarized, dark.
+- `vscode-solarized-light`: Solarized Light (light). Ethan Schoonover's Solarized, light.
+- `vscode-abyss`: Abyss (dark). A deep, ocean-floor navy.
+- `vscode-kimbie-dark`: Kimbie Dark (dark). Warm, earthy browns.
+- `vscode-tomorrow-night-blue`: Tomorrow Night Blue (dark). Bright blue with pastel accents.
+- `vscode-quiet-light`: Quiet Light (light). A calm, soft light theme.
+- `vscode-dark-high-contrast`: Dark High Contrast (dark, high contrast). VS Code's high-contrast dark theme.
+- `vscode-light-high-contrast`: Light High Contrast (light, high contrast). VS Code's high-contrast light theme.
 
 ## Docs
 

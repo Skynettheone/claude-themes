@@ -1,70 +1,83 @@
 # Contributing
 
 Claude Themes is a library of themes grouped into families. Each theme is one Claude Code
-plugin, listed in the marketplace file at `.claude-plugin/marketplace.json`.
+plugin, built from a VS Code theme's own colors and listed in the marketplace file at
+`.claude-plugin/marketplace.json`.
 
 ## Layout
 
 ```
-.claude-plugin/marketplace.json   every theme in the library
+.claude-plugin/marketplace.json   every theme in the library (generated)
+scripts/
+  catalog.json                    every family, its pinned source and its themes
+  fetch-sources.py                downloads the pinned sources
+  build-themes.py                 builds every theme and the files that list them
+  check-themes.mjs                asks the color helper whether the app will paint each theme
+  make-art.py                     draws each theme's icon and preview
 themes/
   <family>/
     <theme>/
       .claude-plugin/
-        plugin.json        name, version, description, license
-        icon.png           512 x 512 swatch of the theme
+        plugin.json               name, version, description, license
+        icon.png                  512 x 512 swatch of the theme
       hooks/
-        hooks.json         { "modules": ["./register.ts"] }
-        register.ts        the palette, applied at session.start with $.theme.set
-        make-colors.js     color helper from Claude Code's plugin-authoring skill
-        make-colors.d.ts   its types
-      preview.svg          the theme shown in the app, for the README
-scripts/
-  build-github-themes.py   builds the GitHub family from its source palettes
-  make-art.py              draws each theme's icon and preview
+        hooks.json                { "modules": ["./register.ts"] }
+        register.ts               the palette, applied at session.start with $.theme.set
+        make-colors.js            color helper from Claude Code's plugin-authoring skill
+        make-colors.d.ts          its types
+      preview.svg                 the theme drawn in the Claude desktop app, for the README
 ```
 
-Theme names are lowercase letters, digits and hyphens, and start with the family name,
-such as `github-dark-dimmed`.
+Everything under `themes/`, the marketplace file, the README's library section, `llms.txt`
+and `THIRD_PARTY_NOTICES.md` are generated: change `scripts/catalog.json` or the scripts,
+then build.
 
-## Add a theme
+## Add a family or a theme
 
-1. Copy the closest theme folder to `themes/<family>/<theme>/`.
-2. In `hooks/register.ts`, set `id`, `label`, `codeTheme` and the colors:
-   - `surface-0` is the page and the darkest surface; `surface-1`, `surface-2` and
-     `surface-3` (cards, panels, menus) are as light or lighter. In light mode
-     `surface-2` and `surface-3` must match.
-   - `text-primary`, `text-secondary` and `text-muted`, strongest first.
-   - `roles`: `accent`, `danger` (a red), `success` (a green), `warning` (an amber) and
-     `pro` (often a purple). Code is colored from these.
-   - `git`: `added`, `removed`, `modified`, `merged`, `closed`, `conflicting` and `draft`.
-   - Use `only: 'dark'` or `only: 'light'` for a single-mode theme, or give both `light`
-     and `dark` halves for one that follows the system. Add `contrast: 'more'` for a
-     high-contrast theme.
-   - Every color is six-digit hex. Don't write the app's color names by hand: `makeColors`
-     turns these few colors into the full set.
-3. Set `name` and `description` in `.claude-plugin/plugin.json`.
-4. Add the theme to `.claude-plugin/marketplace.json`, to its family's table and a
-   collapsible section in `README.md`, and to `CHANGELOG.md`.
-5. Draw its icon and preview with `scripts/make-art.py` (see the script for its input).
+1. Pick a VS Code theme under a license that allows reuse, such as MIT. Leave out themes
+   under GPL, commercial or missing licenses.
+2. Add the family to `scripts/catalog.json`:
+   - `id` (the folder name), `name`, `blurb`, `repo` and `license`.
+   - `source`: where the theme's package comes from, pinned to a version:
+     `openvsx` (Open VSX), `marketplace` (VS Code Marketplace) or `vscode-repo`
+     (VS Code's built-in themes).
+   - `themes`: each theme's `plugin` name (lowercase, starting with the family's name),
+     its VS Code `label`, the theme `file` inside the package, a `code` highlighting theme
+     where the app offers one, and a one-line `note`.
+   - Leave out variants that only change italics or borders: their colors are the same.
+3. Build (below), then add the family's name to the FAQ list in `README.md` and note it in
+   `CHANGELOG.md`.
 
-## Add a family
-
-Add a folder under `themes/`, a row to the family index in `README.md`, a section with
-the family's table and themes, and a link in the README's contents. A family built from a
-source palette can have its own build script in `scripts/`.
-
-## Check a theme
-
-`makeColors` lists contrast problems. A line starting with `Desktop won't paint this
-theme` must be fixed, because the app then ignores the whole theme; the usual cause is
-muted text that is too faint on the card or menu colors. Other lines still paint, so treat
-them as guidance.
+## Build
 
 ```bash
+python -I scripts/fetch-sources.py <cache-dir>
+python -I scripts/build-themes.py <cache-dir> <make-colors-folder>
+python -I scripts/make-art.py .
 claude plugin validate .
-claude plugin validate themes/<family>/<theme>
 ```
+
+`<make-colors-folder>` holds `make-colors.js` and `make-colors.d.ts` from Claude Code's
+plugin-authoring skill.
+
+### How colors are mapped
+
+- Dark themes are layered the way VS Code draws them: the darkest of the sidebar, activity
+  bar and editor colors is the window chrome (`surface-0`), the editor color is the chat
+  and panels (`surface-1`, `surface-2`), and the widget color is menus and popovers
+  (`surface-3`).
+- Light themes put the gray sidebar color under white content.
+- Text is the editor's text color and the theme's description color, strongest first.
+  Accent, danger, success, warning and the git colors come from the theme's link, error,
+  git decoration and terminal colors.
+- Translucent colors are blended over the editor color, as VS Code shows them.
+
+### Contrast
+
+`makeColors` lists contrast problems. When a line starts with
+`Desktop won't paint this theme`, the app would ignore the whole theme, so the build brightens
+the muted text (or settles the menu color) one step at a time until the app accepts it,
+and prints what it changed. Other lines still paint, so the build leaves them alone.
 
 Try a theme from a local copy before publishing it:
 
@@ -82,4 +95,4 @@ Take a palette's colors and spirit, never a company's logo, artwork or font.
 ## Commits
 
 Use one-line [Conventional Commits](https://www.conventionalcommits.org/), such as
-`feat(themes): add solarized family` or `fix(github): raise dimmed text contrast`.
+`feat(themes): add solarized family` or `fix(noctis): raise muted text contrast`.
