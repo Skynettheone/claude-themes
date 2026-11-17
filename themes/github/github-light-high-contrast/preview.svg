@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-label="GitHub Light High Contrast theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box">
+<title>GitHub Light High Contrast theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box</title>
+<g transform="translate(0,0)">
+<rect x="0.5" y="0.5" width="759" height="439" rx="12" fill="#ffffff" stroke="#d8d9da"/>
+<path d="M12 0.5h736a11.5 11.5 0 0 1 11.5 11.5v24H0.5V12A11.5 11.5 0 0 1 12 0.5z" fill="#f3f3f3"/>
+<line x1="0" y1="36" x2="760" y2="36" stroke="#d8d9da"/>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/>
+<circle cx="38" cy="18" r="5.5" fill="#febc2e"/>
+<circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<text x="380.0" y="23" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#0e1116" text-anchor="middle">Claude · GitHub Light High Contrast</text>
+<path d="M0.5 36.5H196V439.5H12A11.5 11.5 0 0 1 0.5 428z" fill="#f3f3f3"/>
+<line x1="196" y1="36" x2="196" y2="440" stroke="#d8d9da"/>
+<rect x="12" y="50" width="172" height="30" rx="7" fill="#0349b4"/>
+<text x="98.0" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">+ New session</text>
+<text x="16" y="104" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#0e1116" text-anchor="start">TODAY</text>
+<rect x="8" y="114" width="180" height="28" rx="6" fill="#f3f3f3"/>
+<rect x="8" y="120" width="3" height="16" rx="1.5" fill="#0349b4"/>
+<text x="20" y="132" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#0e1116" text-anchor="start">Sticky header for docs</text>
+<text x="20" y="166" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#0e1116" text-anchor="start">Fix flaky auth test</text>
+<text x="20" y="200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#0e1116" text-anchor="start">Write the release notes</text>
+<text x="20" y="234" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#0e1116" text-anchor="start">Refactor billing API</text>
+<text x="16" y="418" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#0e1116" text-anchor="start">Code · my-docs-site</text>
+<rect x="482" y="56" width="250" height="40" rx="12" fill="#f3f3f3" stroke="#d8d9da"/>
+<text x="496" y="81" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#0e1116" text-anchor="start">Make the docs header sticky</text>
+<text x="224" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#0e1116" text-anchor="start">Done. The header now stays pinned while you scroll:</text>
+<rect x="224" y="138" width="508" height="104" rx="8" fill="#f8f8f8" stroke="#d8d9da"/>
+<text x="236" y="156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#0e1116" text-anchor="start">header.css</text>
+<text x="236" y="178" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" xml:space="preserve"><tspan fill="#a0111f">.site-header</tspan><tspan fill="#0e1116"> {</tspan></text>
+<text x="236" y="195" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" xml:space="preserve"><tspan fill="#744500">  position</tspan><tspan fill="#0e1116">: </tspan><tspan fill="#0349b4">sticky</tspan><tspan fill="#0e1116">;</tspan></text>
+<text x="236" y="212" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" xml:space="preserve"><tspan fill="#744500">  top</tspan><tspan fill="#0e1116">: </tspan><tspan fill="#622cbc">0</tspan><tspan fill="#0e1116">;</tspan><tspan fill="#0e1116">  /* pin to the top */</tspan></text>
+<text x="236" y="229" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" xml:space="preserve"><tspan fill="#744500">  content</tspan><tspan fill="#0e1116">: </tspan><tspan fill="#055d20">&quot;docs&quot;</tspan><tspan fill="#0e1116">;</tspan><tspan fill="#0e1116"> }</tspan></text>
+<rect x="224" y="254" width="508" height="34" rx="8" fill="#f3f3f3" stroke="#d8d9da"/>
+<text x="236" y="275" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#0e1116" text-anchor="start">Edit  src/styles/header.css</text>
+<text x="668" y="275" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#055d20" text-anchor="start">+4</text>
+<text x="698" y="275" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#a0111f" text-anchor="start">−1</text>
+<text x="224" y="312" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#0e1116" text-anchor="start">Tests pass. Want me to open a pull request?</text>
+<rect x="224" y="324" width="54" height="20" rx="10" fill="none" stroke="#622cbc"/>
+<text x="251" y="338" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#622cbc" text-anchor="middle">merged</text>
+<rect x="286" y="324" width="80" height="20" rx="10" fill="none" stroke="#744500"/>
+<text x="326" y="338" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#744500" text-anchor="middle">2 modified</text>
+<rect x="374" y="324" width="100" height="20" rx="10" fill="none" stroke="#055d20"/>
+<text x="424" y="338" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#055d20" text-anchor="middle">checks passed</text>
+<rect x="224" y="368" width="508" height="52" rx="12" fill="#f3f3f3" stroke="#d8d9da"/>
+<text x="238" y="399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#0e1116" text-anchor="start">Reply to Claude…</text>
+<circle cx="706" cy="394" r="14" fill="#0349b4"/>
+<path d="M706 400v-12M701 393l5-5 5 5" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
