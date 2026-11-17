@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 - 2026-11-17
+
+- Grow the library to 129 themes in 46 families with Kanagawa, Poimandres, Sonokai,
+  Gruvbox Material, Slack, Cobalt Next, macOS Modern, Aura, Horizon, Moonlight, Vue Theme,
+  LaserWave, Monokai Night, Vesper, Dracula At Night, Atom Material, Halcyon, fairyfloss,
+  Plastic, Radical and Omni.
+
 ## 0.3.0 - 2026-11-17
 
 - Grow the library to 87 themes in 25 families: Catppuccin, Tokyo Night, Dracula,

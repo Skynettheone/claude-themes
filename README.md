@@ -2,8 +2,8 @@
 <p align="center"><b>A library of color themes for Claude.</b><br>Restyle the Claude desktop and mobile apps with one command.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-0.3.0-blue" alt="Version 0.3.0">
-  <img src="https://img.shields.io/badge/themes-87-238636" alt="87 themes">
+  <img src="https://img.shields.io/badge/version-0.4.0-blue" alt="Version 0.4.0">
+  <img src="https://img.shields.io/badge/themes-129-238636" alt="129 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>
 <p align="center"><a href="#browse-the-library">Browse</a> · <a href="#install-a-theme">Install</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="CONTRIBUTING.md">Add a theme</a></p>
@@ -12,9 +12,10 @@
   <img src="themes/catppuccin/catppuccin-mocha/preview.svg" alt="Catppuccin Mocha theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box" width="880">
 </p>
 
-**Claude Themes** is an open-source library of <!-- count -->87<!-- /count --> color themes for the
+**Claude Themes** is an open-source library of <!-- count -->129<!-- /count --> color themes for the
 **Claude desktop app** and the **Claude mobile apps**, including Catppuccin, Tokyo Night,
-Dracula, One Dark Pro, GitHub, Gruvbox, Nord, Rosé Pine and more. Each theme is a small
+Dracula, One Dark Pro, GitHub, Kanagawa, Poimandres, Gruvbox, Nord, Rosé Pine, Vesper and
+more. Each theme is a small
 **Claude Code plugin**: install one and it recolors the whole app, including the sidebar,
 chat, menus, text, accent and status colors, git badges and **code syntax highlighting**.
 Dark themes are layered the way VS Code draws them, with darker chrome around the chat.
@@ -50,6 +51,27 @@ free under the MIT license.
   - [Darcula](#darcula)
   - [Min](#min)
   - [VS Code](#vs-code)
+  - [Kanagawa](#kanagawa)
+  - [Poimandres](#poimandres)
+  - [Sonokai](#sonokai)
+  - [Gruvbox Material](#gruvbox-material)
+  - [Slack](#slack)
+  - [Cobalt Next](#cobalt-next)
+  - [macOS Modern](#macos-modern)
+  - [Aura](#aura)
+  - [Horizon](#horizon)
+  - [Moonlight](#moonlight)
+  - [Vue Theme](#vue-theme)
+  - [LaserWave](#laserwave)
+  - [Monokai Night](#monokai-night)
+  - [Vesper](#vesper)
+  - [Dracula At Night](#dracula-at-night)
+  - [Atom Material](#atom-material)
+  - [Halcyon](#halcyon)
+  - [fairyfloss](#fairyfloss)
+  - [Plastic](#plastic)
+  - [Radical](#radical)
+  - [Omni](#omni)
 <!-- families:end -->
 - [Install a theme](#install-a-theme)
 - [Switch or remove a theme](#switch-or-remove-a-theme)
@@ -90,6 +112,27 @@ Themes are grouped into families. Open a family's theme to see it in the app and
 | [Darcula](#darcula) | 1 | 1 | 0 |  |
 | [Min](#min) | 2 | 1 | 1 |  |
 | [VS Code](#vs-code) | 13 | 8 | 5 |  |
+| [Kanagawa](#kanagawa) | 1 | 1 | 0 |  |
+| [Poimandres](#poimandres) | 2 | 2 | 0 |  |
+| [Sonokai](#sonokai) | 6 | 6 | 0 |  |
+| [Gruvbox Material](#gruvbox-material) | 2 | 1 | 1 |  |
+| [Slack](#slack) | 6 | 2 | 4 |  |
+| [Cobalt Next](#cobalt-next) | 3 | 3 | 0 |  |
+| [macOS Modern](#macos-modern) | 3 | 2 | 1 |  |
+| [Aura](#aura) | 2 | 2 | 0 |  |
+| [Horizon](#horizon) | 2 | 1 | 1 |  |
+| [Moonlight](#moonlight) | 2 | 2 | 0 |  |
+| [Vue Theme](#vue-theme) | 2 | 2 | 0 |  |
+| [LaserWave](#laserwave) | 2 | 2 | 0 |  |
+| [Monokai Night](#monokai-night) | 1 | 1 | 0 |  |
+| [Vesper](#vesper) | 1 | 1 | 0 |  |
+| [Dracula At Night](#dracula-at-night) | 1 | 1 | 0 |  |
+| [Atom Material](#atom-material) | 1 | 1 | 0 |  |
+| [Halcyon](#halcyon) | 1 | 1 | 0 |  |
+| [fairyfloss](#fairyfloss) | 1 | 1 | 0 |  |
+| [Plastic](#plastic) | 1 | 1 | 0 |  |
+| [Radical](#radical) | 1 | 1 | 0 |  |
+| [Omni](#omni) | 1 | 1 | 0 |  |
 
 ### GitHub
 
@@ -1831,6 +1874,909 @@ claude plugin install vscode-light-high-contrast --marketplace Skynettheone/clau
 ```
 
 </details>
+
+### Kanagawa
+
+Dark colors inspired by Katsushika Hokusai's famous painting, The Great Wave off Kanagawa.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Kanagawa | `kanagawa` | Dark |
+
+<details>
+<summary><b>Kanagawa</b> · <code>kanagawa</code> · dark</summary>
+
+<br>
+
+Ink-blue night with faded wave, sakura and autumn tones.
+
+<p align="center">
+  <img src="themes/kanagawa/kanagawa/preview.svg" alt="Kanagawa theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install kanagawa --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Poimandres
+
+Minimal, frameless dark themes from the pmndrs collective.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Poimandres | `poimandres` | Dark |
+| Poimandres Storm | `poimandres-storm` | Dark |
+
+<details>
+<summary><b>Poimandres</b> · <code>poimandres</code> · dark</summary>
+
+<br>
+
+Deep blue-gray with soft teal and mint accents.
+
+<p align="center">
+  <img src="themes/poimandres/poimandres/preview.svg" alt="Poimandres theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install poimandres --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Poimandres Storm</b> · <code>poimandres-storm</code> · dark</summary>
+
+<br>
+
+A lighter, stormier Poimandres.
+
+<p align="center">
+  <img src="themes/poimandres/poimandres-storm/preview.svg" alt="Poimandres Storm theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install poimandres-storm --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Sonokai
+
+High-contrast, vivid themes based on Monokai Pro, in six styles.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Sonokai | `sonokai` | Dark |
+| Sonokai Shusia | `sonokai-shusia` | Dark |
+| Sonokai Andromeda | `sonokai-andromeda` | Dark |
+| Sonokai Atlantis | `sonokai-atlantis` | Dark |
+| Sonokai Maia | `sonokai-maia` | Dark |
+| Sonokai Espresso | `sonokai-espresso` | Dark |
+
+<details>
+<summary><b>Sonokai</b> · <code>sonokai</code> · dark</summary>
+
+<br>
+
+The default Sonokai: Monokai colors on a cool charcoal.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai/preview.svg" alt="Sonokai theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Sonokai Shusia</b> · <code>sonokai-shusia</code> · dark</summary>
+
+<br>
+
+Warm charcoal with Monokai Pro's soft pastels.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai-shusia/preview.svg" alt="Sonokai Shusia theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai-shusia --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Sonokai Andromeda</b> · <code>sonokai-andromeda</code> · dark</summary>
+
+<br>
+
+A deep blue-gray Sonokai.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai-andromeda/preview.svg" alt="Sonokai Andromeda theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai-andromeda --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Sonokai Atlantis</b> · <code>sonokai-atlantis</code> · dark</summary>
+
+<br>
+
+An ocean-blue Sonokai.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai-atlantis/preview.svg" alt="Sonokai Atlantis theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai-atlantis --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Sonokai Maia</b> · <code>sonokai-maia</code> · dark</summary>
+
+<br>
+
+A teal-tinted Sonokai.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai-maia/preview.svg" alt="Sonokai Maia theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai-maia --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Sonokai Espresso</b> · <code>sonokai-espresso</code> · dark</summary>
+
+<br>
+
+A coffee-brown Sonokai.
+
+<p align="center">
+  <img src="themes/sonokai/sonokai-espresso/preview.svg" alt="Sonokai Espresso theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install sonokai-espresso --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Gruvbox Material
+
+Gruvbox with softer, material-inspired contrast.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Gruvbox Material Dark | `gruvbox-material-dark` | Dark |
+| Gruvbox Material Light | `gruvbox-material-light` | Light |
+
+<details>
+<summary><b>Gruvbox Material Dark</b> · <code>gruvbox-material-dark</code> · dark</summary>
+
+<br>
+
+Gruvbox's warm retro colors, softened.
+
+<p align="center">
+  <img src="themes/gruvbox-material/gruvbox-material-dark/preview.svg" alt="Gruvbox Material Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install gruvbox-material-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Gruvbox Material Light</b> · <code>gruvbox-material-light</code> · light</summary>
+
+<br>
+
+A soft parchment light Gruvbox.
+
+<p align="center">
+  <img src="themes/gruvbox-material/gruvbox-material-light/preview.svg" alt="Gruvbox Material Light theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install gruvbox-material-light --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Slack
+
+The colors of Slack's own sidebar themes.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Slack Aubergine Dark | `slack-aubergine-dark` | Dark |
+| Slack Dark Mode | `slack-dark-mode` | Dark |
+| Slack Ochin | `slack-ochin` | Light |
+| Slack Hoth | `slack-hoth` | Light |
+| Slack Protanopia & Deuteranopia | `slack-protanopia-deuteranopia` | Light |
+| Slack Tritanopia | `slack-tritanopia` | Light |
+
+<details>
+<summary><b>Slack Aubergine Dark</b> · <code>slack-aubergine-dark</code> · dark</summary>
+
+<br>
+
+Slack's classic aubergine, dark.
+
+<p align="center">
+  <img src="themes/slack/slack-aubergine-dark/preview.svg" alt="Slack Aubergine Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-aubergine-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Slack Dark Mode</b> · <code>slack-dark-mode</code> · dark</summary>
+
+<br>
+
+Slack's own dark mode.
+
+<p align="center">
+  <img src="themes/slack/slack-dark-mode/preview.svg" alt="Slack Dark Mode theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-dark-mode --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Slack Ochin</b> · <code>slack-ochin</code> · light</summary>
+
+<br>
+
+A calm, light blue-gray Slack theme.
+
+<p align="center">
+  <img src="themes/slack/slack-ochin/preview.svg" alt="Slack Ochin theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-ochin --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Slack Hoth</b> · <code>slack-hoth</code> · light</summary>
+
+<br>
+
+A crisp, snowy light Slack theme.
+
+<p align="center">
+  <img src="themes/slack/slack-hoth/preview.svg" alt="Slack Hoth theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-hoth --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Slack Protanopia & Deuteranopia</b> · <code>slack-protanopia-deuteranopia</code> · light</summary>
+
+<br>
+
+Slack's dark theme for red-green color blindness.
+
+<p align="center">
+  <img src="themes/slack/slack-protanopia-deuteranopia/preview.svg" alt="Slack Protanopia & Deuteranopia theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-protanopia-deuteranopia --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Slack Tritanopia</b> · <code>slack-tritanopia</code> · light</summary>
+
+<br>
+
+Slack's dark theme for blue-yellow color blindness.
+
+<p align="center">
+  <img src="themes/slack/slack-tritanopia/preview.svg" alt="Slack Tritanopia theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install slack-tritanopia --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Cobalt Next
+
+A modern take on Cobalt2's blues.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Cobalt Next | `cobalt-next` | Dark |
+| Cobalt Next Dark | `cobalt-next-dark` | Dark |
+| Cobalt Next Minimal | `cobalt-next-minimal` | Dark |
+
+<details>
+<summary><b>Cobalt Next</b> · <code>cobalt-next</code> · dark</summary>
+
+<br>
+
+Navy blue with bright, modern accents.
+
+<p align="center">
+  <img src="themes/cobalt-next/cobalt-next/preview.svg" alt="Cobalt Next theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install cobalt-next --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Cobalt Next Dark</b> · <code>cobalt-next-dark</code> · dark</summary>
+
+<br>
+
+A darker Cobalt Next.
+
+<p align="center">
+  <img src="themes/cobalt-next/cobalt-next-dark/preview.svg" alt="Cobalt Next Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install cobalt-next-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Cobalt Next Minimal</b> · <code>cobalt-next-minimal</code> · dark</summary>
+
+<br>
+
+A quieter, minimal Cobalt Next.
+
+<p align="center">
+  <img src="themes/cobalt-next/cobalt-next-minimal/preview.svg" alt="Cobalt Next Minimal theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install cobalt-next-minimal --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### macOS Modern
+
+Xcode's colors and macOS's look, for dark and light.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| macOS Modern Dark | `macos-modern-dark` | Dark |
+| macOS Modern Dark Civic | `macos-modern-dark-civic` | Dark |
+| macOS Modern Light | `macos-modern-light` | Light |
+
+<details>
+<summary><b>macOS Modern Dark</b> · <code>macos-modern-dark</code> · dark</summary>
+
+<br>
+
+Xcode's default dark colors on macOS's dark gray.
+
+<p align="center">
+  <img src="themes/macos-modern/macos-modern-dark/preview.svg" alt="macOS Modern Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install macos-modern-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>macOS Modern Dark Civic</b> · <code>macos-modern-dark-civic</code> · dark</summary>
+
+<br>
+
+Xcode's Civic colors on macOS's dark gray.
+
+<p align="center">
+  <img src="themes/macos-modern/macos-modern-dark-civic/preview.svg" alt="macOS Modern Dark Civic theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install macos-modern-dark-civic --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>macOS Modern Light</b> · <code>macos-modern-light</code> · light</summary>
+
+<br>
+
+Xcode's default light colors on macOS's light gray.
+
+<p align="center">
+  <img src="themes/macos-modern/macos-modern-light/preview.svg" alt="macOS Modern Light theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install macos-modern-light --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Aura
+
+A dark, purple-tinted theme with soft neon accents.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Aura Dark | `aura-dark` | Dark |
+| Aura Soft Dark | `aura-soft-dark` | Dark |
+
+<details>
+<summary><b>Aura Dark</b> · <code>aura-dark</code> · dark</summary>
+
+<br>
+
+Near-black with purple and mint accents.
+
+<p align="center">
+  <img src="themes/aura/aura-dark/preview.svg" alt="Aura Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install aura-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Aura Soft Dark</b> · <code>aura-soft-dark</code> · dark</summary>
+
+<br>
+
+Aura on a softer, lighter dark.
+
+<p align="center">
+  <img src="themes/aura/aura-soft-dark/preview.svg" alt="Aura Soft Dark theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install aura-soft-dark --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Horizon
+
+Warm, sunset-colored themes in dark and bright.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Horizon | `horizon` | Dark |
+| Horizon Bright | `horizon-bright` | Light |
+
+<details>
+<summary><b>Horizon</b> · <code>horizon</code> · dark</summary>
+
+<br>
+
+Dusky purple-gray with warm sunset pinks.
+
+<p align="center">
+  <img src="themes/horizon/horizon/preview.svg" alt="Horizon theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install horizon --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Horizon Bright</b> · <code>horizon-bright</code> · light</summary>
+
+<br>
+
+The light, sunrise Horizon.
+
+<p align="center">
+  <img src="themes/horizon/horizon-bright/preview.svg" alt="Horizon Bright theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install horizon-bright --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Moonlight
+
+Moody blues and purples, inspired by Material Palenight.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Moonlight II | `moonlight-ii` | Dark |
+| Moonlight | `moonlight` | Dark |
+
+<details>
+<summary><b>Moonlight II</b> · <code>moonlight-ii</code> · dark</summary>
+
+<br>
+
+The refreshed Moonlight: deep indigo with soft neon.
+
+<p align="center">
+  <img src="themes/moonlight/moonlight-ii/preview.svg" alt="Moonlight II theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install moonlight-ii --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Moonlight</b> · <code>moonlight</code> · dark</summary>
+
+<br>
+
+The original Moonlight.
+
+<p align="center">
+  <img src="themes/moonlight/moonlight/preview.svg" alt="Moonlight theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install moonlight --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Vue Theme
+
+Dark themes in the colors of Vue.js.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Vue Theme | `vue-theme` | Dark |
+| Vue Theme High Contrast | `vue-theme-high-contrast` | Dark, high contrast |
+
+<details>
+<summary><b>Vue Theme</b> · <code>vue-theme</code> · dark</summary>
+
+<br>
+
+Vue's green on a deep blue-gray.
+
+<p align="center">
+  <img src="themes/vue/vue-theme/preview.svg" alt="Vue Theme theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install vue-theme --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>Vue Theme High Contrast</b> · <code>vue-theme-high-contrast</code> · dark, high contrast</summary>
+
+<br>
+
+The high-contrast Vue Theme.
+
+<p align="center">
+  <img src="themes/vue/vue-theme-high-contrast/preview.svg" alt="Vue Theme High Contrast theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install vue-theme-high-contrast --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### LaserWave
+
+Retro, Miami-inspired neon.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| LaserWave | `laserwave` | Dark |
+| LaserWave High Contrast | `laserwave-high-contrast` | Dark |
+
+<details>
+<summary><b>LaserWave</b> · <code>laserwave</code> · dark</summary>
+
+<br>
+
+Purple dusk with neon pink and cyan.
+
+<p align="center">
+  <img src="themes/laserwave/laserwave/preview.svg" alt="LaserWave theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install laserwave --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+<details>
+<summary><b>LaserWave High Contrast</b> · <code>laserwave-high-contrast</code> · dark</summary>
+
+<br>
+
+LaserWave with stronger contrast.
+
+<p align="center">
+  <img src="themes/laserwave/laserwave-high-contrast/preview.svg" alt="LaserWave High Contrast theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install laserwave-high-contrast --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Monokai Night
+
+Monokai's vivid colors on a deep, true dark.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Monokai Night | `monokai-night` | Dark |
+
+<details>
+<summary><b>Monokai Night</b> · <code>monokai-night</code> · dark</summary>
+
+<br>
+
+Monokai's accents on a near-black base.
+
+<p align="center">
+  <img src="themes/monokai-night/monokai-night/preview.svg" alt="Monokai Night theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install monokai-night --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Vesper
+
+Peppermint and orange on black: a minimal theme.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Vesper | `vesper` | Dark |
+
+<details>
+<summary><b>Vesper</b> · <code>vesper</code> · dark</summary>
+
+<br>
+
+Black with peppermint and warm orange.
+
+<p align="center">
+  <img src="themes/vesper/vesper/preview.svg" alt="Vesper theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install vesper --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Dracula At Night
+
+Dracula's colors on a darker night.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Dracula At Night | `dracula-at-night` | Dark |
+
+<details>
+<summary><b>Dracula At Night</b> · <code>dracula-at-night</code> · dark</summary>
+
+<br>
+
+Dracula's accents on a deeper, darker base.
+
+<p align="center">
+  <img src="themes/dracula-at-night/dracula-at-night/preview.svg" alt="Dracula At Night theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install dracula-at-night --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Atom Material
+
+Atom's Material theme, ported to VS Code.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Atom Material | `atom-material` | Dark |
+
+<details>
+<summary><b>Atom Material</b> · <code>atom-material</code> · dark</summary>
+
+<br>
+
+Material blue-gray with bright accents.
+
+<p align="center">
+  <img src="themes/atom-material/atom-material/preview.svg" alt="Atom Material theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install atom-material --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Halcyon
+
+A minimal, dark blue theme by Brittany Chiang.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Halcyon | `halcyon` | Dark |
+
+<details>
+<summary><b>Halcyon</b> · <code>halcyon</code> · dark</summary>
+
+<br>
+
+Deep slate blue with soft pastel accents.
+
+<p align="center">
+  <img src="themes/halcyon/halcyon/preview.svg" alt="Halcyon theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install halcyon --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### fairyfloss
+
+A fluffy, pastel candy-floss theme.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| fairyfloss | `fairyfloss` | Dark |
+
+<details>
+<summary><b>fairyfloss</b> · <code>fairyfloss</code> · dark</summary>
+
+<br>
+
+Soft purple with pink, mint and lemon pastels.
+
+<p align="center">
+  <img src="themes/fairyfloss/fairyfloss/preview.svg" alt="fairyfloss theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install fairyfloss --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Plastic
+
+A simple, clean theme with plastic-bright accents.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Plastic | `plastic` | Dark |
+
+<details>
+<summary><b>Plastic</b> · <code>plastic</code> · dark</summary>
+
+<br>
+
+Dark gray with crisp, toy-bright accents.
+
+<p align="center">
+  <img src="themes/plastic/plastic/preview.svg" alt="Plastic theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install plastic --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Radical
+
+A dark theme with radical neon accents.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Radical | `radical` | Dark |
+
+<details>
+<summary><b>Radical</b> · <code>radical</code> · dark</summary>
+
+<br>
+
+Midnight purple with hot pink and electric teal.
+
+<p align="center">
+  <img src="themes/radical/radical/preview.svg" alt="Radical theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install radical --marketplace Skynettheone/claude-themes
+```
+
+</details>
+
+### Omni
+
+Rocketseat's dark theme, made for long coding sessions.
+
+| Theme | Plugin | Mode |
+| --- | --- | --- |
+| Omni | `omni` | Dark |
+
+<details>
+<summary><b>Omni</b> · <code>omni</code> · dark</summary>
+
+<br>
+
+Deep purple-gray with bright, friendly accents.
+
+<p align="center">
+  <img src="themes/omni/omni/preview.svg" alt="Omni theme for Claude" width="880">
+</p>
+
+```bash
+claude plugin install omni --marketplace Skynettheone/claude-themes
+```
+
+</details>
 <!-- library:end -->
 
 ## Install a theme
@@ -1922,9 +2868,12 @@ theme. Open a new session to see it.
 <br>
 
 Catppuccin (Mocha, Macchiato, Frappé, Latte), Tokyo Night, Dracula, One Dark Pro, Atom One,
-GitHub, Ayu, Night Owl, Gruvbox, Nord, Rosé Pine, Everforest, Noctis, Vitesse, Palenight,
-SynthWave '84, Shades of Purple, Cobalt2, Winter is Coming, One Monokai, Andromeda, Houston,
-Darcula, Min, and VS Code's own themes such as Dark Modern, Monokai and Solarized. See
+GitHub, Kanagawa, Poimandres, Ayu, Night Owl, Gruvbox, Gruvbox Material, Nord, Rosé Pine,
+Everforest, Sonokai, Noctis, Vitesse, Vesper, Aura, Horizon, Moonlight, Palenight,
+SynthWave '84, LaserWave, Shades of Purple, Cobalt2, Cobalt Next, Winter is Coming,
+One Monokai, Monokai Night, Andromeda, Houston, Halcyon, Dracula At Night, Atom Material,
+Vue Theme, Slack, macOS Modern, fairyfloss, Plastic, Radical, Omni, Darcula, Min, and
+VS Code's own themes such as Dark Modern, Monokai and Solarized. See
 [Browse the library](#browse-the-library) for every theme.
 
 </details>

@@ -1,6 +1,6 @@
 # Claude Themes
 
-> An open-source library of 87 color themes for the Claude desktop and mobile apps, in 25 families. Each theme is a Claude Code plugin that recolors the whole app (page, chat, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
+> An open-source library of 129 color themes for the Claude desktop and mobile apps, in 46 families. Each theme is a Claude Code plugin that recolors the whole app (page, chat, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
 
 Install any theme from the marketplace `Skynettheone/claude-themes`:
 
@@ -224,6 +224,153 @@ The themes that ship with Visual Studio Code itself.
 - `vscode-quiet-light`: Quiet Light (light). A calm, soft light theme.
 - `vscode-dark-high-contrast`: Dark High Contrast (dark, high contrast). VS Code's high-contrast dark theme.
 - `vscode-light-high-contrast`: Light High Contrast (light, high contrast). VS Code's high-contrast light theme.
+
+### Kanagawa
+
+Dark colors inspired by Katsushika Hokusai's famous painting, The Great Wave off Kanagawa.
+
+- `kanagawa`: Kanagawa (dark). Ink-blue night with faded wave, sakura and autumn tones.
+
+### Poimandres
+
+Minimal, frameless dark themes from the pmndrs collective.
+
+- `poimandres`: Poimandres (dark). Deep blue-gray with soft teal and mint accents.
+- `poimandres-storm`: Poimandres Storm (dark). A lighter, stormier Poimandres.
+
+### Sonokai
+
+High-contrast, vivid themes based on Monokai Pro, in six styles.
+
+- `sonokai`: Sonokai (dark). The default Sonokai: Monokai colors on a cool charcoal.
+- `sonokai-shusia`: Sonokai Shusia (dark). Warm charcoal with Monokai Pro's soft pastels.
+- `sonokai-andromeda`: Sonokai Andromeda (dark). A deep blue-gray Sonokai.
+- `sonokai-atlantis`: Sonokai Atlantis (dark). An ocean-blue Sonokai.
+- `sonokai-maia`: Sonokai Maia (dark). A teal-tinted Sonokai.
+- `sonokai-espresso`: Sonokai Espresso (dark). A coffee-brown Sonokai.
+
+### Gruvbox Material
+
+Gruvbox with softer, material-inspired contrast.
+
+- `gruvbox-material-dark`: Gruvbox Material Dark (dark). Gruvbox's warm retro colors, softened.
+- `gruvbox-material-light`: Gruvbox Material Light (light). A soft parchment light Gruvbox.
+
+### Slack
+
+The colors of Slack's own sidebar themes.
+
+- `slack-aubergine-dark`: Slack Aubergine Dark (dark). Slack's classic aubergine, dark.
+- `slack-dark-mode`: Slack Dark Mode (dark). Slack's own dark mode.
+- `slack-ochin`: Slack Ochin (light). A calm, light blue-gray Slack theme.
+- `slack-hoth`: Slack Hoth (light). A crisp, snowy light Slack theme.
+- `slack-protanopia-deuteranopia`: Slack Protanopia & Deuteranopia (light). Slack's dark theme for red-green color blindness.
+- `slack-tritanopia`: Slack Tritanopia (light). Slack's dark theme for blue-yellow color blindness.
+
+### Cobalt Next
+
+A modern take on Cobalt2's blues.
+
+- `cobalt-next`: Cobalt Next (dark). Navy blue with bright, modern accents.
+- `cobalt-next-dark`: Cobalt Next Dark (dark). A darker Cobalt Next.
+- `cobalt-next-minimal`: Cobalt Next Minimal (dark). A quieter, minimal Cobalt Next.
+
+### macOS Modern
+
+Xcode's colors and macOS's look, for dark and light.
+
+- `macos-modern-dark`: macOS Modern Dark (dark). Xcode's default dark colors on macOS's dark gray.
+- `macos-modern-dark-civic`: macOS Modern Dark Civic (dark). Xcode's Civic colors on macOS's dark gray.
+- `macos-modern-light`: macOS Modern Light (light). Xcode's default light colors on macOS's light gray.
+
+### Aura
+
+A dark, purple-tinted theme with soft neon accents.
+
+- `aura-dark`: Aura Dark (dark). Near-black with purple and mint accents.
+- `aura-soft-dark`: Aura Soft Dark (dark). Aura on a softer, lighter dark.
+
+### Horizon
+
+Warm, sunset-colored themes in dark and bright.
+
+- `horizon`: Horizon (dark). Dusky purple-gray with warm sunset pinks.
+- `horizon-bright`: Horizon Bright (light). The light, sunrise Horizon.
+
+### Moonlight
+
+Moody blues and purples, inspired by Material Palenight.
+
+- `moonlight-ii`: Moonlight II (dark). The refreshed Moonlight: deep indigo with soft neon.
+- `moonlight`: Moonlight (dark). The original Moonlight.
+
+### Vue Theme
+
+Dark themes in the colors of Vue.js.
+
+- `vue-theme`: Vue Theme (dark). Vue's green on a deep blue-gray.
+- `vue-theme-high-contrast`: Vue Theme High Contrast (dark, high contrast). The high-contrast Vue Theme.
+
+### LaserWave
+
+Retro, Miami-inspired neon.
+
+- `laserwave`: LaserWave (dark). Purple dusk with neon pink and cyan.
+- `laserwave-high-contrast`: LaserWave High Contrast (dark). LaserWave with stronger contrast.
+
+### Monokai Night
+
+Monokai's vivid colors on a deep, true dark.
+
+- `monokai-night`: Monokai Night (dark). Monokai's accents on a near-black base.
+
+### Vesper
+
+Peppermint and orange on black: a minimal theme.
+
+- `vesper`: Vesper (dark). Black with peppermint and warm orange.
+
+### Dracula At Night
+
+Dracula's colors on a darker night.
+
+- `dracula-at-night`: Dracula At Night (dark). Dracula's accents on a deeper, darker base.
+
+### Atom Material
+
+Atom's Material theme, ported to VS Code.
+
+- `atom-material`: Atom Material (dark). Material blue-gray with bright accents.
+
+### Halcyon
+
+A minimal, dark blue theme by Brittany Chiang.
+
+- `halcyon`: Halcyon (dark). Deep slate blue with soft pastel accents.
+
+### fairyfloss
+
+A fluffy, pastel candy-floss theme.
+
+- `fairyfloss`: fairyfloss (dark). Soft purple with pink, mint and lemon pastels.
+
+### Plastic
+
+A simple, clean theme with plastic-bright accents.
+
+- `plastic`: Plastic (dark). Dark gray with crisp, toy-bright accents.
+
+### Radical
+
+A dark theme with radical neon accents.
+
+- `radical`: Radical (dark). Midnight purple with hot pink and electric teal.
+
+### Omni
+
+Rocketseat's dark theme, made for long coding sessions.
+
+- `omni`: Omni (dark). Deep purple-gray with bright, friendly accents.
 
 ## Docs
 

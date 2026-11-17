@@ -27,6 +27,27 @@ The color values of each theme family come from that family's open-source VS Cod
 - **Darcula** (`themes/darcula/`): https://github.com/rokoroku/vscode-theme-darcula, MIT License
 - **Min** (`themes/min/`): https://github.com/miguelsolorio/min-theme, MIT License
 - **VS Code** (`themes/vscode/`): https://github.com/microsoft/vscode, MIT License
+- **Kanagawa** (`themes/kanagawa/`): https://github.com/barklan/kanagawa.vscode, MIT License
+- **Poimandres** (`themes/poimandres/`): https://github.com/drcmda/poimandres-theme, MIT License
+- **Sonokai** (`themes/sonokai/`): https://github.com/sainnhe/sonokai-vscode, MIT License
+- **Gruvbox Material** (`themes/gruvbox-material/`): https://github.com/sainnhe/gruvbox-material-vscode, MIT License
+- **Slack** (`themes/slack/`): https://github.com/felipemendes/slack-theme, MIT License
+- **Cobalt Next** (`themes/cobalt-next/`): https://github.com/davidleininger/cobaltnext-vscode, MIT License
+- **macOS Modern** (`themes/macos-modern/`): https://github.com/davidbwaters/macos-modern-vscode-theme, MIT License
+- **Aura** (`themes/aura/`): https://github.com/daltonmenezes/aura-theme, MIT License
+- **Horizon** (`themes/horizon/`): https://github.com/jolaleye/horizon-theme-vscode, MIT License
+- **Moonlight** (`themes/moonlight/`): https://github.com/atomiks/moonlight-vscode-theme, MIT License
+- **Vue Theme** (`themes/vue/`): https://github.com/mariorodeghiero/vue-theme-vscode, MIT License
+- **LaserWave** (`themes/laserwave/`): https://github.com/Jaredk3nt/laserwave, MIT License
+- **Monokai Night** (`themes/monokai-night/`): https://github.com/fabiospampinato/vscode-monokai-night, MIT License
+- **Vesper** (`themes/vesper/`): https://github.com/raunofreiberg/vesper, MIT License
+- **Dracula At Night** (`themes/dracula-at-night/`): https://github.com/bceskavich/dracula-at-night, MIT License
+- **Atom Material** (`themes/atom-material/`): https://github.com/tobiasalthoff/vscode-atom-material-theme, MIT License
+- **Halcyon** (`themes/halcyon/`): https://github.com/bchiang7/halcyon-vscode, MIT License
+- **fairyfloss** (`themes/fairyfloss/`): https://github.com/nopjmp/vscode-fairyfloss, MIT License
+- **Plastic** (`themes/plastic/`): https://github.com/will-stone/plastic, MIT License
+- **Radical** (`themes/radical/`): https://github.com/dhedgecock/radical-vscode, ISC License
+- **Omni** (`themes/omni/`): https://github.com/getomni/visual-studio-code, MIT License
 
 Each project is copyright its respective authors. Theme and product names are trademarks of their owners; this project is not affiliated with or endorsed by them.
 
