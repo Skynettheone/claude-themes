@@ -1,0 +1,34 @@
+# Claude Themes
+
+> An open-source library of color themes for the Claude desktop and mobile apps. Each theme is a Claude Code plugin that recolors the whole app (page, cards, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
+
+Install any theme from the marketplace `Skynettheone/claude-themes`:
+
+- Claude desktop app: click + next to the prompt box, then Plugins, Add marketplace `Skynettheone/claude-themes`, then Add plugin.
+- Shell: `claude plugin install <theme> --marketplace Skynettheone/claude-themes`
+- Claude Code prompt: `/plugin install <theme> --marketplace Skynettheone/claude-themes`
+- Remove: `claude plugin uninstall <theme>`
+
+Use one theme at a time. Themes show in the Claude desktop and mobile apps, not in the terminal or editor extensions. A theme applies when a session starts.
+
+## Themes
+
+### GitHub family
+
+- `github-auto`: GitHub Light Default and GitHub Dark Default, following the system's light or dark setting.
+- `github-dark-default`: GitHub's current dark theme.
+- `github-dark-dimmed`: GitHub's softer, lower-contrast dark theme.
+- `github-dark-high-contrast`: GitHub's dark theme with the strongest contrast.
+- `github-dark-colorblind`: GitHub's dark theme for red-green color blindness (blue added, orange removed).
+- `github-dark`: GitHub's classic dark theme.
+- `github-light-default`: GitHub's current light theme.
+- `github-light-high-contrast`: GitHub's light theme with the strongest contrast.
+- `github-light-colorblind`: GitHub's light theme for red-green color blindness.
+- `github-light`: GitHub's classic light theme.
+
+## Docs
+
+- [README](README.md): browse the library, install, switch or remove a theme, FAQ.
+- [CONTRIBUTING](CONTRIBUTING.md): add a theme or a family.
+- [CHANGELOG](CHANGELOG.md)
+- [Marketplace file](.claude-plugin/marketplace.json): every theme with its source folder.

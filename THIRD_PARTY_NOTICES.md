@@ -2,7 +2,7 @@
 
 ## Primer primitives (GitHub themes)
 
-The color values in `themes/github-*` are taken from GitHub's Primer design
+The color values in `themes/github/` are taken from GitHub's Primer design
 system, <https://github.com/primer/primitives>.
 
 MIT License
@@ -32,6 +32,6 @@ endorsed by GitHub.
 
 ## make-colors.js
 
-`themes/*/hooks/make-colors.js` and `make-colors.d.ts` are the color helper
+`themes/*/*/hooks/make-colors.js` and `make-colors.d.ts` are the color helper
 shipped with Claude Code's plugin-authoring skill, copied unchanged as that
 skill directs.
