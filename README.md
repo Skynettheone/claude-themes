@@ -1995,9 +1995,9 @@ session starts: it reads nothing, sends nothing and needs no account.
 
 ## Add a theme
 
-The library grows one family at a time. To add a theme or a whole family, see
-[CONTRIBUTING.md](CONTRIBUTING.md): it covers the catalog, the build, the contrast checks
-and how to preview a theme before publishing it.
+The library grows one family at a time. To ask for a theme, open an issue with its VS Code
+Marketplace or Open VSX link. [CONTRIBUTING.md](CONTRIBUTING.md) explains which themes can
+be added and how each one is made.
 
 ## License
 
