@@ -1,0 +1,41 @@
+{
+  "name": "claude-themes",
+  "owner": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "metadata": {
+    "description": "Color themes for the Claude desktop and mobile apps. Starting with the GitHub family.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "github-auto",
+      "source": "./themes/github-auto",
+      "description": "GitHub's default light and dark colors for the Claude desktop and mobile apps, following your system's light or dark setting.",
+      "version": "0.1.0",
+      "category": "themes"
+    },
+    {
+      "name": "github-light",
+      "source": "./themes/github-light",
+      "description": "GitHub's default light colors for the Claude desktop and mobile apps, with GitHub Light code highlighting.",
+      "version": "0.1.0",
+      "category": "themes"
+    },
+    {
+      "name": "github-dark",
+      "source": "./themes/github-dark",
+      "description": "GitHub's default dark colors for the Claude desktop and mobile apps, with GitHub Dark code highlighting.",
+      "version": "0.1.0",
+      "category": "themes"
+    },
+    {
+      "name": "github-dark-dimmed",
+      "source": "./themes/github-dark-dimmed",
+      "description": "GitHub's softer dark dimmed colors for the Claude desktop and mobile apps, with matching code highlighting.",
+      "version": "0.1.0",
+      "category": "themes"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="GitHub Dark Dimmed palette">
+<rect x="0" y="0" width="720" height="200" fill="#212830"/>
+<rect x="20" y="20" width="680" height="160" rx="12" fill="#262c36"/>
+<text x="44" y="62" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#d1d7e0">GitHub Dark Dimmed</text>
+<text x="44" y="90" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1">#212830 page · #262c36 cards · #d1d7e0 text</text>
+<rect x="44" y="110" width="118" height="46" rx="6" fill="#539bf5"/>
+<rect x="170" y="110" width="118" height="46" rx="6" fill="#6bc46d"/>
+<rect x="296" y="110" width="118" height="46" rx="6" fill="#daaa3f"/>
+<rect x="422" y="110" width="118" height="46" rx="6" fill="#f47067"/>
+<rect x="548" y="110" width="118" height="46" rx="6" fill="#b083f0"/>
+</svg>

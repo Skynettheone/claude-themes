@@ -1,0 +1,12 @@
+# Written by Claude Code when a theme loads from this folder
+.claude-plugin/types/
+themes/*/.claude-plugin/types/
+
+# OS, editor and tool files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
+node_modules/
+.mcpb-cache/
