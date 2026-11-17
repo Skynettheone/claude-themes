@@ -3,7 +3,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 import { makeColors } from './make-colors.js'
 
 // GitHub Dark Dimmed, from GitHub's VS Code theme (primer/github-vscode-theme 6.3.5, themes/dark-dimmed.json).
-const { theme, problems } = makeColors({
+const { theme } = makeColors({
   id: 'github-dark-dimmed',
   label: 'GitHub Dark Dimmed',
   only: 'dark',
@@ -43,16 +43,7 @@ const LOOK: ThemeSetArgs = { colors: theme }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    const unpainted = problems.find(line => line.startsWith("Desktop won't paint"))
-
-    if (unpainted !== undefined) {
-      $.ui.toast(unpainted)
-    }
-    const set = await $.theme.set(LOOK)
-
-    if (!set.isDrawn) {
-      $.ui.status(set.reason)
-    }
+    await $.theme.set(LOOK)
 
     return next(e)
   })

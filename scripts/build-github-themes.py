@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 SRC, ROOT, HELPER = (Path(a) for a in sys.argv[1:4])
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 
 # plugin name -> (VS Code file, VS Code label, mode, code theme, contrast, blurb)
 THEMES = {
@@ -130,16 +130,7 @@ const LOOK: ThemeSetArgs = { colors: theme }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    const unpainted = problems.find(line => line.startsWith("Desktop won't paint"))
-
-    if (unpainted !== undefined) {
-      $.ui.toast(unpainted)
-    }
-    const set = await $.theme.set(LOOK)
-
-    if (!set.isDrawn) {
-      $.ui.status(set.reason)
-    }
+    await $.theme.set(LOOK)
 
     return next(e)
   })
@@ -154,7 +145,7 @@ def register_single(name, label, file, mode, code, contrast, p):
         "import { makeColors } from './make-colors.js'",
         "",
         f"// {label}, from GitHub's VS Code theme (primer/github-vscode-theme 6.3.5, themes/{file}.json).",
-        "const { theme, problems } = makeColors({",
+        "const { theme } = makeColors({",
         f"  id: '{name}',",
         f"  label: '{label}',",
         f"  only: '{mode}',",
@@ -176,7 +167,7 @@ def register_auto(name, label, light, dark):
         "",
         "// GitHub Light Default and GitHub Dark Default, from GitHub's VS Code theme",
         "// (primer/github-vscode-theme 6.3.5), following the system's light or dark setting.",
-        "const { theme, problems } = makeColors({",
+        "const { theme } = makeColors({",
         f"  id: '{name}',",
         f"  label: '{label}',",
         "  codeTheme: { light: 'github-light-default', dark: 'github-dark-default' },",

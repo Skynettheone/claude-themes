@@ -6,77 +6,77 @@
   },
   "metadata": {
     "description": "A library of color themes for the Claude desktop and mobile apps.",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "github-auto",
       "source": "./themes/github/github-auto",
       "description": "GitHub Auto for the Claude desktop and mobile apps: GitHub Light Default and GitHub Dark Default together, following your system's light or dark setting.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-light-default",
       "source": "./themes/github/github-light-default",
       "description": "GitHub Light Default for the Claude desktop and mobile apps. GitHub's current light theme.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-light-high-contrast",
       "source": "./themes/github/github-light-high-contrast",
       "description": "GitHub Light High Contrast for the Claude desktop and mobile apps. GitHub's light theme with the strongest contrast.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-light-colorblind",
       "source": "./themes/github/github-light-colorblind",
       "description": "GitHub Light Colorblind for the Claude desktop and mobile apps. GitHub's light theme for red-green color blindness: blue for added, orange for removed.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-dark-default",
       "source": "./themes/github/github-dark-default",
       "description": "GitHub Dark Default for the Claude desktop and mobile apps. GitHub's current dark theme.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-dark-high-contrast",
       "source": "./themes/github/github-dark-high-contrast",
       "description": "GitHub Dark High Contrast for the Claude desktop and mobile apps. GitHub's dark theme with the strongest contrast.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-dark-colorblind",
       "source": "./themes/github/github-dark-colorblind",
       "description": "GitHub Dark Colorblind for the Claude desktop and mobile apps. GitHub's dark theme for red-green color blindness: blue for added, orange for removed.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-dark-dimmed",
       "source": "./themes/github/github-dark-dimmed",
       "description": "GitHub Dark Dimmed for the Claude desktop and mobile apps. GitHub's softer, lower-contrast dark theme.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-light",
       "source": "./themes/github/github-light",
       "description": "GitHub Light for the Claude desktop and mobile apps. GitHub's classic light theme, from before the Default themes.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     },
     {
       "name": "github-dark",
       "source": "./themes/github/github-dark",
       "description": "GitHub Dark for the Claude desktop and mobile apps. GitHub's classic dark theme, from before the Default themes.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "themes"
     }
   ]
