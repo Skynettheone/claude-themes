@@ -10,3 +10,6 @@ Thumbs.db
 *.log
 node_modules/
 .mcpb-cache/
+
+# Written by scripts/build-github-themes.py for scripts/make-art.py
+.theme-art.json
