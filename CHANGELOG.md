@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 - 2026-11-17
+
+- Fix 24 themes that failed to load and left the app's own colors, among them Tokyo Night,
+  One Dark Pro, Noctis, Poimandres, Palenight, Catppuccin Frappé, Atom One Dark,
+  Everforest Dark, Gruvbox Material Dark, Vitesse Black and Plastic.
+
 ## 0.4.0 - 2026-11-17
 
 - Grow the library to 129 themes in 46 families with Kanagawa, Poimandres, Sonokai,

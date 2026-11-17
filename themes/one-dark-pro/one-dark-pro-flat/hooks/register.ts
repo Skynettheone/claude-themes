@@ -12,11 +12,11 @@ const { theme } = makeColors({
     danger: '#c24038',
     success: {
       seed: '#8cc265',
-      fillShade: '400',
+      fillShade: 400,
     },
     warning: {
       seed: '#d19a66',
-      fillShade: '400',
+      fillShade: 400,
     },
     pro: '#c162de',
   },

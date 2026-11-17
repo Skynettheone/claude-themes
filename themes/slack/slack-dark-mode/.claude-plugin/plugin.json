@@ -1,6 +1,6 @@
 {
   "name": "slack-dark-mode",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Slack Dark Mode for the Claude desktop and mobile apps. Slack's own dark mode.",
   "author": {
     "name": "Skynettheone",

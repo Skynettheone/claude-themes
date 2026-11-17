@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "A library of color themes for the Claude desktop and mobile apps.",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "plugins": [
     {
       "name": "github-auto",
       "source": "./themes/github/github-auto",
       "description": "GitHub Auto for the Claude desktop and mobile apps. GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -28,7 +28,7 @@
       "name": "github-dark-default",
       "source": "./themes/github/github-dark-default",
       "description": "GitHub Dark Default for the Claude desktop and mobile apps. GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -42,7 +42,7 @@
       "name": "github-dark-dimmed",
       "source": "./themes/github/github-dark-dimmed",
       "description": "GitHub Dark Dimmed for the Claude desktop and mobile apps. A slate-gray dark theme with lower contrast, easier on the eyes for long sessions.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -56,7 +56,7 @@
       "name": "github-dark-high-contrast",
       "source": "./themes/github/github-dark-high-contrast",
       "description": "GitHub Dark High Contrast for the Claude desktop and mobile apps. The strongest dark contrast in the family, with stronger borders and focus rings.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -70,7 +70,7 @@
       "name": "github-dark-colorblind",
       "source": "./themes/github/github-dark-colorblind",
       "description": "GitHub Dark Colorblind for the Claude desktop and mobile apps. Made for red-green color blindness: blue marks what's added and orange marks what's removed.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -84,7 +84,7 @@
       "name": "github-dark",
       "source": "./themes/github/github-dark",
       "description": "GitHub Dark for the Claude desktop and mobile apps. GitHub's classic dark theme, with its warmer charcoal gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -98,7 +98,7 @@
       "name": "github-light-default",
       "source": "./themes/github/github-light-default",
       "description": "GitHub Light Default for the Claude desktop and mobile apps. GitHub's current light theme: white cards on a soft gray page, with blue accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -112,7 +112,7 @@
       "name": "github-light-high-contrast",
       "source": "./themes/github/github-light-high-contrast",
       "description": "GitHub Light High Contrast for the Claude desktop and mobile apps. The strongest light contrast in the family, with near-black text and stronger borders.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -126,7 +126,7 @@
       "name": "github-light-colorblind",
       "source": "./themes/github/github-light-colorblind",
       "description": "GitHub Light Colorblind for the Claude desktop and mobile apps. Made for red-green color blindness: blue marks what's added and orange marks what's removed.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -140,7 +140,7 @@
       "name": "github-light",
       "source": "./themes/github/github-light",
       "description": "GitHub Light for the Claude desktop and mobile apps. GitHub's classic light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -154,7 +154,7 @@
       "name": "catppuccin-mocha",
       "source": "./themes/catppuccin/catppuccin-mocha",
       "description": "Catppuccin Mocha for the Claude desktop and mobile apps. The darkest flavor: warm pastels on a deep blue-black base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -168,7 +168,7 @@
       "name": "catppuccin-macchiato",
       "source": "./themes/catppuccin/catppuccin-macchiato",
       "description": "Catppuccin Macchiato for the Claude desktop and mobile apps. A medium dark flavor with gentle contrast.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -182,7 +182,7 @@
       "name": "catppuccin-frappe",
       "source": "./themes/catppuccin/catppuccin-frappe",
       "description": "Catppuccin Frappé for the Claude desktop and mobile apps. The softest dark flavor, muted and cool.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -196,7 +196,7 @@
       "name": "catppuccin-latte",
       "source": "./themes/catppuccin/catppuccin-latte",
       "description": "Catppuccin Latte for the Claude desktop and mobile apps. The light flavor: pastel accents on a creamy base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -210,7 +210,7 @@
       "name": "tokyo-night",
       "source": "./themes/tokyo-night/tokyo-night",
       "description": "Tokyo Night for the Claude desktop and mobile apps. Deep navy with soft neon blues and purples.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -224,7 +224,7 @@
       "name": "tokyo-night-storm",
       "source": "./themes/tokyo-night/tokyo-night-storm",
       "description": "Tokyo Night Storm for the Claude desktop and mobile apps. A lighter, stormy slate take on Tokyo Night.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -238,7 +238,7 @@
       "name": "tokyo-night-light",
       "source": "./themes/tokyo-night/tokyo-night-light",
       "description": "Tokyo Night Light for the Claude desktop and mobile apps. The daylight version, with cool gray paper and inky blues.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -252,7 +252,7 @@
       "name": "dracula",
       "source": "./themes/dracula/dracula",
       "description": "Dracula for the Claude desktop and mobile apps. The original: purple-gray base with bright, saturated accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -266,7 +266,7 @@
       "name": "dracula-soft",
       "source": "./themes/dracula/dracula-soft",
       "description": "Dracula Soft for the Claude desktop and mobile apps. Dracula with gentler, less saturated accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -280,7 +280,7 @@
       "name": "one-dark-pro",
       "source": "./themes/one-dark-pro/one-dark-pro",
       "description": "One Dark Pro for the Claude desktop and mobile apps. The original One Dark Pro.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -294,7 +294,7 @@
       "name": "one-dark-pro-flat",
       "source": "./themes/one-dark-pro/one-dark-pro-flat",
       "description": "One Dark Pro Flat for the Claude desktop and mobile apps. One Dark Pro with a flat, single-tone layout.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -308,7 +308,7 @@
       "name": "one-dark-pro-darker",
       "source": "./themes/one-dark-pro/one-dark-pro-darker",
       "description": "One Dark Pro Darker for the Claude desktop and mobile apps. A deeper, darker One Dark Pro.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -322,7 +322,7 @@
       "name": "one-dark-pro-mix",
       "source": "./themes/one-dark-pro/one-dark-pro-mix",
       "description": "One Dark Pro Mix for the Claude desktop and mobile apps. One Dark Pro with darker chrome around a classic editor.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -336,7 +336,7 @@
       "name": "one-dark-pro-night-flat",
       "source": "./themes/one-dark-pro/one-dark-pro-night-flat",
       "description": "One Dark Pro Night Flat for the Claude desktop and mobile apps. The darkest, flattest One Dark Pro.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -350,7 +350,7 @@
       "name": "atom-one-dark",
       "source": "./themes/atom-one/atom-one-dark",
       "description": "Atom One Dark for the Claude desktop and mobile apps. Atom's One Dark, exactly as it was.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -364,7 +364,7 @@
       "name": "atom-one-light",
       "source": "./themes/atom-one/atom-one-light",
       "description": "Atom One Light for the Claude desktop and mobile apps. Atom's One Light, exactly as it was.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -378,7 +378,7 @@
       "name": "ayu-dark",
       "source": "./themes/ayu/ayu-dark",
       "description": "Ayu Dark for the Claude desktop and mobile apps. Near-black with warm orange and yellow accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -392,7 +392,7 @@
       "name": "ayu-mirage",
       "source": "./themes/ayu/ayu-mirage",
       "description": "Ayu Mirage for the Claude desktop and mobile apps. A softer, blue-gray dark Ayu.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -406,7 +406,7 @@
       "name": "ayu-light",
       "source": "./themes/ayu/ayu-light",
       "description": "Ayu Light for the Claude desktop and mobile apps. Bright white with warm orange accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -420,7 +420,7 @@
       "name": "night-owl",
       "source": "./themes/night-owl/night-owl",
       "description": "Night Owl for the Claude desktop and mobile apps. Deep ocean blue with bright, readable accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -434,7 +434,7 @@
       "name": "night-owl-light",
       "source": "./themes/night-owl/night-owl-light",
       "description": "Night Owl Light for the Claude desktop and mobile apps. Light Owl: the daytime version.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -448,7 +448,7 @@
       "name": "winter-is-coming-dark-blue",
       "source": "./themes/winter-is-coming/winter-is-coming-dark-blue",
       "description": "Winter is Coming Dark Blue for the Claude desktop and mobile apps. Midnight blue with icy accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -462,7 +462,7 @@
       "name": "winter-is-coming-dark-black",
       "source": "./themes/winter-is-coming/winter-is-coming-dark-black",
       "description": "Winter is Coming Dark Black for the Claude desktop and mobile apps. Pure dark with icy accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -476,7 +476,7 @@
       "name": "winter-is-coming-light",
       "source": "./themes/winter-is-coming/winter-is-coming-light",
       "description": "Winter is Coming Light for the Claude desktop and mobile apps. A crisp, snowy light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -490,7 +490,7 @@
       "name": "synthwave-84",
       "source": "./themes/synthwave-84/synthwave-84",
       "description": "SynthWave '84 for the Claude desktop and mobile apps. Deep purple with hot pink and cyan neon.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -504,7 +504,7 @@
       "name": "shades-of-purple",
       "source": "./themes/shades-of-purple/shades-of-purple",
       "description": "Shades of Purple for the Claude desktop and mobile apps. Rich purple with gold and pink highlights.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -518,7 +518,7 @@
       "name": "shades-of-purple-super-dark",
       "source": "./themes/shades-of-purple/shades-of-purple-super-dark",
       "description": "Shades of Purple Super Dark for the Claude desktop and mobile apps. The same accents on a much darker base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -532,7 +532,7 @@
       "name": "cobalt2",
       "source": "./themes/cobalt2/cobalt2",
       "description": "Cobalt2 for the Claude desktop and mobile apps. Cobalt blue with bold yellow accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -546,7 +546,7 @@
       "name": "nord",
       "source": "./themes/nord/nord",
       "description": "Nord for the Claude desktop and mobile apps. Polar-night grays with frosty blue accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -560,7 +560,7 @@
       "name": "gruvbox-dark-medium",
       "source": "./themes/gruvbox/gruvbox-dark-medium",
       "description": "Gruvbox Dark Medium for the Claude desktop and mobile apps. The classic dark Gruvbox.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -574,7 +574,7 @@
       "name": "gruvbox-dark-hard",
       "source": "./themes/gruvbox/gruvbox-dark-hard",
       "description": "Gruvbox Dark Hard for the Claude desktop and mobile apps. Dark Gruvbox with a deeper, higher-contrast base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -588,7 +588,7 @@
       "name": "gruvbox-dark-soft",
       "source": "./themes/gruvbox/gruvbox-dark-soft",
       "description": "Gruvbox Dark Soft for the Claude desktop and mobile apps. Dark Gruvbox with a softer, lighter base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -602,7 +602,7 @@
       "name": "gruvbox-light-medium",
       "source": "./themes/gruvbox/gruvbox-light-medium",
       "description": "Gruvbox Light Medium for the Claude desktop and mobile apps. The classic light Gruvbox, on warm parchment.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -616,7 +616,7 @@
       "name": "gruvbox-light-hard",
       "source": "./themes/gruvbox/gruvbox-light-hard",
       "description": "Gruvbox Light Hard for the Claude desktop and mobile apps. Light Gruvbox with a brighter, higher-contrast base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -630,7 +630,7 @@
       "name": "gruvbox-light-soft",
       "source": "./themes/gruvbox/gruvbox-light-soft",
       "description": "Gruvbox Light Soft for the Claude desktop and mobile apps. Light Gruvbox with a softer, darker base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -644,7 +644,7 @@
       "name": "rose-pine",
       "source": "./themes/rose-pine/rose-pine",
       "description": "Rosé Pine for the Claude desktop and mobile apps. Dusky purple-black with rose and gold.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -658,7 +658,7 @@
       "name": "rose-pine-moon",
       "source": "./themes/rose-pine/rose-pine-moon",
       "description": "Rosé Pine Moon for the Claude desktop and mobile apps. A lighter, moonlit Rosé Pine.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -672,7 +672,7 @@
       "name": "rose-pine-dawn",
       "source": "./themes/rose-pine/rose-pine-dawn",
       "description": "Rosé Pine Dawn for the Claude desktop and mobile apps. The light, dawn-pink Rosé Pine.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -686,7 +686,7 @@
       "name": "everforest-dark",
       "source": "./themes/everforest/everforest-dark",
       "description": "Everforest Dark for the Claude desktop and mobile apps. Mossy dark greens with warm accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -700,7 +700,7 @@
       "name": "everforest-light",
       "source": "./themes/everforest/everforest-light",
       "description": "Everforest Light for the Claude desktop and mobile apps. A warm, sunlit forest light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -714,7 +714,7 @@
       "name": "noctis",
       "source": "./themes/noctis/noctis",
       "description": "Noctis for the Claude desktop and mobile apps. Deep teal-blue, the original Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -728,7 +728,7 @@
       "name": "noctis-azureus",
       "source": "./themes/noctis/noctis-azureus",
       "description": "Noctis Azureus for the Claude desktop and mobile apps. A dark azure blue Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -742,7 +742,7 @@
       "name": "noctis-bordo",
       "source": "./themes/noctis/noctis-bordo",
       "description": "Noctis Bordo for the Claude desktop and mobile apps. A deep wine-red Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -756,7 +756,7 @@
       "name": "noctis-obscuro",
       "source": "./themes/noctis/noctis-obscuro",
       "description": "Noctis Obscuro for the Claude desktop and mobile apps. The darkest Noctis, almost black.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -770,7 +770,7 @@
       "name": "noctis-sereno",
       "source": "./themes/noctis/noctis-sereno",
       "description": "Noctis Sereno for the Claude desktop and mobile apps. A calm, dark teal Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -784,7 +784,7 @@
       "name": "noctis-uva",
       "source": "./themes/noctis/noctis-uva",
       "description": "Noctis Uva for the Claude desktop and mobile apps. A grape-purple Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -798,7 +798,7 @@
       "name": "noctis-viola",
       "source": "./themes/noctis/noctis-viola",
       "description": "Noctis Viola for the Claude desktop and mobile apps. A violet Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -812,7 +812,7 @@
       "name": "noctis-minimus",
       "source": "./themes/noctis/noctis-minimus",
       "description": "Noctis Minimus for the Claude desktop and mobile apps. A minimal, muted slate Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -826,7 +826,7 @@
       "name": "noctis-lux",
       "source": "./themes/noctis/noctis-lux",
       "description": "Noctis Lux for the Claude desktop and mobile apps. A warm, light Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -840,7 +840,7 @@
       "name": "noctis-hibernus",
       "source": "./themes/noctis/noctis-hibernus",
       "description": "Noctis Hibernus for the Claude desktop and mobile apps. A cool, wintry light Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -854,7 +854,7 @@
       "name": "noctis-lilac",
       "source": "./themes/noctis/noctis-lilac",
       "description": "Noctis Lilac for the Claude desktop and mobile apps. A soft lilac light Noctis.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -868,7 +868,7 @@
       "name": "vitesse-dark",
       "source": "./themes/vitesse/vitesse-dark",
       "description": "Vitesse Dark for the Claude desktop and mobile apps. The calm, muted dark Vitesse.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -882,7 +882,7 @@
       "name": "vitesse-dark-soft",
       "source": "./themes/vitesse/vitesse-dark-soft",
       "description": "Vitesse Dark Soft for the Claude desktop and mobile apps. Vitesse Dark on a softer gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -896,7 +896,7 @@
       "name": "vitesse-black",
       "source": "./themes/vitesse/vitesse-black",
       "description": "Vitesse Black for the Claude desktop and mobile apps. Vitesse on true black.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -910,7 +910,7 @@
       "name": "vitesse-light",
       "source": "./themes/vitesse/vitesse-light",
       "description": "Vitesse Light for the Claude desktop and mobile apps. The calm, muted light Vitesse.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -924,7 +924,7 @@
       "name": "vitesse-light-soft",
       "source": "./themes/vitesse/vitesse-light-soft",
       "description": "Vitesse Light Soft for the Claude desktop and mobile apps. Vitesse Light on a softer paper.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -938,7 +938,7 @@
       "name": "palenight",
       "source": "./themes/palenight/palenight",
       "description": "Palenight for the Claude desktop and mobile apps. Soft indigo with juicy pastel accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -952,7 +952,7 @@
       "name": "palenight-mild-contrast",
       "source": "./themes/palenight/palenight-mild-contrast",
       "description": "Palenight Mild Contrast for the Claude desktop and mobile apps. Palenight with a darker, framed sidebar.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -966,7 +966,7 @@
       "name": "one-monokai",
       "source": "./themes/one-monokai/one-monokai",
       "description": "One Monokai for the Claude desktop and mobile apps. One Dark's base with Monokai's vivid accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -980,7 +980,7 @@
       "name": "andromeda",
       "source": "./themes/andromeda/andromeda",
       "description": "Andromeda for the Claude desktop and mobile apps. Deep space gray with neon cyan, pink and yellow.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -994,7 +994,7 @@
       "name": "houston",
       "source": "./themes/houston/houston",
       "description": "Houston for the Claude desktop and mobile apps. Deep space blue with bright, playful accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1008,7 +1008,7 @@
       "name": "darcula",
       "source": "./themes/darcula/darcula",
       "description": "Darcula for the Claude desktop and mobile apps. JetBrains' warm charcoal with orange and gold.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1022,7 +1022,7 @@
       "name": "min-dark",
       "source": "./themes/min/min-dark",
       "description": "Min Dark for the Claude desktop and mobile apps. A minimal near-black theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1036,7 +1036,7 @@
       "name": "min-light",
       "source": "./themes/min/min-light",
       "description": "Min Light for the Claude desktop and mobile apps. A minimal white theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1050,7 +1050,7 @@
       "name": "vscode-dark-modern",
       "source": "./themes/vscode/vscode-dark-modern",
       "description": "Dark Modern for the Claude desktop and mobile apps. VS Code's current default dark theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1064,7 +1064,7 @@
       "name": "vscode-light-modern",
       "source": "./themes/vscode/vscode-light-modern",
       "description": "Light Modern for the Claude desktop and mobile apps. VS Code's current default light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1078,7 +1078,7 @@
       "name": "vscode-dark-plus",
       "source": "./themes/vscode/vscode-dark-plus",
       "description": "Dark+ for the Claude desktop and mobile apps. VS Code's classic default dark theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1092,7 +1092,7 @@
       "name": "vscode-light-plus",
       "source": "./themes/vscode/vscode-light-plus",
       "description": "Light+ for the Claude desktop and mobile apps. VS Code's classic default light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1106,7 +1106,7 @@
       "name": "vscode-monokai",
       "source": "./themes/vscode/vscode-monokai",
       "description": "Monokai for the Claude desktop and mobile apps. The timeless Monokai, as bundled with VS Code.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1120,7 +1120,7 @@
       "name": "vscode-solarized-dark",
       "source": "./themes/vscode/vscode-solarized-dark",
       "description": "Solarized Dark for the Claude desktop and mobile apps. Ethan Schoonover's Solarized, dark.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1134,7 +1134,7 @@
       "name": "vscode-solarized-light",
       "source": "./themes/vscode/vscode-solarized-light",
       "description": "Solarized Light for the Claude desktop and mobile apps. Ethan Schoonover's Solarized, light.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1148,7 +1148,7 @@
       "name": "vscode-abyss",
       "source": "./themes/vscode/vscode-abyss",
       "description": "Abyss for the Claude desktop and mobile apps. A deep, ocean-floor navy.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1162,7 +1162,7 @@
       "name": "vscode-kimbie-dark",
       "source": "./themes/vscode/vscode-kimbie-dark",
       "description": "Kimbie Dark for the Claude desktop and mobile apps. Warm, earthy browns.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1176,7 +1176,7 @@
       "name": "vscode-tomorrow-night-blue",
       "source": "./themes/vscode/vscode-tomorrow-night-blue",
       "description": "Tomorrow Night Blue for the Claude desktop and mobile apps. Bright blue with pastel accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1190,7 +1190,7 @@
       "name": "vscode-quiet-light",
       "source": "./themes/vscode/vscode-quiet-light",
       "description": "Quiet Light for the Claude desktop and mobile apps. A calm, soft light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1204,7 +1204,7 @@
       "name": "vscode-dark-high-contrast",
       "source": "./themes/vscode/vscode-dark-high-contrast",
       "description": "Dark High Contrast for the Claude desktop and mobile apps. VS Code's high-contrast dark theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1218,7 +1218,7 @@
       "name": "vscode-light-high-contrast",
       "source": "./themes/vscode/vscode-light-high-contrast",
       "description": "Light High Contrast for the Claude desktop and mobile apps. VS Code's high-contrast light theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1232,7 +1232,7 @@
       "name": "kanagawa",
       "source": "./themes/kanagawa/kanagawa",
       "description": "Kanagawa for the Claude desktop and mobile apps. Ink-blue night with faded wave, sakura and autumn tones.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1246,7 +1246,7 @@
       "name": "poimandres",
       "source": "./themes/poimandres/poimandres",
       "description": "Poimandres for the Claude desktop and mobile apps. Deep blue-gray with soft teal and mint accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1260,7 +1260,7 @@
       "name": "poimandres-storm",
       "source": "./themes/poimandres/poimandres-storm",
       "description": "Poimandres Storm for the Claude desktop and mobile apps. A lighter, stormier Poimandres.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1274,7 +1274,7 @@
       "name": "sonokai",
       "source": "./themes/sonokai/sonokai",
       "description": "Sonokai for the Claude desktop and mobile apps. The default Sonokai: Monokai colors on a cool charcoal.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1288,7 +1288,7 @@
       "name": "sonokai-shusia",
       "source": "./themes/sonokai/sonokai-shusia",
       "description": "Sonokai Shusia for the Claude desktop and mobile apps. Warm charcoal with Monokai Pro's soft pastels.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1302,7 +1302,7 @@
       "name": "sonokai-andromeda",
       "source": "./themes/sonokai/sonokai-andromeda",
       "description": "Sonokai Andromeda for the Claude desktop and mobile apps. A deep blue-gray Sonokai.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1316,7 +1316,7 @@
       "name": "sonokai-atlantis",
       "source": "./themes/sonokai/sonokai-atlantis",
       "description": "Sonokai Atlantis for the Claude desktop and mobile apps. An ocean-blue Sonokai.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1330,7 +1330,7 @@
       "name": "sonokai-maia",
       "source": "./themes/sonokai/sonokai-maia",
       "description": "Sonokai Maia for the Claude desktop and mobile apps. A teal-tinted Sonokai.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1344,7 +1344,7 @@
       "name": "sonokai-espresso",
       "source": "./themes/sonokai/sonokai-espresso",
       "description": "Sonokai Espresso for the Claude desktop and mobile apps. A coffee-brown Sonokai.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1358,7 +1358,7 @@
       "name": "gruvbox-material-dark",
       "source": "./themes/gruvbox-material/gruvbox-material-dark",
       "description": "Gruvbox Material Dark for the Claude desktop and mobile apps. Gruvbox's warm retro colors, softened.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1372,7 +1372,7 @@
       "name": "gruvbox-material-light",
       "source": "./themes/gruvbox-material/gruvbox-material-light",
       "description": "Gruvbox Material Light for the Claude desktop and mobile apps. A soft parchment light Gruvbox.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1386,7 +1386,7 @@
       "name": "slack-aubergine-dark",
       "source": "./themes/slack/slack-aubergine-dark",
       "description": "Slack Aubergine Dark for the Claude desktop and mobile apps. Slack's classic aubergine, dark.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1400,7 +1400,7 @@
       "name": "slack-dark-mode",
       "source": "./themes/slack/slack-dark-mode",
       "description": "Slack Dark Mode for the Claude desktop and mobile apps. Slack's own dark mode.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1414,7 +1414,7 @@
       "name": "slack-ochin",
       "source": "./themes/slack/slack-ochin",
       "description": "Slack Ochin for the Claude desktop and mobile apps. A calm, light blue-gray Slack theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1428,7 +1428,7 @@
       "name": "slack-hoth",
       "source": "./themes/slack/slack-hoth",
       "description": "Slack Hoth for the Claude desktop and mobile apps. A crisp, snowy light Slack theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1442,7 +1442,7 @@
       "name": "slack-protanopia-deuteranopia",
       "source": "./themes/slack/slack-protanopia-deuteranopia",
       "description": "Slack Protanopia & Deuteranopia for the Claude desktop and mobile apps. Slack's dark theme for red-green color blindness.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1456,7 +1456,7 @@
       "name": "slack-tritanopia",
       "source": "./themes/slack/slack-tritanopia",
       "description": "Slack Tritanopia for the Claude desktop and mobile apps. Slack's dark theme for blue-yellow color blindness.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1470,7 +1470,7 @@
       "name": "cobalt-next",
       "source": "./themes/cobalt-next/cobalt-next",
       "description": "Cobalt Next for the Claude desktop and mobile apps. Navy blue with bright, modern accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1484,7 +1484,7 @@
       "name": "cobalt-next-dark",
       "source": "./themes/cobalt-next/cobalt-next-dark",
       "description": "Cobalt Next Dark for the Claude desktop and mobile apps. A darker Cobalt Next.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1498,7 +1498,7 @@
       "name": "cobalt-next-minimal",
       "source": "./themes/cobalt-next/cobalt-next-minimal",
       "description": "Cobalt Next Minimal for the Claude desktop and mobile apps. A quieter, minimal Cobalt Next.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1512,7 +1512,7 @@
       "name": "macos-modern-dark",
       "source": "./themes/macos-modern/macos-modern-dark",
       "description": "macOS Modern Dark for the Claude desktop and mobile apps. Xcode's default dark colors on macOS's dark gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1526,7 +1526,7 @@
       "name": "macos-modern-dark-civic",
       "source": "./themes/macos-modern/macos-modern-dark-civic",
       "description": "macOS Modern Dark Civic for the Claude desktop and mobile apps. Xcode's Civic colors on macOS's dark gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1540,7 +1540,7 @@
       "name": "macos-modern-light",
       "source": "./themes/macos-modern/macos-modern-light",
       "description": "macOS Modern Light for the Claude desktop and mobile apps. Xcode's default light colors on macOS's light gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1554,7 +1554,7 @@
       "name": "aura-dark",
       "source": "./themes/aura/aura-dark",
       "description": "Aura Dark for the Claude desktop and mobile apps. Near-black with purple and mint accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1568,7 +1568,7 @@
       "name": "aura-soft-dark",
       "source": "./themes/aura/aura-soft-dark",
       "description": "Aura Soft Dark for the Claude desktop and mobile apps. Aura on a softer, lighter dark.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1582,7 +1582,7 @@
       "name": "horizon",
       "source": "./themes/horizon/horizon",
       "description": "Horizon for the Claude desktop and mobile apps. Dusky purple-gray with warm sunset pinks.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1596,7 +1596,7 @@
       "name": "horizon-bright",
       "source": "./themes/horizon/horizon-bright",
       "description": "Horizon Bright for the Claude desktop and mobile apps. The light, sunrise Horizon.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1610,7 +1610,7 @@
       "name": "moonlight-ii",
       "source": "./themes/moonlight/moonlight-ii",
       "description": "Moonlight II for the Claude desktop and mobile apps. The refreshed Moonlight: deep indigo with soft neon.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1624,7 +1624,7 @@
       "name": "moonlight",
       "source": "./themes/moonlight/moonlight",
       "description": "Moonlight for the Claude desktop and mobile apps. The original Moonlight.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1638,7 +1638,7 @@
       "name": "vue-theme",
       "source": "./themes/vue/vue-theme",
       "description": "Vue Theme for the Claude desktop and mobile apps. Vue's green on a deep blue-gray.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1652,7 +1652,7 @@
       "name": "vue-theme-high-contrast",
       "source": "./themes/vue/vue-theme-high-contrast",
       "description": "Vue Theme High Contrast for the Claude desktop and mobile apps. The high-contrast Vue Theme.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1666,7 +1666,7 @@
       "name": "laserwave",
       "source": "./themes/laserwave/laserwave",
       "description": "LaserWave for the Claude desktop and mobile apps. Purple dusk with neon pink and cyan.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1680,7 +1680,7 @@
       "name": "laserwave-high-contrast",
       "source": "./themes/laserwave/laserwave-high-contrast",
       "description": "LaserWave High Contrast for the Claude desktop and mobile apps. LaserWave with stronger contrast.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1694,7 +1694,7 @@
       "name": "monokai-night",
       "source": "./themes/monokai-night/monokai-night",
       "description": "Monokai Night for the Claude desktop and mobile apps. Monokai's accents on a near-black base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1708,7 +1708,7 @@
       "name": "vesper",
       "source": "./themes/vesper/vesper",
       "description": "Vesper for the Claude desktop and mobile apps. Black with peppermint and warm orange.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1722,7 +1722,7 @@
       "name": "dracula-at-night",
       "source": "./themes/dracula-at-night/dracula-at-night",
       "description": "Dracula At Night for the Claude desktop and mobile apps. Dracula's accents on a deeper, darker base.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1736,7 +1736,7 @@
       "name": "atom-material",
       "source": "./themes/atom-material/atom-material",
       "description": "Atom Material for the Claude desktop and mobile apps. Material blue-gray with bright accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1750,7 +1750,7 @@
       "name": "halcyon",
       "source": "./themes/halcyon/halcyon",
       "description": "Halcyon for the Claude desktop and mobile apps. Deep slate blue with soft pastel accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1764,7 +1764,7 @@
       "name": "fairyfloss",
       "source": "./themes/fairyfloss/fairyfloss",
       "description": "fairyfloss for the Claude desktop and mobile apps. Soft purple with pink, mint and lemon pastels.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1778,7 +1778,7 @@
       "name": "plastic",
       "source": "./themes/plastic/plastic",
       "description": "Plastic for the Claude desktop and mobile apps. Dark gray with crisp, toy-bright accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1792,7 +1792,7 @@
       "name": "radical",
       "source": "./themes/radical/radical",
       "description": "Radical for the Claude desktop and mobile apps. Midnight purple with hot pink and electric teal.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",
@@ -1806,7 +1806,7 @@
       "name": "omni",
       "source": "./themes/omni/omni",
       "description": "Omni for the Claude desktop and mobile apps. Deep purple-gray with bright, friendly accents.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "themes",
       "keywords": [
         "theme",

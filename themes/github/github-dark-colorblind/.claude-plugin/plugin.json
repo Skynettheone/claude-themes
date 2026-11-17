@@ -1,6 +1,6 @@
 {
   "name": "github-dark-colorblind",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "GitHub Dark Colorblind for the Claude desktop and mobile apps. Made for red-green color blindness: blue marks what's added and orange marks what's removed.",
   "author": {
     "name": "Skynettheone",

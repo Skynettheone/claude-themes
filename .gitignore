@@ -11,7 +11,7 @@ Thumbs.db
 node_modules/
 .mcpb-cache/
 
-# Written by scripts/build-github-themes.py for scripts/make-art.py
+# Written by scripts/build-themes.py for scripts/make-art.py
 .theme-art.json
 
 # Internal build tooling, kept out of the published library
