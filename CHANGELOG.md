@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 - 2026-11-17
+
+- Layer dark themes the way VS Code draws them: the sidebar and window chrome use the
+  darkest color, the chat sits on the editor color, and only menus and popovers lift.
+  GitHub Dark Default now has a `#010409` sidebar and a `#0d1117` chat.
+
 ## 0.2.1 - 2026-11-17
 
 - Themes now only set colors: they no longer write to the status line or show a

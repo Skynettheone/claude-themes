@@ -2,7 +2,7 @@
 <p align="center"><b>A library of color themes for Claude.</b><br>Restyle the Claude desktop and mobile apps with one command.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-0.2.1-blue" alt="Version 0.2.1">
+  <img src="https://img.shields.io/badge/version-0.2.2-blue" alt="Version 0.2.2">
   <img src="https://img.shields.io/badge/themes-10-238636" alt="10 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>

@@ -107,17 +107,15 @@ def app(p, mode, oy, w=960, h=600):
     a, r, g = p["anchors"], p["roles"], p["git"]
     fg, fg2, muted = a["text-primary"], a["text-secondary"], a["text-muted"]
     accent = r["accent"]
-    if mode == "Dark":
-        main = a["surface-0"]
-        sidebar = mix(main, "#000000", 0.28)
-    else:
-        main = a["surface-1"]
-        sidebar = a["surface-0"] if a["surface-0"] != main else mix(main, fg, 0.035)
+    # Chrome (sidebar) on surface-0, the chat on surface-1, menus and raised controls on surface-3.
+    main = a["surface-1"]
+    sidebar = a["surface-0"] if a["surface-0"] != main else mix(main, fg, 0.035)
+    raised = a["surface-3"] if a["surface-3"] != main else mix(main, fg, 0.05)
     border = mix(main, fg, 0.14)
     hover = mix(sidebar, fg, 0.08)
-    bubble = mix(main, fg, 0.07)
-    code_bg = mix(main, fg, 0.04)
-    prompt_bg = mix(main, fg, 0.045) if mode == "Dark" else main
+    bubble = raised if mode == "Dark" else mix(main, fg, 0.06)
+    code_bg = mix(main, sidebar, 0.5) if mode == "Dark" else mix(main, fg, 0.03)
+    prompt_bg = raised if mode == "Dark" else main
     out = [f'<g transform="translate(0,{oy})">']
     out.append(f'<clipPath id="win{oy}"><rect width="{w}" height="{h}" rx="12"/></clipPath>')
     out.append(f'<g clip-path="url(#win{oy})">')
