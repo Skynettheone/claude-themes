@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Papel Claude Code theme in the terminal">
+<title>Papel Claude Code theme in the terminal</title>
+<clipPath id="t"><rect width="960" height="560" rx="12"/></clipPath><g clip-path="url(#t)">
+<rect width="960" height="560" fill="#f5efe2"/>
+<rect width="960" height="36" fill="#eae3d6"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+<circle cx="38" cy="18" r="6" fill="#febc2e"/>
+<circle cx="56" cy="18" r="6" fill="#28c840"/>
+<text x="480.0" y="23" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" font-weight="500" fill="#6a5d4b" text-anchor="middle">claude — my-docs-site</text>
+<rect x="28" y="48" width="430" height="76" rx="8" fill="none" stroke="#2c6ca0" stroke-width="1.4"/>
+<text x="44" y="70" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#2c6ca0">✻ </tspan><tspan fill="#3a2e20" font-weight="700">Welcome to Claude Code!</tspan></text>
+<text x="44" y="92" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#6a5d4b">  /help for help, /status for your setup</tspan></text>
+<text x="44" y="112" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#6a5d4b">  cwd: ~/my-docs-site</tspan></text>
+<rect x="20" y="144" width="920" height="26" rx="4" fill="#a39a8c"/>
+<text x="28" y="162" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#6a5d4b">&gt; </tspan><tspan fill="#3a2e20">Make the docs header sticky</tspan></text>
+<text x="28" y="198" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#3a2e20">⏺ </tspan><tspan fill="#3a2e20">I'll pin the header with position: sticky.</tspan></text>
+<text x="28" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#5e7a28">⏺ </tspan><tspan fill="#3a2e20" font-weight="700">Update</tspan><tspan fill="#3a2e20">(src/styles/header.css)</tspan></text>
+<text x="28" y="252" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#6a5d4b">  ⎿  </tspan><tspan fill="#6a5d4b">Updated src/styles/header.css with 1 addition and 1 removal</tspan></text>
+<text x="72" y="278" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve" textLength="176.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#6a5d4b"> 12 </tspan><tspan fill="#6a5d4b" font-weight="700"> </tspan><tspan fill="#3a2e20">  .site-header {</tspan></text>
+<rect x="68" y="284" width="864" height="21" fill="#edd4c7"/>
+<rect x="231.6" y="284" width="67.2" height="21" fill="#e5b8ab"/>
+<text x="72" y="299" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve" textLength="235.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#6a5d4b"> 13 </tspan><tspan fill="#c0392b" font-weight="700">-</tspan><tspan fill="#3a2e20">    position: relative;</tspan></text>
+<rect x="68" y="305" width="864" height="21" fill="#dedec6"/>
+<rect x="231.6" y="305" width="50.4" height="21" fill="#c7ccaa"/>
+<text x="72" y="320" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve" textLength="218.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#6a5d4b"> 13 </tspan><tspan fill="#5e7a28" font-weight="700">+</tspan><tspan fill="#3a2e20">    position: sticky;</tspan></text>
+<text x="72" y="341" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#6a5d4b"> 14 </tspan><tspan fill="#6a5d4b" font-weight="700"> </tspan><tspan fill="#3a2e20">    top: 0;</tspan></text>
+<text x="28" y="380" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#3a2e20">⏺ </tspan><tspan fill="#3a2e20">Done. The header stays pinned while you scroll, and the tests pass.</tspan></text>
+<text x="28" y="416" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#2c6ca0">✻ </tspan><tspan fill="#2c6ca0">Polishing…</tspan><tspan fill="#6a5d4b"> (3s · esc to interrupt)</tspan></text>
+<rect x="20" y="476" width="920" height="38" rx="8" fill="none" stroke="#ada185" stroke-width="1.4"/>
+<text x="34" y="500" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="14" xml:space="preserve"><tspan fill="#3a2e20">&gt; </tspan><tspan fill="#6a5d4b">Try &quot;open a pull request&quot;</tspan></text>
+<text x="28" y="538" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#5e7a28">⏵⏵ accept edits on</tspan><tspan fill="#6a5d4b"> (shift+tab to cycle)</tspan></text>
+<text x="722" y="538" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" xml:space="preserve"><tspan fill="#2a8a7a">◆ </tspan><tspan fill="#2a8a7a">plan mode ready</tspan></text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="559" rx="12" fill="none" stroke="#d3ccbf"/>
+</svg>
