@@ -1,7 +1,7 @@
 {
   "name": "aura-soft-dark",
-  "version": "0.4.1",
-  "description": "Aura Soft Dark for the Claude desktop and mobile apps. Aura on a softer, lighter dark.",
+  "version": "0.5.0",
+  "description": "Aura Soft Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Aura on a softer, lighter dark.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "aura",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

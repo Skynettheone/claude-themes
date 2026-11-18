@@ -1,7 +1,7 @@
 {
   "name": "shades-of-purple-super-dark",
-  "version": "0.4.1",
-  "description": "Shades of Purple Super Dark for the Claude desktop and mobile apps. The same accents on a much darker base.",
+  "version": "0.5.0",
+  "description": "Shades of Purple Super Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. The same accents on a much darker base.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "shades-of-purple",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

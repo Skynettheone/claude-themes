@@ -1,7 +1,7 @@
 {
   "name": "everforest-dark",
-  "version": "0.4.1",
-  "description": "Everforest Dark for the Claude desktop and mobile apps. Mossy dark greens with warm accents.",
+  "version": "0.5.0",
+  "description": "Everforest Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Mossy dark greens with warm accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "everforest",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

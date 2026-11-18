@@ -1,7 +1,7 @@
 {
   "name": "gruvbox-light-soft",
-  "version": "0.4.1",
-  "description": "Gruvbox Light Soft for the Claude desktop and mobile apps. Light Gruvbox with a softer, darker base.",
+  "version": "0.5.0",
+  "description": "Gruvbox Light Soft for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Light Gruvbox with a softer, darker base.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "gruvbox",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

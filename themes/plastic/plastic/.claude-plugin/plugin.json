@@ -1,7 +1,7 @@
 {
   "name": "plastic",
-  "version": "0.4.1",
-  "description": "Plastic for the Claude desktop and mobile apps. Dark gray with crisp, toy-bright accents.",
+  "version": "0.5.0",
+  "description": "Plastic for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Dark gray with crisp, toy-bright accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "plastic",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

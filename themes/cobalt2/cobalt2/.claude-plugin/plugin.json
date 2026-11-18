@@ -1,7 +1,7 @@
 {
   "name": "cobalt2",
-  "version": "0.4.1",
-  "description": "Cobalt2 for the Claude desktop and mobile apps. Cobalt blue with bold yellow accents.",
+  "version": "0.5.0",
+  "description": "Cobalt2 for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Cobalt blue with bold yellow accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "cobalt2",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

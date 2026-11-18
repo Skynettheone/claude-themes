@@ -1,7 +1,7 @@
 {
   "name": "one-dark-pro-mix",
-  "version": "0.4.1",
-  "description": "One Dark Pro Mix for the Claude desktop and mobile apps. One Dark Pro with darker chrome around a classic editor.",
+  "version": "0.5.0",
+  "description": "One Dark Pro Mix for Claude Code: the desktop and mobile apps, and the terminal /theme picker. One Dark Pro with darker chrome around a classic editor.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "one-dark-pro",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

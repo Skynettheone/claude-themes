@@ -1,7 +1,7 @@
 {
   "name": "noctis-minimus",
-  "version": "0.4.1",
-  "description": "Noctis Minimus for the Claude desktop and mobile apps. A minimal, muted slate Noctis.",
+  "version": "0.5.0",
+  "description": "Noctis Minimus for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A minimal, muted slate Noctis.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "noctis",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

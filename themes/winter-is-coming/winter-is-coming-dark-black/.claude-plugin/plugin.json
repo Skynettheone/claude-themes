@@ -1,7 +1,7 @@
 {
   "name": "winter-is-coming-dark-black",
-  "version": "0.4.1",
-  "description": "Winter is Coming Dark Black for the Claude desktop and mobile apps. Pure dark with icy accents.",
+  "version": "0.5.0",
+  "description": "Winter is Coming Dark Black for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Pure dark with icy accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "winter-is-coming",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

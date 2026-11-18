@@ -1,7 +1,7 @@
 {
   "name": "noctis-hibernus",
-  "version": "0.4.1",
-  "description": "Noctis Hibernus for the Claude desktop and mobile apps. A cool, wintry light Noctis.",
+  "version": "0.5.0",
+  "description": "Noctis Hibernus for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A cool, wintry light Noctis.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "noctis",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "vitesse-dark-soft",
-  "version": "0.4.1",
-  "description": "Vitesse Dark Soft for the Claude desktop and mobile apps. Vitesse Dark on a softer gray.",
+  "version": "0.5.0",
+  "description": "Vitesse Dark Soft for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Vitesse Dark on a softer gray.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "vitesse",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

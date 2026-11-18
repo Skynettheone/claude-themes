@@ -1,7 +1,7 @@
 {
   "name": "vscode-kimbie-dark",
-  "version": "0.4.1",
-  "description": "Kimbie Dark for the Claude desktop and mobile apps. Warm, earthy browns.",
+  "version": "0.5.0",
+  "description": "Kimbie Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Warm, earthy browns.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "vscode",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "horizon",
-  "version": "0.4.1",
-  "description": "Horizon for the Claude desktop and mobile apps. Dusky purple-gray with warm sunset pinks.",
+  "version": "0.5.0",
+  "description": "Horizon for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Dusky purple-gray with warm sunset pinks.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "horizon",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

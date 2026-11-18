@@ -1,7 +1,7 @@
 {
   "name": "ayu-light",
-  "version": "0.4.1",
-  "description": "Ayu Light for the Claude desktop and mobile apps. Bright white with warm orange accents.",
+  "version": "0.5.0",
+  "description": "Ayu Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Bright white with warm orange accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "ayu",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

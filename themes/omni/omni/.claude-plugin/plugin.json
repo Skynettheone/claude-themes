@@ -1,7 +1,7 @@
 {
   "name": "omni",
-  "version": "0.4.1",
-  "description": "Omni for the Claude desktop and mobile apps. Deep purple-gray with bright, friendly accents.",
+  "version": "0.5.0",
+  "description": "Omni for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Deep purple-gray with bright, friendly accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "omni",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

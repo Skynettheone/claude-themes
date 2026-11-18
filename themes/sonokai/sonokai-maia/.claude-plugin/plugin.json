@@ -1,7 +1,7 @@
 {
   "name": "sonokai-maia",
-  "version": "0.4.1",
-  "description": "Sonokai Maia for the Claude desktop and mobile apps. A teal-tinted Sonokai.",
+  "version": "0.5.0",
+  "description": "Sonokai Maia for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A teal-tinted Sonokai.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "sonokai",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

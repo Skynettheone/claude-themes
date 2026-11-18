@@ -1,7 +1,7 @@
 {
   "name": "macos-modern-light",
-  "version": "0.4.1",
-  "description": "macOS Modern Light for the Claude desktop and mobile apps. Xcode's default light colors on macOS's light gray.",
+  "version": "0.5.0",
+  "description": "macOS Modern Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Xcode's default light colors on macOS's light gray.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "macos-modern",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "cobalt-next",
-  "version": "0.4.1",
-  "description": "Cobalt Next for the Claude desktop and mobile apps. Navy blue with bright, modern accents.",
+  "version": "0.5.0",
+  "description": "Cobalt Next for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Navy blue with bright, modern accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "cobalt-next",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

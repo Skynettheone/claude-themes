@@ -1,7 +1,7 @@
 {
   "name": "gruvbox-dark-medium",
-  "version": "0.4.1",
-  "description": "Gruvbox Dark Medium for the Claude desktop and mobile apps. The classic dark Gruvbox.",
+  "version": "0.5.0",
+  "description": "Gruvbox Dark Medium for Claude Code: the desktop and mobile apps, and the terminal /theme picker. The classic dark Gruvbox.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "gruvbox",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

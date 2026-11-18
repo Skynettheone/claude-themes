@@ -1,7 +1,7 @@
 {
   "name": "vscode-dark-high-contrast",
-  "version": "0.4.1",
-  "description": "Dark High Contrast for the Claude desktop and mobile apps. VS Code's high-contrast dark theme.",
+  "version": "0.5.0",
+  "description": "Dark High Contrast for Claude Code: the desktop and mobile apps, and the terminal /theme picker. VS Code's high-contrast dark theme.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "vscode",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "slack-ochin",
-  "version": "0.4.1",
-  "description": "Slack Ochin for the Claude desktop and mobile apps. A calm, light blue-gray Slack theme.",
+  "version": "0.5.0",
+  "description": "Slack Ochin for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A calm, light blue-gray Slack theme.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "slack",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

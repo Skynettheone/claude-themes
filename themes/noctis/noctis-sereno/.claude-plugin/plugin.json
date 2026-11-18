@@ -1,7 +1,7 @@
 {
   "name": "noctis-sereno",
-  "version": "0.4.1",
-  "description": "Noctis Sereno for the Claude desktop and mobile apps. A calm, dark teal Noctis.",
+  "version": "0.5.0",
+  "description": "Noctis Sereno for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A calm, dark teal Noctis.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "noctis",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

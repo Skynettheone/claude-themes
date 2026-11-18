@@ -1,7 +1,7 @@
 {
   "name": "monokai-night",
-  "version": "0.4.1",
-  "description": "Monokai Night for the Claude desktop and mobile apps. Monokai's accents on a near-black base.",
+  "version": "0.5.0",
+  "description": "Monokai Night for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Monokai's accents on a near-black base.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "monokai-night",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

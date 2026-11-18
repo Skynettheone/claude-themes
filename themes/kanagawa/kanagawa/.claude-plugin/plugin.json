@@ -1,7 +1,7 @@
 {
   "name": "kanagawa",
-  "version": "0.4.1",
-  "description": "Kanagawa for the Claude desktop and mobile apps. Ink-blue night with faded wave, sakura and autumn tones.",
+  "version": "0.5.0",
+  "description": "Kanagawa for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Ink-blue night with faded wave, sakura and autumn tones.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "kanagawa",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }

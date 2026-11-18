@@ -1,7 +1,7 @@
 {
   "name": "vscode-light-modern",
-  "version": "0.4.1",
-  "description": "Light Modern for the Claude desktop and mobile apps. VS Code's current default light theme.",
+  "version": "0.5.0",
+  "description": "Light Modern for Claude Code: the desktop and mobile apps, and the terminal /theme picker. VS Code's current default light theme.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "vscode",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

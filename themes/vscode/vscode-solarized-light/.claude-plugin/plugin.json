@@ -1,7 +1,7 @@
 {
   "name": "vscode-solarized-light",
-  "version": "0.4.1",
-  "description": "Solarized Light for the Claude desktop and mobile apps. Ethan Schoonover's Solarized, light.",
+  "version": "0.5.0",
+  "description": "Solarized Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Ethan Schoonover's Solarized, light.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "vscode",
     "claude-code",
     "desktop",
+    "terminal",
     "light"
   ]
 }

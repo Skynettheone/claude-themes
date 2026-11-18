@@ -1,7 +1,7 @@
 {
   "name": "atom-one-dark",
-  "version": "0.4.1",
-  "description": "Atom One Dark for the Claude desktop and mobile apps. Atom's One Dark, exactly as it was.",
+  "version": "0.5.0",
+  "description": "Atom One Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Atom's One Dark, exactly as it was.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
@@ -14,6 +14,7 @@
     "atom-one",
     "claude-code",
     "desktop",
+    "terminal",
     "dark"
   ]
 }
