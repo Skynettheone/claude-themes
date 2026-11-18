@@ -1,6 +1,6 @@
 # Claude Themes
 
-> An open-source library of 466 Claude Code themes in 47 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
+> An open-source library of 908 Claude Code themes in 48 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
 
 Install any theme from the marketplace `Skynettheone/claude-themes` (marketplace name `claude-themes-library`):
 
@@ -714,6 +714,453 @@ Hundreds of base16 and base24 palettes from the Tinted Theming project, the stan
 - `wombat`: Wombat (dark). A dark base24 palette by FredHappyface.
 - `woodland`: Woodland (dark). A dark base16 palette by Jay Cornwall.
 - `yesterday`: Yesterday (dark). A dark base16 palette by FroZnShiva.
+
+### More VS Code themes
+
+Popular, permissively licensed VS Code themes from Open VSX, picked by downloads: real theme families, not bulk packs.
+
+- `gitpod-dark`: Gitpod Dark (dark). From Gitpod Theme (gitpod.gitpod-theme).
+- `gitpod-light`: Gitpod Light (light). From Gitpod Theme (gitpod.gitpod-theme).
+- `dark-lynx-theme`: Dark (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `light-lynx-theme`: Light (Lynx Theme) (light). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `night-lynx-theme`: Night (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `ghibli-lynx-theme`: Ghibli (Lynx Theme) (light). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `fury-lynx-theme`: Fury (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `kiro-lynx-theme`: Kiro (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `nvim-lynx-theme`: Nvim (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `liquid-lynx-theme`: Liquid (Lynx Theme) (dark). From Lynx Theme Pro + (Icons) (bastndev.lynx-theme).
+- `mayukai-mirage`: Mayukai Mirage (dark). From Mayukai Theme (GulajavaMinistudio.mayukaithemevsc).
+- `mayukai-mirage-gruvbox-darktooth`: Mayukai Mirage Gruvbox Darktooth (dark). From Mayukai Theme (GulajavaMinistudio.mayukaithemevsc).
+- `mayukai-dark`: Mayukai Dark (dark). From Mayukai Theme (GulajavaMinistudio.mayukaithemevsc).
+- `yama-theme-dark`: YaMa theme dark (dark). From YaMa Theme (yama.yama-theme).
+- `night-coder-ember`: Night Coder Ember (dark). From Night Coder (a5hk.night-coder).
+- `night-coder-ash`: Night Coder Ash (dark). From Night Coder (a5hk.night-coder).
+- `night-coder-charcoal`: Night Coder Charcoal (dark). From Night Coder (a5hk.night-coder).
+- `sunset-gradient`: Sunset Gradient (dark). From Sunset Gradient Theme (production-sun-set.theme-sunset-gradient).
+- `sunset-gradient-soft`: Sunset Gradient Soft (dark). From Sunset Gradient Theme (production-sun-set.theme-sunset-gradient).
+- `dark-jetbrains-new-ui-color-theme`: Dark JetBrains New UI Color Theme (dark). From JetBrains New UI Color Theme Extended (fogio.jetbrains-color-theme).
+- `light-jetbrains-new-ui-color-theme`: Light JetBrains New UI Color Theme (light). From JetBrains New UI Color Theme Extended (fogio.jetbrains-color-theme).
+- `aurora-nocturne`: Aurora Nocturne (dark). From Aurora Nocturne Dreams Theme (aurora-them-creator.theme-aurora-nocturne).
+- `aurora-nocturne-soft`: Aurora Nocturne Soft (dark). From Aurora Nocturne Dreams Theme (aurora-them-creator.theme-aurora-nocturne).
+- `simple-dark`: Simple Dark (dark). From Simple Dark (travis.simple-dark).
+- `simple-dark-soft`: Simple Dark Soft (dark). From Simple Dark (travis.simple-dark).
+- `simple-light`: Simple Light (light). From Simple Dark (travis.simple-dark).
+- `nebula-aura-light`: Nebula Aura Light (light). From Nebula Aura Theme (nebula-themes.nebula-aura-theme).
+- `nebula-aura-dark`: Nebula Aura Dark (dark). From Nebula Aura Theme (nebula-themes.nebula-aura-theme).
+- `nebula-aura-violet`: Nebula Aura Violet (dark). From Nebula Aura Theme (nebula-themes.nebula-aura-theme).
+- `nebula-aura-midnight`: Nebula Aura Midnight (dark). From Nebula Aura Theme (nebula-themes.nebula-aura-theme).
+- `one-dark-modern-pro`: One Dark Modern Pro (dark). From One Dark Modern Pro (aleksa-codes.one-dark-modern-pro).
+- `one-dark-2026-pro`: One Dark 2026 Pro (dark). From One Dark Modern Pro (aleksa-codes.one-dark-modern-pro).
+- `paper`: Paper (light). From Paper (a5hk.paper).
+- `nebula-oni-hourglass`: Nebula Oni (Hourglass) (dark). From Nebula Oni Theme (psudo-dev.nebula-oni-theme).
+- `nebula-oni-favorite`: Nebula Oni (Favorite) (dark). From Nebula Oni Theme (psudo-dev.nebula-oni-theme).
+- `ravenwood-dark`: Ravenwood Dark (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-light`: Ravenwood Light (light). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-asgard`: Ravenwood Asgard (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-vanaheim`: Ravenwood Vanaheim (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-alfheim`: Ravenwood Alfheim (light). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-svartalfheim`: Ravenwood Svartalfheim (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-nidavellir`: Ravenwood Nidavellir (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-jotunheim`: Ravenwood Jotunheim (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-muspelheim`: Ravenwood Muspelheim (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-helheim`: Ravenwood Helheim (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-grokday`: Ravenwood GrokDay (light). From Ravenwood (RaymondThurman.ravenwood).
+- `ravenwood-groknight`: Ravenwood GrokNight (dark). From Ravenwood (RaymondThurman.ravenwood).
+- `webstorm-new-dark`: WebStorm New Dark (dark). From WebStorm New Theme (SeptWong.vscode-webstorm-theme).
+- `webstorm-light`: WebStorm Light (light). From WebStorm New Theme (SeptWong.vscode-webstorm-theme).
+- `hearthcode-moss-dark`: HearthCode Moss Dark (dark). From HearthCode Theme (hearth-code.hearth-theme).
+- `hearthcode-moss-light`: HearthCode Moss Light (light). From HearthCode Theme (hearth-code.hearth-theme).
+- `hearthcode-ember-dark`: HearthCode Ember Dark (dark). From HearthCode Theme (hearth-code.hearth-theme).
+- `hearthcode-ember-light`: HearthCode Ember Light (light). From HearthCode Theme (hearth-code.hearth-theme).
+- `clay-terminal`: Clay Terminal (dark). From Clay Terminal (astechlabs.cc-theme).
+- `clay-terminal-light`: Clay Terminal Light (light). From Clay Terminal (astechlabs.cc-theme).
+- `clay-terminal-high-contrast`: Clay Terminal High Contrast (dark, high contrast). From Clay Terminal (astechlabs.cc-theme).
+- `clay-terminal-light-high-contrast`: Clay Terminal Light High Contrast (light, high contrast). From Clay Terminal (astechlabs.cc-theme).
+- `opensumi-dark`: OpenSumi Dark (dark). From OpenSumi Default Themes (opensumi.opensumi-default-themes).
+- `opensumi-light`: OpenSumi Light (light). From OpenSumi Default Themes (opensumi.opensumi-default-themes).
+- `dracula-colorful`: Dracula Colorful (dark). From Dracula Colorful (nszihan.vscode-dracula-colorful).
+- `genesis-dark`: Genesis Dark (dark). From Genesis (deadraid.genesis-vscode).
+- `genesis-light`: Genesis Light (light). From Genesis (deadraid.genesis-vscode).
+- `monikai-dark`: Monikai Dark (dark). From Genesis (deadraid.genesis-vscode).
+- `monikai-light`: Monikai Light (light). From Genesis (deadraid.genesis-vscode).
+- `vesper-light`: Vesper Light (light). From Genesis (deadraid.genesis-vscode).
+- `maple-dark`: Maple Dark (dark). From Maple Theme (subframe7536.theme-maple).
+- `maple-light`: Maple Light (light). From Maple Theme (subframe7536.theme-maple).
+- `better-selenized-dark`: Better Selenized Dark (dark). From Better Solarized (ginfuru.ginfuru-better-solarized-dark-theme).
+- `codemos-modern-light`: Codemos Modern (Light) (light). From Codemos Modern (Codemos.codemos-modern).
+- `seesharp-theme-dark`: SeeSharp Theme - Dark (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-grey`: SeeSharp Theme - Grey (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-blue`: SeeSharp Theme - Blue (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-solarized`: SeeSharp Theme - Solarized (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-oceanic-dark`: SeeSharp Theme - Oceanic Dark (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-solarized-v2`: SeeSharp Theme - Solarized V2 (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-tailwind`: SeeSharp Theme - Tailwind (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `seesharp-theme-material-high-contrast`: SeeSharp Theme-Material High Contrast (dark). From SeeSharp Theme (ArmantGoldswain.seesharp-theme).
+- `nightcall`: Nightcall (dark). From Nightcall (bpat86.nightcall).
+- `nightcall-muted`: Nightcall Muted (dark). From Nightcall (bpat86.nightcall).
+- `office-theme-word`: Office Theme (Word) (light). From Office Theme (huacat.office-theme).
+- `office-theme-powerpoint`: Office Theme (PowerPoint) (light). From Office Theme (huacat.office-theme).
+- `office-black-theme-word-experimental`: Office Black Theme (Word) (Experimental) (dark). From Office Theme (huacat.office-theme).
+- `matcha-ceremony`: Matcha Ceremony (dark). From Matcha Ceremony (fullstacklabXD.matcha-ceremony-theme).
+- `matcha-ceremony-zen`: Matcha Ceremony Zen (dark). From Matcha Ceremony (fullstacklabXD.matcha-ceremony-theme).
+- `matcha-ceremony-sakura`: Matcha Ceremony Sakura (dark). From Matcha Ceremony (fullstacklabXD.matcha-ceremony-theme).
+- `2077`: 2077 (dark). From 2077 theme (Endormi.2077-theme).
+- `ultra-instinct-sign`: Ultra Instinct Sign (dark). From Ultra Instinct Theme (JuanLias.ultra-instinct-theme).
+- `ultra-instinct-mastered`: Ultra Instinct Mastered (dark). From Ultra Instinct Theme (JuanLias.ultra-instinct-theme).
+- `ultra-instinct-mastered-light`: Ultra Instinct Mastered (Light) (light). From Ultra Instinct Theme (JuanLias.ultra-instinct-theme).
+- `xcode-11-default-dark`: Xcode 11 Default Dark (dark). From Xcode Theme (arzg.xcode-theme).
+- `sublime-vscode-theme`: Sublime VSCode Theme (dark). From Sublime VSCode Theme (yurihs.sublime-vscode-theme).
+- `material-palenight-theme`: Material Palenight Theme (dark). From Material Palenight Theme (daniel-duc.daniel-material-palenight-theme).
+- `kanagawa-lotus`: Kanagawa Lotus (light). From Kanagawa Flavors (metaphore.kanagawa-vscode-color-theme).
+- `stellar-dust`: Stellar Dust (dark). From Stellar Dust (OnkarChougule99.stellar-dust).
+- `one-dark-modern`: One Dark Modern (dark). From One Dark Modern (cweijan.onedark-modern).
+- `one-dark-modern-classic`: One Dark Modern Classic (dark). From One Dark Modern (cweijan.onedark-modern).
+- `light-chalice`: Light (Chalice) (light). From Chalice Color Themes (artlaman.chalice-color-theme).
+- `dark-chalice`: Dark (Chalice) (dark). From Chalice Color Themes (artlaman.chalice-color-theme).
+- `monokai-unified`: Monokai++ Unified (dark). From Monokai++ (dcasella.monokai-plusplus).
+- `synthax`: Synthax (dark). From Synthax (foxhoundn.synthax).
+- `macos-modern-dark-xcode-civic`: MacOS Modern Dark - Xcode Civic (dark). From MacOS Modern Theme (dez64ru.macos-modern-theme).
+- `macos-modern-dark-xcode-default`: MacOS Modern Dark - Xcode Default (dark). From MacOS Modern Theme (dez64ru.macos-modern-theme).
+- `hack-the-box`: Hack The Box (dark). From HackTheBox (silofy.hackthebox).
+- `hack-the-box-lite`: Hack The Box-Lite (dark). From HackTheBox (silofy.hackthebox).
+- `eclipse-light`: Eclipse Light (light). From Familiar Java Themes (zerodind.familiar-java-themes).
+- `eclipse-dark`: Eclipse Dark (dark). From Familiar Java Themes (zerodind.familiar-java-themes).
+- `intellij-light`: IntelliJ Light (light). From Familiar Java Themes (zerodind.familiar-java-themes).
+- `jellyfish`: JellyFish (dark). From JellyFish Theme (PawelBorkar.jellyfish).
+- `obsidian-dark`: Obsidian Dark (dark). From Obsidian Dark (Hamza-Aziane.obsidian-dark).
+- `synesthesia-synthwave`: Synesthesia Synthwave (dark). From Synesthesia Synthwave (stackmason1.synesthesia-theme).
+- `twin-black`: Twin Black (dark). From Twin Themes (twin-themes.twin-vsc).
+- `twin-blue`: Twin Blue (dark). From Twin Themes (twin-themes.twin-vsc).
+- `spinel-light`: Spinel Light (light). From Ruby (Shopify.ruby-extensions-pack).
+- `fullstacksjs-legacy`: FullstacksJS (Legacy) (dark). From FullstacksJS Theme (FullstacksJS.fullstacksjs-vscode).
+- `fullstacksjs-main`: FullstacksJS (Main) (dark). From FullstacksJS Theme (FullstacksJS.fullstacksjs-vscode).
+- `fullstacksjs-dark`: FullstacksJS (Dark) (dark). From FullstacksJS Theme (FullstacksJS.fullstacksjs-vscode).
+- `exceldark`: ExcelDark (dark). From Excel Theme (BisnetoInc.theme-excel).
+- `excellight`: ExcelLight (light). From Excel Theme (BisnetoInc.theme-excel).
+- `sweet-dracula-monokai`: Sweet Dracula Monokai (dark). From Sweet Dracula Monokai (lefd.sweetdracula-monokai).
+- `cute`: Cute (light). From Cute Pink Light Theme (webfreak.cute-theme).
+- `arduino-dark`: Arduino Dark (dark). From Arduino (lintangwisesa.arduino).
+- `esmerald`: Esmerald (dark). From Esmerald (esthorace.python-theme).
+- `esmerald-light`: Esmerald Light (light). From Esmerald (esthorace.python-theme).
+- `xcode-classic-dark`: Xcode Classic (Dark) (dark). From Xcode Theme (mateocerquetella.xcode-12-theme).
+- `xcode-classic-light`: Xcode Classic (Light) (light). From Xcode Theme (mateocerquetella.xcode-12-theme).
+- `xcode-midnight-dark`: Xcode Midnight (Dark) (dark). From Xcode Theme (mateocerquetella.xcode-12-theme).
+- `matte-black`: Matte Black (dark, high contrast). From MatteBlack (TahaYVR.matteblack).
+- `geode-amethyst`: Geode Amethyst (dark). From Geode Amethyst (tettetrouse0t.geode-amethyst-theme).
+- `atomize`: Atomize (dark). From Atomize (Atom One Dark theme) (emroussel.atomize-atom-one-dark-theme).
+- `coldark-cold`: Coldark - Cold (light). From Coldark (armandphilippot.coldark).
+- `coldark-dark`: Coldark - Dark (dark). From Coldark (armandphilippot.coldark).
+- `tokyo-city`: Tokyo City (dark). From Tokyo City (huytd.tokyo-city).
+- `tokyo-city-lighter`: Tokyo City Lighter (light). From Tokyo City (huytd.tokyo-city).
+- `hyper-is-theme`: Hyper.is Theme (dark). From Hyper.is Theme (haudraufhaun.hyper-is-theme).
+- `roveliese-dark`: Roveliese Dark (dark). From Roveliese for VS Code (Roveliese.roveliese-vsc).
+- `roveliese-light`: Roveliese Light (light). From Roveliese for VS Code (Roveliese.roveliese-vsc).
+- `roveliese-storm`: Roveliese Storm (dark). From Roveliese for VS Code (Roveliese.roveliese-vsc).
+- `material-theme-revived-atom-fork`: Material Theme Revived (Atom Fork) (dark). From Material Theme Revived (Atom Fork) (hex-ci.atom-material-theme-revived).
+- `huacat-pink-theme`: Huacat Pink Theme (light). From Huacat Pink Theme (huacat.pink-theme).
+- `huacat-pink-dark`: Huacat Pink Dark (dark). From Huacat Pink Theme (huacat.pink-theme).
+- `moondust-near-side-of-the-moon`: Moondust: Near Side of the Moon (light). From Moondust Theme (vanyauhalin.moondusttheme).
+- `moondust-far-side-of-the-moon`: Moondust: Far Side of the Moon (dark). From Moondust Theme (vanyauhalin.moondusttheme).
+- `charcoal-mint`: Charcoal Mint (dark). From Theme Charcoal Mint Co. (charcoal-mint-studio.theme-charcoal-mint).
+- `charcoal-mint-soft`: Charcoal Mint Soft (dark). From Theme Charcoal Mint Co. (charcoal-mint-studio.theme-charcoal-mint).
+- `prism`: Prism (light). From Light Theme ( Prism ) (usernamehw.prism).
+- `one-hunter-theme`: One Hunter Theme (dark). From One Hunter Theme (RaillyHugo.one-hunter).
+- `one-hunter-theme-material`: One Hunter Theme Material (dark). From One Hunter Theme (RaillyHugo.one-hunter).
+- `one-hunter-theme-vercel`: One Hunter Theme Vercel (dark). From One Hunter Theme (RaillyHugo.one-hunter).
+- `one-hunter-theme-light`: One Hunter Theme Light (light). From One Hunter Theme (RaillyHugo.one-hunter).
+- `one-hunter-flexoki-dark`: One Hunter Flexoki Dark (dark). From One Hunter Theme (RaillyHugo.one-hunter).
+- `one-hunter-flexoki-light`: One Hunter Flexoki Light (light). From One Hunter Theme (RaillyHugo.one-hunter).
+- `vercel-2024-light`: Vercel 2024 Light (light). From One Hunter Theme (RaillyHugo.one-hunter).
+- `vercel-2024-dark`: Vercel 2024 Dark (dark). From One Hunter Theme (RaillyHugo.one-hunter).
+- `starfall`: Starfall (dark). From Starfall (sndst00m.starfall-visual-studio-code).
+- `cursor-dark`: Cursor Dark (dark). From Cursor Dark (cedricverlinden.cursor-dark).
+- `forest-mist`: Forest Mist (dark). From Forest Mist Theme (TheMistProject.theme-forest-mist).
+- `forest-mist-soft`: Forest Mist Soft (dark). From Forest Mist Theme (TheMistProject.theme-forest-mist).
+- `dracula-midnight`: Dracula Midnight (dark). From Dracula Midnight (realeinar.theme-dracula-midnight).
+- `dark-molokai`: Dark (Molokai) (dark). From Dark Molokai Theme (nonylene.dark-molokai-theme).
+- `monospace-dark`: Monospace Dark (dark). From Monospace Theme (keksiqc.idx-monospace-theme).
+- `monospace-light`: Monospace Light (light). From Monospace Theme (keksiqc.idx-monospace-theme).
+- `material-theme-deepforest`: Material Theme Deepforest (dark). From Material Theme (But I Won't Sue You) (t3dotgg.vsc-material-theme-but-i-wont-sue-you).
+- `r3bl-2026-theme`: R3BL 2026 Theme (dark). From R3BL Theme (R3BL.r3bl-theme).
+- `lilac`: Lilac (dark). From Lilac (shubham-saudolla.lilac).
+- `nord-deep`: Nord Deep (dark). From Nord Deep (marlosirapuan.nord-deep).
+- `flux-night`: Flux Night (dark). From Flux Theme (danilrez.flux-theme).
+- `flux-daylight`: Flux Daylight (light). From Flux Theme (danilrez.flux-theme).
+- `supabase-theme`: Supabase Theme (dark). From Supabase Theme (enBonnet.supabase-theme).
+- `supabase-theme-soft`: Supabase Theme Soft (dark). From Supabase Theme (enBonnet.supabase-theme).
+- `manjaro-onedark-cool`: Manjaro OneDark Cool (dark). From Manjaro Dark (asapdotid.manjaro-dark).
+- `dark-blue`: dark-blue (dark). From Ufo Theme (wendreof.ufo).
+- `andromeda-night-dusk`: Andromeda Night Dusk (dark). From Andromeda Night (ni3rav.andromeda-night).
+- `pop-n-lock-theme-by-luxcium`: Pop N' Lock Theme by Luxcium (dark). From Pop N' Lock Theme by Luxcium ✨ (Luxcium.pop-n-lock-theme-vscode).
+- `pop-n-lock-theme-by-luxcium-alexis-s-black`: Pop N' Lock Theme by Luxcium Alexis's Black (dark). From Pop N' Lock Theme by Luxcium ✨ (Luxcium.pop-n-lock-theme-vscode).
+- `recoil`: Recoil (dark). From Recoil (ellacrity.recoil).
+- `tokyo-storm-gogh`: Tokyo Storm Gogh (dark). From tokyo-night (Avetis.tokyo-night).
+- `noctaliatheme`: NoctaliaTheme (dark). From NoctaliaTheme (Noctalia.noctaliatheme).
+- `moegi-dark`: Moegi Dark (dark). From Moegi Theme (ddiu8081.moegi-theme).
+- `moegi-iris`: Moegi Iris (light). From Moegi Theme (ddiu8081.moegi-theme).
+- `vibe-black`: Vibe Black (dark). From Vibe Black (mhdstk.vibe-black).
+- `vibe-black-lite`: Vibe Black Lite (dark). From Vibe Black (mhdstk.vibe-black).
+- `evergruv-everforest-light`: Evergruv (Everforest) Light (light). From Evergruv (georglauterbach.evergruv).
+- `evergruv-gruvbox-material-dark`: Evergruv (Gruvbox Material) Dark (dark). From Evergruv (georglauterbach.evergruv).
+- `night-wolf-dark-blue`: Night Wolf (dark blue) (dark). From Night Wolf (MaoSantaella.night-wolf).
+- `pink-candy-light`: Pink Candy Light (light). From Pink Candy Theme (kuba-p.theme-pink-candy).
+- `pink-candy-dark`: Pink Candy Dark (dark). From Pink Candy Theme (kuba-p.theme-pink-candy).
+- `pink-candy-dark-warm`: Pink Candy Dark Warm (dark). From Pink Candy Theme (kuba-p.theme-pink-candy).
+- `wal`: Wal (dark). From Wal Theme (dlasagno.wal-theme).
+- `cherry`: Cherry (dark). From Cherry (nullxception.cherry-theme).
+- `skillavid-pure-black`: SkillAvid Pure Black (dark). From SkillAvid Pure Black (redwan-hossain.skillavid-pure-black).
+- `ethereal`: ethereal (dark). From ethereal (brandonkong.ethereal).
+- `the-best-theme`: The Best Theme (dark). From The Best Theme (theo-coder.the-best-theme).
+- `black`: Black (dark). From Black (Jaakko.black).
+- `just-black`: Just Black (dark). From Just Black (nerosiar.just-black).
+- `draculinho`: Draculinho (dark). From Draculinho (eduardoborges.draculinho).
+- `oxford-blue`: oxford-blue (dark). From Oxford-blue Theme (asispts.oxford-blue).
+- `xd-theme`: XD Theme (dark). From XD Theme (jeff-hykin.xd-theme).
+- `dark-forest-theme-sm`: Dark Forest Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `dark-ocean-theme-sm`: Dark Ocean Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `dark-sunset-theme-sm`: Dark Sunset Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `dark-midnight-theme-sm`: Dark Midnight Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `dark-monochrome-theme-sm`: Dark Monochrome Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `dark-galaxy-theme-sm`: Dark Galaxy Theme (SM) (dark). From Dark Theme (SIRILMP.dark-theme-sm).
+- `hopscotch-mono`: Hopscotch Mono (dark). From Hopscotch (idleberg.hopscotch).
+- `abelfubu-catppuccin-contrast`: Abelfubu Catppuccin Contrast (dark). From abelFubu-Dark+ (abelfubu.abelfubu-dark).
+- `abelfubu-everforest`: Abelfubu Everforest (dark). From abelFubu-Dark+ (abelfubu.abelfubu-dark).
+- `abelfubu-greenish`: Abelfubu Greenish (dark). From abelFubu-Dark+ (abelfubu.abelfubu-dark).
+- `cursor-dark-midnight-high-contrast`: Cursor Dark Midnight High Contrast (dark, high contrast). From Cursor Noir (LhacenMed.cursor-noir).
+- `cursor-light`: Cursor Light (light). From Cursor Noir (LhacenMed.cursor-noir).
+- `calmppuccin-macchiato`: Calmppuccin Macchiato (dark). From Calmppuccin (kenan-salar.calmppuccin-vscode).
+- `calmppuccin-mocha`: Calmppuccin Mocha (dark). From Calmppuccin (kenan-salar.calmppuccin-vscode).
+- `calmppuccin-oledppuccin`: Calmppuccin Oledppuccin (dark). From Calmppuccin (kenan-salar.calmppuccin-vscode).
+- `dyno`: Dyno (dark). From Dyno AIO (dynonguyen.dyno-aio).
+- `anirak-dark`: Anirak (Dark) (dark). From Anirak (barjo.anirak).
+- `anirak-light`: Anirak (Light) (light). From Anirak (barjo.anirak).
+- `deepdark-material-theme-default-version`: Deepdark Material Theme Default Version (dark). From Deepdark Material Theme (technicolor-creamsicle.deepdark-material).
+- `panda-syntax`: Panda Syntax (dark). From Panda Theme (pr1sm8.theme-panda).
+- `communicationbreakdown`: CommunicationBreakdown (light). From Niketa Theme Light (selfrefactor.niketa-theme).
+- `demo-time-dark`: Demo Time Dark (dark). From Demo Time - Theme (eliostruyf.vscode-demotime-theme).
+- `demo-time-light`: Demo Time Light (light). From Demo Time - Theme (eliostruyf.vscode-demotime-theme).
+- `raspberrycandy`: raspberryCandy (dark). From raspberryCandy (tomWritesCode.raspberrycandy).
+- `raspberrycandy-sugarfree`: raspberryCandy - sugarFree (light). From raspberryCandy (tomWritesCode.raspberrycandy).
+- `gray-theme`: Gray Theme (dark). From Gray Theme (muhammad-sammy.gray-theme).
+- `pop-dark`: Pop Dark (dark). From Pop Theme (ArtisanByteCrafter.poptheme).
+- `pop-light`: Pop Light (light). From Pop Theme (ArtisanByteCrafter.poptheme).
+- `srcery`: Srcery (dark). From Srcery (official port) (srcery-colors.srcery-colors).
+- `ini-dark`: ini Dark (dark). From ini Theme (startupintell.ini-theme).
+- `ini-light`: ini Light (light). From ini Theme (startupintell.ini-theme).
+- `akari-night`: Akari Night (dark). From Akari (cappyzawa.akari-theme).
+- `akari-dawn`: Akari Dawn (light). From Akari (cappyzawa.akari-theme).
+- `monokai-vibrant`: Monokai Vibrant (dark). From Monokai Vibrant (tuto193.monokai-vibrant).
+- `pascal-default`: Pascal (Default) (dark). From Pascal for Visual Studio Code (hadez8877.pascal-vscode).
+- `pascal-solar`: Pascal Solar (light). From Pascal for Visual Studio Code (hadez8877.pascal-vscode).
+- `one-dark-miku`: One dark Miku (dark). From One dark Miku (WillyPaz.one-dark-miku).
+- `nexus-theme`: Nexus Theme (dark). From Nexus Theme (stannum.nexus-theme).
+- `le-grand-nord`: Le Grand Nord (dark). From Le Grand Nord (ncodefun.le-grand-nord).
+- `le-grand-nord-graphite`: Le Grand Nord Graphite (dark). From Le Grand Nord (ncodefun.le-grand-nord).
+- `wordlight`: WordLight (light). From Word Theme (BisnetoInc.theme-word).
+- `codigrate-tokyo`: Codigrate Tokyo (dark). From Codigrate Tokyo Theme (codigrate.cod-tokyo-theme).
+- `bluepaint`: BluePaint (light). From Blue Paint (anweber.bluepaint).
+- `codigrate-everest`: Codigrate Everest (light). From Codigrate Everest Theme (codigrate.cod-everest-theme).
+- `greyburst`: Greyburst (dark). From Greyburst Theme (zewish.greyburst).
+- `arch-simple`: Arch Simple (dark). From Arch Simple (paulohenriquex.arch-simple).
+- `celadon-theme`: Celadon Theme (dark). From Celadon Theme (alif-naufal.celadon-theme).
+- `one-dark-pro-monokai-darker`: One Dark Pro Monokai Darker (dark). From One Dark Pro Monokai Darker Theme (eserozvataf.one-dark-pro-monokai-darker).
+- `pastel-pink-light-status-bar`: Pastel Pink (Light Status Bar) (dark). From Pastel Pink Theme (skrewbar.pastel-pink-theme).
+- `helios-theme`: Helios Theme (light). From Helios Theme (rbika.theme-helios).
+- `noel`: Noel (dark). From Noel (arzg.noel).
+- `grape-glass`: Grape Glass (dark). From Grape Glass Theme (DistroLinux.grape-glass-theme).
+- `steffula-code`: Steffula Code (dark). From Steffula Code (steffo.steffula-code).
+- `vlight`: VLight (light). From VLight Theme (Vladeeg.vscode-theme-vlight).
+- `fluent-oled`: Fluent Oled (dark). From Fluent OLED (fermeridamagni.fluent-oled).
+- `dlunire-dark`: DLUnire Dark (dark). From DLUnire Dark (dlunire.dlunire-dark).
+- `void`: Void (dark). From Purple Void (Rej.purpleVoid).
+- `americandad`: AmericanDad (dark). From Niketa Theme Dark (selfrefactor.niketa-dark-theme).
+- `orbi-red`: Orbi Red (dark). From Orbi (AnishDe12020.orbi).
+- `orbi-green`: Orbi Green (dark). From Orbi (AnishDe12020.orbi).
+- `orbi-blue`: Orbi Blue (dark). From Orbi (AnishDe12020.orbi).
+- `catppuccin-noctis-mocha`: Catppuccin Noctis Mocha (dark). From Catppuccin Noctis (alexdauenhauer.catppuccin-noctis).
+- `catppuccin-noctis-frappe`: Catppuccin Noctis Frappé (dark). From Catppuccin Noctis (alexdauenhauer.catppuccin-noctis).
+- `catppuccin-noctis-latte`: Catppuccin Noctis Latte (light). From Catppuccin Noctis (alexdauenhauer.catppuccin-noctis).
+- `everforest-night-light-soft`: Everforest Night Light Soft (light). From Everforest Night (jarith.everforest-night-vscode).
+- `santi020k-dark`: santi020k dark (dark). From Santi020k Theme (santi020k.santi020k-theme).
+- `santi020k-light`: santi020k light (light). From Santi020k Theme (santi020k.santi020k-theme).
+- `santi020k-hc-dark`: santi020k hc dark (dark, high contrast). From Santi020k Theme (santi020k.santi020k-theme).
+- `ship-at-sea`: Ship at Sea (dark). From Ship at Sea (rikkarth.ship-at-sea).
+- `apathy-storm`: apathy /// storm (dark). From Apathy Theme (coopermaruyama.apathy-theme).
+- `miku-code`: Miku Code (dark). From Miku Code (biglexj.miku-code).
+- `miku-code-light`: Miku Code - Light (light). From Miku Code (biglexj.miku-code).
+- `miku-code-fusion-light`: Miku Code Fusion - Light (light). From Miku Code (biglexj.miku-code).
+- `serendipity-midnight-electric`: Serendipity Midnight Electric (dark). From Serendipity (wicked-labs.wvsc-serendipity).
+- `blue-light-theme-2022`: Blue Light Theme 2022 (light). From Blue Light Theme (msnilshartmann.blue-light).
+- `blue-light-theme`: Blue Light Theme (light). From Blue Light Theme (msnilshartmann.blue-light).
+- `cosmic-nights`: Cosmic Nights (dark). From Cosmic Nights (Swagata-Roy.cosmic-nights).
+- `tyrell-corporation`: Tyrell Corporation (dark). From Wallace Corporation (hc.wallace-corporation).
+- `brick-shinkuro`: Brick Shinkuro (dark). From Brick Shinkuro (Hachidaime.brick-shinkuro).
+- `spacebox`: SpaceBox (dark). From SpaceBox (SpaceBox.spacebox-theme).
+- `spacebox-nova`: SpaceBox Nova (dark). From SpaceBox (SpaceBox.spacebox-theme).
+- `codenebula-dark`: CodeNebula Dark (dark). From CodeNebula (gaonkarvignesh.codenebulaark).
+- `codenebula-light`: CodeNebula Light (light). From CodeNebula (gaonkarvignesh.codenebulaark).
+- `just-another-material-theme`: Just Another Material Theme (dark). From Just Another Material Theme (k4ustu3h.theme-jamt).
+- `sugar-dark`: Sugar Dark (dark). From Sugar Theme (banlify.sugar-vscode-theme).
+- `sugar-light`: Sugar Light (light). From Sugar Theme (banlify.sugar-vscode-theme).
+- `armada`: Armada (dark). From Armada Theme (DavidSeptimus.armada-theme).
+- `apostheme`: AposTheme (dark). From AposTheme (vyne.apostheme).
+- `rubdoo-light`: rubdoo-light (light). From rubdoo-theme (rubdoo.rubdoo-theme).
+- `rubdoo-dark`: rubdoo-dark (dark). From rubdoo-theme (rubdoo.rubdoo-theme).
+- `oscura-midnight`: Oscura Midnight (dark). From Oscura Theme (Fey.oscura).
+- `pustota`: pustota (dark). From pustota (sobolevn.pustota).
+- `pustota-light`: pustota light (light). From pustota (sobolevn.pustota).
+- `rider-dark`: Rider Dark (dark). From Rider IDE Themes (muhammad-sammy.rider-theme).
+- `rider-light`: Rider Light (light). From Rider IDE Themes (muhammad-sammy.rider-theme).
+- `scoria`: Scoria (dark). From Scoria (zyplos.scoria).
+- `funky-dark`: Funky Dark (dark). From Funky Theme (MaxGB23.funky-theme-vscode).
+- `aether-coffee`: Aether Coffee (dark). From Aether Themes (diogo-aether.aether-dark).
+- `aether-coffee-dark`: Aether Coffee Dark (dark). From Aether Themes (diogo-aether.aether-dark).
+- `aether-dark`: Aether Dark (dark). From Aether Themes (diogo-aether.aether-dark).
+- `aether-dark-space`: Aether Dark Space (dark). From Aether Themes (diogo-aether.aether-dark).
+- `aether-emerald`: Aether Emerald (dark). From Aether Themes (diogo-aether.aether-dark).
+- `aether-light`: Aether Light (light). From Aether Themes (diogo-aether.aether-dark).
+- `runic-minimal`: Runic Minimal (dark). From Runic Theme (pyxel.runic-theme).
+- `grubby`: Grubby (dark). From grubby-theme (nashpatty.grubby-theme).
+- `moonbloom-official-theme`: Moonbloom Official Theme (dark). From Moonbloom Official Theme (Moonbloom.moonbloom-theme).
+- `roveliese-warm`: Roveliese Warm (dark). From Roseveil Theme (xloiqa.roseveil-theme).
+- `after-dark`: After Dark (dark). From After Dark (ssmi.after-dark).
+- `vdark`: VDark (dark). From VDark Theme (Vladeeg.vscode-theme-vdark).
+- `zed-one-theme-light`: Zed One Theme Light (light). From ZED One Theme (ARRRRNY.zed-one-theme).
+- `md-reader-light`: MD Reader Light (light). From My MD Reader (leizongmin.my-md-reader).
+- `md-reader-dark`: MD Reader Dark (dark). From My MD Reader (leizongmin.my-md-reader).
+- `oro-theme`: Oro Theme (dark). From Oro Theme (deimonn.oro-theme).
+- `alabaster`: Alabaster (light). From Alabaster Theme (tonsky.theme-alabaster).
+- `sema`: sema (dark). From sema (arzg.sema).
+- `sema-soft-chroma`: sema soft chroma (dark). From sema (arzg.sema).
+- `sema-light`: sema light (light). From sema (arzg.sema).
+- `sema-light-chroma`: sema light chroma (light). From sema (arzg.sema).
+- `blueberry-banana`: Blueberry Banana (dark). From Blueberry Banana (pshershov.blueberry-banana).
+- `islands-dark`: Islands Dark (dark). From Islands Theme (kangsou.islands-theme).
+- `islands-light`: Islands Light (light). From Islands Theme (kangsou.islands-theme).
+- `github-light-monochrome`: GitHub Light Monochrome (light). From GitHub Light Monochrome (huytd.github-light-monochrome).
+- `hyper`: Hyper (dark). From Hyper Terminal Theme (alexlapwood.hyper-terminal-theme).
+- `dynamic-base16-dankshell`: Dynamic Base16 DankShell (dark). From DMS - Dank Material Shell Theme (DankLinux.dms-theme).
+- `adey-coder`: Adey Coder (dark). From Adey Coder Theme (AdeyCoder.adey-coder-dark).
+- `adey-coder-deep-dark`: Adey Coder - Deep Dark (dark). From Adey Coder Theme (AdeyCoder.adey-coder-dark).
+- `the-unnamed`: The unnamed (dark). From The unnamed (eliostruyf.vscode-unnamed-theme).
+- `umbre`: Umbre (dark). From Umbre (ohkimur.umbre-theme).
+- `fleet`: Fleet (dark). From VS Code Fleet (franzgollhammer.jb-fleet-dark).
+- `fleet-dark`: Fleet Dark (dark). From VS Code Fleet (franzgollhammer.jb-fleet-dark).
+- `fleet-ocean`: Fleet Ocean (dark). From VS Code Fleet (franzgollhammer.jb-fleet-dark).
+- `sphere`: Sphere (dark). From VS Code Fleet (franzgollhammer.jb-fleet-dark).
+- `fleet-light`: Fleet Light (light). From VS Code Fleet (franzgollhammer.jb-fleet-dark).
+- `velvet-orchid`: Velvet Orchid (dark). From Velvet Orchid (devpipe1ine.velvet-orchid-theme).
+- `velvet-orchid-victorian`: Velvet Orchid Victorian (dark). From Velvet Orchid (devpipe1ine.velvet-orchid-theme).
+- `codigrate-miami`: Codigrate Miami (dark). From Codigrate Miami Theme (codigrate.cod-miami-theme).
+- `light-android-studio`: Light - Android Studio (light). From Android Studio Default Themes (ShayanAhmedKhan.android-studio-color-theme).
+- `oh-lucy`: oh-lucy (dark). From oh lucy (hermitter.oh-lucy-vscode).
+- `zokugun-obsidium`: Zokugun Obsidium (dark). From Zokugun Themes (zokugun.zokugun-theme).
+- `iceberg`: Iceberg (dark). From Iceberg Theme (Kuniwak.iceberg-theme).
+- `iceberg-light`: Iceberg Light (light). From Iceberg Theme (Kuniwak.iceberg-theme).
+- `90s-anime`: 90s Anime (dark). From 90s Anime (cspruit.90s-anime).
+- `aion`: Aion (dark). From Aion Theme (sltsh.aion-theme).
+- `aion-light`: Aion Light (light). From Aion Theme (sltsh.aion-theme).
+- `pierre-light`: Pierre Light (light). From Pierre Theme (pierrecomputer.pierre-theme).
+- `pierre-light-soft`: Pierre Light Soft (light). From Pierre Theme (pierrecomputer.pierre-theme).
+- `pierre-dark`: Pierre Dark (dark). From Pierre Theme (pierrecomputer.pierre-theme).
+- `pierre-dark-soft`: Pierre Dark Soft (dark). From Pierre Theme (pierrecomputer.pierre-theme).
+- `squirrelsong-light`: Squirrelsong Light (light). From Squirrelsong Light Theme (sapegin.Theme-SquirrelsongLight).
+- `indigo-carbon-hc`: Indigo Carbon HC (dark). From Tua (SolenodonteLabs.tua).
+- `pittaya-dark`: Pittaya Dark (dark). From Pittaya Theme (pittaya-org.pittaya-theme).
+- `pittaya-light`: Pittaya Light (light). From Pittaya Theme (pittaya-org.pittaya-theme).
+- `night-sky`: Night Sky (dark). From Night Sky Theme (ChrisRu.vscode-nightsky).
+- `ayu-midas`: ayu MiDas (dark). From ayu MiDas (qyurila.ayu-midas).
+- `gleam`: Gleam (dark). From Gleam Theme (trag1c.gleam-theme).
+- `gleam-classic`: Gleam Classic (dark). From Gleam Theme (trag1c.gleam-theme).
+- `evro-dark`: Evro Dark (dark). From Evro Dark (EvroHQ.evro-dark).
+- `codigrate-rio-de-janeiro`: Codigrate Rio de Janeiro (light). From Codigrate Rio de Janeiro Theme (codigrate.cod-rio-de-janeiro-theme).
+- `smoothy-7`: Smoothy 7 (light). From Smoothy 7 (gieson.smoothy-7-theme).
+- `supergreatmonokai`: SuperGreatMonokai (dark). From SuperGreatMonokai (SuperGregM.supergreatmonokai).
+- `darcula-stormy`: Darcula Stormy (dark). From Darcula Stormy (mhkb.vscode-theme-darcula-stormy).
+- `synthwave-fluoromachine-cursor-vs-code`: Synthwave Fluoromachine (Cursor/VS Code) (dark). From Synthwave Fluoromachine (Cursor/VS Code) (lujstn.synthwave-fluoromachine-cursor).
+- `pitaya-smoothie`: Pitaya smoothie (dark). From Pitaya smoothie (trallard.pitaya-smoothie).
+- `neomono`: Neomono (dark). From Neomono (Monosen.neomono).
+- `neomono-deep`: Neomono Deep (dark). From Neomono (Monosen.neomono).
+- `neomono-hc`: Neomono HC (dark, high contrast). From Neomono (Monosen.neomono).
+- `moonokai`: Moonokai (dark). From moonokai (mtayllan.moonokai).
+- `lukin-theme`: Lukin Theme (dark). From Lukin Theme (lukinco.lukin-vscode-theme).
+- `pink-lullaby`: Pink Lullaby (light). From Pink Lullaby (ella-themes.pink-lullaby).
+- `edge-dark-aura`: Edge Dark (Aura) (dark). From Edge (sainnhe.edge).
+- `nur-dark`: Nur Dark (dark). From Nur Theme (michelefenu.nur-theme-open-vsx).
+- `nur-light`: Nur Light (light). From Nur Theme (michelefenu.nur-theme-open-vsx).
+- `nexus-dark-beta`: Nexus Dark (Beta) (dark). From Nexus Dark (pankajghosh.nexus-dark).
+- `arc`: Arc+ (dark). From Arc+ (ph-hawkins.arc-plus).
+- `arc-light`: Arc+ (Light) (light). From Arc+ (ph-hawkins.arc-plus).
+- `naviary-light`: Naviary Light (light). From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).
+- `naviary-vivid-light`: Naviary Vivid Light (light). From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).
+- `naviary-pastel-dark`: Naviary Pastel Dark (dark). From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).
+- `naviary-dark`: Naviary Dark (dark). From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).
+- `naviary-vivid-dark`: Naviary Vivid Dark (dark). From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).
+- `noir`: Noir (dark). From Noir (jeandeaual.noir).
+- `vibrant-ink-positron`: Vibrant Ink Positron (dark). From Vibrant Ink Positron (amaltawfik.vibrant-ink-positron).
+- `orange-flavor`: Orange Flavor (dark). From Orange Flavor Theme (enBonnet.orange-flavor-theme).
+- `orange-flavor-light`: Orange Flavor (Light) (light). From Orange Flavor Theme (enBonnet.orange-flavor-theme).
+- `eclipse-lunar`: Eclipse: Lunar (dark). From Eclipse Themes (eclipse-dev.eclipse-theme).
+- `eclipse-solar`: Eclipse: Solar (dark). From Eclipse Themes (eclipse-dev.eclipse-theme).
+- `eclipse-blood-moon`: Eclipse: Blood Moon (dark). From Eclipse Themes (eclipse-dev.eclipse-theme).
+- `cursor-dark-maple`: Cursor Dark Maple (dark). From Maple Fusion Themes (Cateds.tokyo-maple-theme).
+- `dracula-at-dusk`: Dracula At Dusk (dark). From Dracula At Dusk (Telokis.theme-dracula-at-dusk).
+- `dracula-light`: Dracula Light (light). From Dracula Theme Light & Dark (f-hossen.dracula-theme-light-dark).
+- `morrocoy-dark`: Morrocoy Dark (dark). From Morrocoy Theme (lucas-curti.morrocoy-theme).
+- `morrocoy-light`: Morrocoy Light (light). From Morrocoy Theme (lucas-curti.morrocoy-theme).
+- `no-pixie-dark`: No Pixie Dark (dark). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-dark-high-contrast`: No Pixie Dark High Contrast (dark). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-light`: No Pixie Light (light). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-light-high-contrast`: No Pixie Light High Contrast (light). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-blue-dark`: No Pixie Blue Dark (dark). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-blue-light`: No Pixie Blue Light (light). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-yellow-dark`: No Pixie Yellow Dark (dark). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-yellow-light`: No Pixie Yellow Light (light). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-burgundy-dark`: No Pixie Burgundy Dark (dark). From No Pixie theme (no-pixie.nopixie-theme).
+- `no-pixie-burgundy-light`: No Pixie Burgundy Light (light). From No Pixie theme (no-pixie.nopixie-theme).
+- `nagi-dark`: Nagi Dark (dark). From Nagi Dark (kent0011.nagi-dark).
+- `ocean-space-refined`: Ocean Space Refined (dark). From Ocean Space Refined (Mikastiv.ocean-space-refined).
+- `ember-high-contrast-orange`: Ember High Contrast (orange) (dark). From Ember High Contrast (danielhdzzz.ember-high-contrast).
+- `ember-high-contrast-purple`: Ember High Contrast (purple) (dark). From Ember High Contrast (danielhdzzz.ember-high-contrast).
+- `nextgen-terminal`: NextGen Terminal (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `cybersec-pro`: CyberSec Pro (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `quantum-flux`: Quantum Flux (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `apex-racer-pro-premium`: Apex Racer Pro Premium (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `carbon-midnight-elite-premium`: Carbon Midnight Elite Premium (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `voltstrike-storm-front`: Voltstrike Storm Front (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `voltstrike-calm-orbit`: Voltstrike Calm Orbit (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `voltstrike-ion-peak`: Voltstrike Ion Peak (dark). From NextGen Terminal - Professional Dark Themes Collection (nextgencode.nextgen-terminal).
+- `sweet-vscode`: Sweet vscode (dark). From Sweet Vscode (Letgamer.sweet-vscode).
+- `love-dark`: Love Dark (dark). From Love Theme (Holllo.love).
+- `love-light`: Love Light (light). From Love Theme (Holllo.love).
+- `monokai4d`: monokai4d (dark). From monokai4d (keman5.monokai4d).
+- `eclipsa`: Eclipsa (dark). From Eclipsa (yumma-css.eclipsa).
+- `jungle-pup-dense`: Jungle Pup Dense (dark). From Jungle Pup (keller00.junglepup).
+- `jungle-pup-field`: Jungle Pup Field (light). From Jungle Pup (keller00.junglepup).
+- `lotus-dark`: Lotus Dark (dark). From Lotus Theme (SkyLissh.lotus-theme).
+- `lotus-light`: Lotus Light (light). From Lotus Theme (SkyLissh.lotus-theme).
+- `atom-one-half-light`: Atom One Half Light (light). From One Light Italic (laggardkernel.vscode-theme-onelight).
+- `perplexity-theme`: Perplexity Theme (dark). From Perplexity Theme (cottonable.perplexity).
+- `norrsken-aurora`: Norrsken Aurora (dark). From Norrsken Aurora (AndreiMoraru.norrsken-semantic).
+- `saturated-dark-modern`: Saturated Dark Modern (dark). From Saturated Dark Modern (chneau.saturated-dark-modern).
+- `retroscope`: Retroscope (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-high-contrast`: Retroscope High Contrast (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-soft`: Retroscope Soft (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-amber`: Retroscope Amber (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-cassette`: Retroscope Cassette (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-phosphor`: Retroscope Phosphor (dark). From Retroscope (dvsu.retroscope).
+- `retroscope-paper`: Retroscope Paper (light). From Retroscope (dvsu.retroscope).
+- `sakura-night-saturated-theme`: Sakura Night Saturated Theme (dark). From Sakura Night Saturated Theme (atimael.sakura-night-saturated-theme).
+- `purply-light`: Purply (Light) (light). From Purply Theme (jeremy-gower.purply-theme).
+- `purply-dark`: Purply (Dark) (dark). From Purply Theme (jeremy-gower.purply-theme).
+- `blackboard`: Blackboard (dark). From Blackboard Theme Pack (gesslar.blackboard-themepack).
+- `bubblegum-goth`: Bubblegum Goth (dark). From Blackboard Theme Pack (gesslar.blackboard-themepack).
+- `coder-dark`: Coder Dark (dark). From Coder Theme (Mosaulse.coder-theme).
+- `coder-light`: Coder Light (light). From Coder Theme (Mosaulse.coder-theme).
+- `coder-dark-sakura`: Coder Dark Sakura (dark). From Coder Theme (Mosaulse.coder-theme).
+- `coder-light-sakura`: Coder Light Sakura (light). From Coder Theme (Mosaulse.coder-theme).
+- `tsoding-emacs-gruber-minimal`: Tsoding Emacs Gruber Minimal (dark). From Tsoding Emacs Gruber Minimal (Anksio.tsoding-emacs-gruber-minimal).
+- `tomorrow-night-bright-r-classic`: Tomorrow Night Bright (R Classic) (dark). From Tomorrow Night Bright (R Classic) (gvelasq.tomorrow-night-bright-r-classic).
 
 ## Docs
 

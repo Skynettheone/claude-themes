@@ -39,11 +39,20 @@ separately, since their colors are the same.
 - The terminal app color schemes use the theme's own 16 terminal colors, background,
   foreground, cursor and selection.
 
+### More VS Code themes from Open VSX
+
+The library also takes popular VS Code themes straight from Open VSX. An extension is picked
+when it has a permissive license on Open VSX and on its GitHub repository (a copyleft or unclear
+license on either side leaves it out), at least 1,000 downloads, and at most 12 color variants,
+so real theme families come in and bulk theme packs don't. Each is pinned to a version and
+listed with its license in `THIRD_PARTY_NOTICES.md`. Themes named after Claude or Anthropic
+are left out, since they would pass as Anthropic's own.
+
 ### Palettes from Tinted Theming
 
 base16 and base24 palettes are read by their slot meanings (background, text, comments, red,
 orange, yellow, green, cyan, blue, magenta) and go through the same steps. To keep the library
-worth browsing, a palette is left out when:
+worth browsing, a palette or an Open VSX theme is left out when:
 
 - the library already has that theme from its official source, or another palette with nearly
   the same colors,

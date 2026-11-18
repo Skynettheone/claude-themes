@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.7.0 - 2026-11-19
+
+- Grow the library to 908 themes in 48 families with 442 popular VS Code themes from Open
+  VSX, among them Gitpod, Mayukai, Night Coder, the JetBrains and WebStorm ports, Nebula
+  Aura, Ravenwood, One Dark Modern Pro and the Lynx themes. Each works in the desktop app and
+  the terminal.
+- Pick them carefully: permissive licenses checked on Open VSX and on GitHub, at least 1,000
+  downloads, no bulk theme packs, and the same gate as before against duplicates and
+  themes that would need more than small changes to be readable. Themes named after Claude
+  or Anthropic are left out.
+- Give the two largest families their own pages, `docs/tinted.md` and `docs/community.md`,
+  so the README stays small enough for every listing to show it.
+- List every Open VSX theme's extension, version and license in the notices.
+
 ## 0.6.0 - 2026-11-18
 
 - Grow the library to 466 themes in 47 families with 337 base16 and base24 palettes from
