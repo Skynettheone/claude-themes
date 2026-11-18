@@ -1,6 +1,6 @@
 # Claude Themes
 
-> An open-source library of 129 Claude Code themes in 46 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
+> An open-source library of 466 Claude Code themes in 47 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
 
 Install any theme from the marketplace `Skynettheone/claude-themes` (marketplace name `claude-themes-library`):
 
@@ -372,6 +372,348 @@ A dark theme with radical neon accents.
 Rocketseat's dark theme, made for long coding sessions.
 
 - `omni`: Omni (dark). Deep purple-gray with bright, friendly accents.
+
+### Tinted Theming
+
+Hundreds of base16 and base24 palettes from the Tinted Theming project, the standard palette format behind countless terminal and editor themes.
+
+- `0x96f`: 0x96f (dark). A dark base24 palette by Filip Janevski.
+- `3024-night`: 3024 Night (dark). A dark base24 palette by FredHappyface.
+- `abyssal`: Abyssal (dark). A dark base24 palette by Joss Wright.
+- `adventure-time`: Adventure Time (dark). A dark base24 palette by FredHappyface.
+- `alucard`: Alucard (light). A light base24 palette by clach04.
+- `apathy`: Apathy (dark). A dark base16 palette by Jannik Siebert.
+- `apprentice`: Apprentice (dark). A dark base24 palette by Romain Lafourcade.
+- `argonaut`: Argonaut (dark). A dark base24 palette by FredHappyface.
+- `arroz-con-dulce`: Arroz con Dulce (light). A light base16 palette by Richard Martinez.
+- `arroz-con-dulce-dark`: Arroz con Dulce Dark (dark). A dark base16 palette by Richard Martinez.
+- `ascendancy`: Ascendancy (dark). A dark base16 palette by EmergentMind.
+- `ashes`: Ashes (dark). A dark base16 palette by Jannik Siebert.
+- `ataerm`: Aftertaerm (dark). A dark base24 palette by Radek Polasek.
+- `atelier-cave-light`: Atelier Cave Light (light). A light base16 palette by Bram de Haan.
+- `atelier-dune`: Atelier Dune (dark). A dark base16 palette by Bram de Haan.
+- `atelier-dune-light`: Atelier Dune Light (light). A light base16 palette by Bram de Haan.
+- `atelier-estuary-light`: Atelier Estuary Light (light). A light base16 palette by Bram de Haan.
+- `atelier-forest`: Atelier Forest (dark). A dark base16 palette by Bram de Haan.
+- `atelier-forest-light`: Atelier Forest Light (light). A light base16 palette by Bram de Haan.
+- `atelier-heath`: Atelier Heath (dark). A dark base16 palette by Bram de Haan.
+- `atelier-heath-light`: Atelier Heath Light (light). A light base16 palette by Bram de Haan.
+- `atelier-lakeside-light`: Atelier Lakeside Light (light). A light base16 palette by Bram de Haan.
+- `atelier-plateau-light`: Atelier Plateau Light (light). A light base16 palette by Bram de Haan.
+- `atelier-savanna-light`: Atelier Savanna Light (light). A light base16 palette by Bram de Haan.
+- `atelier-seaside-light`: Atelier Seaside Light (light). A light base16 palette by Bram de Haan.
+- `atelier-sulphurpool-light`: Atelier Sulphurpool Light (light). A light base16 palette by Bram de Haan.
+- `aztec`: Aztec (dark). A dark base16 palette by TheNeverMan.
+- `banana-blueberry`: Banana Blueberry (dark). A dark base24 palette by FredHappyface.
+- `batman`: Batman (dark). A dark base24 palette by FredHappyface.
+- `berlin`: Berlin (dark). A dark base24 palette by xscriptor.
+- `birds-of-paradise`: Birds Of Paradise (dark). A dark base24 palette by FredHappyface.
+- `black-metal`: Black Metal (dark). A dark base16 palette by metalelf0.
+- `black-metal-bathory`: Black Metal (Bathory) (dark). A dark base16 palette by metalelf0.
+- `black-metal-burzum`: Black Metal (Burzum) (dark). A dark base16 palette by metalelf0.
+- `black-metal-dark-funeral`: Black Metal (Dark Funeral) (dark). A dark base16 palette by metalelf0.
+- `black-metal-immortal`: Black Metal (Immortal) (dark). A dark base16 palette by metalelf0.
+- `black-metal-khold`: Black Metal (Khold) (dark). A dark base16 palette by metalelf0.
+- `black-metal-mayhem`: Black Metal (Mayhem) (dark). A dark base16 palette by metalelf0.
+- `blazer`: Blazer (dark). A dark base24 palette by FredHappyface.
+- `blue-matrix`: Blue Matrix (dark). A dark base24 palette by FredHappyface.
+- `blueish`: Blueish (dark). A dark base16 palette by Ben Mayoras.
+- `bluloco-light`: Bluloco Light (light). A light base24 palette by FredHappyface.
+- `bogota`: Bogota (dark). A dark base24 palette by xscriptor.
+- `boo-shnickle-dark`: boo-shnickle (dark). A dark base16 palette by boo-shnickle.
+- `boo-shnickle-light`: boo-shnickle-light (light). A light base16 palette by boo-shnickle.
+- `borland`: Borland (dark). A dark base24 palette by FredHappyface.
+- `bosque`: Bosque (dark). A dark base16 palette by Teshre.
+- `brasa`: Brasa (dark). A dark base16 palette by Teshre.
+- `breeze`: Breeze (dark). A dark base24 palette by FredHappyface.
+- `brewer`: Brewer (dark). A dark base16 palette by Timothée Poisot.
+- `bright`: Bright (dark). A dark base16 palette by Chris Kempson.
+- `broadcast`: Broadcast (dark). A dark base24 palette by FredHappyface.
+- `brogrammer`: Brogrammer (dark). A dark base24 palette by FredHappyface.
+- `builtin-dark`: Builtin Dark (dark). A dark base24 palette by FredHappyface.
+- `builtin-pastel-dark`: Builtin Pastel Dark (dark). A dark base24 palette by FredHappyface.
+- `builtin-solarized-dark`: Builtin Solarized Dark (dark). A dark base24 palette by FredHappyface.
+- `builtin-tango-dark`: Builtin Tango Dark (dark). A dark base24 palette by FredHappyface.
+- `cacao`: Cacao (dark). A dark base16 palette by Teshre.
+- `carbonfox`: carbonfox (dark). A dark base16 palette by EdenEast.
+- `cerulean-signal-dark`: Cerulean Signal Dark (dark). A dark base24 palette by Aaron Colichia.
+- `cerulean-signal-light`: Cerulean Signal Light (light). A light base24 palette by Aaron Colichia.
+- `chalk`: Chalk (dark). A dark base24 palette by FredHappyface.
+- `chalkboard`: Chalkboard (dark). A dark base24 palette by FredHappyface.
+- `charcoal-dark`: Charcoal Dark (dark). A dark base16 palette by Mubin Muhammad.
+- `charcoal-light`: Charcoal Light (light). A light base16 palette by Mubin Muhammad.
+- `chicago-day`: Chicago Day (light). A light base16 palette by Wendell, Ryan.
+- `chicago-night`: Chicago Night (dark). A dark base16 palette by Wendell, Ryan.
+- `chinoiserie`: Chinoiserie (light). A light base16 palette by Di Wang.
+- `chinoiserie-midnight`: Chinoiserie Midnight (dark). A dark base16 palette by Di Wang.
+- `chinoiserie-morandi`: Chinoiserie Morandi (dark). A dark base16 palette by Di Wang.
+- `chinoiserie-night`: Chinoiserie Night (dark). A dark base16 palette by Di Wang.
+- `classic-dark`: Classic Dark (dark). A dark base16 palette by Jason Heeris.
+- `classic-light`: Classic Light (light). A light base16 palette by Jason Heeris.
+- `cobalt-neon`: Cobalt Neon (dark). A dark base24 palette by FredHappyface.
+- `colors`: Colors (dark). A dark base16 palette by mrmrs.
+- `corduroy`: Corduroy (dark). A dark base16 palette by taysatte.
+- `corduroy-dark`: Corduroy Dark (dark). A dark base16 palette by taysatte.
+- `cupertino`: Cupertino (light). A light base16 palette by Defman21.
+- `cyberdyne`: Cyberdyne (dark). A dark base24 palette by FredHappyface.
+- `da-one-black`: Da One Black (dark). A dark base16 palette by NNB.
+- `da-one-paper`: Da One Paper (light). A light base16 palette by NNB.
+- `danqing`: DanQing (dark). A dark base16 palette by Wenhan Zhu.
+- `danqing-light`: DanQing Light (light). A light base16 palette by Wenhan Zhu.
+- `dark-plus`: Dark Plus (dark). A dark base24 palette by FredHappyface.
+- `darkmoss`: darkmoss (dark). A dark base16 palette by Gabriel Avanzi.
+- `darkviolet`: Dark Violet (dark). A dark base16 palette by ruler501.
+- `dayfox`: dayfox (light). A light base16 palette by EdenEast.
+- `decaf`: Decaf (dark). A dark base16 palette by Alex Mirrington.
+- `deep`: deep (dark). A dark base24 palette by FredHappyface.
+- `deep-oceanic-next`: Deep Oceanic Next (dark). A dark base24 palette by spearkkk.
+- `default-dark`: Default Dark (dark). A dark base16 palette by Chris Kempson.
+- `default-light`: Default Light (light). A light base16 palette by Chris Kempson.
+- `digital-rain`: Digital Rain (dark). A dark base16 palette by Nathan Byrd.
+- `dirtysea`: dirtysea (light). A light base16 palette by Kahlil.
+- `duskfox`: duskfox (dark). A dark base16 palette by EdenEast.
+- `earthsong`: Earthsong (dark). A dark base24 palette by FredHappyface.
+- `edge-dark`: Edge Dark (dark). A dark base16 palette by cjayross.
+- `edge-light`: Edge Light (light). A light base16 palette by cjayross.
+- `eighties`: Eighties (dark). A dark base16 palette by Chris Kempson.
+- `eldritch`: Eldritch (dark). A dark base24 palette by https://github.com/eldritch-theme.
+- `elementary`: Elementary (dark). A dark base24 palette by FredHappyface.
+- `embarcadero`: Embarcadero (dark). A dark base24 palette by Thomas Leon Highbaugh.
+- `embers-light`: Embers Light (light). A light base16 palette by Jannik Siebert.
+- `emil`: emil (light). A light base16 palette by limelier.
+- `encom`: ENCOM (dark). A dark base24 palette by FredHappyface.
+- `equilibrium-dark`: Equilibrium Dark (dark). A dark base16 palette by Carlo Abelli.
+- `equilibrium-gray-light`: Equilibrium Gray Light (light). A light base16 palette by Carlo Abelli.
+- `espresso`: Espresso (dark). A dark base24 palette by FredHappyface.
+- `espresso-libre`: Espresso Libre (dark). A dark base24 palette by FredHappyface.
+- `evenok-dark`: Evenok Dark (dark). A dark base16 palette by Mekeor Melire.
+- `everforest-dark-hard`: Everforest Dark Hard (dark). A dark base16 palette by Sainnhe Park.
+- `everforest-light-hard`: Everforest Light (Hard) (light). A light base16 palette by Márcio Sobel.
+- `fideloper`: Fideloper (dark). A dark base24 palette by FredHappyface.
+- `firefox-dev`: Firefox Dev (dark). A dark base24 palette by FredHappyface.
+- `fish-tank`: Fish Tank (dark). A dark base24 palette by FredHappyface.
+- `flatland`: Flatland (dark). A dark base24 palette by FredHappyface.
+- `flexoki-dark`: Flexoki Dark (dark). A dark base24 palette by Steph Ango.
+- `flexoki-light`: Flexoki Light (light). A light base24 palette by Steph Ango.
+- `floraverse`: Floraverse (dark). A dark base24 palette by FredHappyface.
+- `forest-blue`: Forest Blue (dark). A dark base24 palette by FredHappyface.
+- `framer`: Framer (dark). A dark base24 palette by FredHappyface.
+- `front-end-delight`: Front End Delight (dark). A dark base24 palette by FredHappyface.
+- `fruit-soda`: Fruit Soda (light). A light base16 palette by jozip.
+- `fun-forrest`: Fun Forrest (dark). A dark base24 palette by FredHappyface.
+- `gigavolt`: Gigavolt (dark). A dark base16 palette by Aidan Swope.
+- `google-dark`: Google Dark (dark). A dark base16 palette by Seth Wright.
+- `google-light`: Google Light (light). A light base16 palette by Seth Wright.
+- `grayscale-dark`: Grayscale Dark (dark). A dark base16 palette by Alexandre Gavioli.
+- `grayscale-light`: Grayscale Light (light). A light base16 palette by Alexandre Gavioli.
+- `gruber`: Gruber (dark). A dark base16 palette by Patel, Nimai.
+- `gruvbox-dark-medium-forest`: Gruvbox Dark Medium (Forest) (dark). A dark base16 palette by Muhammad Talha.
+- `gruvbox-dark-pale`: Gruvbox dark, pale (dark). A dark base16 palette by Dawid Kurek.
+- `gruvbox-material-dark-hard`: Gruvbox Material Dark, Hard (dark). A dark base16 palette by Mayush Kumar.
+- `gruvbox-material-light-hard`: Gruvbox Material Light, Hard (light). A light base16 palette by Mayush Kumar.
+- `hacktober`: Hacktober (dark). A dark base24 palette by FredHappyface.
+- `hardhacker`: Hardhacker (dark). A dark base16 palette by fe2-Nyxar, based on the https://github.com/hardhackerlabs.
+- `harmonic16-dark`: Harmonic16 Dark (dark). A dark base16 palette by Jannik Siebert.
+- `harmonic16-light`: Harmonic16 Light (light). A light base16 palette by Jannik Siebert.
+- `heetch`: Heetch Dark (dark). A dark base16 palette by Geoffrey Teale.
+- `heetch-light`: Heetch Light (light). A light base16 palette by Geoffrey Teale.
+- `helios`: Helios (dark). A dark base16 palette by Alex Meyer.
+- `helsinki`: Helsinki (light). A light base24 palette by xscriptor.
+- `highway`: Highway (dark). A dark base24 palette by FredHappyface.
+- `hipster-green`: Hipster Green (dark). A dark base24 palette by FredHappyface.
+- `homebrew`: Homebrew (dark). A dark base24 palette by FredHappyface.
+- `humanoid-dark`: Humanoid dark (dark). A dark base16 palette by Thomas.
+- `humanoid-light`: Humanoid light (light). A light base16 palette by Thomas.
+- `ia-dark`: iA Dark (dark). A dark base16 palette by iA Inc..
+- `ia-light`: iA Light (light). A light base16 palette by iA Inc..
+- `ic-green-ppl`: IC-Green-PPL (dark). A dark base24 palette by FredHappyface.
+- `ic-orange-ppl`: IC-Orange-PPL (dark). A dark base24 palette by FredHappyface.
+- `idle-toes`: Idle Toes (dark). A dark base24 palette by FredHappyface.
+- `irblack`: IR Black (dark). A dark base16 palette by Timothée Poisot.
+- `isotope`: Isotope (dark). A dark base16 palette by Jan T. Sott.
+- `jackie-brown`: Jackie Brown (dark). A dark base24 palette by FredHappyface.
+- `japanesque`: Japanesque (dark). A dark base24 palette by FredHappyface.
+- `jellybeans`: Jellybeans (dark). A dark base24 palette by FredHappyface.
+- `kanagawa-dragon`: Kanagawa Dragon (dark). A dark base24 palette by Stefan Weigl-Bosker.
+- `kimber`: Kimber (dark). A dark base16 palette by Mishka Nguyen.
+- `kissa-latte`: Kissa Latte (light). A light base16 palette by rwendell.
+- `kissa-macchiato`: Kissa Macchiato (dark). A dark base16 palette by rwendell.
+- `lab-fox`: Lab Fox (dark). A dark base24 palette by FredHappyface.
+- `lahabana`: Lahabana (dark). A dark base24 palette by xscriptor.
+- `laser`: Laser (dark). A dark base24 palette by FredHappyface.
+- `lichen-chartreuse-dark`: Lichen Chartreuse Dark (dark). A dark base24 palette by Aaron Colichia.
+- `lichen-chartreuse-light`: Lichen Chartreuse Light (light). A light base24 palette by Aaron Colichia.
+- `linux-vt`: linux-vt (dark). A dark base16 palette by the Tinted Theming community.
+- `london`: London (light). A light base24 palette by xscriptor.
+- `lovelace`: Lovelace (dark). A dark base24 palette by FredHappyface.
+- `lumina-aurora-dark`: Lumina Aurora Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-aurora-light`: Lumina Aurora Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-canopy-dark`: Lumina Canopy Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-canopy-light`: Lumina Canopy Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-cherenkov-dark`: Lumina Cherenkov Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-cherenkov-light`: Lumina Cherenkov Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-dusk-dark`: Lumina Dusk Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-dusk-light`: Lumina Dusk Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-ember-dark`: Lumina Ember Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-ember-light`: Lumina Ember Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-espresso-light`: Lumina Espresso Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-harbor-light`: Lumina Harbor Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-lagoon-light`: Lumina Lagoon Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-nebula-dark`: Lumina Nebula Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-nebula-light`: Lumina Nebula Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-olive-dark`: Lumina Olive Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-oxblood-dark`: Lumina Oxblood Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-oxblood-light`: Lumina Oxblood Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-parchment-dark`: Lumina Parchment Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-polaire-light`: Lumina Polaire Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-quartz-dark`: Lumina Quartz Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-quartz-light`: Lumina Quartz Light (light). A light base24 palette by Razik Ikhlef.
+- `lumina-rayleigh-dark`: Lumina Rayleigh Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-vitrail-dark`: Lumina Vitrail Dark (dark). A dark base24 palette by Razik Ikhlef.
+- `lumina-vitrail-light`: Lumina Vitrail Light (light). A light base24 palette by Razik Ikhlef.
+- `macintosh`: Macintosh (dark). A dark base16 palette by Rebecca Bettencourt.
+- `madrid`: Madrid (light). A light base24 palette by xscriptor.
+- `materia`: Materia (dark). A dark base16 palette by Defman21.
+- `material-dark`: Material Dark (dark). A dark base24 palette by FredHappyface.
+- `material-darker`: Material Darker (dark). A dark base16 palette by Nate Peterson.
+- `mathias`: Mathias (dark). A dark base24 palette by FredHappyface.
+- `measured-dark`: Measured Dark (dark). A dark base16 palette by Measured.
+- `measured-light`: Measured Light (light). A light base16 palette by Measured.
+- `medallion`: Medallion (dark). A dark base24 palette by FredHappyface.
+- `mellow-purple`: Mellow Purple (dark). A dark base16 palette by gidsi.
+- `mexico-light`: Mexico Light (light). A light base16 palette by Sheldon Johnson.
+- `mezcal`: Mezcal (dark). A dark base16 palette by Teshre.
+- `miami`: Miami (dark). A dark base24 palette by xscriptor.
+- `misterioso`: Misterioso (dark). A dark base24 palette by FredHappyface.
+- `mocha`: Mocha (dark). A dark base16 palette by Chris Kempson.
+- `molokai`: Molokai (dark). A dark base24 palette by FredHappyface.
+- `mona-lisa`: Mona Lisa (dark). A dark base24 palette by FredHappyface.
+- `monokai-vivid`: Monokai Vivid (dark). A dark base24 palette by FredHappyface.
+- `mountain`: Mountain (dark). A dark base24 palette by Stefan Weigl-Bosker.
+- `neovim-dark`: Neovim Dark (dark). A dark base16 palette by https://github.com/neovim/neovim/blob/master/src/nvim/highlight_group.c.
+- `neovim-light`: Neovim Light (light). A light base16 palette by https://github.com/neovim/neovim/blob/master/src/nvim/highlight_group.c.
+- `night-owlish-light`: Night Owlish Light (light). A light base24 palette by FredHappyface.
+- `nightfox`: nightfox (dark). A dark base16 palette by EdenEast.
+- `noche`: Noche (dark). A dark base16 palette by Teshre.
+- `nocturnal-winter`: Nocturnal Winter (dark). A dark base24 palette by FredHappyface.
+- `nord-light`: Nord Light (light). A light base16 palette by threddast, based on fuxialexander's doom-nord-light-theme.
+- `ocote`: Ocote (dark). A dark base16 palette by Teshre.
+- `one-black`: One Black (dark). A dark base24 palette by FredHappyface.
+- `one-half-light`: One Half Light (dark). A dark base24 palette by FredHappyface.
+- `one-light`: One Light (light). A light base24 palette by FredHappyface.
+- `onedark-dark`: OneDark Dark (dark). A dark base16 palette by olimorris.
+- `outrun-dark`: Outrun Dark (dark). A dark base16 palette by Hugo Delahousse.
+- `oxocarbon-dark`: Oxocarbon Dark (dark). A dark base16 palette by shaunsingh/IBM, Tinted Theming.
+- `oxocarbon-light`: Oxocarbon Light (light). A light base16 palette by shaunsingh/IBM, Tinted Theming.
+- `papel`: Papel (light). A light base16 palette by Teshre.
+- `papercolor-dark`: PaperColor Dark (dark). A dark base24 palette by Nguyen Nguyen.
+- `papercolor-light`: PaperColor Light (light). A light base24 palette by Nguyen Nguyen.
+- `paris`: Paris (dark). A dark base24 palette by xscriptor.
+- `pasque`: Pasque (dark). A dark base16 palette by Gabriel Fontes.
+- `pastelon-de-amarillos`: Pastelón de Amarillos (light). A light base24 palette by Richard Martinez.
+- `pastelon-de-amarillos-dark`: Pastelón de Amarillos Dark (dark). A dark base24 palette by Richard Martinez.
+- `paul-millr`: Paul Millr (dark). A dark base24 palette by FredHappyface.
+- `pencil-dark`: Pencil Dark (dark). A dark base24 palette by FredHappyface.
+- `penumbra-dark`: Penumbra Dark (dark). A dark base16 palette by Zachary Weiss.
+- `penumbra-dark-contrast-plus`: Penumbra Dark Contrast Plus (dark). A dark base16 palette by Zachary Weiss.
+- `penumbra-dark-contrast-plus-plus`: Penumbra Dark Contrast Plus Plus (dark). A dark base16 palette by Zachary Weiss.
+- `penumbra-light`: Penumbra Light (light). A light base16 palette by Zachary Weiss.
+- `penumbra-light-contrast-plus`: Penumbra Light Contrast Plus (light). A light base16 palette by Zachary Weiss.
+- `penumbra-light-contrast-plus-plus`: Penumbra Light Contrast Plus Plus (light). A light base16 palette by Zachary Weiss.
+- `phd`: PhD (dark). A dark base16 palette by Hennig Hasemann.
+- `piatto-light`: Piatto Light (light). A light base24 palette by FredHappyface.
+- `pinky`: pinky (dark). A dark base16 palette by Benjamin.
+- `pnevma`: Pnevma (dark). A dark base24 palette by FredHappyface.
+- `pop`: Pop (dark). A dark base16 palette by Chris Kempson.
+- `porple`: Porple (dark). A dark base16 palette by Niek den Breeje.
+- `praha`: Praha (dark). A dark base24 palette by xscriptor.
+- `precious-dark-eleven`: Precious Dark Eleven (dark). A dark base16 palette by 4lex4.
+- `precious-light-warm`: Precious Light Warm (light). A light base16 palette by 4lex4.
+- `primer-dark`: Primer Dark (dark). A dark base16 palette by Jimmy Lin.
+- `primer-light`: Primer Light (light). A light base16 palette by Jimmy Lin.
+- `pro-light`: Pro Light (light). A light base24 palette by FredHappyface.
+- `purple-rain`: Purple Rain (dark). A dark base24 palette by FredHappyface.
+- `purpledream`: Purpledream (dark). A dark base16 palette by malet.
+- `qualia`: Qualia (dark). A dark base16 palette by isaacwhanson.
+- `railscasts`: Railscasts (dark). A dark base16 palette by Ryan Bates.
+- `rebecca`: Rebecca (dark). A dark base24 palette by FredHappyface.
+- `sagelight`: Sagelight (light). A light base16 palette by Carter Veldhuizen.
+- `sakura`: Sakura (light). A light base16 palette by Misterio77.
+- `scarlet-protocol`: Scarlet Protocol (dark). A dark base24 palette by FredHappyface.
+- `selenized-black`: selenized-black (dark). A dark base16 palette by Jan Warchol.
+- `selenized-dark`: selenized-dark (dark). A dark base16 palette by Jan Warchol.
+- `selenized-white`: selenized-white (light). A light base16 palette by Jan Warchol.
+- `sequoia-monochrome-light`: Sequoia Monochrome Light (light). A light base16 palette by Micheal Andreuzza.
+- `sequoia-moonlight-light`: Sequoia Moonlight Light (light). A light base16 palette by Micheal Andreuzza.
+- `sequoia-retro-light`: Sequoia Retro Light (light). A light base16 palette by Micheal Andreuzza.
+- `serendipity-midnight`: Serendipity Midnight (dark). A dark base16 palette by Micheal Andreuzza.
+- `serendipity-morning`: Serendipity Morning (light). A light base16 palette by Micheal Andreuzza.
+- `serendipity-sunset`: Serendipity Sunset (dark). A dark base16 palette by Micheal Andreuzza.
+- `seti`: Seti UI (dark). A dark base16 palette by the Tinted Theming community.
+- `shadesmear-dark`: ShadeSmear Dark (dark). A dark base16 palette by Kyle Giammarco.
+- `shadesmear-light`: ShadeSmear Light (light). A light base16 palette by Kyle Giammarco.
+- `shapeshifter`: Shapeshifter (light). A light base16 palette by Tyler Benziger.
+- `silk-dark`: Silk Dark (dark). A dark base16 palette by Gabriel Fontes.
+- `silk-light`: Silk Light (light). A light base16 palette by Gabriel Fontes.
+- `slate`: Slate (dark). A dark base24 palette by FredHappyface.
+- `snazzy`: Snazzy (dark). A dark base16 palette by the Tinted Theming community.
+- `solarflare`: Solar Flare (dark). A dark base16 palette by Chuck Harmston.
+- `solarflare-light`: Solar Flare Light (light). A light base16 palette by Chuck Harmston.
+- `solarized-dark-higher-contrast`: Solarized Dark Higher Contrast (dark). A dark base24 palette by FredHappyface.
+- `solarized-dark-patched`: Solarized Dark Patched (dark). A dark base24 palette by FredHappyface.
+- `space-gray-eighties`: Space Gray Eighties (dark). A dark base24 palette by FredHappyface.
+- `spaceduck`: Spaceduck (dark). A dark base16 palette by the Tinted Theming community.
+- `spacemacs`: Spacemacs (dark). A dark base16 palette by Nasser Alshammari.
+- `sparky`: Sparky (dark). A dark base24 palette by Leila Sother.
+- `spiderman`: Spiderman (dark). A dark base24 palette by FredHappyface.
+- `square`: Square (dark). A dark base24 palette by FredHappyface.
+- `standardized-dark`: standardized-dark (dark). A dark base16 palette by ali.
+- `standardized-light`: standardized-light (light). A light base16 palette by ali.
+- `still-alive`: Still Alive (light). A light base16 palette by Derrick McKee.
+- `stranger-theme-dimension-x`: Stranger Theme Dimension X (dark). A dark base24 palette by Stranger Theme.
+- `stranger-theme-hawkins`: Stranger Theme Hawkins (dark). A dark base24 palette by Stranger Theme.
+- `stranger-theme-starcourt`: Stranger Theme Starcourt (dark). A dark base24 palette by Stranger Theme.
+- `stranger-theme-the-lab`: Stranger Theme The Lab (dark). A dark base24 palette by Stranger Theme.
+- `stranger-theme-tigers`: Stranger Theme Tigers (dark). A dark base24 palette by Stranger Theme.
+- `stranger-theme-upside-down`: Stranger Theme Upside Down (dark). A dark base24 palette by Stranger Theme.
+- `summerfruit-dark`: Summerfruit Dark (dark). A dark base16 palette by Christopher Corley.
+- `summerfruit-light`: Summerfruit Light (light). A light base16 palette by Christopher Corley.
+- `sundried`: Sundried (dark). A dark base24 palette by FredHappyface.
+- `swamp-dark`: Swamp Dark (dark). A dark base16 palette by Masroof Maindak.
+- `synth-midnight-dark`: Synth Midnight Terminal Dark (dark). A dark base16 palette by Michaël Ball.
+- `synth-midnight-light`: Synth Midnight Terminal Light (light). A light base16 palette by Michaël Ball.
+- `tango-adapted`: Tango Adapted (light). A light base24 palette by FredHappyface.
+- `tender`: tender (dark). A dark base16 palette by Jacobo Tabernero.
+- `terafox`: terafox (dark). A dark base16 palette by EdenEast.
+- `terracotta`: Terracotta (light). A light base16 palette by Alexander Rossell Hayes.
+- `terracotta-dark`: Terracotta Dark (dark). A dark base16 palette by Alexander Rossell Hayes.
+- `thayer-bright`: Thayer Bright (dark). A dark base24 palette by FredHappyface.
+- `the-hulk`: The Hulk (dark). A dark base24 palette by FredHappyface.
+- `tinta`: Tinta (dark). A dark base16 palette by Teshre.
+- `tokyo-city-dark`: Tokyo City Dark (dark). A dark base16 palette by Michaël Ball.
+- `tokyo-city-light`: Tokyo City Light (light). A light base16 palette by Michaël Ball.
+- `tokyo-city-terminal-dark`: Tokyo City Terminal Dark (dark). A dark base16 palette by Michaël Ball.
+- `tokyo-city-terminal-light`: Tokyo City Terminal Light (light). A light base16 palette by Michaël Ball.
+- `tokyo-night-moon`: Tokyo Night Moon (dark). A dark base24 palette by Michaël Ball, based on Tokyo Night by enkia.
+- `tomorrow`: Tomorrow (light). A light base16 palette by Chris Kempson.
+- `tube`: London Tube (dark). A dark base16 palette by Jan T. Sott.
+- `twilight`: Twilight (dark). A dark base24 palette by FredHappyface.
+- `ultra-violet`: Ultra Violet (dark). A dark base24 palette by FredHappyface.
+- `unikitty-light`: Unikitty Light (light). A light base16 palette by Josh W Lewis.
+- `uwunicorn`: UwUnicorn (dark). A dark base16 palette by Fernando Marques.
+- `valua`: Valua (dark). A dark base16 palette by Nonetrix.
+- `vibrant-ink`: Vibrant Ink (dark). A dark base24 palette by FredHappyface.
+- `warm-neon`: Warm Neon (dark). A dark base24 palette by FredHappyface.
+- `wez`: Wez (dark). A dark base24 palette by FredHappyface.
+- `wild-cherry`: Wild Cherry (dark). A dark base24 palette by FredHappyface.
+- `windows-10`: Windows 10 (dark). A dark base16 palette by Fergus Collins.
+- `windows-95`: Windows 95 (dark). A dark base16 palette by Fergus Collins.
+- `windows-95-light`: Windows 95 Light (light). A light base16 palette by Fergus Collins.
+- `windows-highcontrast-light`: Windows High Contrast Light (light). A light base16 palette by Fergus Collins.
+- `windows-nt`: Windows NT (dark). A dark base16 palette by Fergus Collins.
+- `wombat`: Wombat (dark). A dark base24 palette by FredHappyface.
+- `woodland`: Woodland (dark). A dark base16 palette by Jay Cornwall.
+- `yesterday`: Yesterday (dark). A dark base16 palette by FroZnShiva.
 
 ## Docs
 

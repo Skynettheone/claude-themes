@@ -16,3 +16,4 @@ node_modules/
 
 # Internal build tooling, kept out of the published library
 scripts/
+.build-report.json

@@ -1,6 +1,6 @@
 # Third-party notices
 
-The color values of each theme family come from that family's open-source VS Code theme, used under its license.
+The color values of each theme family come from that family's open-source VS Code theme or palette collection, used under its license.
 
 - **GitHub** (`themes/github/`): https://github.com/primer/github-vscode-theme, MIT License
 - **Catppuccin** (`themes/catppuccin/`): https://github.com/catppuccin/vscode, MIT License
@@ -48,6 +48,7 @@ The color values of each theme family come from that family's open-source VS Cod
 - **Plastic** (`themes/plastic/`): https://github.com/will-stone/plastic, MIT License
 - **Radical** (`themes/radical/`): https://github.com/dhedgecock/radical-vscode, ISC License
 - **Omni** (`themes/omni/`): https://github.com/getomni/visual-studio-code, MIT License
+- **Tinted Theming** (`themes/tinted/`): https://github.com/tinted-theming/schemes, MIT License
 
 Each project is copyright its respective authors. Theme and product names are trademarks of their owners; this project is not affiliated with or endorsed by them.
 

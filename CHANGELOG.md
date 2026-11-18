@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0 - 2026-11-18
+
+- Grow the library to 466 themes in 47 families with 337 base16 and base24 palettes from
+  Tinted Theming, among them Kanagawa Dragon, Tokyo Night Moon, Nord Light, Material,
+  Nightfox, Atelier, Ashes and Brewer. Each works in the desktop app and the terminal, with
+  matching terminal app colors and previews.
+- Leave out palettes the library already has, near-identical palettes, and palettes that
+  would need more than small changes to be readable, so every theme keeps its own look.
+- Show large families as one compact table in the README.
+
 ## 0.5.0 - 2026-11-18
 
 - Every theme now works in the Claude Code terminal too: installing a theme adds it to the

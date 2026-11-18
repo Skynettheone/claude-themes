@@ -13,7 +13,9 @@ Open an issue with:
 - the theme's license.
 
 Themes need a license that allows reuse, such as MIT. Themes under GPL, commercial or
-missing licenses can't be added. Variants that only change italics or borders aren't added
+missing licenses can't be added. base16 and base24 palettes are welcome too: add them to
+[Tinted Theming's schemes](https://github.com/tinted-theming/schemes) and they join the
+library on its next update. Variants that only change italics or borders aren't added
 separately, since their colors are the same.
 
 ## How a theme is made
@@ -36,6 +38,18 @@ separately, since their colors are the same.
   colorblind themes start from Claude Code's daltonized presets.
 - The terminal app color schemes use the theme's own 16 terminal colors, background,
   foreground, cursor and selection.
+
+### Palettes from Tinted Theming
+
+base16 and base24 palettes are read by their slot meanings (background, text, comments, red,
+orange, yellow, green, cyan, blue, magenta) and go through the same steps. To keep the library
+worth browsing, a palette is left out when:
+
+- the library already has that theme from its official source, or another palette with nearly
+  the same colors,
+- it would need more than small changes to be readable in the desktop app (main text or the
+  chat brightened or darkened, or more than three adjustments), or
+- its terminal colors don't pass the checks above.
 
 ## A theme's files
 
