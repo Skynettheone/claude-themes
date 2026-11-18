@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Rayleigh Dark",
+  "background": "#091d30",
+  "foreground": "#d4dfeb",
+  "cursorColor": "#d4dfeb",
+  "selectionBackground": "#152c42",
+  "black": "#0b2237",
+  "brightBlack": "#1f364d",
+  "red": "#d96d65",
+  "brightRed": "#e59088",
+  "green": "#96d2a2",
+  "brightGreen": "#aeedbb",
+  "yellow": "#f1cc79",
+  "brightYellow": "#ffe5ad",
+  "blue": "#6fc3ff",
+  "brightBlue": "#aadaff",
+  "purple": "#bf9ef1",
+  "brightPurple": "#ffc3e0",
+  "cyan": "#afdee6",
+  "brightCyan": "#b6f4ff",
+  "white": "#d4dfeb",
+  "brightWhite": "#d4dfeb"
+}

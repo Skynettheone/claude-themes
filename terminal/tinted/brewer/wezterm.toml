@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b7b8b9"
+background = "#0c0d0e"
+cursor_bg = "#b7b8b9"
+cursor_border = "#b7b8b9"
+cursor_fg = "#0c0d0e"
+selection_bg = "#515253"
+selection_fg = "#b7b8b9"
+ansi = ["#2e2f30", "#e31a1c", "#31a354", "#dca060", "#3182bd", "#756bb1", "#80b1d3", "#b7b8b9"]
+brights = ["#737475", "#e31a1c", "#31a354", "#dca060", "#3182bd", "#756bb1", "#80b1d3", "#fcfdfe"]
+
+[metadata]
+name = "Brewer"

@@ -1,0 +1,23 @@
+{
+  "name": "Mellow Purple",
+  "background": "#1e0528",
+  "foreground": "#ffeeff",
+  "cursorColor": "#ffeeff",
+  "selectionBackground": "#331354",
+  "black": "#1a092d",
+  "brightBlack": "#320f55",
+  "red": "#00d9e9",
+  "brightRed": "#00d9e9",
+  "green": "#05cb0d",
+  "brightGreen": "#05cb0d",
+  "yellow": "#955ae7",
+  "brightYellow": "#955ae7",
+  "blue": "#550068",
+  "brightBlue": "#550068",
+  "purple": "#8991bb",
+  "brightPurple": "#8991bb",
+  "cyan": "#b900b1",
+  "brightCyan": "#b900b1",
+  "white": "#ffeeff",
+  "brightWhite": "#f8c0ff"
+}

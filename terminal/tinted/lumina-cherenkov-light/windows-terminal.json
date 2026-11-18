@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Cherenkov Light",
+  "background": "#f5f8ff",
+  "foreground": "#1f2e53",
+  "cursorColor": "#1f2e53",
+  "selectionBackground": "#e2e6ef",
+  "black": "#edf1fb",
+  "brightBlack": "#d1d5df",
+  "red": "#a32224",
+  "brightRed": "#792825",
+  "green": "#227a3e",
+  "brightGreen": "#07652c",
+  "yellow": "#a35f00",
+  "brightYellow": "#874e00",
+  "blue": "#0a4fcc",
+  "brightBlue": "#1d448f",
+  "purple": "#7849c1",
+  "brightPurple": "#793474",
+  "cyan": "#087181",
+  "brightCyan": "#005c69",
+  "white": "#1f2e53",
+  "brightWhite": "#1f2e53"
+}

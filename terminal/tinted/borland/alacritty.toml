@@ -1,0 +1,32 @@
+# Borland
+[colors.primary]
+background = "#0000a4"
+foreground = "#d1d1d1"
+
+[colors.cursor]
+cursor = "#d1d1d1"
+text = "#0000a4"
+
+[colors.selection]
+background = "#7c7c7c"
+text = "#d1d1d1"
+
+[colors.normal]
+black = "#4e4e4e"
+red = "#ff6b60"
+green = "#a7ff60"
+yellow = "#b5dcfe"
+blue = "#96cafd"
+magenta = "#ff73fd"
+cyan = "#c6c4fd"
+white = "#d1d1d1"
+
+[colors.bright]
+black = "#989898"
+red = "#ffb6b0"
+green = "#ceffab"
+yellow = "#ffffcb"
+blue = "#b5dcfe"
+magenta = "#ff9cfe"
+cyan = "#dfdffe"
+white = "#ffffff"

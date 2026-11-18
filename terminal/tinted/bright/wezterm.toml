@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e0e0"
+background = "#000000"
+cursor_bg = "#e0e0e0"
+cursor_border = "#e0e0e0"
+cursor_fg = "#000000"
+selection_bg = "#505050"
+selection_fg = "#e0e0e0"
+ansi = ["#303030", "#fb0120", "#a1c659", "#fda331", "#6fb3d2", "#d381c3", "#76c7b7", "#e0e0e0"]
+brights = ["#b0b0b0", "#fb0120", "#a1c659", "#fda331", "#6fb3d2", "#d381c3", "#76c7b7", "#ffffff"]
+
+[metadata]
+name = "Bright"

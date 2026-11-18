@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdbd97"
+background = "#191914"
+cursor_bg = "#bdbd97"
+cursor_border = "#bdbd97"
+cursor_fg = "#191914"
+selection_bg = "#5b5b49"
+selection_fg = "#bdbd97"
+ansi = ["#3a3a2e", "#ffbfa5", "#e7ff99", "#fff299", "#bfbfd9", "#f2bfd9", "#bfffc5", "#bdbd97"]
+brights = ["#7c7c63", "#ffbfa5", "#e7ff99", "#fff299", "#bfbfd9", "#f2bfd9", "#bfffc5", "#ffffcc"]
+
+[metadata]
+name = "boo-shnickle"

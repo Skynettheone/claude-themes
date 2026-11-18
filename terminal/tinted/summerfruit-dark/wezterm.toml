@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#151515"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#151515"
+selection_bg = "#303030"
+selection_fg = "#d0d0d0"
+ansi = ["#202020", "#ff0086", "#00c918", "#aba800", "#3777e6", "#ad00a1", "#1faaaa", "#d0d0d0"]
+brights = ["#505050", "#ff0086", "#00c918", "#aba800", "#3777e6", "#ad00a1", "#1faaaa", "#ffffff"]
+
+[metadata]
+name = "Summerfruit Dark"

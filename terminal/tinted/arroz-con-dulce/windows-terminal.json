@@ -1,0 +1,23 @@
+{
+  "name": "Arroz con Dulce",
+  "background": "#fff8e7",
+  "foreground": "#4a2c20",
+  "cursorColor": "#4a2c20",
+  "selectionBackground": "#ead6b8",
+  "black": "#f7ebd3",
+  "brightBlack": "#c8a77a",
+  "red": "#a11d48",
+  "brightRed": "#a11d48",
+  "green": "#a2380c",
+  "brightGreen": "#a2380c",
+  "yellow": "#855500",
+  "brightYellow": "#855500",
+  "blue": "#5940a0",
+  "brightBlue": "#5940a0",
+  "purple": "#8c1f68",
+  "brightPurple": "#8c1f68",
+  "cyan": "#98263e",
+  "brightCyan": "#98263e",
+  "white": "#4a2c20",
+  "brightWhite": "#21110b"
+}

@@ -1,0 +1,32 @@
+# Stranger Theme The Lab
+[colors.primary]
+background = "#1a1d26"
+foreground = "#e0e5ec"
+
+[colors.cursor]
+cursor = "#e0e5ec"
+text = "#1a1d26"
+
+[colors.selection]
+background = "#3c3f48"
+text = "#e0e5ec"
+
+[colors.normal]
+black = "#2e313a"
+red = "#ff4136"
+green = "#2ecc40"
+yellow = "#ffdc00"
+blue = "#7fdbff"
+magenta = "#b10dc9"
+cyan = "#39cccc"
+white = "#e0e5ec"
+
+[colors.bright]
+black = "#73879c"
+red = "#ff5f54"
+green = "#4cea5e"
+yellow = "#fffa1e"
+blue = "#9df9ff"
+magenta = "#cf2be7"
+cyan = "#57eaea"
+white = "#ffffff"

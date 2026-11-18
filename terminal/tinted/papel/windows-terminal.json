@@ -1,0 +1,23 @@
+{
+  "name": "Papel",
+  "background": "#f5efe2",
+  "foreground": "#3a2e20",
+  "cursorColor": "#3a2e20",
+  "selectionBackground": "#e0d0ac",
+  "black": "#8e8576",
+  "brightBlack": "#9a8c76",
+  "red": "#c0392b",
+  "brightRed": "#c0392b",
+  "green": "#5e7a28",
+  "brightGreen": "#5e7a28",
+  "yellow": "#a8761a",
+  "brightYellow": "#a8761a",
+  "blue": "#2c6ca0",
+  "brightBlue": "#2c6ca0",
+  "purple": "#9b4d8e",
+  "brightPurple": "#9b4d8e",
+  "cyan": "#2a8a7a",
+  "brightCyan": "#2a8a7a",
+  "white": "#3a2e20",
+  "brightWhite": "#efe8d8"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1c2d4f"
+background = "#fbf5ec"
+cursor_bg = "#1c2d4f"
+cursor_border = "#1c2d4f"
+cursor_fg = "#fbf5ec"
+selection_bg = "#ebe2d6"
+selection_fg = "#1c2d4f"
+ansi = ["#f6eee1", "#8c1c1d", "#19784d", "#a25f06", "#0468a4", "#6758a8", "#046871", "#1c2d4f"]
+brights = ["#dad2c6", "#651f1d", "#00623c", "#874e00", "#005486", "#713b7d", "#00535a", "#1c2d4f"]
+
+[metadata]
+name = "Lumina Harbor Light"

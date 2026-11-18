@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo Night Moon",
+  "background": "#222436",
+  "foreground": "#c8d3f5",
+  "cursorColor": "#c8d3f5",
+  "selectionBackground": "#2f334d",
+  "black": "#1e2030",
+  "brightBlack": "#444a73",
+  "red": "#c099ff",
+  "brightRed": "#ff757f",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffc777",
+  "brightYellow": "#ffd793",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#fca7ea",
+  "brightPurple": "#fca7ea",
+  "cyan": "#86e1fc",
+  "brightCyan": "#86e1fc",
+  "white": "#c8d3f5",
+  "brightWhite": "#c8d3f5"
+}

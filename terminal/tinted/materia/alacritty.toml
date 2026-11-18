@@ -1,0 +1,32 @@
+# Materia
+[colors.primary]
+background = "#263238"
+foreground = "#cdd3de"
+
+[colors.cursor]
+cursor = "#cdd3de"
+text = "#263238"
+
+[colors.selection]
+background = "#37474f"
+text = "#cdd3de"
+
+[colors.normal]
+black = "#2c393f"
+red = "#ec5f67"
+green = "#8bd649"
+yellow = "#ffcc00"
+blue = "#89ddff"
+magenta = "#82aaff"
+cyan = "#80cbc4"
+white = "#cdd3de"
+
+[colors.bright]
+black = "#707880"
+red = "#ec5f67"
+green = "#8bd649"
+yellow = "#ffcc00"
+blue = "#89ddff"
+magenta = "#82aaff"
+cyan = "#80cbc4"
+white = "#ffffff"

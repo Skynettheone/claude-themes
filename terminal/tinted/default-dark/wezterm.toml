@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8d8d8"
+background = "#181818"
+cursor_bg = "#d8d8d8"
+cursor_border = "#d8d8d8"
+cursor_fg = "#181818"
+selection_bg = "#383838"
+selection_fg = "#d8d8d8"
+ansi = ["#282828", "#ab4642", "#a1b56c", "#f7ca88", "#7cafc2", "#ba8baf", "#86c1b9", "#d8d8d8"]
+brights = ["#585858", "#ab4642", "#a1b56c", "#f7ca88", "#7cafc2", "#ba8baf", "#86c1b9", "#f8f8f8"]
+
+[metadata]
+name = "Default Dark"

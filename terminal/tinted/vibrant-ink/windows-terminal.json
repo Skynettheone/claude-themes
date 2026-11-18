@@ -1,0 +1,23 @@
+{
+  "name": "Vibrant Ink",
+  "background": "#000000",
+  "foreground": "#cdcdcd",
+  "cursorColor": "#cdcdcd",
+  "selectionBackground": "#555555",
+  "black": "#878787",
+  "brightBlack": "#7d7d7d",
+  "red": "#ff6600",
+  "brightRed": "#ff0000",
+  "green": "#ccff04",
+  "brightGreen": "#00ff00",
+  "yellow": "#0000ff",
+  "brightYellow": "#ffff00",
+  "blue": "#44b3cc",
+  "brightBlue": "#0000ff",
+  "purple": "#9933cc",
+  "brightPurple": "#ff00ff",
+  "cyan": "#44b3cc",
+  "brightCyan": "#00ffff",
+  "white": "#cdcdcd",
+  "brightWhite": "#e5e5e5"
+}

@@ -1,0 +1,32 @@
+# Hipster Green
+[colors.primary]
+background = "#0f0a05"
+foreground = "#a8a8a8"
+
+[colors.cursor]
+cursor = "#a8a8a8"
+text = "#0f0a05"
+
+[colors.selection]
+background = "#666666"
+text = "#a8a8a8"
+
+[colors.normal]
+black = "#000000"
+red = "#b6204a"
+green = "#00a600"
+yellow = "#0000ff"
+blue = "#246db2"
+magenta = "#b200b2"
+cyan = "#00a6b2"
+white = "#a8a8a8"
+
+[colors.bright]
+black = "#7c7c7c"
+red = "#e50000"
+green = "#86a83e"
+yellow = "#e5e500"
+blue = "#0000ff"
+magenta = "#e500e5"
+cyan = "#00e5e5"
+white = "#e5e5e5"

@@ -1,0 +1,23 @@
+{
+  "name": "Purple Rain",
+  "background": "#20084a",
+  "foreground": "#d3d4d4",
+  "cursorColor": "#d3d4d4",
+  "selectionBackground": "#555555",
+  "black": "#000000",
+  "brightBlack": "#7f7f7f",
+  "red": "#ff260d",
+  "brightRed": "#ff4250",
+  "green": "#9ae204",
+  "brightGreen": "#b8e36d",
+  "yellow": "#00a5ff",
+  "brightYellow": "#ffd852",
+  "blue": "#00a1f9",
+  "brightBlue": "#00a5ff",
+  "purple": "#805bb5",
+  "brightPurple": "#ab7aef",
+  "cyan": "#00ddef",
+  "brightCyan": "#74fcf3",
+  "white": "#d3d4d4",
+  "brightWhite": "#feffff"
+}

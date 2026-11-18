@@ -1,0 +1,23 @@
+{
+  "name": "Chinoiserie Midnight",
+  "background": "#1d1d1d",
+  "foreground": "#c4cbcf",
+  "cursorColor": "#c4cbcf",
+  "selectionBackground": "#373737",
+  "black": "#282828",
+  "brightBlack": "#918072",
+  "red": "#ed5a56",
+  "brightRed": "#ed5a56",
+  "green": "#aeb831",
+  "brightGreen": "#aeb831",
+  "yellow": "#fbb957",
+  "brightYellow": "#fbb957",
+  "blue": "#81a2a2",
+  "brightBlue": "#81a2a2",
+  "purple": "#cf8997",
+  "brightPurple": "#cf8997",
+  "cyan": "#88b68d",
+  "brightCyan": "#88b68d",
+  "white": "#c4cbcf",
+  "brightWhite": "#fffef9"
+}

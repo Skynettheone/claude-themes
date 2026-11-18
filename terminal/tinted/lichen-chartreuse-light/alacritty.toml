@@ -1,0 +1,32 @@
+# Lichen Chartreuse Light
+[colors.primary]
+background = "#f5f7f2"
+foreground = "#2d302b"
+
+[colors.cursor]
+cursor = "#2d302b"
+text = "#f5f7f2"
+
+[colors.selection]
+background = "#cfe4ae"
+text = "#2d302b"
+
+[colors.normal]
+black = "#ecefe7"
+red = "#a34740"
+green = "#2f7462"
+yellow = "#506b29"
+blue = "#356e8a"
+magenta = "#6e5689"
+cyan = "#356569"
+white = "#2d302b"
+
+[colors.bright]
+black = "#687161"
+red = "#a34740"
+green = "#506b29"
+yellow = "#875e20"
+blue = "#3b6d86"
+magenta = "#8a4f67"
+cyan = "#3f6464"
+white = "#151613"

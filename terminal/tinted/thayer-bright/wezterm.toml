@@ -1,0 +1,13 @@
+[colors]
+foreground = "#adada9"
+background = "#1b1d1e"
+cursor_bg = "#adada9"
+cursor_border = "#adada9"
+cursor_fg = "#1b1d1e"
+selection_bg = "#505354"
+selection_fg = "#adada9"
+ansi = ["#1b1d1e", "#f92672", "#4df740", "#3f78ff", "#2656d6", "#8c54fe", "#37c8b4", "#adada9"]
+brights = ["#6f7170", "#ff5995", "#b6e354", "#feed6c", "#3f78ff", "#9e6ffe", "#23ced4", "#f8f8f2"]
+
+[metadata]
+name = "Thayer Bright"

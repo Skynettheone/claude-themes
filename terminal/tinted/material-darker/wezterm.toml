@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eeffff"
+background = "#212121"
+cursor_bg = "#eeffff"
+cursor_border = "#eeffff"
+cursor_fg = "#212121"
+selection_bg = "#353535"
+selection_fg = "#eeffff"
+ansi = ["#303030", "#f07178", "#c3e88d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#eeffff"]
+brights = ["#4a4a4a", "#f07178", "#c3e88d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#ffffff"]
+
+[metadata]
+name = "Material Darker"

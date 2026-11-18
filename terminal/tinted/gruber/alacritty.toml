@@ -1,0 +1,32 @@
+# Gruber
+[colors.primary]
+background = "#181818"
+foreground = "#f4f4ff"
+
+[colors.cursor]
+cursor = "#f4f4ff"
+text = "#181818"
+
+[colors.selection]
+background = "#484848"
+text = "#f4f4ff"
+
+[colors.normal]
+black = "#453d41"
+red = "#f43841"
+green = "#73c936"
+yellow = "#ffdd33"
+blue = "#96a6c8"
+magenta = "#9e95c7"
+cyan = "#95a99f"
+white = "#f4f4ff"
+
+[colors.bright]
+black = "#52494e"
+red = "#f43841"
+green = "#73c936"
+yellow = "#ffdd33"
+blue = "#96a6c8"
+magenta = "#9e95c7"
+cyan = "#95a99f"
+white = "#e4e4ef"

@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo City Terminal Dark",
+  "background": "#171d23",
+  "foreground": "#d8e2ec",
+  "cursorColor": "#d8e2ec",
+  "selectionBackground": "#28323a",
+  "black": "#1d252c",
+  "brightBlack": "#526270",
+  "red": "#d95468",
+  "brightRed": "#d95468",
+  "green": "#8bd49c",
+  "brightGreen": "#8bd49c",
+  "yellow": "#ebbf83",
+  "brightYellow": "#ebbf83",
+  "blue": "#539afc",
+  "brightBlue": "#539afc",
+  "purple": "#b62d65",
+  "brightPurple": "#b62d65",
+  "cyan": "#70e1e8",
+  "brightCyan": "#70e1e8",
+  "white": "#d8e2ec",
+  "brightWhite": "#fbfbfd"
+}

@@ -1,0 +1,22 @@
+# Lumina Dusk Light
+palette = 0=#f0ecfa
+palette = 1=#872423
+palette = 2=#357545
+palette = 3=#9e611b
+palette = 4=#3163ad
+palette = 5=#7b46a4
+palette = 6=#007185
+palette = 7=#2e2945
+palette = 8=#d4d0de
+palette = 9=#622320
+palette = 10=#216033
+palette = 11=#854e07
+palette = 12=#2b5088
+palette = 13=#713a6c
+palette = 14=#005b6c
+palette = 15=#2e2945
+background = #f6f3fe
+foreground = #2e2945
+cursor-color = #2e2945
+selection-background = #e4e0ef
+selection-foreground = #2e2945

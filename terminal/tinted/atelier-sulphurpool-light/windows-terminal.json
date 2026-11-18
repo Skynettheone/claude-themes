@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Sulphurpool Light",
+  "background": "#f5f7ff",
+  "foreground": "#5e6687",
+  "cursorColor": "#5e6687",
+  "selectionBackground": "#979db4",
+  "black": "#dfe2f1",
+  "brightBlack": "#898ea4",
+  "red": "#c94922",
+  "brightRed": "#c94922",
+  "green": "#ac9739",
+  "brightGreen": "#ac9739",
+  "yellow": "#c08b30",
+  "brightYellow": "#c08b30",
+  "blue": "#3d8fd1",
+  "brightBlue": "#3d8fd1",
+  "purple": "#6679cc",
+  "brightPurple": "#6679cc",
+  "cyan": "#22a2c9",
+  "brightCyan": "#22a2c9",
+  "white": "#5e6687",
+  "brightWhite": "#202746"
+}

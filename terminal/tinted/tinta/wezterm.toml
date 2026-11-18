@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8d6d0"
+background = "#101012"
+cursor_bg = "#d8d6d0"
+cursor_border = "#d8d6d0"
+cursor_fg = "#101012"
+selection_bg = "#2c2c30"
+selection_fg = "#d8d6d0"
+ansi = ["#202023", "#d0726a", "#9aa890", "#c8b86a", "#8a9ab0", "#b0a0b8", "#80b8b4", "#d8d6d0"]
+brights = ["#62626a", "#d0726a", "#9aa890", "#c8b86a", "#8a9ab0", "#b0a0b8", "#80b8b4", "#eeece6"]
+
+[metadata]
+name = "Tinta"

@@ -1,0 +1,23 @@
+{
+  "name": "Paul Millr",
+  "background": "#000000",
+  "foreground": "#a5a5a5",
+  "cursorColor": "#a5a5a5",
+  "selectionBackground": "#666666",
+  "black": "#2a2a2a",
+  "brightBlack": "#7b7b7b",
+  "red": "#ff0000",
+  "brightRed": "#ff0080",
+  "green": "#79ff0f",
+  "brightGreen": "#66ff66",
+  "yellow": "#709aed",
+  "brightYellow": "#f3d64e",
+  "blue": "#386bd7",
+  "brightBlue": "#709aed",
+  "purple": "#b349be",
+  "brightPurple": "#db67e6",
+  "cyan": "#66ccff",
+  "brightCyan": "#79dff2",
+  "white": "#a5a5a5",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdcdcd"
+background = "#000000"
+cursor_bg = "#cdcdcd"
+cursor_border = "#cdcdcd"
+cursor_fg = "#000000"
+selection_bg = "#555555"
+selection_fg = "#cdcdcd"
+ansi = ["#878787", "#ff6600", "#ccff04", "#0000ff", "#44b3cc", "#9933cc", "#44b3cc", "#cdcdcd"]
+brights = ["#7d7d7d", "#ff0000", "#00ff00", "#ffff00", "#0000ff", "#ff00ff", "#00ffff", "#e5e5e5"]
+
+[metadata]
+name = "Vibrant Ink"

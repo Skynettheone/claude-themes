@@ -1,0 +1,13 @@
+[colors]
+foreground = "#38383a"
+background = "#f7f7f7"
+cursor_bg = "#38383a"
+cursor_border = "#38383a"
+cursor_fg = "#f7f7f7"
+selection_bg = "#dddee8"
+selection_fg = "#38383a"
+ansi = ["#cbccd4", "#c80d41", "#208839", "#1085d9", "#1d44dd", "#6d1bed", "#1e4d7a", "#38383a"]
+brights = ["#a6a7ae", "#fb496d", "#34b253", "#b79326", "#1085d9", "#c00cb2", "#5a7fac", "#1c1d21"]
+
+[metadata]
+name = "Bluloco Light"

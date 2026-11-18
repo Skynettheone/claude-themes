@@ -1,0 +1,13 @@
+[colors]
+foreground = "#515151"
+background = "#ffffff"
+cursor_bg = "#515151"
+cursor_border = "#515151"
+cursor_fg = "#ffffff"
+selection_bg = "#e1e1e1"
+selection_fg = "#515151"
+ansi = ["#f1f1f1", "#b23771", "#66781e", "#cda434", "#3c5ea8", "#a454b2", "#1e7878", "#515151"]
+brights = ["#c1c1c1", "#db3365", "#829429", "#cd6f34", "#3c5ea8", "#a454b2", "#175e5e", "#212121"]
+
+[metadata]
+name = "Piatto Light"

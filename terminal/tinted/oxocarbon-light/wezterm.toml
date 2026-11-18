@@ -1,0 +1,13 @@
+[colors]
+foreground = "#525f70"
+background = "#f2f4f8"
+cursor_bg = "#525f70"
+cursor_border = "#525f70"
+cursor_fg = "#f2f4f8"
+selection_bg = "#bec6cf"
+selection_fg = "#525f70"
+ansi = ["#dde1e6", "#ff7eb6", "#42be65", "#ff6f00", "#0f62fe", "#be95ff", "#673ab7", "#525f70"]
+brights = ["#a1acba", "#ff7eb6", "#42be65", "#ff6f00", "#0f62fe", "#be95ff", "#673ab7", "#272d35"]
+
+[metadata]
+name = "Oxocarbon Light"

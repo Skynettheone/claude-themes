@@ -1,0 +1,23 @@
+{
+  "name": "Penumbra Dark",
+  "background": "#24272b",
+  "foreground": "#bebebe",
+  "cursorColor": "#bebebe",
+  "selectionBackground": "#3e4044",
+  "black": "#303338",
+  "brightBlack": "#636363",
+  "red": "#ca736c",
+  "brightRed": "#ca736c",
+  "green": "#47a477",
+  "brightGreen": "#47a477",
+  "yellow": "#8d9741",
+  "brightYellow": "#8d9741",
+  "blue": "#5794d0",
+  "brightBlue": "#5794d0",
+  "purple": "#9481cc",
+  "brightPurple": "#9481cc",
+  "cyan": "#00a2af",
+  "brightCyan": "#00a2af",
+  "white": "#bebebe",
+  "brightWhite": "#fffdfb"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c1c1c1"
+background = "#000000"
+cursor_bg = "#c1c1c1"
+cursor_border = "#c1c1c1"
+cursor_fg = "#000000"
+selection_bg = "#222222"
+selection_fg = "#c1c1c1"
+ansi = ["#121212", "#5f8787", "#d0dfee", "#5f81a5", "#888888", "#999999", "#aaaaaa", "#c1c1c1"]
+brights = ["#333333", "#5f8787", "#d0dfee", "#5f81a5", "#888888", "#999999", "#aaaaaa", "#c1c1c1"]
+
+[metadata]
+name = "Black Metal (Dark Funeral)"

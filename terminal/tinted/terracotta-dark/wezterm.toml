@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b8a59d"
+background = "#241d1a"
+cursor_bg = "#b8a59d"
+cursor_border = "#b8a59d"
+cursor_fg = "#241d1a"
+selection_bg = "#473933"
+selection_fg = "#b8a59d"
+ansi = ["#362b27", "#f6998f", "#b6c68a", "#ffc37a", "#b0a4c3", "#d8a2b0", "#c0bcdb", "#b8a59d"]
+brights = ["#594740", "#f6998f", "#b6c68a", "#ffc37a", "#b0a4c3", "#d8a2b0", "#c0bcdb", "#dcd2ce"]
+
+[metadata]
+name = "Terracotta Dark"

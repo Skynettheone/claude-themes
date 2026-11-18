@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aeaead"
+background = "#1c1c1c"
+cursor_bg = "#aeaead"
+cursor_border = "#aeaead"
+cursor_fg = "#1c1c1c"
+selection_bg = "#4a4845"
+selection_fg = "#aeaead"
+ansi = ["#2f2e2d", "#a36666", "#90a57d", "#a1bdce", "#7fa5bd", "#c79ec4", "#8adbb4", "#aeaead"]
+brights = ["#6b6a67", "#d78787", "#afbea2", "#e4c9af", "#a1bdce", "#d7beda", "#b1e7dd", "#efefef"]
+
+[metadata]
+name = "Pnevma"

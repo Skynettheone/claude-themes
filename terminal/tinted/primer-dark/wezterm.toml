@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b1bac4"
+background = "#010409"
+cursor_bg = "#b1bac4"
+cursor_border = "#b1bac4"
+cursor_fg = "#010409"
+selection_bg = "#30363d"
+selection_fg = "#b1bac4"
+ansi = ["#21262d", "#ff7b72", "#3fb950", "#d29922", "#58a6ff", "#f778ba", "#a5d6ff", "#b1bac4"]
+brights = ["#484f58", "#ff7b72", "#3fb950", "#d29922", "#58a6ff", "#f778ba", "#a5d6ff", "#f0f6fc"]
+
+[metadata]
+name = "Primer Dark"

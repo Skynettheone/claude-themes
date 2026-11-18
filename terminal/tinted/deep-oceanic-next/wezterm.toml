@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4e1e8"
+background = "#001c1f"
+cursor_bg = "#d4e1e8"
+cursor_border = "#d4e1e8"
+cursor_fg = "#001c1f"
+selection_bg = "#003640"
+selection_fg = "#d4e1e8"
+ansi = ["#002931", "#d3464d", "#63b784", "#f3b863", "#568ccf", "#8b66d6", "#4fb7ae", "#d4e1e8"]
+brights = ["#004852", "#ff6670", "#72e1a6", "#ffe08a", "#5caeff", "#b788ff", "#4de3e3", "#f2f7f9"]
+
+[metadata]
+name = "Deep Oceanic Next"

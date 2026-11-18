@@ -1,0 +1,32 @@
+# linux-vt
+[colors.primary]
+background = "#000000"
+foreground = "#aaaaaa"
+
+[colors.cursor]
+cursor = "#aaaaaa"
+text = "#000000"
+
+[colors.selection]
+background = "#444444"
+text = "#aaaaaa"
+
+[colors.normal]
+black = "#333333"
+red = "#aa0000"
+green = "#00aa00"
+yellow = "#ffff55"
+blue = "#5555ff"
+magenta = "#ff55ff"
+cyan = "#00aaaa"
+white = "#aaaaaa"
+
+[colors.bright]
+black = "#555555"
+red = "#aa0000"
+green = "#00aa00"
+yellow = "#ffff55"
+blue = "#5555ff"
+magenta = "#ff55ff"
+cyan = "#00aaaa"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Atelier Forest Light
+[colors.primary]
+background = "#f1efee"
+foreground = "#68615e"
+
+[colors.cursor]
+cursor = "#68615e"
+text = "#f1efee"
+
+[colors.selection]
+background = "#a8a19f"
+text = "#68615e"
+
+[colors.normal]
+black = "#e6e2e0"
+red = "#f22c40"
+green = "#7b9726"
+yellow = "#c38418"
+blue = "#407ee7"
+magenta = "#6666ea"
+cyan = "#3d97b8"
+white = "#68615e"
+
+[colors.bright]
+black = "#9c9491"
+red = "#f22c40"
+green = "#7b9726"
+yellow = "#c38418"
+blue = "#407ee7"
+magenta = "#6666ea"
+cyan = "#3d97b8"
+white = "#1b1918"

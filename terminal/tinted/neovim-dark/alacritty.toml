@@ -1,0 +1,32 @@
+# Neovim Dark
+[colors.primary]
+background = "#14161b"
+foreground = "#e0e2ea"
+
+[colors.cursor]
+cursor = "#e0e2ea"
+text = "#14161b"
+
+[colors.selection]
+background = "#4f5258"
+text = "#e0e2ea"
+
+[colors.normal]
+black = "#07080d"
+red = "#ffc0b9"
+green = "#b3f6c0"
+yellow = "#fce094"
+blue = "#a6dbff"
+magenta = "#ffcaff"
+cyan = "#8cf8f7"
+white = "#e0e2ea"
+
+[colors.bright]
+black = "#9b9ea4"
+red = "#ffc0b9"
+green = "#b3f6c0"
+yellow = "#fce094"
+blue = "#a6dbff"
+magenta = "#ffcaff"
+cyan = "#8cf8f7"
+white = "#eef1f8"

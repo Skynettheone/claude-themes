@@ -1,0 +1,23 @@
+{
+  "name": "Nocturnal Winter",
+  "background": "#0d0d17",
+  "foreground": "#dcdcdc",
+  "cursorColor": "#dcdcdc",
+  "selectionBackground": "#7f7f7f",
+  "black": "#4c4c4c",
+  "brightBlack": "#9e9e9e",
+  "red": "#f12d52",
+  "brightRed": "#f16c85",
+  "green": "#08cd7d",
+  "brightGreen": "#0ae78d",
+  "yellow": "#6095fe",
+  "brightYellow": "#fefb67",
+  "blue": "#3081df",
+  "brightBlue": "#6095fe",
+  "purple": "#fe2a6c",
+  "brightPurple": "#ff78a2",
+  "cyan": "#09c87a",
+  "brightCyan": "#0ae78d",
+  "white": "#dcdcdc",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dab997"
+background = "#262626"
+cursor_bg = "#dab997"
+cursor_border = "#dab997"
+cursor_fg = "#262626"
+selection_bg = "#4e4e4e"
+selection_fg = "#dab997"
+ansi = ["#3a3a3a", "#d75f5f", "#afaf00", "#ffaf00", "#83adad", "#d485ad", "#85ad85", "#dab997"]
+brights = ["#8a8a8a", "#d75f5f", "#afaf00", "#ffaf00", "#83adad", "#d485ad", "#85ad85", "#ebdbb2"]
+
+[metadata]
+name = "Gruvbox dark, pale"

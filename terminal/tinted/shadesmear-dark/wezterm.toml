@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dbdbdb"
+background = "#232323"
+cursor_bg = "#dbdbdb"
+cursor_border = "#dbdbdb"
+cursor_fg = "#232323"
+selection_bg = "#4e4e4e"
+selection_fg = "#dbdbdb"
+ansi = ["#1c1c1c", "#cc5450", "#71983b", "#307878", "#376388", "#d7ab54", "#c57d42", "#dbdbdb"]
+brights = ["#c0c0c0", "#cc5450", "#71983b", "#307878", "#376388", "#d7ab54", "#c57d42", "#1c1c1c"]
+
+[metadata]
+name = "ShadeSmear Dark"

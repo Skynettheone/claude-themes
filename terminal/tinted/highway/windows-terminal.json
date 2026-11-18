@@ -1,0 +1,23 @@
+{
+  "name": "Highway",
+  "background": "#212224",
+  "foreground": "#c8c5c4",
+  "cursorColor": "#c8c5c4",
+  "selectionBackground": "#5c4f49",
+  "black": "#000000",
+  "brightBlack": "#807672",
+  "red": "#cf0d17",
+  "brightRed": "#ef7d17",
+  "green": "#128033",
+  "brightGreen": "#b1d130",
+  "yellow": "#4fc2fd",
+  "brightYellow": "#fff11f",
+  "blue": "#006ab3",
+  "brightBlue": "#4fc2fd",
+  "purple": "#6a2674",
+  "brightPurple": "#de0070",
+  "cyan": "#384563",
+  "brightCyan": "#5c4f49",
+  "white": "#c8c5c4",
+  "brightWhite": "#fefffe"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Monokai Vivid",
+  "background": "#121212",
+  "foreground": "#dfdfdf",
+  "cursorColor": "#dfdfdf",
+  "selectionBackground": "#424242",
+  "black": "#323232",
+  "brightBlack": "#525252",
+  "red": "#fa2834",
+  "brightRed": "#f5669c",
+  "green": "#97e123",
+  "brightGreen": "#b0e05e",
+  "yellow": "#fef20a",
+  "brightYellow": "#fef26c",
+  "blue": "#0442fe",
+  "brightBlue": "#0442fe",
+  "purple": "#f800f8",
+  "brightPurple": "#f200f5",
+  "cyan": "#01b6ed",
+  "brightCyan": "#50cdfe",
+  "white": "#dfdfdf",
+  "brightWhite": "#ffffff"
+}

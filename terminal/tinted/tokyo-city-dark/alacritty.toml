@@ -1,0 +1,32 @@
+# Tokyo City Dark
+[colors.primary]
+background = "#171d23"
+foreground = "#d8e2ec"
+
+[colors.cursor]
+cursor = "#d8e2ec"
+text = "#171d23"
+
+[colors.selection]
+background = "#28323a"
+text = "#d8e2ec"
+
+[colors.normal]
+black = "#1d252c"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#b7c5d3"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#89ddff"
+white = "#d8e2ec"
+
+[colors.bright]
+black = "#526270"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#b7c5d3"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#89ddff"
+white = "#fbfbfd"

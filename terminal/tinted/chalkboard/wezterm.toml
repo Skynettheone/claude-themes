@@ -1,0 +1,13 @@
+[colors]
+foreground = "#afafaf"
+background = "#29262f"
+cursor_bg = "#afafaf"
+cursor_border = "#afafaf"
+cursor_fg = "#29262f"
+selection_bg = "#323232"
+selection_fg = "#afafaf"
+ansi = ["#000000", "#c37372", "#72c373", "#aaaadb", "#7372c3", "#c372c2", "#72c2c3", "#afafaf"]
+brights = ["#5b5b5b", "#dbaaaa", "#aadbaa", "#dadbaa", "#aaaadb", "#dbaada", "#aadadb", "#ffffff"]
+
+[metadata]
+name = "Chalkboard"

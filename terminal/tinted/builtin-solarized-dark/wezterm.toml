@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b2b8ad"
+background = "#002b36"
+cursor_bg = "#b2b8ad"
+cursor_border = "#b2b8ad"
+cursor_fg = "#002b36"
+selection_bg = "#002b36"
+selection_fg = "#b2b8ad"
+ansi = ["#073642", "#dc322f", "#859900", "#839496", "#268bd2", "#d33682", "#2aa198", "#b2b8ad"]
+brights = ["#3b5a5d", "#cb4b16", "#586e75", "#657b83", "#839496", "#6c71c4", "#93a1a1", "#fdf6e3"]
+
+[metadata]
+name = "Builtin Solarized Dark"

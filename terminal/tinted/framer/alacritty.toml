@@ -1,0 +1,32 @@
+# Framer
+[colors.primary]
+background = "#111111"
+foreground = "#a9a9a9"
+
+[colors.cursor]
+cursor = "#a9a9a9"
+text = "#111111"
+
+[colors.selection]
+background = "#414141"
+text = "#a9a9a9"
+
+[colors.normal]
+black = "#141414"
+red = "#ff5555"
+green = "#98ec65"
+yellow = "#33bbff"
+blue = "#00aaff"
+magenta = "#aa88ff"
+cyan = "#88ddff"
+white = "#a9a9a9"
+
+[colors.bright]
+black = "#636363"
+red = "#ff8888"
+green = "#b6f292"
+yellow = "#ffd966"
+blue = "#33bbff"
+magenta = "#cebbff"
+cyan = "#bbecff"
+white = "#ffffff"

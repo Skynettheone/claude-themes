@@ -1,0 +1,23 @@
+{
+  "name": "Helsinki",
+  "background": "#f8fafe",
+  "foreground": "#544d40",
+  "cursorColor": "#544d40",
+  "selectionBackground": "#e4e5e7",
+  "black": "#edeef1",
+  "brightBlack": "#b0a999",
+  "red": "#1faa9e",
+  "brightRed": "#009e91",
+  "green": "#733d9a",
+  "brightGreen": "#5a1f8a",
+  "yellow": "#2e70ad",
+  "brightYellow": "#0f5ba2",
+  "blue": "#b55a0f",
+  "brightBlue": "#b23b00",
+  "purple": "#3e9d21",
+  "brightPurple": "#218c00",
+  "cyan": "#bd4c3d",
+  "brightCyan": "#b32e1f",
+  "white": "#544d40",
+  "brightWhite": "#000000"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2d302b"
+background = "#f5f7f2"
+cursor_bg = "#2d302b"
+cursor_border = "#2d302b"
+cursor_fg = "#f5f7f2"
+selection_bg = "#cfe4ae"
+selection_fg = "#2d302b"
+ansi = ["#ecefe7", "#a34740", "#2f7462", "#506b29", "#356e8a", "#6e5689", "#356569", "#2d302b"]
+brights = ["#687161", "#a34740", "#506b29", "#875e20", "#3b6d86", "#8a4f67", "#3f6464", "#151613"]
+
+[metadata]
+name = "Lichen Chartreuse Light"

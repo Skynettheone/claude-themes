@@ -1,0 +1,23 @@
+{
+  "name": "Ocote",
+  "background": "#14100c",
+  "foreground": "#e7dcc6",
+  "cursorColor": "#e7dcc6",
+  "selectionBackground": "#3a2e1c",
+  "black": "#211b13",
+  "brightBlack": "#6b6253",
+  "red": "#e8635a",
+  "brightRed": "#e8635a",
+  "green": "#7dc97a",
+  "brightGreen": "#7dc97a",
+  "yellow": "#e8b43a",
+  "brightYellow": "#e8b43a",
+  "blue": "#82a6e0",
+  "brightBlue": "#82a6e0",
+  "purple": "#c58ae0",
+  "brightPurple": "#c58ae0",
+  "cyan": "#6dd8c8",
+  "brightCyan": "#6dd8c8",
+  "white": "#e7dcc6",
+  "brightWhite": "#faf6ec"
+}

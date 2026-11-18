@@ -1,0 +1,32 @@
+# Cyberdyne
+[colors.primary]
+background = "#151144"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+cursor = "#c0c0c0"
+text = "#151144"
+
+[colors.selection]
+background = "#2d2d2d"
+text = "#c0c0c0"
+
+[colors.normal]
+black = "#080808"
+red = "#ff8272"
+green = "#00c172"
+yellow = "#c1e3fe"
+blue = "#0071cf"
+magenta = "#ff8ffd"
+cyan = "#6bffdc"
+white = "#c0c0c0"
+
+[colors.bright]
+black = "#5e5e5e"
+red = "#ffc4bd"
+green = "#d6fcb9"
+yellow = "#fefdd5"
+blue = "#c1e3fe"
+magenta = "#ffb1fe"
+cyan = "#e5e6fe"
+white = "#feffff"

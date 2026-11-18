@@ -1,0 +1,23 @@
+{
+  "name": "Solarized Dark Patched",
+  "background": "#001e26",
+  "foreground": "#c0c0b0",
+  "cursorColor": "#c0c0b0",
+  "selectionBackground": "#465a61",
+  "black": "#002731",
+  "brightBlack": "#6e7c7b",
+  "red": "#d01b24",
+  "brightRed": "#bd3612",
+  "green": "#728905",
+  "brightGreen": "#465a61",
+  "yellow": "#708183",
+  "brightYellow": "#52676f",
+  "blue": "#2075c7",
+  "brightBlue": "#708183",
+  "purple": "#c61b6e",
+  "brightPurple": "#5856b9",
+  "cyan": "#259185",
+  "brightCyan": "#81908f",
+  "white": "#c0c0b0",
+  "brightWhite": "#fcf4dc"
+}

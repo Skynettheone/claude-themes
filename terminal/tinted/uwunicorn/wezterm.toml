@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eed5d9"
+background = "#241b26"
+cursor_bg = "#eed5d9"
+cursor_border = "#eed5d9"
+cursor_fg = "#241b26"
+selection_bg = "#46354a"
+selection_fg = "#eed5d9"
+ansi = ["#2f2a3f", "#877bb6", "#c965bf", "#a84a73", "#6a9eb5", "#78a38f", "#9c5fce", "#eed5d9"]
+brights = ["#6c3cb2", "#877bb6", "#c965bf", "#a84a73", "#6a9eb5", "#78a38f", "#9c5fce", "#e4ccd0"]
+
+[metadata]
+name = "UwUnicorn"

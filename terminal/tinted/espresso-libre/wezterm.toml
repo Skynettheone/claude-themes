@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b3b7b0"
+background = "#2a211c"
+cursor_bg = "#b3b7b0"
+cursor_border = "#b3b7b0"
+cursor_fg = "#2a211c"
+selection_bg = "#545753"
+selection_fg = "#b3b7b0"
+ansi = ["#000000", "#cc0000", "#1a921c", "#43a8ed", "#0066ff", "#c5656b", "#05989a", "#b3b7b0"]
+brights = ["#737772", "#ef2828", "#9aff87", "#fffa5c", "#43a8ed", "#ff8089", "#34e2e2", "#ededec"]
+
+[metadata]
+name = "Espresso Libre"

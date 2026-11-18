@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aaaaaa"
+background = "#000000"
+cursor_bg = "#aaaaaa"
+cursor_border = "#aaaaaa"
+cursor_fg = "#000000"
+selection_bg = "#444444"
+selection_fg = "#aaaaaa"
+ansi = ["#333333", "#aa0000", "#00aa00", "#ffff55", "#5555ff", "#ff55ff", "#00aaaa", "#aaaaaa"]
+brights = ["#555555", "#aa0000", "#00aa00", "#ffff55", "#5555ff", "#ff55ff", "#00aaaa", "#ffffff"]
+
+[metadata]
+name = "linux-vt"

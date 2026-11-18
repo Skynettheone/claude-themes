@@ -1,0 +1,32 @@
+# terafox
+[colors.primary]
+background = "#152528"
+foreground = "#e6eaea"
+
+[colors.cursor]
+cursor = "#e6eaea"
+text = "#152528"
+
+[colors.selection]
+background = "#254147"
+text = "#e6eaea"
+
+[colors.normal]
+black = "#1d3337"
+red = "#e85c51"
+green = "#7aa4a1"
+yellow = "#fda47f"
+blue = "#5a93aa"
+magenta = "#ad5c7c"
+cyan = "#a1cdd8"
+white = "#e6eaea"
+
+[colors.bright]
+black = "#4e5157"
+red = "#e85c51"
+green = "#7aa4a1"
+yellow = "#fda47f"
+blue = "#5a93aa"
+magenta = "#ad5c7c"
+cyan = "#a1cdd8"
+white = "#eeeeee"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bebebe"
+background = "#24272b"
+cursor_bg = "#bebebe"
+cursor_border = "#bebebe"
+cursor_fg = "#24272b"
+selection_bg = "#3e4044"
+selection_fg = "#bebebe"
+ansi = ["#303338", "#ca736c", "#47a477", "#8d9741", "#5794d0", "#9481cc", "#00a2af", "#bebebe"]
+brights = ["#636363", "#ca736c", "#47a477", "#8d9741", "#5794d0", "#9481cc", "#00a2af", "#fffdfb"]
+
+[metadata]
+name = "Penumbra Dark"

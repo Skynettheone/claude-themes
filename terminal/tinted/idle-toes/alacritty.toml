@@ -1,0 +1,32 @@
+# Idle Toes
+[colors.primary]
+background = "#323232"
+foreground = "#c7c7c5"
+
+[colors.cursor]
+cursor = "#c7c7c5"
+text = "#323232"
+
+[colors.selection]
+background = "#535353"
+text = "#c7c7c5"
+
+[colors.normal]
+black = "#323232"
+red = "#d25252"
+green = "#7fe173"
+yellow = "#5eb7f7"
+blue = "#4098ff"
+magenta = "#f57fff"
+cyan = "#bed6ff"
+white = "#c7c7c5"
+
+[colors.bright]
+black = "#797979"
+red = "#f07070"
+green = "#9dff90"
+yellow = "#ffe48b"
+blue = "#5eb7f7"
+magenta = "#ff9dff"
+cyan = "#dcf4ff"
+white = "#ffffff"

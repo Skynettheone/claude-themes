@@ -1,0 +1,23 @@
+{
+  "name": "Mathias",
+  "background": "#000000",
+  "foreground": "#cacaca",
+  "cursorColor": "#cacaca",
+  "selectionBackground": "#555555",
+  "black": "#000000",
+  "brightBlack": "#7c7c7c",
+  "red": "#e52222",
+  "brightRed": "#ff5555",
+  "green": "#a6e32d",
+  "brightGreen": "#55ff55",
+  "yellow": "#5555ff",
+  "brightYellow": "#ffff55",
+  "blue": "#c48dff",
+  "brightBlue": "#5555ff",
+  "purple": "#fa2573",
+  "brightPurple": "#ff55ff",
+  "cyan": "#67d9f0",
+  "brightCyan": "#55ffff",
+  "white": "#cacaca",
+  "brightWhite": "#ffffff"
+}

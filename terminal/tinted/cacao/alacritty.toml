@@ -1,0 +1,32 @@
+# Cacao
+[colors.primary]
+background = "#160f0c"
+foreground = "#e8d6c4"
+
+[colors.cursor]
+cursor = "#e8d6c4"
+text = "#160f0c"
+
+[colors.selection]
+background = "#3a281e"
+text = "#e8d6c4"
+
+[colors.normal]
+black = "#241913"
+red = "#e0705c"
+green = "#9ac97a"
+yellow = "#e8a84a"
+blue = "#a89ad0"
+magenta = "#ce8ab0"
+cyan = "#74c8b0"
+white = "#e8d6c4"
+
+[colors.bright]
+black = "#766052"
+red = "#e0705c"
+green = "#9ac97a"
+yellow = "#e8a84a"
+blue = "#a89ad0"
+magenta = "#ce8ab0"
+cyan = "#74c8b0"
+white = "#f4e6d6"

@@ -1,0 +1,23 @@
+{
+  "name": "Mocha",
+  "background": "#3b3228",
+  "foreground": "#d0c8c6",
+  "cursorColor": "#d0c8c6",
+  "selectionBackground": "#645240",
+  "black": "#534636",
+  "brightBlack": "#7e705a",
+  "red": "#cb6077",
+  "brightRed": "#cb6077",
+  "green": "#beb55b",
+  "brightGreen": "#beb55b",
+  "yellow": "#f4bc87",
+  "brightYellow": "#f4bc87",
+  "blue": "#8ab3b5",
+  "brightBlue": "#8ab3b5",
+  "purple": "#a89bb9",
+  "brightPurple": "#a89bb9",
+  "cyan": "#7bbda4",
+  "brightCyan": "#7bbda4",
+  "white": "#d0c8c6",
+  "brightWhite": "#f5eeeb"
+}

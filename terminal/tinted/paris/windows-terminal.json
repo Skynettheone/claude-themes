@@ -1,0 +1,23 @@
+{
+  "name": "Paris",
+  "background": "#1a0a30",
+  "foreground": "#f7f1ff",
+  "cursorColor": "#f7f1ff",
+  "selectionBackground": "#352649",
+  "black": "#291a3e",
+  "brightBlack": "#c4bdff",
+  "red": "#fc618d",
+  "brightRed": "#fc618d",
+  "green": "#7bd88f",
+  "brightGreen": "#7bd88f",
+  "yellow": "#fce566",
+  "brightYellow": "#fce566",
+  "blue": "#a3f3ff",
+  "brightBlue": "#a3f3ff",
+  "purple": "#c4bdff",
+  "brightPurple": "#c4bdff",
+  "cyan": "#a3f3ff",
+  "brightCyan": "#a3f3ff",
+  "white": "#f7f1ff",
+  "brightWhite": "#f7f1ff"
+}

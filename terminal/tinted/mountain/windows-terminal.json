@@ -1,0 +1,23 @@
+{
+  "name": "Mountain",
+  "background": "#0f0f0f",
+  "foreground": "#cacaca",
+  "cursorColor": "#cacaca",
+  "selectionBackground": "#262626",
+  "black": "#191919",
+  "brightBlack": "#393939",
+  "red": "#ac8a8c",
+  "brightRed": "#c49ea0",
+  "green": "#8aac8b",
+  "brightGreen": "#9ec49f",
+  "yellow": "#aca98a",
+  "brightYellow": "#c4c19e",
+  "blue": "#8f8aac",
+  "brightBlue": "#a39ec4",
+  "purple": "#ac8aac",
+  "brightPurple": "#c49ec4",
+  "cyan": "#8aabac",
+  "brightCyan": "#9ec3c4",
+  "white": "#cacaca",
+  "brightWhite": "#f0f0f0"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4dee9"
+background = "#211e2a"
+cursor_bg = "#e4dee9"
+cursor_border = "#e4dee9"
+cursor_fg = "#211e2a"
+selection_bg = "#3f3951"
+selection_fg = "#e4dee9"
+ansi = ["#2c2737", "#e965a5", "#b1f2a7", "#ebde76", "#95a6f4", "#ff79c6", "#b3f4f3", "#e4dee9"]
+brights = ["#6e6780", "#e965a5", "#b1f2a7", "#ebde76", "#95a6f4", "#ff79c6", "#b3f4f3", "#ffffff"]
+
+[metadata]
+name = "Hardhacker"

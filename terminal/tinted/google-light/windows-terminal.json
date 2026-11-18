@@ -1,0 +1,23 @@
+{
+  "name": "Google Light",
+  "background": "#ffffff",
+  "foreground": "#373b41",
+  "cursorColor": "#373b41",
+  "selectionBackground": "#c5c8c6",
+  "black": "#e0e0e0",
+  "brightBlack": "#b4b7b4",
+  "red": "#cc342b",
+  "brightRed": "#cc342b",
+  "green": "#198844",
+  "brightGreen": "#198844",
+  "yellow": "#fba922",
+  "brightYellow": "#fba922",
+  "blue": "#3971ed",
+  "brightBlue": "#3971ed",
+  "purple": "#a36ac7",
+  "brightPurple": "#a36ac7",
+  "cyan": "#3971ed",
+  "brightCyan": "#3971ed",
+  "white": "#373b41",
+  "brightWhite": "#1d1f21"
+}

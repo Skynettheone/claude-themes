@@ -1,0 +1,32 @@
+# Primer Light
+[colors.primary]
+background = "#fafbfc"
+foreground = "#2f363d"
+
+[colors.cursor]
+cursor = "#2f363d"
+text = "#fafbfc"
+
+[colors.selection]
+background = "#d1d5da"
+text = "#2f363d"
+
+[colors.normal]
+black = "#e1e4e8"
+red = "#d73a49"
+green = "#28a745"
+yellow = "#ffd33d"
+blue = "#0366d6"
+magenta = "#ea4aaa"
+cyan = "#79b8ff"
+white = "#2f363d"
+
+[colors.bright]
+black = "#959da5"
+red = "#d73a49"
+green = "#28a745"
+yellow = "#ffd33d"
+blue = "#0366d6"
+magenta = "#ea4aaa"
+cyan = "#79b8ff"
+white = "#1b1f23"

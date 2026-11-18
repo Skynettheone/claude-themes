@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8c5c4"
+background = "#212224"
+cursor_bg = "#c8c5c4"
+cursor_border = "#c8c5c4"
+cursor_fg = "#212224"
+selection_bg = "#5c4f49"
+selection_fg = "#c8c5c4"
+ansi = ["#000000", "#cf0d17", "#128033", "#4fc2fd", "#006ab3", "#6a2674", "#384563", "#c8c5c4"]
+brights = ["#807672", "#ef7d17", "#b1d130", "#fff11f", "#4fc2fd", "#de0070", "#5c4f49", "#fefffe"]
+
+[metadata]
+name = "Highway"

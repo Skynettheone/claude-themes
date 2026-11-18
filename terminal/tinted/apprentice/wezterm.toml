@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcbcbc"
+background = "#262626"
+cursor_bg = "#bcbcbc"
+cursor_border = "#bcbcbc"
+cursor_fg = "#262626"
+selection_bg = "#3a3a3a"
+selection_fg = "#bcbcbc"
+ansi = ["#303030", "#af5f5f", "#5f875f", "#87875f", "#5f87af", "#5f5f87", "#5f8787", "#bcbcbc"]
+brights = ["#444444", "#ff8700", "#87af87", "#ffffaf", "#87afd7", "#8787af", "#5fafaf", "#ffffff"]
+
+[metadata]
+name = "Apprentice"

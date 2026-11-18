@@ -1,0 +1,23 @@
+{
+  "name": "Blueish",
+  "background": "#182430",
+  "foreground": "#c8e1f8",
+  "cursorColor": "#c8e1f8",
+  "selectionBackground": "#46290a",
+  "black": "#243c54",
+  "brightBlack": "#616d78",
+  "red": "#4ce587",
+  "brightRed": "#4ce587",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#f6cd5c",
+  "brightYellow": "#f6cd5c",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#ff84dd",
+  "brightPurple": "#ff84dd",
+  "cyan": "#5fd1ff",
+  "brightCyan": "#5fd1ff",
+  "white": "#c8e1f8",
+  "brightWhite": "#8f98a0"
+}

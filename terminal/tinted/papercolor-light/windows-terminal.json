@@ -1,0 +1,23 @@
+{
+  "name": "PaperColor Light",
+  "background": "#eeeeee",
+  "foreground": "#444444",
+  "cursorColor": "#444444",
+  "selectionBackground": "#d0d0d0",
+  "black": "#e4e4e4",
+  "brightBlack": "#878787",
+  "red": "#af0000",
+  "brightRed": "#d70000",
+  "green": "#008700",
+  "brightGreen": "#87af00",
+  "yellow": "#5f8700",
+  "brightYellow": "#ff00af",
+  "blue": "#0087af",
+  "brightBlue": "#ff8700",
+  "purple": "#8700af",
+  "brightPurple": "#5fafff",
+  "cyan": "#d75f00",
+  "brightCyan": "#00af00",
+  "white": "#444444",
+  "brightWhite": "#0087af"
+}

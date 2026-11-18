@@ -1,0 +1,13 @@
+[colors]
+foreground = "#232b38"
+background = "#f7f9fc"
+cursor_bg = "#232b38"
+cursor_border = "#232b38"
+cursor_fg = "#f7f9fc"
+selection_bg = "#dde7f1"
+selection_fg = "#232b38"
+ansi = ["#eef4fb", "#b4233d", "#17795e", "#6f6300", "#006fa8", "#a0007d", "#00727e", "#232b38"]
+brights = ["#637287", "#c7354d", "#247b4e", "#7b6500", "#0078b5", "#b5149e", "#007787", "#141d2a"]
+
+[metadata]
+name = "Cerulean Signal Light"

@@ -1,0 +1,23 @@
+{
+  "name": "Wez",
+  "background": "#000000",
+  "foreground": "#aeaeae",
+  "cursorColor": "#aeaeae",
+  "selectionBackground": "#555555",
+  "black": "#000000",
+  "brightBlack": "#727272",
+  "red": "#cc5555",
+  "brightRed": "#ff5555",
+  "green": "#55cc55",
+  "brightGreen": "#55ff55",
+  "yellow": "#5555ff",
+  "brightYellow": "#ffff55",
+  "blue": "#5455cb",
+  "brightBlue": "#5555ff",
+  "purple": "#cc55cc",
+  "brightPurple": "#ff55ff",
+  "cyan": "#7acaca",
+  "brightCyan": "#55ffff",
+  "white": "#aeaeae",
+  "brightWhite": "#ffffff"
+}

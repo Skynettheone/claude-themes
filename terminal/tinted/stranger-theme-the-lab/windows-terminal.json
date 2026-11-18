@@ -1,0 +1,23 @@
+{
+  "name": "Stranger Theme The Lab",
+  "background": "#1a1d26",
+  "foreground": "#e0e5ec",
+  "cursorColor": "#e0e5ec",
+  "selectionBackground": "#3c3f48",
+  "black": "#2e313a",
+  "brightBlack": "#73879c",
+  "red": "#ff4136",
+  "brightRed": "#ff5f54",
+  "green": "#2ecc40",
+  "brightGreen": "#4cea5e",
+  "yellow": "#ffdc00",
+  "brightYellow": "#fffa1e",
+  "blue": "#7fdbff",
+  "brightBlue": "#9df9ff",
+  "purple": "#b10dc9",
+  "brightPurple": "#cf2be7",
+  "cyan": "#39cccc",
+  "brightCyan": "#57eaea",
+  "white": "#e0e5ec",
+  "brightWhite": "#ffffff"
+}

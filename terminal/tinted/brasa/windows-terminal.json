@@ -1,0 +1,23 @@
+{
+  "name": "Brasa",
+  "background": "#1a0f0a",
+  "foreground": "#f0d8c0",
+  "cursorColor": "#f0d8c0",
+  "selectionBackground": "#45261a",
+  "black": "#2b1c14",
+  "brightBlack": "#7a6150",
+  "red": "#f2685a",
+  "brightRed": "#f2685a",
+  "green": "#b8c24a",
+  "brightGreen": "#b8c24a",
+  "yellow": "#f0b23a",
+  "brightYellow": "#f0b23a",
+  "blue": "#9aa6e0",
+  "brightBlue": "#9aa6e0",
+  "purple": "#e68aa2",
+  "brightPurple": "#e68aa2",
+  "cyan": "#6bc8b8",
+  "brightCyan": "#6bc8b8",
+  "white": "#f0d8c0",
+  "brightWhite": "#fbead8"
+}

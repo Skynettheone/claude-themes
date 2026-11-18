@@ -1,0 +1,23 @@
+{
+  "name": "Sequoia Monochrome Light",
+  "background": "#edeef2",
+  "foreground": "#282930",
+  "cursorColor": "#282930",
+  "selectionBackground": "#e2e3e8",
+  "black": "#e2e3e8",
+  "brightBlack": "#9da2ad",
+  "red": "#525666",
+  "brightRed": "#525666",
+  "green": "#2e3038",
+  "brightGreen": "#2e3038",
+  "yellow": "#50535e",
+  "brightYellow": "#50535e",
+  "blue": "#5f6370",
+  "brightBlue": "#5f6370",
+  "purple": "#50535e",
+  "brightPurple": "#50535e",
+  "cyan": "#454752",
+  "brightCyan": "#454752",
+  "white": "#282930",
+  "brightWhite": "#0f1014"
+}

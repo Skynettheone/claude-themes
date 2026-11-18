@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4dfeb"
+background = "#091d30"
+cursor_bg = "#d4dfeb"
+cursor_border = "#d4dfeb"
+cursor_fg = "#091d30"
+selection_bg = "#152c42"
+selection_fg = "#d4dfeb"
+ansi = ["#0b2237", "#d96d65", "#96d2a2", "#f1cc79", "#6fc3ff", "#bf9ef1", "#afdee6", "#d4dfeb"]
+brights = ["#1f364d", "#e59088", "#aeedbb", "#ffe5ad", "#aadaff", "#ffc3e0", "#b6f4ff", "#d4dfeb"]
+
+[metadata]
+name = "Lumina Rayleigh Dark"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0d8c8"
+background = "#13110e"
+cursor_bg = "#e0d8c8"
+cursor_border = "#e0d8c8"
+cursor_fg = "#13110e"
+selection_bg = "#36301e"
+selection_fg = "#e0d8c8"
+ansi = ["#221f14", "#da6e54", "#a8b84a", "#d9a441", "#8aa6c0", "#c28aa8", "#6fc8ae", "#e0d8c8"]
+brights = ["#6e6450", "#da6e54", "#a8b84a", "#d9a441", "#8aa6c0", "#c28aa8", "#6fc8ae", "#f2ead6"]
+
+[metadata]
+name = "Mezcal"

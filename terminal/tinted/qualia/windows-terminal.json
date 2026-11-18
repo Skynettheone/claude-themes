@@ -1,0 +1,23 @@
+{
+  "name": "Qualia",
+  "background": "#101010",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#c0c0c0",
+  "selectionBackground": "#454545",
+  "black": "#454545",
+  "brightBlack": "#454545",
+  "red": "#efa6a2",
+  "brightRed": "#efa6a2",
+  "green": "#80c990",
+  "brightGreen": "#80c990",
+  "yellow": "#e6a3dc",
+  "brightYellow": "#e6a3dc",
+  "blue": "#50cacd",
+  "brightBlue": "#50cacd",
+  "purple": "#e0af85",
+  "brightPurple": "#e0af85",
+  "cyan": "#c8c874",
+  "brightCyan": "#c8c874",
+  "white": "#c0c0c0",
+  "brightWhite": "#454545"
+}

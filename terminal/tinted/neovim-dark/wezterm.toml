@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e2ea"
+background = "#14161b"
+cursor_bg = "#e0e2ea"
+cursor_border = "#e0e2ea"
+cursor_fg = "#14161b"
+selection_bg = "#4f5258"
+selection_fg = "#e0e2ea"
+ansi = ["#07080d", "#ffc0b9", "#b3f6c0", "#fce094", "#a6dbff", "#ffcaff", "#8cf8f7", "#e0e2ea"]
+brights = ["#9b9ea4", "#ffc0b9", "#b3f6c0", "#fce094", "#a6dbff", "#ffcaff", "#8cf8f7", "#eef1f8"]
+
+[metadata]
+name = "Neovim Dark"

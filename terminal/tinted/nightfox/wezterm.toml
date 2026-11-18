@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdcecf"
+background = "#192330"
+cursor_bg = "#cdcecf"
+cursor_border = "#cdcecf"
+cursor_fg = "#192330"
+selection_bg = "#29394f"
+selection_fg = "#cdcecf"
+ansi = ["#212e3f", "#c94f6d", "#81b29a", "#dbc074", "#719cd6", "#9d79d6", "#63cdcf", "#cdcecf"]
+brights = ["#575860", "#c94f6d", "#81b29a", "#dbc074", "#719cd6", "#9d79d6", "#63cdcf", "#e4e4e5"]
+
+[metadata]
+name = "nightfox"

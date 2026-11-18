@@ -1,0 +1,13 @@
+[colors]
+foreground = "#585b5b"
+background = "#ffffff"
+cursor_bg = "#585b5b"
+cursor_border = "#585b5b"
+cursor_fg = "#ffffff"
+selection_bg = "#cbcdcd"
+selection_fg = "#585b5b"
+ansi = ["#e5e6e6", "#d3423e", "#2aa298", "#dac801", "#4876d6", "#403f53", "#08916a", "#585b5b"]
+brights = ["#b1b4b4", "#f76e6e", "#49d0c5", "#dac26b", "#5ca7e4", "#697098", "#00c990", "#011627"]
+
+[metadata]
+name = "Night Owlish Light"

@@ -1,0 +1,23 @@
+{
+  "name": "Apprentice",
+  "background": "#262626",
+  "foreground": "#bcbcbc",
+  "cursorColor": "#bcbcbc",
+  "selectionBackground": "#3a3a3a",
+  "black": "#303030",
+  "brightBlack": "#444444",
+  "red": "#af5f5f",
+  "brightRed": "#ff8700",
+  "green": "#5f875f",
+  "brightGreen": "#87af87",
+  "yellow": "#87875f",
+  "brightYellow": "#ffffaf",
+  "blue": "#5f87af",
+  "brightBlue": "#87afd7",
+  "purple": "#5f5f87",
+  "brightPurple": "#8787af",
+  "cyan": "#5f8787",
+  "brightCyan": "#5fafaf",
+  "white": "#bcbcbc",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9d8d8"
+background = "#231f20"
+cursor_bg = "#d9d8d8"
+cursor_border = "#d9d8d8"
+cursor_fg = "#231f20"
+selection_bg = "#5a5758"
+selection_fg = "#d9d8d8"
+ansi = ["#1c3f95", "#ee2e24", "#00853e", "#ffd204", "#009ddc", "#98005d", "#85cebc", "#d9d8d8"]
+brights = ["#737171", "#ee2e24", "#00853e", "#ffd204", "#009ddc", "#98005d", "#85cebc", "#ffffff"]
+
+[metadata]
+name = "London Tube"

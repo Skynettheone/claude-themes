@@ -1,0 +1,23 @@
+{
+  "name": "Cacao",
+  "background": "#160f0c",
+  "foreground": "#e8d6c4",
+  "cursorColor": "#e8d6c4",
+  "selectionBackground": "#3a281e",
+  "black": "#241913",
+  "brightBlack": "#766052",
+  "red": "#e0705c",
+  "brightRed": "#e0705c",
+  "green": "#9ac97a",
+  "brightGreen": "#9ac97a",
+  "yellow": "#e8a84a",
+  "brightYellow": "#e8a84a",
+  "blue": "#a89ad0",
+  "brightBlue": "#a89ad0",
+  "purple": "#ce8ab0",
+  "brightPurple": "#ce8ab0",
+  "cyan": "#74c8b0",
+  "brightCyan": "#74c8b0",
+  "white": "#e8d6c4",
+  "brightWhite": "#f4e6d6"
+}

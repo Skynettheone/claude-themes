@@ -1,0 +1,32 @@
+# Berlin
+[colors.primary]
+background = "#000000"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#000000"
+
+[colors.selection]
+background = "#181818"
+text = "#cccccc"
+
+[colors.normal]
+black = "#0e0e0e"
+red = "#999999"
+green = "#bbbbbb"
+yellow = "#dddddd"
+blue = "#888888"
+magenta = "#aaaaaa"
+cyan = "#cccccc"
+white = "#cccccc"
+
+[colors.bright]
+black = "#333333"
+red = "#bbbbbb"
+green = "#dddddd"
+yellow = "#ffffff"
+blue = "#aaaaaa"
+magenta = "#cccccc"
+cyan = "#eeeeee"
+white = "#ffffff"

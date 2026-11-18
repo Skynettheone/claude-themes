@@ -1,0 +1,23 @@
+{
+  "name": "Helios",
+  "background": "#1d2021",
+  "foreground": "#d5d5d5",
+  "cursorColor": "#d5d5d5",
+  "selectionBackground": "#53585b",
+  "black": "#383c3e",
+  "brightBlack": "#6f7579",
+  "red": "#d72638",
+  "brightRed": "#d72638",
+  "green": "#88b92d",
+  "brightGreen": "#88b92d",
+  "yellow": "#f19d1a",
+  "brightYellow": "#f19d1a",
+  "blue": "#1e8bac",
+  "brightBlue": "#1e8bac",
+  "purple": "#be4264",
+  "brightPurple": "#be4264",
+  "cyan": "#1ba595",
+  "brightCyan": "#1ba595",
+  "white": "#d5d5d5",
+  "brightWhite": "#e5e5e5"
+}

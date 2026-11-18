@@ -1,0 +1,32 @@
+# Atelier Forest
+[colors.primary]
+background = "#1b1918"
+foreground = "#a8a19f"
+
+[colors.cursor]
+cursor = "#a8a19f"
+text = "#1b1918"
+
+[colors.selection]
+background = "#68615e"
+text = "#a8a19f"
+
+[colors.normal]
+black = "#2c2421"
+red = "#f22c40"
+green = "#7b9726"
+yellow = "#c38418"
+blue = "#407ee7"
+magenta = "#6666ea"
+cyan = "#3d97b8"
+white = "#a8a19f"
+
+[colors.bright]
+black = "#766e6b"
+red = "#f22c40"
+green = "#7b9726"
+yellow = "#c38418"
+blue = "#407ee7"
+magenta = "#6666ea"
+cyan = "#3d97b8"
+white = "#f1efee"

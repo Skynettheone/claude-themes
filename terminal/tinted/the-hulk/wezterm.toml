@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b6b6b1"
+background = "#1b1d1e"
+cursor_bg = "#b6b6b1"
+cursor_border = "#b6b6b1"
+cursor_fg = "#1b1d1e"
+selection_bg = "#505354"
+selection_fg = "#b6b6b1"
+ansi = ["#1b1d1e", "#259d1a", "#13ce2f", "#4f6a95", "#2424f4", "#641e73", "#378ca9", "#b6b6b1"]
+brights = ["#727473", "#8dff2a", "#48ff76", "#3afe15", "#4f6a95", "#72579d", "#3f85a5", "#e5e5e0"]
+
+[metadata]
+name = "The Hulk"

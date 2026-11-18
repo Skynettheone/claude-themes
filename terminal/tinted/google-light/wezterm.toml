@@ -1,0 +1,13 @@
+[colors]
+foreground = "#373b41"
+background = "#ffffff"
+cursor_bg = "#373b41"
+cursor_border = "#373b41"
+cursor_fg = "#ffffff"
+selection_bg = "#c5c8c6"
+selection_fg = "#373b41"
+ansi = ["#e0e0e0", "#cc342b", "#198844", "#fba922", "#3971ed", "#a36ac7", "#3971ed", "#373b41"]
+brights = ["#b4b7b4", "#cc342b", "#198844", "#fba922", "#3971ed", "#a36ac7", "#3971ed", "#1d1f21"]
+
+[metadata]
+name = "Google Light"

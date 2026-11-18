@@ -1,0 +1,22 @@
+# Lumina Polaire Light
+palette = 0=#e7f3f5
+palette = 1=#882322
+palette = 2=#327645
+palette = 3=#965a1c
+palette = 4=#3e5372
+palette = 5=#6754bb
+palette = 6=#06677c
+palette = 7=#17323f
+palette = 8=#cbd7d9
+palette = 9=#63221f
+palette = 10=#1f6133
+palette = 11=#7f4700
+palette = 12=#173e76
+palette = 13=#723a6e
+palette = 14=#005264
+palette = 15=#17323f
+background = #f0f9fa
+foreground = #17323f
+cursor-color = #17323f
+selection-background = #dbe8e9
+selection-foreground = #17323f

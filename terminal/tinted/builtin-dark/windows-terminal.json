@@ -1,0 +1,23 @@
+{
+  "name": "Builtin Dark",
+  "background": "#000000",
+  "foreground": "#a1a1a1",
+  "cursorColor": "#a1a1a1",
+  "selectionBackground": "#555555",
+  "black": "#000000",
+  "brightBlack": "#6e6e6e",
+  "red": "#bb0000",
+  "brightRed": "#ff5555",
+  "green": "#00bb00",
+  "brightGreen": "#55ff55",
+  "yellow": "#5555ff",
+  "brightYellow": "#ffff55",
+  "blue": "#0000bb",
+  "brightBlue": "#5555ff",
+  "purple": "#bb00bb",
+  "brightPurple": "#ff55ff",
+  "cyan": "#00bbbb",
+  "brightCyan": "#55ffff",
+  "white": "#a1a1a1",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# Alucard
+[colors.primary]
+background = "#fffbeb"
+foreground = "#1f1f1f"
+
+[colors.cursor]
+cursor = "#1f1f1f"
+text = "#fffbeb"
+
+[colors.selection]
+background = "#cfcfde"
+text = "#1f1f1f"
+
+[colors.normal]
+black = "#ceccc0"
+red = "#cb3a2a"
+green = "#14710a"
+yellow = "#846e15"
+blue = "#644ac9"
+magenta = "#a3144d"
+cyan = "#036a96"
+white = "#1f1f1f"
+
+[colors.bright]
+black = "#6c664b"
+red = "#d74c3d"
+green = "#198d0c"
+yellow = "#9e841a"
+blue = "#7862d0"
+magenta = "#bf185a"
+cyan = "#047fb4"
+white = "#2c2b31"

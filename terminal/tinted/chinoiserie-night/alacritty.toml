@@ -1,0 +1,32 @@
+# Chinoiserie Night
+[colors.primary]
+background = "#1d1d1d"
+foreground = "#c4cbcf"
+
+[colors.cursor]
+cursor = "#c4cbcf"
+text = "#1d1d1d"
+
+[colors.selection]
+background = "#373737"
+text = "#c4cbcf"
+
+[colors.normal]
+black = "#282828"
+red = "#f07c82"
+green = "#b2cf87"
+yellow = "#f4ce69"
+blue = "#8fb2c9"
+magenta = "#be9db9"
+cyan = "#b0d5df"
+white = "#c4cbcf"
+
+[colors.bright]
+black = "#918072"
+red = "#f07c82"
+green = "#b2cf87"
+yellow = "#f4ce69"
+blue = "#8fb2c9"
+magenta = "#be9db9"
+cyan = "#b0d5df"
+white = "#fffef9"

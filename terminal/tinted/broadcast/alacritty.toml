@@ -1,0 +1,32 @@
+# Broadcast
+[colors.primary]
+background = "#2b2b2b"
+foreground = "#cbcbcb"
+
+[colors.cursor]
+cursor = "#cbcbcb"
+text = "#2b2b2b"
+
+[colors.selection]
+background = "#323232"
+text = "#cbcbcb"
+
+[colors.normal]
+black = "#000000"
+red = "#da4939"
+green = "#519f50"
+yellow = "#9fcef0"
+blue = "#6d9cbe"
+magenta = "#d0d0ff"
+cyan = "#6e9cbe"
+white = "#cbcbcb"
+
+[colors.bright]
+black = "#656565"
+red = "#ff7b6b"
+green = "#83d182"
+yellow = "#ffff7c"
+blue = "#9fcef0"
+magenta = "#ffffff"
+cyan = "#a0cef0"
+white = "#ffffff"

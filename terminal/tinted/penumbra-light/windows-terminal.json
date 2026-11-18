@@ -1,0 +1,23 @@
+{
+  "name": "Penumbra Light",
+  "background": "#fffdfb",
+  "foreground": "#636363",
+  "cursorColor": "#636363",
+  "selectionBackground": "#f2e6d4",
+  "black": "#fff7ed",
+  "brightBlack": "#bebebe",
+  "red": "#ca736c",
+  "brightRed": "#ca736c",
+  "green": "#47a477",
+  "brightGreen": "#47a477",
+  "yellow": "#8d9741",
+  "brightYellow": "#8d9741",
+  "blue": "#5794d0",
+  "brightBlue": "#5794d0",
+  "purple": "#9481cc",
+  "brightPurple": "#9481cc",
+  "cyan": "#00a2af",
+  "brightCyan": "#00a2af",
+  "white": "#636363",
+  "brightWhite": "#24272b"
+}

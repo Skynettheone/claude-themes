@@ -1,0 +1,32 @@
+# Brogrammer
+[colors.primary]
+background = "#131313"
+foreground = "#c1c8d7"
+
+[colors.cursor]
+cursor = "#c1c8d7"
+text = "#131313"
+
+[colors.selection]
+background = "#2a3141"
+text = "#c1c8d7"
+
+[colors.normal]
+black = "#1f1f1f"
+red = "#f71118"
+green = "#2cc55d"
+yellow = "#0f80d5"
+blue = "#2a84d2"
+magenta = "#4e59b7"
+cyan = "#0f80d5"
+white = "#c1c8d7"
+
+[colors.bright]
+black = "#343d50"
+red = "#de342e"
+green = "#1dd260"
+yellow = "#f2bd09"
+blue = "#509bdc"
+magenta = "#524fb9"
+cyan = "#289af0"
+white = "#ffffff"

@@ -1,0 +1,23 @@
+{
+  "name": "Kissa Macchiato",
+  "background": "#1f1c16",
+  "foreground": "#faf0e6",
+  "cursorColor": "#faf0e6",
+  "selectionBackground": "#47443f",
+  "black": "#35322d",
+  "brightBlack": "#b8a48c",
+  "red": "#e87777",
+  "brightRed": "#e87777",
+  "green": "#8cb870",
+  "brightGreen": "#8cb870",
+  "yellow": "#eac67a",
+  "brightYellow": "#eac67a",
+  "blue": "#7fa8d4",
+  "brightBlue": "#7fa8d4",
+  "purple": "#b094cc",
+  "brightPurple": "#b094cc",
+  "cyan": "#6ab8b0",
+  "brightCyan": "#6ab8b0",
+  "white": "#faf0e6",
+  "brightWhite": "#fef4e4"
+}

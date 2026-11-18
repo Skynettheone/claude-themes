@@ -1,0 +1,23 @@
+{
+  "name": "Seti UI",
+  "background": "#151718",
+  "foreground": "#d6d6d6",
+  "cursorColor": "#d6d6d6",
+  "selectionBackground": "#3b758c",
+  "black": "#282a2b",
+  "brightBlack": "#41535b",
+  "red": "#cd3f45",
+  "brightRed": "#cd3f45",
+  "green": "#9fca56",
+  "brightGreen": "#9fca56",
+  "yellow": "#e6cd69",
+  "brightYellow": "#e6cd69",
+  "blue": "#55b5db",
+  "brightBlue": "#55b5db",
+  "purple": "#a074c4",
+  "brightPurple": "#a074c4",
+  "cyan": "#55dbbe",
+  "brightCyan": "#55dbbe",
+  "white": "#d6d6d6",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Grayscale Dark",
+  "background": "#101010",
+  "foreground": "#b9b9b9",
+  "cursorColor": "#b9b9b9",
+  "selectionBackground": "#464646",
+  "black": "#252525",
+  "brightBlack": "#525252",
+  "red": "#7c7c7c",
+  "brightRed": "#7c7c7c",
+  "green": "#8e8e8e",
+  "brightGreen": "#8e8e8e",
+  "yellow": "#a0a0a0",
+  "brightYellow": "#a0a0a0",
+  "blue": "#686868",
+  "brightBlue": "#686868",
+  "purple": "#747474",
+  "brightPurple": "#747474",
+  "cyan": "#868686",
+  "brightCyan": "#868686",
+  "white": "#b9b9b9",
+  "brightWhite": "#f7f7f7"
+}

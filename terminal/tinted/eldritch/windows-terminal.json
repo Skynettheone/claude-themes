@@ -1,0 +1,23 @@
+{
+  "name": "Eldritch",
+  "background": "#212337",
+  "foreground": "#ebfafa",
+  "cursorColor": "#ebfafa",
+  "selectionBackground": "#3b4261",
+  "black": "#323449",
+  "brightBlack": "#7081d0",
+  "red": "#f16c75",
+  "brightRed": "#f89a9d",
+  "green": "#37f499",
+  "brightGreen": "#6fffc1",
+  "yellow": "#f1fc79",
+  "brightYellow": "#f9e9a1",
+  "blue": "#39ddfd",
+  "brightBlue": "#7ae9ff",
+  "purple": "#a48cf2",
+  "brightPurple": "#d4b3ff",
+  "cyan": "#04d1f9",
+  "brightCyan": "#6ce9ff",
+  "white": "#ebfafa",
+  "brightWhite": "#ffffff"
+}

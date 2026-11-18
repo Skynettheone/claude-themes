@@ -1,0 +1,23 @@
+{
+  "name": "Material Darker",
+  "background": "#212121",
+  "foreground": "#eeffff",
+  "cursorColor": "#eeffff",
+  "selectionBackground": "#353535",
+  "black": "#303030",
+  "brightBlack": "#4a4a4a",
+  "red": "#f07178",
+  "brightRed": "#f07178",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#eeffff",
+  "brightWhite": "#ffffff"
+}

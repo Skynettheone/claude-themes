@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfd0d0"
+background = "#2e2e2e"
+cursor_bg = "#cfd0d0"
+cursor_border = "#cfd0d0"
+cursor_fg = "#2e2e2e"
+selection_bg = "#454545"
+selection_fg = "#cfd0d0"
+ansi = ["#2e2e2e", "#fc6d26", "#3eb383", "#db501f", "#db3b21", "#380d75", "#6e49cb", "#cfd0d0"]
+brights = ["#737373", "#ff6517", "#52e9a8", "#fca012", "#db501f", "#441090", "#7d53e7", "#feffff"]
+
+[metadata]
+name = "Lab Fox"

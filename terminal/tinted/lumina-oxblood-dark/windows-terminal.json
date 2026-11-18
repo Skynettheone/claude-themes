@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Oxblood Dark",
+  "background": "#200f16",
+  "foreground": "#e8d6dc",
+  "cursorColor": "#e8d6dc",
+  "selectionBackground": "#301c24",
+  "black": "#26131b",
+  "brightBlack": "#3b262e",
+  "red": "#db6c63",
+  "brightRed": "#e78f86",
+  "green": "#7dc797",
+  "brightGreen": "#9ce0b2",
+  "yellow": "#f9c875",
+  "brightYellow": "#ffe4b8",
+  "blue": "#9ac3f8",
+  "brightBlue": "#c2dcff",
+  "purple": "#bfb6f9",
+  "brightPurple": "#f2d5ff",
+  "cyan": "#6fcad4",
+  "brightCyan": "#8de4ed",
+  "white": "#e8d6dc",
+  "brightWhite": "#e8d6dc"
+}

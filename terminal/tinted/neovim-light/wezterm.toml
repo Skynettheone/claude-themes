@@ -1,0 +1,13 @@
+[colors]
+foreground = "#14161b"
+background = "#e0e2ea"
+cursor_bg = "#14161b"
+cursor_border = "#14161b"
+cursor_fg = "#e0e2ea"
+selection_bg = "#9b9ea4"
+selection_fg = "#14161b"
+ansi = ["#eef1f8", "#590008", "#005523", "#6b5300", "#004c73", "#470045", "#007373", "#14161b"]
+brights = ["#4f5258", "#590008", "#005523", "#6b5300", "#004c73", "#470045", "#007373", "#07080d"]
+
+[metadata]
+name = "Neovim Light"

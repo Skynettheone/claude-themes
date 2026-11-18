@@ -1,0 +1,23 @@
+{
+  "name": "Kanagawa Dragon",
+  "background": "#181616",
+  "foreground": "#c5c9c5",
+  "cursorColor": "#c5c9c5",
+  "selectionBackground": "#393836",
+  "black": "#282727",
+  "brightBlack": "#625e5a",
+  "red": "#c4746e",
+  "brightRed": "#e46876",
+  "green": "#8a9a7b",
+  "brightGreen": "#87a987",
+  "yellow": "#c4b28a",
+  "brightYellow": "#e6c384",
+  "blue": "#8ba4b0",
+  "brightBlue": "#7fb4ca",
+  "purple": "#a292a3",
+  "brightPurple": "#938aa9",
+  "cyan": "#8ea4a2",
+  "brightCyan": "#7aa89f",
+  "white": "#c5c9c5",
+  "brightWhite": "#c5c9c5"
+}

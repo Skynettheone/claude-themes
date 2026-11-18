@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5d5d5"
+background = "#121212"
+cursor_bg = "#d5d5d5"
+cursor_border = "#d5d5d5"
+cursor_fg = "#121212"
+selection_bg = "#bdbdbd"
+selection_fg = "#d5d5d5"
+ansi = ["#929292", "#e27373", "#93b979", "#b1d8f6", "#97bedc", "#e1c0fa", "#00988e", "#d5d5d5"]
+brights = ["#c5c5c5", "#ffa1a1", "#bddeab", "#ffdca0", "#b1d8f6", "#fbdaff", "#1ab2a8", "#ffffff"]
+
+[metadata]
+name = "Jellybeans"

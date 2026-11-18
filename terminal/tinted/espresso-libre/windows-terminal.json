@@ -1,0 +1,23 @@
+{
+  "name": "Espresso Libre",
+  "background": "#2a211c",
+  "foreground": "#b3b7b0",
+  "cursorColor": "#b3b7b0",
+  "selectionBackground": "#545753",
+  "black": "#000000",
+  "brightBlack": "#737772",
+  "red": "#cc0000",
+  "brightRed": "#ef2828",
+  "green": "#1a921c",
+  "brightGreen": "#9aff87",
+  "yellow": "#43a8ed",
+  "brightYellow": "#fffa5c",
+  "blue": "#0066ff",
+  "brightBlue": "#43a8ed",
+  "purple": "#c5656b",
+  "brightPurple": "#ff8089",
+  "cyan": "#05989a",
+  "brightCyan": "#34e2e2",
+  "white": "#b3b7b0",
+  "brightWhite": "#ededec"
+}

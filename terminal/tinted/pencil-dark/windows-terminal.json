@@ -1,0 +1,23 @@
+{
+  "name": "Pencil Dark",
+  "background": "#212121",
+  "foreground": "#b3b3b3",
+  "cursorColor": "#b3b3b3",
+  "selectionBackground": "#424242",
+  "black": "#212121",
+  "brightBlack": "#676767",
+  "red": "#c30771",
+  "brightRed": "#fb007a",
+  "green": "#10a778",
+  "brightGreen": "#5fd7af",
+  "yellow": "#20bbfc",
+  "brightYellow": "#f3e430",
+  "blue": "#008ec4",
+  "brightBlue": "#20bbfc",
+  "purple": "#523c79",
+  "brightPurple": "#6855de",
+  "cyan": "#20a5ba",
+  "brightCyan": "#4fb8cc",
+  "white": "#b3b3b3",
+  "brightWhite": "#f1f1f1"
+}

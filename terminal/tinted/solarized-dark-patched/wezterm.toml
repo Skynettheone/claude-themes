@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0b0"
+background = "#001e26"
+cursor_bg = "#c0c0b0"
+cursor_border = "#c0c0b0"
+cursor_fg = "#001e26"
+selection_bg = "#465a61"
+selection_fg = "#c0c0b0"
+ansi = ["#002731", "#d01b24", "#728905", "#708183", "#2075c7", "#c61b6e", "#259185", "#c0c0b0"]
+brights = ["#6e7c7b", "#bd3612", "#465a61", "#52676f", "#708183", "#5856b9", "#81908f", "#fcf4dc"]
+
+[metadata]
+name = "Solarized Dark Patched"

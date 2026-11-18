@@ -1,0 +1,32 @@
+# Woodland
+[colors.primary]
+background = "#231e18"
+foreground = "#cabcb1"
+
+[colors.cursor]
+cursor = "#cabcb1"
+text = "#231e18"
+
+[colors.selection]
+background = "#48413a"
+text = "#cabcb1"
+
+[colors.normal]
+black = "#302b25"
+red = "#d35c5c"
+green = "#b7ba53"
+yellow = "#e0ac16"
+blue = "#88a4d3"
+magenta = "#bb90e2"
+cyan = "#6eb958"
+white = "#cabcb1"
+
+[colors.bright]
+black = "#9d8b70"
+red = "#d35c5c"
+green = "#b7ba53"
+yellow = "#e0ac16"
+blue = "#88a4d3"
+magenta = "#bb90e2"
+cyan = "#6eb958"
+white = "#e4d4c8"

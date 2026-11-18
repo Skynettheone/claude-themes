@@ -1,0 +1,32 @@
+# nightfox
+[colors.primary]
+background = "#192330"
+foreground = "#cdcecf"
+
+[colors.cursor]
+cursor = "#cdcecf"
+text = "#192330"
+
+[colors.selection]
+background = "#29394f"
+text = "#cdcecf"
+
+[colors.normal]
+black = "#212e3f"
+red = "#c94f6d"
+green = "#81b29a"
+yellow = "#dbc074"
+blue = "#719cd6"
+magenta = "#9d79d6"
+cyan = "#63cdcf"
+white = "#cdcecf"
+
+[colors.bright]
+black = "#575860"
+red = "#c94f6d"
+green = "#81b29a"
+yellow = "#dbc074"
+blue = "#719cd6"
+magenta = "#9d79d6"
+cyan = "#63cdcf"
+white = "#e4e4e5"

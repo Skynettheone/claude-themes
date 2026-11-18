@@ -1,0 +1,32 @@
+# Unikitty Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#6c696e"
+
+[colors.cursor]
+cursor = "#6c696e"
+text = "#ffffff"
+
+[colors.selection]
+background = "#c4c3c5"
+text = "#6c696e"
+
+[colors.normal]
+black = "#e1e1e2"
+red = "#d8137f"
+green = "#17ad98"
+yellow = "#dc8a0e"
+blue = "#775dff"
+magenta = "#aa17e6"
+cyan = "#149bda"
+white = "#6c696e"
+
+[colors.bright]
+black = "#a7a5a8"
+red = "#d8137f"
+green = "#17ad98"
+yellow = "#dc8a0e"
+blue = "#775dff"
+magenta = "#aa17e6"
+cyan = "#149bda"
+white = "#322d34"

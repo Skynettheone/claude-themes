@@ -1,0 +1,32 @@
+# Lumina Vitrail Dark
+[colors.primary]
+background = "#070912"
+foreground = "#f1eee6"
+
+[colors.cursor]
+cursor = "#f1eee6"
+text = "#070912"
+
+[colors.selection]
+background = "#131621"
+text = "#f1eee6"
+
+[colors.normal]
+black = "#0a0d17"
+red = "#ff763b"
+green = "#76d983"
+yellow = "#fbca3f"
+blue = "#7299ff"
+magenta = "#b8acff"
+cyan = "#4de0f7"
+white = "#f1eee6"
+
+[colors.bright]
+black = "#1c1f2b"
+red = "#ffa37f"
+green = "#93f39f"
+yellow = "#ffe6a7"
+blue = "#97b6ff"
+magenta = "#efb2ff"
+cyan = "#abf2ff"
+white = "#f1eee6"

@@ -1,0 +1,23 @@
+{
+  "name": "Chalk",
+  "background": "#151515",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#303030",
+  "black": "#202020",
+  "brightBlack": "#505050",
+  "red": "#fa859c",
+  "brightRed": "#fb9fb1",
+  "green": "#a1bb54",
+  "brightGreen": "#acc267",
+  "yellow": "#ddb26f",
+  "brightYellow": "#eda987",
+  "blue": "#5ab9ed",
+  "brightBlue": "#6fc2ef",
+  "purple": "#db8fea",
+  "brightPurple": "#e1a3ee",
+  "cyan": "#10bcad",
+  "brightCyan": "#12cfc0",
+  "white": "#d0d0d0",
+  "brightWhite": "#f5f5f5"
+}

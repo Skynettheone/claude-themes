@@ -1,0 +1,32 @@
+# Fideloper
+[colors.primary]
+background = "#282f32"
+foreground = "#b1b1a3"
+
+[colors.cursor]
+cursor = "#b1b1a3"
+text = "#282f32"
+
+[colors.selection]
+background = "#092027"
+text = "#b1b1a3"
+
+[colors.normal]
+black = "#282f32"
+red = "#ca1d2c"
+green = "#edb7ab"
+yellow = "#7c84c4"
+blue = "#2e78c1"
+magenta = "#c0226e"
+cyan = "#309185"
+white = "#b1b1a3"
+
+[colors.bright]
+black = "#415050"
+red = "#d35f5a"
+green = "#d35f5a"
+yellow = "#a86571"
+blue = "#7c84c4"
+magenta = "#5b5db2"
+cyan = "#81908f"
+white = "#fcf4de"

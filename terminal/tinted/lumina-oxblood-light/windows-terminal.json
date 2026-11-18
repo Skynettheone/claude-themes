@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Oxblood Light",
+  "background": "#fef2f4",
+  "foreground": "#42222f",
+  "cursorColor": "#42222f",
+  "selectionBackground": "#efdee1",
+  "black": "#fbeaed",
+  "brightBlack": "#deced1",
+  "red": "#9b2827",
+  "brightRed": "#732926",
+  "green": "#237742",
+  "brightGreen": "#0f6131",
+  "yellow": "#a1600a",
+  "brightYellow": "#874e00",
+  "blue": "#3166a6",
+  "brightBlue": "#1c5290",
+  "purple": "#6556a3",
+  "brightPurple": "#683a7d",
+  "cyan": "#087380",
+  "brightCyan": "#005d68",
+  "white": "#42222f",
+  "brightWhite": "#42222f"
+}

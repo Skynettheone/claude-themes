@@ -1,0 +1,23 @@
+{
+  "name": "Chicago Night",
+  "background": "#1e2a24",
+  "foreground": "#a7b8af",
+  "cursorColor": "#a7b8af",
+  "selectionBackground": "#364c40",
+  "black": "#2a3b32",
+  "brightBlack": "#5f7368",
+  "red": "#c60c30",
+  "brightRed": "#c60c30",
+  "green": "#009b3a",
+  "brightGreen": "#009b3a",
+  "yellow": "#f9e300",
+  "brightYellow": "#f9e300",
+  "blue": "#522398",
+  "brightBlue": "#522398",
+  "purple": "#e27ea6",
+  "brightPurple": "#e27ea6",
+  "cyan": "#00a1de",
+  "brightCyan": "#00a1de",
+  "white": "#a7b8af",
+  "brightWhite": "#dbe3de"
+}

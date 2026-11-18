@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Lagoon Light",
+  "background": "#e9fafa",
+  "foreground": "#0b323b",
+  "cursorColor": "#0b323b",
+  "selectionBackground": "#d5e8e8",
+  "black": "#e1f4f4",
+  "brightBlack": "#c5d8d8",
+  "red": "#8f2121",
+  "brightRed": "#682220",
+  "green": "#2e6147",
+  "brightGreen": "#005031",
+  "yellow": "#a1600d",
+  "brightYellow": "#874e00",
+  "blue": "#185ca9",
+  "brightBlue": "#154986",
+  "purple": "#7153b5",
+  "brightPurple": "#72366e",
+  "cyan": "#006e71",
+  "brightCyan": "#00585b",
+  "white": "#0b323b",
+  "brightWhite": "#0b323b"
+}

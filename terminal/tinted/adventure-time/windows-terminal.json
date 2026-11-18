@@ -1,0 +1,23 @@
+{
+  "name": "Adventure Time",
+  "background": "#1e1c44",
+  "foreground": "#cdc3bf",
+  "cursorColor": "#cdc3bf",
+  "selectionBackground": "#4e7bbf",
+  "black": "#050404",
+  "brightBlack": "#7893bf",
+  "red": "#bc0013",
+  "brightRed": "#fc5e59",
+  "green": "#49b117",
+  "brightGreen": "#9dff6e",
+  "yellow": "#1896c6",
+  "brightYellow": "#efc11a",
+  "blue": "#0f49c6",
+  "brightBlue": "#1896c6",
+  "purple": "#665992",
+  "brightPurple": "#9a5952",
+  "cyan": "#6fa497",
+  "brightCyan": "#c8f9f3",
+  "white": "#cdc3bf",
+  "brightWhite": "#f5f4fb"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Firefox Dev",
+  "background": "#0e1011",
+  "foreground": "#a5acae",
+  "cursorColor": "#a5acae",
+  "selectionBackground": "#001e26",
+  "black": "#002731",
+  "brightBlack": "#374d53",
+  "red": "#e63853",
+  "brightRed": "#e1003f",
+  "green": "#5eb83c",
+  "brightGreen": "#1d9000",
+  "yellow": "#006fc0",
+  "brightYellow": "#cc9308",
+  "blue": "#359ddf",
+  "brightBlue": "#006fc0",
+  "purple": "#d75cff",
+  "brightPurple": "#a200da",
+  "cyan": "#4b73a2",
+  "brightCyan": "#005794",
+  "white": "#a5acae",
+  "brightWhite": "#e2e2e2"
+}

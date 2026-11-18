@@ -1,0 +1,23 @@
+{
+  "name": "ShadeSmear Dark",
+  "background": "#232323",
+  "foreground": "#dbdbdb",
+  "cursorColor": "#dbdbdb",
+  "selectionBackground": "#4e4e4e",
+  "black": "#1c1c1c",
+  "brightBlack": "#c0c0c0",
+  "red": "#cc5450",
+  "brightRed": "#cc5450",
+  "green": "#71983b",
+  "brightGreen": "#71983b",
+  "yellow": "#307878",
+  "brightYellow": "#307878",
+  "blue": "#376388",
+  "brightBlue": "#376388",
+  "purple": "#d7ab54",
+  "brightPurple": "#d7ab54",
+  "cyan": "#c57d42",
+  "brightCyan": "#c57d42",
+  "white": "#dbdbdb",
+  "brightWhite": "#1c1c1c"
+}

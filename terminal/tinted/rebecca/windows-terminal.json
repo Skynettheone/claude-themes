@@ -1,0 +1,23 @@
+{
+  "name": "Rebecca",
+  "background": "#292a44",
+  "foreground": "#c3c3d4",
+  "cursorColor": "#c3c3d4",
+  "selectionBackground": "#666699",
+  "black": "#12131d",
+  "brightBlack": "#8585ac",
+  "red": "#dd7655",
+  "brightRed": "#ff91cd",
+  "green": "#04dbb4",
+  "brightGreen": "#00e9c0",
+  "yellow": "#69bffa",
+  "brightYellow": "#fefca8",
+  "blue": "#7aa5ff",
+  "brightBlue": "#69bffa",
+  "purple": "#be9bf8",
+  "brightPurple": "#c07ff8",
+  "cyan": "#56d3c1",
+  "brightCyan": "#8bfce1",
+  "white": "#c3c3d4",
+  "brightWhite": "#f3f2f8"
+}

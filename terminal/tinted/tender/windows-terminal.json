@@ -1,0 +1,23 @@
+{
+  "name": "tender",
+  "background": "#282828",
+  "foreground": "#eeeeee",
+  "cursorColor": "#eeeeee",
+  "selectionBackground": "#484848",
+  "black": "#383838",
+  "brightBlack": "#4c4c4c",
+  "red": "#f43753",
+  "brightRed": "#f43753",
+  "green": "#c9d05c",
+  "brightGreen": "#c9d05c",
+  "yellow": "#ffc24b",
+  "brightYellow": "#ffc24b",
+  "blue": "#b3deef",
+  "brightBlue": "#b3deef",
+  "purple": "#d3b987",
+  "brightPurple": "#d3b987",
+  "cyan": "#73cef4",
+  "brightCyan": "#73cef4",
+  "white": "#eeeeee",
+  "brightWhite": "#feffff"
+}

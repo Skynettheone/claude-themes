@@ -1,0 +1,32 @@
+# Heetch Dark
+[colors.primary]
+background = "#190134"
+foreground = "#bdb6c5"
+
+[colors.cursor]
+cursor = "#bdb6c5"
+text = "#190134"
+
+[colors.selection]
+background = "#5a496e"
+text = "#bdb6c5"
+
+[colors.normal]
+black = "#392551"
+red = "#27d9d5"
+green = "#c33678"
+yellow = "#8f6c97"
+blue = "#bd0152"
+magenta = "#82034c"
+cyan = "#f80059"
+white = "#bdb6c5"
+
+[colors.bright]
+black = "#7b6d8b"
+red = "#27d9d5"
+green = "#c33678"
+yellow = "#8f6c97"
+blue = "#bd0152"
+magenta = "#82034c"
+cyan = "#f80059"
+white = "#feffff"

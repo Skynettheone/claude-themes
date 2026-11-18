@@ -1,0 +1,22 @@
+# Corduroy
+palette = 0=#261e2a
+palette = 1=#e06278
+palette = 2=#4b8686
+palette = 3=#edb392
+palette = 4=#d27f91
+palette = 5=#c285b2
+palette = 6=#e99d90
+palette = 7=#cdc8d0
+palette = 8=#6f6373
+palette = 9=#e06278
+palette = 10=#4b8686
+palette = 11=#edb392
+palette = 12=#d27f91
+palette = 13=#c285b2
+palette = 14=#e99d90
+palette = 15=#504757
+background = #1d1920
+foreground = #cdc8d0
+cursor-color = #cdc8d0
+selection-background = #2e2533
+selection-foreground = #cdc8d0

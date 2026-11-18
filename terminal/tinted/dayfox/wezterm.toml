@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3d2b5a"
+background = "#f6f2ee"
+cursor_bg = "#3d2b5a"
+cursor_border = "#3d2b5a"
+cursor_fg = "#f6f2ee"
+selection_bg = "#d3c7bb"
+selection_fg = "#3d2b5a"
+ansi = ["#dbd1dd", "#a5222f", "#396847", "#ac5402", "#2848a9", "#6e33ce", "#287980", "#3d2b5a"]
+brights = ["#534c45", "#a5222f", "#396847", "#ac5402", "#2848a9", "#6e33ce", "#287980", "#f4ece6"]
+
+[metadata]
+name = "dayfox"

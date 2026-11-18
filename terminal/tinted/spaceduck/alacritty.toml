@@ -1,0 +1,32 @@
+# Spaceduck
+[colors.primary]
+background = "#16172d"
+foreground = "#ecf0c1"
+
+[colors.cursor]
+cursor = "#ecf0c1"
+text = "#16172d"
+
+[colors.selection]
+background = "#30365f"
+text = "#ecf0c1"
+
+[colors.normal]
+black = "#1b1c36"
+red = "#e33400"
+green = "#5ccc96"
+yellow = "#f2ce00"
+blue = "#7a5ccc"
+magenta = "#b3a1e6"
+cyan = "#00a3cc"
+white = "#ecf0c1"
+
+[colors.bright]
+black = "#686f9a"
+red = "#e33400"
+green = "#5ccc96"
+yellow = "#f2ce00"
+blue = "#7a5ccc"
+magenta = "#b3a1e6"
+cyan = "#00a3cc"
+white = "#ffffff"

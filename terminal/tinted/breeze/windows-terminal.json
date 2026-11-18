@@ -1,0 +1,23 @@
+{
+  "name": "Breeze",
+  "background": "#31363b",
+  "foreground": "#d3d7d8",
+  "cursorColor": "#d3d7d8",
+  "selectionBackground": "#7f8c8d",
+  "black": "#31363b",
+  "brightBlack": "#9ba5a6",
+  "red": "#ed1515",
+  "brightRed": "#c0392b",
+  "green": "#11d116",
+  "brightGreen": "#1cdc9a",
+  "yellow": "#3daee9",
+  "brightYellow": "#fdbc4b",
+  "blue": "#1d99f3",
+  "brightBlue": "#3daee9",
+  "purple": "#9b59b6",
+  "brightPurple": "#8e44ad",
+  "cyan": "#1abc9c",
+  "brightCyan": "#16a085",
+  "white": "#d3d7d8",
+  "brightWhite": "#fcfcfc"
+}

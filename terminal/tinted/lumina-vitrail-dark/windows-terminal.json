@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Vitrail Dark",
+  "background": "#070912",
+  "foreground": "#f1eee6",
+  "cursorColor": "#f1eee6",
+  "selectionBackground": "#131621",
+  "black": "#0a0d17",
+  "brightBlack": "#1c1f2b",
+  "red": "#ff763b",
+  "brightRed": "#ffa37f",
+  "green": "#76d983",
+  "brightGreen": "#93f39f",
+  "yellow": "#fbca3f",
+  "brightYellow": "#ffe6a7",
+  "blue": "#7299ff",
+  "brightBlue": "#97b6ff",
+  "purple": "#b8acff",
+  "brightPurple": "#efb2ff",
+  "cyan": "#4de0f7",
+  "brightCyan": "#abf2ff",
+  "white": "#f1eee6",
+  "brightWhite": "#f1eee6"
+}

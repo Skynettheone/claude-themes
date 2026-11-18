@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Olive Dark",
+  "background": "#1a1b0c",
+  "foreground": "#e1dfce",
+  "cursorColor": "#e1dfce",
+  "selectionBackground": "#282918",
+  "black": "#1f200f",
+  "brightBlack": "#323422",
+  "red": "#d3726a",
+  "brightRed": "#e0938c",
+  "green": "#b5d5c6",
+  "brightGreen": "#b5f7da",
+  "yellow": "#ebc27c",
+  "brightYellow": "#ffdea7",
+  "blue": "#a2c4f0",
+  "brightBlue": "#c4ddff",
+  "purple": "#c0baf2",
+  "brightPurple": "#f0bbeb",
+  "cyan": "#8bcfd7",
+  "brightCyan": "#a3e9f2",
+  "white": "#e1dfce",
+  "brightWhite": "#e1dfce"
+}

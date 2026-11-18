@@ -1,0 +1,32 @@
+# Lumina Harbor Light
+[colors.primary]
+background = "#fbf5ec"
+foreground = "#1c2d4f"
+
+[colors.cursor]
+cursor = "#1c2d4f"
+text = "#fbf5ec"
+
+[colors.selection]
+background = "#ebe2d6"
+text = "#1c2d4f"
+
+[colors.normal]
+black = "#f6eee1"
+red = "#8c1c1d"
+green = "#19784d"
+yellow = "#a25f06"
+blue = "#0468a4"
+magenta = "#6758a8"
+cyan = "#046871"
+white = "#1c2d4f"
+
+[colors.bright]
+black = "#dad2c6"
+red = "#651f1d"
+green = "#00623c"
+yellow = "#874e00"
+blue = "#005486"
+magenta = "#713b7d"
+cyan = "#00535a"
+white = "#1c2d4f"

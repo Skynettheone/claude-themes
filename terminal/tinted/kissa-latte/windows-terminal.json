@@ -1,0 +1,23 @@
+{
+  "name": "Kissa Latte",
+  "background": "#f5f4f0",
+  "foreground": "#1f1c16",
+  "cursorColor": "#1f1c16",
+  "selectionBackground": "#d5d2cb",
+  "black": "#e8e7e3",
+  "brightBlack": "#91887d",
+  "red": "#9e3e3e",
+  "brightRed": "#9e3e3e",
+  "green": "#387050",
+  "brightGreen": "#387050",
+  "yellow": "#7d6820",
+  "brightYellow": "#7d6820",
+  "blue": "#3468a8",
+  "brightBlue": "#3468a8",
+  "purple": "#6438a0",
+  "brightPurple": "#6438a0",
+  "cyan": "#287070",
+  "brightCyan": "#287070",
+  "white": "#1f1c16",
+  "brightWhite": "#fefcfa"
+}

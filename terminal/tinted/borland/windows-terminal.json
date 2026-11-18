@@ -1,0 +1,23 @@
+{
+  "name": "Borland",
+  "background": "#0000a4",
+  "foreground": "#d1d1d1",
+  "cursorColor": "#d1d1d1",
+  "selectionBackground": "#7c7c7c",
+  "black": "#4e4e4e",
+  "brightBlack": "#989898",
+  "red": "#ff6b60",
+  "brightRed": "#ffb6b0",
+  "green": "#a7ff60",
+  "brightGreen": "#ceffab",
+  "yellow": "#b5dcfe",
+  "brightYellow": "#ffffcb",
+  "blue": "#96cafd",
+  "brightBlue": "#b5dcfe",
+  "purple": "#ff73fd",
+  "brightPurple": "#ff9cfe",
+  "cyan": "#c6c4fd",
+  "brightCyan": "#dfdffe",
+  "white": "#d1d1d1",
+  "brightWhite": "#ffffff"
+}

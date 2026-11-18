@@ -1,0 +1,23 @@
+{
+  "name": "Eighties",
+  "background": "#2d2d2d",
+  "foreground": "#d3d0c8",
+  "cursorColor": "#d3d0c8",
+  "selectionBackground": "#515151",
+  "black": "#393939",
+  "brightBlack": "#747369",
+  "red": "#f2777a",
+  "brightRed": "#f2777a",
+  "green": "#99cc99",
+  "brightGreen": "#99cc99",
+  "yellow": "#ffcc66",
+  "brightYellow": "#ffcc66",
+  "blue": "#6699cc",
+  "brightBlue": "#6699cc",
+  "purple": "#cc99cc",
+  "brightPurple": "#cc99cc",
+  "cyan": "#66cccc",
+  "brightCyan": "#66cccc",
+  "white": "#d3d0c8",
+  "brightWhite": "#f2f0ec"
+}

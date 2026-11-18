@@ -1,0 +1,32 @@
+# Lumina Aurora Dark
+[colors.primary]
+background = "#041212"
+foreground = "#d6e3e2"
+
+[colors.cursor]
+cursor = "#d6e3e2"
+text = "#041212"
+
+[colors.selection]
+background = "#0f2020"
+text = "#d6e3e2"
+
+[colors.normal]
+black = "#061717"
+red = "#d86f66"
+green = "#6cd79d"
+yellow = "#e9d487"
+blue = "#c5d8ed"
+magenta = "#bf9ef1"
+cyan = "#84d2db"
+white = "#d6e3e2"
+
+[colors.bright]
+black = "#182a2a"
+red = "#e59289"
+green = "#a7eac2"
+yellow = "#ffe791"
+blue = "#d7eaff"
+magenta = "#ffc9f9"
+cyan = "#9decf6"
+white = "#d6e3e2"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0c0"
+background = "#000000"
+cursor_bg = "#c0c0c0"
+cursor_border = "#c0c0c0"
+cursor_fg = "#000000"
+selection_bg = "#555555"
+selection_fg = "#c0c0c0"
+ansi = ["#2a2a2a", "#ff0000", "#00ff00", "#ffff00", "#0000ff", "#ff00ff", "#00ffff", "#c0c0c0"]
+brights = ["#808080", "#ff0000", "#00ff00", "#ffff00", "#0000ff", "#ff00ff", "#00ffff", "#ffffff"]
+
+[metadata]
+name = "Windows NT"

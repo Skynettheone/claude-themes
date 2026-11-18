@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b2afa6"
+background = "#171717"
+cursor_bg = "#b2afa6"
+cursor_border = "#b2afa6"
+cursor_fg = "#171717"
+selection_bg = "#313131"
+selection_fg = "#b2afa6"
+ansi = ["#000000", "#ff605a", "#b1e869", "#a5c7ff", "#5da9f6", "#e86aff", "#82fff6", "#b2afa6"]
+brights = ["#5c5b58", "#f58b7f", "#dcf88f", "#eee5b2", "#a5c7ff", "#ddaaff", "#b6fff9", "#fefffe"]
+
+[metadata]
+name = "Wombat"

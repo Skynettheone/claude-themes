@@ -1,0 +1,32 @@
+# Material Darker
+[colors.primary]
+background = "#212121"
+foreground = "#eeffff"
+
+[colors.cursor]
+cursor = "#eeffff"
+text = "#212121"
+
+[colors.selection]
+background = "#353535"
+text = "#eeffff"
+
+[colors.normal]
+black = "#303030"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#eeffff"
+
+[colors.bright]
+black = "#4a4a4a"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"

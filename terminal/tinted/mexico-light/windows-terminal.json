@@ -1,0 +1,23 @@
+{
+  "name": "Mexico Light",
+  "background": "#f8f8f8",
+  "foreground": "#383838",
+  "cursorColor": "#383838",
+  "selectionBackground": "#d8d8d8",
+  "black": "#e8e8e8",
+  "brightBlack": "#b8b8b8",
+  "red": "#ab4642",
+  "brightRed": "#ab4642",
+  "green": "#538947",
+  "brightGreen": "#538947",
+  "yellow": "#f79a0e",
+  "brightYellow": "#f79a0e",
+  "blue": "#7cafc2",
+  "brightBlue": "#7cafc2",
+  "purple": "#96609e",
+  "brightPurple": "#96609e",
+  "cyan": "#4b8093",
+  "brightCyan": "#4b8093",
+  "white": "#383838",
+  "brightWhite": "#181818"
+}

@@ -1,0 +1,32 @@
+# Gruvbox Dark Medium (Forest)
+[colors.primary]
+background = "#282828"
+foreground = "#d5c4a1"
+
+[colors.cursor]
+cursor = "#d5c4a1"
+text = "#282828"
+
+[colors.selection]
+background = "#504945"
+text = "#d5c4a1"
+
+[colors.normal]
+black = "#3c3836"
+red = "#fb4934"
+green = "#b8bb26"
+yellow = "#fabd2f"
+blue = "#b8bb26"
+magenta = "#96bda2"
+cyan = "#5f6c1f"
+white = "#d5c4a1"
+
+[colors.bright]
+black = "#665c50"
+red = "#fb4934"
+green = "#b8bb26"
+yellow = "#fabd2f"
+blue = "#b8bb26"
+magenta = "#96bda2"
+cyan = "#5f6c1f"
+white = "#fbf1c7"

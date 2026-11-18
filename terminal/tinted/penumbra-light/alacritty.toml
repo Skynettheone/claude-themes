@@ -1,0 +1,32 @@
+# Penumbra Light
+[colors.primary]
+background = "#fffdfb"
+foreground = "#636363"
+
+[colors.cursor]
+cursor = "#636363"
+text = "#fffdfb"
+
+[colors.selection]
+background = "#f2e6d4"
+text = "#636363"
+
+[colors.normal]
+black = "#fff7ed"
+red = "#ca736c"
+green = "#47a477"
+yellow = "#8d9741"
+blue = "#5794d0"
+magenta = "#9481cc"
+cyan = "#00a2af"
+white = "#636363"
+
+[colors.bright]
+black = "#bebebe"
+red = "#ca736c"
+green = "#47a477"
+yellow = "#8d9741"
+blue = "#5794d0"
+magenta = "#9481cc"
+cyan = "#00a2af"
+white = "#24272b"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dcdcdc"
+background = "#0d0d17"
+cursor_bg = "#dcdcdc"
+cursor_border = "#dcdcdc"
+cursor_fg = "#0d0d17"
+selection_bg = "#7f7f7f"
+selection_fg = "#dcdcdc"
+ansi = ["#4c4c4c", "#f12d52", "#08cd7d", "#6095fe", "#3081df", "#fe2a6c", "#09c87a", "#dcdcdc"]
+brights = ["#9e9e9e", "#f16c85", "#0ae78d", "#fefb67", "#6095fe", "#ff78a2", "#0ae78d", "#ffffff"]
+
+[metadata]
+name = "Nocturnal Winter"

@@ -1,0 +1,23 @@
+{
+  "name": "Forest Blue",
+  "background": "#051519",
+  "foreground": "#b8b1a9",
+  "cursorColor": "#b8b1a9",
+  "selectionBackground": "#3d3d3d",
+  "black": "#333333",
+  "brightBlack": "#666361",
+  "red": "#f8818e",
+  "brightRed": "#fb3d66",
+  "green": "#92d3a2",
+  "brightGreen": "#6bb48d",
+  "yellow": "#39a7a2",
+  "brightYellow": "#2fc859",
+  "blue": "#8ed0ce",
+  "brightBlue": "#39a7a2",
+  "purple": "#5e468c",
+  "brightPurple": "#7e62b3",
+  "cyan": "#31658c",
+  "brightCyan": "#6096bf",
+  "white": "#b8b1a9",
+  "brightWhite": "#e2d8cd"
+}

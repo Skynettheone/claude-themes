@@ -1,0 +1,32 @@
+# Mona Lisa
+[colors.primary]
+background = "#110b0d"
+foreground = "#dab14e"
+
+[colors.cursor]
+cursor = "#dab14e"
+text = "#110b0d"
+
+[colors.selection]
+background = "#874227"
+text = "#dab14e"
+
+[colors.normal]
+black = "#341a0d"
+red = "#9b281b"
+green = "#626132"
+yellow = "#9eb2b3"
+blue = "#515b5c"
+magenta = "#9b1d29"
+cyan = "#588056"
+white = "#dab14e"
+
+[colors.bright]
+black = "#a26734"
+red = "#ff4230"
+green = "#b3b163"
+yellow = "#ff9565"
+blue = "#9eb2b3"
+magenta = "#ff5b6a"
+cyan = "#89cc8e"
+white = "#ffe597"

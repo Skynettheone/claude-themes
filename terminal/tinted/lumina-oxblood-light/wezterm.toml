@@ -1,0 +1,13 @@
+[colors]
+foreground = "#42222f"
+background = "#fef2f4"
+cursor_bg = "#42222f"
+cursor_border = "#42222f"
+cursor_fg = "#fef2f4"
+selection_bg = "#efdee1"
+selection_fg = "#42222f"
+ansi = ["#fbeaed", "#9b2827", "#237742", "#a1600a", "#3166a6", "#6556a3", "#087380", "#42222f"]
+brights = ["#deced1", "#732926", "#0f6131", "#874e00", "#1c5290", "#683a7d", "#005d68", "#42222f"]
+
+[metadata]
+name = "Lumina Oxblood Light"

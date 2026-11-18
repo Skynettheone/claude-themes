@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5c5c5"
+background = "#181818"
+cursor_bg = "#c5c5c5"
+cursor_border = "#c5c5c5"
+cursor_fg = "#181818"
+selection_bg = "#4a4a4a"
+selection_fg = "#c5c5c5"
+ansi = ["#242424", "#d61b15", "#59a413", "#0855fe", "#053a8c", "#e40038", "#2594e0", "#c5c5c5"]
+brights = ["#737373", "#fb1b18", "#6ac118", "#fdc70e", "#0855fe", "#fb004f", "#3ea7fc", "#eeeeee"]
+
+[metadata]
+name = "Elementary"

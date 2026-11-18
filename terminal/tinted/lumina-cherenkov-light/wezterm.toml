@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1f2e53"
+background = "#f5f8ff"
+cursor_bg = "#1f2e53"
+cursor_border = "#1f2e53"
+cursor_fg = "#f5f8ff"
+selection_bg = "#e2e6ef"
+selection_fg = "#1f2e53"
+ansi = ["#edf1fb", "#a32224", "#227a3e", "#a35f00", "#0a4fcc", "#7849c1", "#087181", "#1f2e53"]
+brights = ["#d1d5df", "#792825", "#07652c", "#874e00", "#1d448f", "#793474", "#005c69", "#1f2e53"]
+
+[metadata]
+name = "Lumina Cherenkov Light"

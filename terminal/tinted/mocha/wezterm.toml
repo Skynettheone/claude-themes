@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0c8c6"
+background = "#3b3228"
+cursor_bg = "#d0c8c6"
+cursor_border = "#d0c8c6"
+cursor_fg = "#3b3228"
+selection_bg = "#645240"
+selection_fg = "#d0c8c6"
+ansi = ["#534636", "#cb6077", "#beb55b", "#f4bc87", "#8ab3b5", "#a89bb9", "#7bbda4", "#d0c8c6"]
+brights = ["#7e705a", "#cb6077", "#beb55b", "#f4bc87", "#8ab3b5", "#a89bb9", "#7bbda4", "#f5eeeb"]
+
+[metadata]
+name = "Mocha"

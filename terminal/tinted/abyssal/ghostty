@@ -1,0 +1,22 @@
+# Abyssal
+palette = 0=#1b2b34
+palette = 1=#ff7518
+palette = 2=#39aa62
+palette = 3=#ffcc00
+palette = 4=#01a0e4
+palette = 5=#ab5ccb
+palette = 6=#40e0d0
+palette = 7=#e0e4e7
+palette = 8=#4f5b66
+palette = 9=#feac57
+palette = 10=#4ce070
+palette = 11=#ffee50
+palette = 12=#4b97c8
+palette = 13=#ba8efa
+palette = 14=#20b2aa
+palette = 15=#f7f7ff
+background = #000000
+foreground = #e0e4e7
+cursor-color = #e0e4e7
+selection-background = #343d46
+selection-foreground = #e0e4e7

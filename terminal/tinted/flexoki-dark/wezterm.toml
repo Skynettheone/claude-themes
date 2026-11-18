@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cecdc3"
+background = "#100f0f"
+cursor_bg = "#cecdc3"
+cursor_border = "#cecdc3"
+cursor_fg = "#100f0f"
+selection_bg = "#282726"
+selection_fg = "#cecdc3"
+ansi = ["#1c1b1a", "#d14d41", "#879a39", "#d0a215", "#4385be", "#8b7ec8", "#3aa99f", "#cecdc3"]
+brights = ["#575653", "#af3029", "#ad8301", "#bc5215", "#24837b", "#205ea6", "#66800b", "#fffcf0"]
+
+[metadata]
+name = "Flexoki Dark"

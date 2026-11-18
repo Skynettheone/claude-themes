@@ -1,0 +1,13 @@
+[colors]
+foreground = "#98c1a3"
+background = "#131f1f"
+cursor_bg = "#98c1a3"
+cursor_border = "#98c1a3"
+cursor_fg = "#131f1f"
+selection_bg = "#273d3c"
+selection_fg = "#98c1a3"
+ansi = ["#213132", "#d7586e", "#59d678", "#dfe754", "#4ed2d2", "#a874e0", "#76dbd2", "#98c1a3"]
+brights = ["#3e5c53", "#d7586e", "#59d678", "#dfe754", "#4ed2d2", "#a874e0", "#76dbd2", "#aacbcb"]
+
+[metadata]
+name = "Valua"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdb6c5"
+background = "#190134"
+cursor_bg = "#bdb6c5"
+cursor_border = "#bdb6c5"
+cursor_fg = "#190134"
+selection_bg = "#5a496e"
+selection_fg = "#bdb6c5"
+ansi = ["#392551", "#27d9d5", "#c33678", "#8f6c97", "#bd0152", "#82034c", "#f80059", "#bdb6c5"]
+brights = ["#7b6d8b", "#27d9d5", "#c33678", "#8f6c97", "#bd0152", "#82034c", "#f80059", "#feffff"]
+
+[metadata]
+name = "Heetch Dark"

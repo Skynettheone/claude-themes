@@ -1,0 +1,23 @@
+{
+  "name": "IC-Orange-PPL",
+  "background": "#262626",
+  "foreground": "#d9a971",
+  "cursorColor": "#d9a971",
+  "selectionBackground": "#6a4e29",
+  "black": "#000000",
+  "brightBlack": "#8f6c41",
+  "red": "#c03900",
+  "brightRed": "#ff8b67",
+  "green": "#a3a900",
+  "brightGreen": "#f6ff3f",
+  "yellow": "#ffbd54",
+  "brightYellow": "#ffe36e",
+  "blue": "#bd6c00",
+  "brightBlue": "#ffbd54",
+  "purple": "#fb5d00",
+  "brightPurple": "#fc874f",
+  "cyan": "#f79400",
+  "brightCyan": "#c59752",
+  "white": "#d9a971",
+  "brightWhite": "#f9f9fe"
+}

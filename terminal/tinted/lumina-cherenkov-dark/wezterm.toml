@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d7e7f5"
+background = "#021129"
+cursor_bg = "#d7e7f5"
+cursor_border = "#d7e7f5"
+cursor_fg = "#021129"
+selection_bg = "#0a1f3b"
+selection_fg = "#d7e7f5"
+ansi = ["#031530", "#db6c64", "#9ad8a6", "#ead293", "#4ca1ff", "#c7aefe", "#8fe7fd", "#d7e7f5"]
+brights = ["#142946", "#e79088", "#b2f3bf", "#ffe6a4", "#90bbee", "#ffcefa", "#bff2ff", "#d7e7f5"]
+
+[metadata]
+name = "Lumina Cherenkov Dark"

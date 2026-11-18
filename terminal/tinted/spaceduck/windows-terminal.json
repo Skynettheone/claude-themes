@@ -1,0 +1,23 @@
+{
+  "name": "Spaceduck",
+  "background": "#16172d",
+  "foreground": "#ecf0c1",
+  "cursorColor": "#ecf0c1",
+  "selectionBackground": "#30365f",
+  "black": "#1b1c36",
+  "brightBlack": "#686f9a",
+  "red": "#e33400",
+  "brightRed": "#e33400",
+  "green": "#5ccc96",
+  "brightGreen": "#5ccc96",
+  "yellow": "#f2ce00",
+  "brightYellow": "#f2ce00",
+  "blue": "#7a5ccc",
+  "brightBlue": "#7a5ccc",
+  "purple": "#b3a1e6",
+  "brightPurple": "#b3a1e6",
+  "cyan": "#00a3cc",
+  "brightCyan": "#00a3cc",
+  "white": "#ecf0c1",
+  "brightWhite": "#ffffff"
+}

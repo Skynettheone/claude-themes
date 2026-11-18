@@ -1,0 +1,32 @@
+# Ocote
+[colors.primary]
+background = "#14100c"
+foreground = "#e7dcc6"
+
+[colors.cursor]
+cursor = "#e7dcc6"
+text = "#14100c"
+
+[colors.selection]
+background = "#3a2e1c"
+text = "#e7dcc6"
+
+[colors.normal]
+black = "#211b13"
+red = "#e8635a"
+green = "#7dc97a"
+yellow = "#e8b43a"
+blue = "#82a6e0"
+magenta = "#c58ae0"
+cyan = "#6dd8c8"
+white = "#e7dcc6"
+
+[colors.bright]
+black = "#6b6253"
+red = "#e8635a"
+green = "#7dc97a"
+yellow = "#e8b43a"
+blue = "#82a6e0"
+magenta = "#c58ae0"
+cyan = "#6dd8c8"
+white = "#faf6ec"

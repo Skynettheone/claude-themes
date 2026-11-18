@@ -1,0 +1,23 @@
+{
+  "name": "Chicago Day",
+  "background": "#e8f0ea",
+  "foreground": "#364c40",
+  "cursorColor": "#364c40",
+  "selectionBackground": "#b9d0c3",
+  "black": "#d1e0d7",
+  "brightBlack": "#8a9a91",
+  "red": "#c60c30",
+  "brightRed": "#c60c30",
+  "green": "#009b3a",
+  "brightGreen": "#009b3a",
+  "yellow": "#968400",
+  "brightYellow": "#968400",
+  "blue": "#522398",
+  "brightBlue": "#522398",
+  "purple": "#e27ea6",
+  "brightPurple": "#e27ea6",
+  "cyan": "#00a1de",
+  "brightCyan": "#00a1de",
+  "white": "#364c40",
+  "brightWhite": "#1e2a24"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a1a1a1"
+background = "#000000"
+cursor_bg = "#a1a1a1"
+cursor_border = "#a1a1a1"
+cursor_fg = "#000000"
+selection_bg = "#555555"
+selection_fg = "#a1a1a1"
+ansi = ["#000000", "#bb0000", "#00bb00", "#5555ff", "#0000bb", "#bb00bb", "#00bbbb", "#a1a1a1"]
+brights = ["#6e6e6e", "#ff5555", "#55ff55", "#ffff55", "#5555ff", "#ff55ff", "#55ffff", "#ffffff"]
+
+[metadata]
+name = "Builtin Dark"

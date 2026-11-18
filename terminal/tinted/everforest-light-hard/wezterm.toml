@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5c6a72"
+background = "#fffbef"
+cursor_bg = "#5c6a72"
+cursor_border = "#5c6a72"
+cursor_fg = "#fffbef"
+selection_bg = "#edeada"
+selection_fg = "#5c6a72"
+ansi = ["#f8f5e4", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#5c6a72"]
+brights = ["#939f91", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#272e33"]
+
+[metadata]
+name = "Everforest Light (Hard)"

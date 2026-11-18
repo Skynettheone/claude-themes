@@ -1,0 +1,32 @@
+# PaperColor Light
+[colors.primary]
+background = "#eeeeee"
+foreground = "#444444"
+
+[colors.cursor]
+cursor = "#444444"
+text = "#eeeeee"
+
+[colors.selection]
+background = "#d0d0d0"
+text = "#444444"
+
+[colors.normal]
+black = "#e4e4e4"
+red = "#af0000"
+green = "#008700"
+yellow = "#5f8700"
+blue = "#0087af"
+magenta = "#8700af"
+cyan = "#d75f00"
+white = "#444444"
+
+[colors.bright]
+black = "#878787"
+red = "#d70000"
+green = "#87af00"
+yellow = "#ff00af"
+blue = "#ff8700"
+magenta = "#5fafff"
+cyan = "#00af00"
+white = "#0087af"

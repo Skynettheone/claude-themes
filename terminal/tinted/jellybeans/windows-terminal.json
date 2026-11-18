@@ -1,0 +1,23 @@
+{
+  "name": "Jellybeans",
+  "background": "#121212",
+  "foreground": "#d5d5d5",
+  "cursorColor": "#d5d5d5",
+  "selectionBackground": "#bdbdbd",
+  "black": "#929292",
+  "brightBlack": "#c5c5c5",
+  "red": "#e27373",
+  "brightRed": "#ffa1a1",
+  "green": "#93b979",
+  "brightGreen": "#bddeab",
+  "yellow": "#b1d8f6",
+  "brightYellow": "#ffdca0",
+  "blue": "#97bedc",
+  "brightBlue": "#b1d8f6",
+  "purple": "#e1c0fa",
+  "brightPurple": "#fbdaff",
+  "cyan": "#00988e",
+  "brightCyan": "#1ab2a8",
+  "white": "#d5d5d5",
+  "brightWhite": "#ffffff"
+}

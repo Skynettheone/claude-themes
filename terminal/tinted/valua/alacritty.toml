@@ -1,0 +1,32 @@
+# Valua
+[colors.primary]
+background = "#131f1f"
+foreground = "#98c1a3"
+
+[colors.cursor]
+cursor = "#98c1a3"
+text = "#131f1f"
+
+[colors.selection]
+background = "#273d3c"
+text = "#98c1a3"
+
+[colors.normal]
+black = "#213132"
+red = "#d7586e"
+green = "#59d678"
+yellow = "#dfe754"
+blue = "#4ed2d2"
+magenta = "#a874e0"
+cyan = "#76dbd2"
+white = "#98c1a3"
+
+[colors.bright]
+black = "#3e5c53"
+red = "#d7586e"
+green = "#59d678"
+yellow = "#dfe754"
+blue = "#4ed2d2"
+magenta = "#a874e0"
+cyan = "#76dbd2"
+white = "#aacbcb"

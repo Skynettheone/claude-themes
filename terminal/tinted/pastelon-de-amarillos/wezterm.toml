@@ -1,0 +1,13 @@
+[colors]
+foreground = "#432c3b"
+background = "#fff4d6"
+cursor_bg = "#432c3b"
+cursor_border = "#432c3b"
+cursor_fg = "#fff4d6"
+selection_bg = "#d69b45"
+selection_fg = "#432c3b"
+ansi = ["#f2d083", "#a63d4a", "#327056", "#846600", "#365f91", "#784a78", "#276e6c", "#432c3b"]
+brights = ["#80616b", "#a86e00", "#007b78", "#007b4e", "#9b3395", "#87301f", "#005eb8", "#1c0f20"]
+
+[metadata]
+name = "Pastelón de Amarillos"

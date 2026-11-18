@@ -1,0 +1,23 @@
+{
+  "name": "carbonfox",
+  "background": "#161616",
+  "foreground": "#f2f4f8",
+  "cursorColor": "#f2f4f8",
+  "selectionBackground": "#353535",
+  "black": "#252525",
+  "brightBlack": "#484848",
+  "red": "#ee5396",
+  "brightRed": "#ee5396",
+  "green": "#25be6a",
+  "brightGreen": "#25be6a",
+  "yellow": "#08bdba",
+  "brightYellow": "#08bdba",
+  "blue": "#78a9ff",
+  "brightBlue": "#78a9ff",
+  "purple": "#be95ff",
+  "brightPurple": "#be95ff",
+  "cyan": "#33b1ff",
+  "brightCyan": "#33b1ff",
+  "white": "#f2f4f8",
+  "brightWhite": "#e4e4e5"
+}

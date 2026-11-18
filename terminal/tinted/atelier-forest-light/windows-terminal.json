@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Forest Light",
+  "background": "#f1efee",
+  "foreground": "#68615e",
+  "cursorColor": "#68615e",
+  "selectionBackground": "#a8a19f",
+  "black": "#e6e2e0",
+  "brightBlack": "#9c9491",
+  "red": "#f22c40",
+  "brightRed": "#f22c40",
+  "green": "#7b9726",
+  "brightGreen": "#7b9726",
+  "yellow": "#c38418",
+  "brightYellow": "#c38418",
+  "blue": "#407ee7",
+  "brightBlue": "#407ee7",
+  "purple": "#6666ea",
+  "brightPurple": "#6666ea",
+  "cyan": "#3d97b8",
+  "brightCyan": "#3d97b8",
+  "white": "#68615e",
+  "brightWhite": "#1b1918"
+}

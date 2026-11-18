@@ -1,0 +1,22 @@
+# Lichen Chartreuse Dark
+palette = 0=#1c1e1a
+palette = 1=#e28b82
+palette = 2=#83bda5
+palette = 3=#b2d084
+palette = 4=#78adc4
+palette = 5=#bfa6d4
+palette = 6=#9cc6c9
+palette = 7=#e0e5da
+palette = 8=#899282
+palette = 9=#e28b82
+palette = 10=#cfe4ae
+palette = 11=#d5ad73
+palette = 12=#a3b8c2
+palette = 13=#d2a0b2
+palette = 14=#97c9c9
+palette = 15=#fcfcfa
+background = #151613
+foreground = #e0e5da
+cursor-color = #e0e5da
+selection-background = #3e5123
+selection-foreground = #e0e5da

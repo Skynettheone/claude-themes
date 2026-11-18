@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a8a8a8"
+background = "#0f0a05"
+cursor_bg = "#a8a8a8"
+cursor_border = "#a8a8a8"
+cursor_fg = "#0f0a05"
+selection_bg = "#666666"
+selection_fg = "#a8a8a8"
+ansi = ["#000000", "#b6204a", "#00a600", "#0000ff", "#246db2", "#b200b2", "#00a6b2", "#a8a8a8"]
+brights = ["#7c7c7c", "#e50000", "#86a83e", "#e5e500", "#0000ff", "#e500e5", "#00e5e5", "#e5e5e5"]
+
+[metadata]
+name = "Hipster Green"

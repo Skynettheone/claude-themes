@@ -1,0 +1,13 @@
+[colors]
+foreground = "#474752"
+background = "#fafafa"
+cursor_bg = "#474752"
+cursor_border = "#474752"
+cursor_fg = "#fafafa"
+selection_bg = "#acb1b9"
+selection_fg = "#474752"
+ansi = ["#e3e5e8", "#db7070", "#7c9f4b", "#ebcc1a", "#6587bf", "#b870ce", "#509c93", "#474752"]
+brights = ["#9197a1", "#db7070", "#7c9f4b", "#ebcc1a", "#6587bf", "#b870ce", "#509c93", "#2e2e38"]
+
+[metadata]
+name = "Edge Light"

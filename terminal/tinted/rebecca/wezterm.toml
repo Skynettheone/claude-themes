@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c3c3d4"
+background = "#292a44"
+cursor_bg = "#c3c3d4"
+cursor_border = "#c3c3d4"
+cursor_fg = "#292a44"
+selection_bg = "#666699"
+selection_fg = "#c3c3d4"
+ansi = ["#12131d", "#dd7655", "#04dbb4", "#69bffa", "#7aa5ff", "#be9bf8", "#56d3c1", "#c3c3d4"]
+brights = ["#8585ac", "#ff91cd", "#00e9c0", "#fefca8", "#69bffa", "#c07ff8", "#8bfce1", "#f3f2f8"]
+
+[metadata]
+name = "Rebecca"

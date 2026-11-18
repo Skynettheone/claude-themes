@@ -1,0 +1,32 @@
+# Google Dark
+[colors.primary]
+background = "#1d1f21"
+foreground = "#c5c8c6"
+
+[colors.cursor]
+cursor = "#c5c8c6"
+text = "#1d1f21"
+
+[colors.selection]
+background = "#373b41"
+text = "#c5c8c6"
+
+[colors.normal]
+black = "#282a2e"
+red = "#cc342b"
+green = "#198844"
+yellow = "#fba922"
+blue = "#3971ed"
+magenta = "#a36ac7"
+cyan = "#3971ed"
+white = "#c5c8c6"
+
+[colors.bright]
+black = "#969896"
+red = "#cc342b"
+green = "#198844"
+yellow = "#fba922"
+blue = "#3971ed"
+magenta = "#a36ac7"
+cyan = "#3971ed"
+white = "#ffffff"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dee0ef"
+background = "#151726"
+cursor_bg = "#dee0ef"
+cursor_border = "#dee0ef"
+cursor_fg = "#151726"
+selection_bg = "#1c1e2d"
+selection_fg = "#dee0ef"
+ansi = ["#1c1e2d", "#ee8679", "#5ba2d0", "#a78bfa", "#94b8ff", "#a78bfa", "#f8d2c9", "#dee0ef"]
+brights = ["#6b6d7c", "#ee8679", "#5ba2d0", "#a78bfa", "#94b8ff", "#a78bfa", "#f8d2c9", "#151726"]
+
+[metadata]
+name = "Serendipity Midnight"

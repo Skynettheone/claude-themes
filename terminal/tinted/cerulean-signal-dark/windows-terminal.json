@@ -1,0 +1,23 @@
+{
+  "name": "Cerulean Signal Dark",
+  "background": "#101722",
+  "foreground": "#dce6f2",
+  "cursorColor": "#dce6f2",
+  "selectionBackground": "#173a5a",
+  "black": "#131c29",
+  "brightBlack": "#8fa0b5",
+  "red": "#ff8a9a",
+  "brightRed": "#ff9cac",
+  "green": "#70e1b0",
+  "brightGreen": "#8be7bd",
+  "yellow": "#e2c85f",
+  "brightYellow": "#f4dc76",
+  "blue": "#7dd3ff",
+  "brightBlue": "#9adfff",
+  "purple": "#ff74d4",
+  "brightPurple": "#ff8bdd",
+  "cyan": "#58d9df",
+  "brightCyan": "#72e7eb",
+  "white": "#dce6f2",
+  "brightWhite": "#f7f9fc"
+}

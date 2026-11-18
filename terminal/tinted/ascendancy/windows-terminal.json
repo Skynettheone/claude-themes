@@ -1,0 +1,23 @@
+{
+  "name": "Ascendancy",
+  "background": "#282828",
+  "foreground": "#d5c7a1",
+  "cursorColor": "#d5c7a1",
+  "selectionBackground": "#504945",
+  "black": "#212f3d",
+  "brightBlack": "#928374",
+  "red": "#d05000",
+  "brightRed": "#d05000",
+  "green": "#b8bb26",
+  "brightGreen": "#b8bb26",
+  "yellow": "#ffcc1b",
+  "brightYellow": "#ffcc1b",
+  "blue": "#458588",
+  "brightBlue": "#458588",
+  "purple": "#fabd2f",
+  "brightPurple": "#fabd2f",
+  "cyan": "#8f3f71",
+  "brightCyan": "#8f3f71",
+  "white": "#d5c7a1",
+  "brightWhite": "#fbf1c7"
+}

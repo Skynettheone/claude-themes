@@ -1,0 +1,13 @@
+[colors]
+foreground = "#afafaf"
+background = "#0f1115"
+cursor_bg = "#afafaf"
+cursor_border = "#afafaf"
+cursor_fg = "#0f1115"
+selection_bg = "#676767"
+selection_fg = "#afafaf"
+ansi = ["#101116", "#ff567f", "#00ff9b", "#6871ff", "#00b0fe", "#d47bfe", "#75c1fe", "#afafaf"]
+brights = ["#7f7f7f", "#ff6d67", "#5ff967", "#fefb67", "#6871ff", "#d582eb", "#5ffdff", "#feffff"]
+
+[metadata]
+name = "Blue Matrix"

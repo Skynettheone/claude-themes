@@ -1,0 +1,32 @@
+# Noche
+[colors.primary]
+background = "#0c0e16"
+foreground = "#cbd4ec"
+
+[colors.cursor]
+cursor = "#cbd4ec"
+text = "#0c0e16"
+
+[colors.selection]
+background = "#232a40"
+text = "#cbd4ec"
+
+[colors.normal]
+black = "#181c2c"
+red = "#e2727e"
+green = "#7cc596"
+yellow = "#d8c062"
+blue = "#7aa0e8"
+magenta = "#b79ae0"
+cyan = "#6dd8d0"
+white = "#cbd4ec"
+
+[colors.bright]
+black = "#5a6178"
+red = "#e2727e"
+green = "#7cc596"
+yellow = "#d8c062"
+blue = "#7aa0e8"
+magenta = "#b79ae0"
+cyan = "#6dd8d0"
+white = "#e6ecfa"

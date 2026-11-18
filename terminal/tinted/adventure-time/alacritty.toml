@@ -1,0 +1,32 @@
+# Adventure Time
+[colors.primary]
+background = "#1e1c44"
+foreground = "#cdc3bf"
+
+[colors.cursor]
+cursor = "#cdc3bf"
+text = "#1e1c44"
+
+[colors.selection]
+background = "#4e7bbf"
+text = "#cdc3bf"
+
+[colors.normal]
+black = "#050404"
+red = "#bc0013"
+green = "#49b117"
+yellow = "#1896c6"
+blue = "#0f49c6"
+magenta = "#665992"
+cyan = "#6fa497"
+white = "#cdc3bf"
+
+[colors.bright]
+black = "#7893bf"
+red = "#fc5e59"
+green = "#9dff6e"
+yellow = "#efc11a"
+blue = "#1896c6"
+magenta = "#9a5952"
+cyan = "#c8f9f3"
+white = "#f5f4fb"

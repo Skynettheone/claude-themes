@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Ember Dark",
+  "background": "#171511",
+  "foreground": "#e4ddd0",
+  "cursorColor": "#e4ddd0",
+  "selectionBackground": "#25231e",
+  "black": "#1c1a15",
+  "brightBlack": "#2f2d28",
+  "red": "#cb7870",
+  "brightRed": "#da9890",
+  "green": "#a9cc97",
+  "brightGreen": "#c5e5b5",
+  "yellow": "#e5cc88",
+  "brightYellow": "#ffe6a2",
+  "blue": "#94bedc",
+  "brightBlue": "#b0d7f4",
+  "purple": "#bbb5e3",
+  "brightPurple": "#f0bcdf",
+  "cyan": "#91c7cd",
+  "brightCyan": "#aae1e7",
+  "white": "#e4ddd0",
+  "brightWhite": "#e4ddd0"
+}

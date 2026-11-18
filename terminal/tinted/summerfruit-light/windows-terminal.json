@@ -1,0 +1,23 @@
+{
+  "name": "Summerfruit Light",
+  "background": "#ffffff",
+  "foreground": "#101010",
+  "cursorColor": "#101010",
+  "selectionBackground": "#d0d0d0",
+  "black": "#e0e0e0",
+  "brightBlack": "#b0b0b0",
+  "red": "#ff0086",
+  "brightRed": "#ff0086",
+  "green": "#00c918",
+  "brightGreen": "#00c918",
+  "yellow": "#aba800",
+  "brightYellow": "#aba800",
+  "blue": "#3777e6",
+  "brightBlue": "#3777e6",
+  "purple": "#ad00a1",
+  "brightPurple": "#ad00a1",
+  "cyan": "#1faaaa",
+  "brightCyan": "#1faaaa",
+  "white": "#101010",
+  "brightWhite": "#202020"
+}

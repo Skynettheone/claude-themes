@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Seaside Light",
+  "background": "#f4fbf4",
+  "foreground": "#5e6e5e",
+  "cursorColor": "#5e6e5e",
+  "selectionBackground": "#8ca68c",
+  "black": "#cfe8cf",
+  "brightBlack": "#809980",
+  "red": "#e6193c",
+  "brightRed": "#e6193c",
+  "green": "#29a329",
+  "brightGreen": "#29a329",
+  "yellow": "#98981b",
+  "brightYellow": "#98981b",
+  "blue": "#3d62f5",
+  "brightBlue": "#3d62f5",
+  "purple": "#ad2bee",
+  "brightPurple": "#ad2bee",
+  "cyan": "#1999b3",
+  "brightCyan": "#1999b3",
+  "white": "#5e6e5e",
+  "brightWhite": "#131513"
+}

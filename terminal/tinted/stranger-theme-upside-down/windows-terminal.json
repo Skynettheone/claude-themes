@@ -1,0 +1,23 @@
+{
+  "name": "Stranger Theme Upside Down",
+  "background": "#0d1117",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#f8f8f2",
+  "selectionBackground": "#2a3c4a",
+  "black": "#21252b",
+  "brightBlack": "#7a8495",
+  "red": "#e06c75",
+  "brightRed": "#fe8a93",
+  "green": "#98c379",
+  "brightGreen": "#b6e197",
+  "yellow": "#e5c07b",
+  "brightYellow": "#ffde99",
+  "blue": "#61afef",
+  "brightBlue": "#7fcdff",
+  "purple": "#c678dd",
+  "brightPurple": "#e496fb",
+  "cyan": "#56b6c2",
+  "brightCyan": "#74d4e0",
+  "white": "#f8f8f2",
+  "brightWhite": "#ffffff"
+}

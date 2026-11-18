@@ -1,0 +1,23 @@
+{
+  "name": "Da One Paper",
+  "background": "#faf0dc",
+  "foreground": "#181818",
+  "cursorColor": "#181818",
+  "selectionBackground": "#888888",
+  "black": "#c8c8c8",
+  "brightBlack": "#585858",
+  "red": "#de5d6e",
+  "brightRed": "#de5d6e",
+  "green": "#76a85d",
+  "brightGreen": "#76a85d",
+  "yellow": "#b3684f",
+  "brightYellow": "#b3684f",
+  "blue": "#5890f8",
+  "brightBlue": "#5890f8",
+  "purple": "#c173d1",
+  "brightPurple": "#c173d1",
+  "cyan": "#64b5a7",
+  "brightCyan": "#64b5a7",
+  "white": "#181818",
+  "brightWhite": "#000000"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Lichen Chartreuse Light",
+  "background": "#f5f7f2",
+  "foreground": "#2d302b",
+  "cursorColor": "#2d302b",
+  "selectionBackground": "#cfe4ae",
+  "black": "#ecefe7",
+  "brightBlack": "#687161",
+  "red": "#a34740",
+  "brightRed": "#a34740",
+  "green": "#2f7462",
+  "brightGreen": "#506b29",
+  "yellow": "#506b29",
+  "brightYellow": "#875e20",
+  "blue": "#356e8a",
+  "brightBlue": "#3b6d86",
+  "purple": "#6e5689",
+  "brightPurple": "#8a4f67",
+  "cyan": "#356569",
+  "brightCyan": "#3f6464",
+  "white": "#2d302b",
+  "brightWhite": "#151613"
+}

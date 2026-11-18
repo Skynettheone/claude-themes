@@ -1,0 +1,23 @@
+{
+  "name": "Hacktober",
+  "background": "#141414",
+  "foreground": "#bfbdb7",
+  "cursorColor": "#bfbdb7",
+  "selectionBackground": "#2c2b2a",
+  "black": "#191918",
+  "brightBlack": "#5d5b59",
+  "red": "#b34538",
+  "brightRed": "#b33323",
+  "green": "#587744",
+  "brightGreen": "#42824a",
+  "yellow": "#5389c5",
+  "brightYellow": "#c75a22",
+  "blue": "#206ec5",
+  "brightBlue": "#5389c5",
+  "purple": "#864651",
+  "brightPurple": "#e795a5",
+  "cyan": "#ac9166",
+  "brightCyan": "#ebc587",
+  "white": "#bfbdb7",
+  "brightWhite": "#ffffff"
+}

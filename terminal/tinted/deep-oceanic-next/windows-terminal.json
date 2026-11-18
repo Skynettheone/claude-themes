@@ -1,0 +1,23 @@
+{
+  "name": "Deep Oceanic Next",
+  "background": "#001c1f",
+  "foreground": "#d4e1e8",
+  "cursorColor": "#d4e1e8",
+  "selectionBackground": "#003640",
+  "black": "#002931",
+  "brightBlack": "#004852",
+  "red": "#d3464d",
+  "brightRed": "#ff6670",
+  "green": "#63b784",
+  "brightGreen": "#72e1a6",
+  "yellow": "#f3b863",
+  "brightYellow": "#ffe08a",
+  "blue": "#568ccf",
+  "brightBlue": "#5caeff",
+  "purple": "#8b66d6",
+  "brightPurple": "#b788ff",
+  "cyan": "#4fb7ae",
+  "brightCyan": "#4de3e3",
+  "white": "#d4e1e8",
+  "brightWhite": "#f2f7f9"
+}

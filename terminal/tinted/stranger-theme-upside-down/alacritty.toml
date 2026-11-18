@@ -1,0 +1,32 @@
+# Stranger Theme Upside Down
+[colors.primary]
+background = "#0d1117"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#f8f8f2"
+text = "#0d1117"
+
+[colors.selection]
+background = "#2a3c4a"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#21252b"
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#c678dd"
+cyan = "#56b6c2"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#7a8495"
+red = "#fe8a93"
+green = "#b6e197"
+yellow = "#ffde99"
+blue = "#7fcdff"
+magenta = "#e496fb"
+cyan = "#74d4e0"
+white = "#ffffff"

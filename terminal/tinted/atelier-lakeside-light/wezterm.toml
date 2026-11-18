@@ -1,0 +1,13 @@
+[colors]
+foreground = "#516d7b"
+background = "#ebf8ff"
+cursor_bg = "#516d7b"
+cursor_border = "#516d7b"
+cursor_fg = "#ebf8ff"
+selection_bg = "#7ea2b4"
+selection_fg = "#516d7b"
+ansi = ["#c1e4f6", "#d22d72", "#568c3b", "#8a8a0f", "#257fad", "#6b6bb8", "#2d8f6f", "#516d7b"]
+brights = ["#7195a8", "#d22d72", "#568c3b", "#8a8a0f", "#257fad", "#6b6bb8", "#2d8f6f", "#161b1d"]
+
+[metadata]
+name = "Atelier Lakeside Light"

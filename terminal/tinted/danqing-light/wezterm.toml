@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5a605d"
+background = "#fcfefd"
+cursor_bg = "#5a605d"
+cursor_border = "#5a605d"
+cursor_fg = "#fcfefd"
+selection_bg = "#e0f0ef"
+selection_fg = "#5a605d"
+ansi = ["#ecf6f2", "#f9906f", "#8ab361", "#f0c239", "#b0a4e3", "#cca4e3", "#30dff3", "#5a605d"]
+brights = ["#cad8d2", "#f9906f", "#8ab361", "#f0c239", "#b0a4e3", "#cca4e3", "#30dff3", "#2d302f"]
+
+[metadata]
+name = "DanQing Light"

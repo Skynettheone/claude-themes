@@ -1,0 +1,32 @@
+# Birds Of Paradise
+[colors.primary]
+background = "#2a1e1d"
+foreground = "#cdbe9b"
+
+[colors.cursor]
+cursor = "#cdbe9b"
+text = "#2a1e1d"
+
+[colors.selection]
+background = "#9a6b49"
+text = "#cdbe9b"
+
+[colors.normal]
+black = "#573d25"
+red = "#be2d26"
+green = "#6ba08a"
+yellow = "#b8d3ed"
+blue = "#5a86ac"
+magenta = "#ab80a6"
+cyan = "#74a5ac"
+white = "#cdbe9b"
+
+[colors.bright]
+black = "#ab8664"
+red = "#e84526"
+green = "#94d7ba"
+yellow = "#d0d04f"
+blue = "#b8d3ed"
+magenta = "#d09dca"
+cyan = "#92ced6"
+white = "#fff9d4"

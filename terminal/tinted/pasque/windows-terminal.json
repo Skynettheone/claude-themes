@@ -1,0 +1,23 @@
+{
+  "name": "Pasque",
+  "background": "#271c3a",
+  "foreground": "#dedcdf",
+  "cursorColor": "#dedcdf",
+  "selectionBackground": "#3e2d5c",
+  "black": "#100323",
+  "brightBlack": "#5d5766",
+  "red": "#a92258",
+  "brightRed": "#a92258",
+  "green": "#c6914b",
+  "brightGreen": "#c6914b",
+  "yellow": "#804ead",
+  "brightYellow": "#804ead",
+  "blue": "#8e7dc6",
+  "brightBlue": "#8e7dc6",
+  "purple": "#953b9d",
+  "brightPurple": "#953b9d",
+  "cyan": "#7263aa",
+  "brightCyan": "#7263aa",
+  "white": "#dedcdf",
+  "brightWhite": "#bbaadd"
+}

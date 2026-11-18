@@ -1,0 +1,22 @@
+# Aftertaerm
+palette = 0=#303234
+palette = 1=#ff8878
+palette = 2=#b4fb73
+palette = 3=#fffcb7
+palette = 4=#8bbce5
+palette = 5=#ffb2fe
+palette = 6=#a2e1f8
+palette = 7=#f0f0f0
+palette = 8=#6f6f6f
+palette = 9=#fe978b
+palette = 10=#d6fcba
+palette = 11=#fffed5
+palette = 12=#c2e3ff
+palette = 13=#ffc6ff
+palette = 14=#c0e9f8
+palette = 15=#ffffff
+background = #26282a
+foreground = #f0f0f0
+cursor-color = #f0f0f0
+selection-background = #3c3e41
+selection-foreground = #f0f0f0

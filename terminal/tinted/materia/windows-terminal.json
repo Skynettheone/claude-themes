@@ -1,0 +1,23 @@
+{
+  "name": "Materia",
+  "background": "#263238",
+  "foreground": "#cdd3de",
+  "cursorColor": "#cdd3de",
+  "selectionBackground": "#37474f",
+  "black": "#2c393f",
+  "brightBlack": "#707880",
+  "red": "#ec5f67",
+  "brightRed": "#ec5f67",
+  "green": "#8bd649",
+  "brightGreen": "#8bd649",
+  "yellow": "#ffcc00",
+  "brightYellow": "#ffcc00",
+  "blue": "#89ddff",
+  "brightBlue": "#89ddff",
+  "purple": "#82aaff",
+  "brightPurple": "#82aaff",
+  "cyan": "#80cbc4",
+  "brightCyan": "#80cbc4",
+  "white": "#cdd3de",
+  "brightWhite": "#ffffff"
+}

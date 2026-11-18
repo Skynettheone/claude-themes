@@ -1,0 +1,32 @@
+# Humanoid dark
+[colors.primary]
+background = "#232629"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#f8f8f2"
+text = "#232629"
+
+[colors.selection]
+background = "#484e54"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#333b3d"
+red = "#f11235"
+green = "#02d849"
+yellow = "#ffb627"
+blue = "#00a6fb"
+magenta = "#f15ee3"
+cyan = "#0dd9d6"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#60615d"
+red = "#f11235"
+green = "#02d849"
+yellow = "#ffb627"
+blue = "#00a6fb"
+magenta = "#f15ee3"
+cyan = "#0dd9d6"
+white = "#fcfcfc"

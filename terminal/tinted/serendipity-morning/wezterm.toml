@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3f4363"
+background = "#f6f7fb"
+cursor_bg = "#3f4363"
+cursor_border = "#3f4363"
+cursor_fg = "#f6f7fb"
+selection_bg = "#eaebee"
+selection_fg = "#3f4363"
+ansi = ["#eaebee", "#c25a4d", "#2f7aab", "#785fd0", "#6288d8", "#785fd0", "#e58678", "#3f4363"]
+brights = ["#6d7296", "#c25a4d", "#2f7aab", "#785fd0", "#6288d8", "#785fd0", "#e58678", "#f6f7fb"]
+
+[metadata]
+name = "Serendipity Morning"

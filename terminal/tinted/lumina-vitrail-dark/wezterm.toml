@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f1eee6"
+background = "#070912"
+cursor_bg = "#f1eee6"
+cursor_border = "#f1eee6"
+cursor_fg = "#070912"
+selection_bg = "#131621"
+selection_fg = "#f1eee6"
+ansi = ["#0a0d17", "#ff763b", "#76d983", "#fbca3f", "#7299ff", "#b8acff", "#4de0f7", "#f1eee6"]
+brights = ["#1c1f2b", "#ffa37f", "#93f39f", "#ffe6a7", "#97b6ff", "#efb2ff", "#abf2ff", "#f1eee6"]
+
+[metadata]
+name = "Lumina Vitrail Dark"

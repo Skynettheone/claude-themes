@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1d1d1"
+background = "#000000"
+cursor_bg = "#d1d1d1"
+cursor_border = "#d1d1d1"
+cursor_fg = "#000000"
+selection_bg = "#7c7c7c"
+selection_fg = "#d1d1d1"
+ansi = ["#4e4e4e", "#ff6b60", "#a7ff60", "#b5dcfe", "#96cafd", "#ff73fd", "#c6c4fd", "#d1d1d1"]
+brights = ["#989898", "#ffb6b0", "#ceffab", "#ffffcb", "#b5dcfe", "#ff9cfe", "#dfdffe", "#ffffff"]
+
+[metadata]
+name = "Builtin Pastel Dark"

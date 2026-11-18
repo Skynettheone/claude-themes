@@ -1,0 +1,23 @@
+{
+  "name": "Bluloco Light",
+  "background": "#f7f7f7",
+  "foreground": "#38383a",
+  "cursorColor": "#38383a",
+  "selectionBackground": "#dddee8",
+  "black": "#cbccd4",
+  "brightBlack": "#a6a7ae",
+  "red": "#c80d41",
+  "brightRed": "#fb496d",
+  "green": "#208839",
+  "brightGreen": "#34b253",
+  "yellow": "#1085d9",
+  "brightYellow": "#b79326",
+  "blue": "#1d44dd",
+  "brightBlue": "#1085d9",
+  "purple": "#6d1bed",
+  "brightPurple": "#c00cb2",
+  "cyan": "#1e4d7a",
+  "brightCyan": "#5a7fac",
+  "white": "#38383a",
+  "brightWhite": "#1c1d21"
+}

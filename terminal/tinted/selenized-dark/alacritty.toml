@@ -1,0 +1,32 @@
+# selenized-dark
+[colors.primary]
+background = "#103c48"
+foreground = "#adbcbc"
+
+[colors.cursor]
+cursor = "#adbcbc"
+text = "#103c48"
+
+[colors.selection]
+background = "#2d5b69"
+text = "#adbcbc"
+
+[colors.normal]
+black = "#184956"
+red = "#fa5750"
+green = "#75b938"
+yellow = "#dbb32d"
+blue = "#4695f7"
+magenta = "#af88eb"
+cyan = "#41c7b9"
+white = "#adbcbc"
+
+[colors.bright]
+black = "#72898f"
+red = "#fa5750"
+green = "#75b938"
+yellow = "#dbb32d"
+blue = "#4695f7"
+magenta = "#af88eb"
+cyan = "#41c7b9"
+white = "#cad8d9"

@@ -1,0 +1,32 @@
+# Kanagawa Dragon
+[colors.primary]
+background = "#181616"
+foreground = "#c5c9c5"
+
+[colors.cursor]
+cursor = "#c5c9c5"
+text = "#181616"
+
+[colors.selection]
+background = "#393836"
+text = "#c5c9c5"
+
+[colors.normal]
+black = "#282727"
+red = "#c4746e"
+green = "#8a9a7b"
+yellow = "#c4b28a"
+blue = "#8ba4b0"
+magenta = "#a292a3"
+cyan = "#8ea4a2"
+white = "#c5c9c5"
+
+[colors.bright]
+black = "#625e5a"
+red = "#e46876"
+green = "#87a987"
+yellow = "#e6c384"
+blue = "#7fb4ca"
+magenta = "#938aa9"
+cyan = "#7aa89f"
+white = "#c5c9c5"

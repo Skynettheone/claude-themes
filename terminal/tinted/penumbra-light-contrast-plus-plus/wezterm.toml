@@ -1,0 +1,13 @@
+[colors]
+foreground = "#636363"
+background = "#fffdfb"
+cursor_bg = "#636363"
+cursor_border = "#636363"
+cursor_fg = "#fffdfb"
+selection_bg = "#f2e6d4"
+selection_fg = "#636363"
+ansi = ["#fff7ed", "#f58c81", "#54c794", "#a9b852", "#6eb2fd", "#b69cf6", "#00c4d7", "#636363"]
+brights = ["#dedede", "#f58c81", "#54c794", "#a9b852", "#6eb2fd", "#b69cf6", "#00c4d7", "#0d0f13"]
+
+[metadata]
+name = "Penumbra Light Contrast Plus Plus"

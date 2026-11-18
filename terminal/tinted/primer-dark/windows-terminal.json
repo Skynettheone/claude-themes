@@ -1,0 +1,23 @@
+{
+  "name": "Primer Dark",
+  "background": "#010409",
+  "foreground": "#b1bac4",
+  "cursorColor": "#b1bac4",
+  "selectionBackground": "#30363d",
+  "black": "#21262d",
+  "brightBlack": "#484f58",
+  "red": "#ff7b72",
+  "brightRed": "#ff7b72",
+  "green": "#3fb950",
+  "brightGreen": "#3fb950",
+  "yellow": "#d29922",
+  "brightYellow": "#d29922",
+  "blue": "#58a6ff",
+  "brightBlue": "#58a6ff",
+  "purple": "#f778ba",
+  "brightPurple": "#f778ba",
+  "cyan": "#a5d6ff",
+  "brightCyan": "#a5d6ff",
+  "white": "#b1bac4",
+  "brightWhite": "#f0f6fc"
+}

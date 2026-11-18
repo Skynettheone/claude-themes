@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b08ae6"
+background = "#000000"
+cursor_bg = "#b08ae6"
+cursor_border = "#b08ae6"
+cursor_fg = "#000000"
+selection_bg = "#432d59"
+selection_fg = "#b08ae6"
+ansi = ["#231a40", "#a82ee6", "#4595e6", "#f29df2", "#4136d9", "#7e5ce6", "#40dfff", "#b08ae6"]
+brights = ["#593380", "#a82ee6", "#4595e6", "#f29df2", "#4136d9", "#7e5ce6", "#40dfff", "#a366ff"]
+
+[metadata]
+name = "Dark Violet"

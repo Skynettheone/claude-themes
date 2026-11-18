@@ -1,0 +1,32 @@
+# Gruvbox dark, pale
+[colors.primary]
+background = "#262626"
+foreground = "#dab997"
+
+[colors.cursor]
+cursor = "#dab997"
+text = "#262626"
+
+[colors.selection]
+background = "#4e4e4e"
+text = "#dab997"
+
+[colors.normal]
+black = "#3a3a3a"
+red = "#d75f5f"
+green = "#afaf00"
+yellow = "#ffaf00"
+blue = "#83adad"
+magenta = "#d485ad"
+cyan = "#85ad85"
+white = "#dab997"
+
+[colors.bright]
+black = "#8a8a8a"
+red = "#d75f5f"
+green = "#afaf00"
+yellow = "#ffaf00"
+blue = "#83adad"
+magenta = "#d485ad"
+cyan = "#85ad85"
+white = "#ebdbb2"

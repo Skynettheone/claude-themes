@@ -1,0 +1,23 @@
+{
+  "name": "IC-Green-PPL",
+  "background": "#2c2c2c",
+  "foreground": "#add5b6",
+  "cursorColor": "#add5b6",
+  "selectionBackground": "#025c02",
+  "black": "#014401",
+  "brightBlack": "#3b843e",
+  "red": "#fe2635",
+  "brightRed": "#b4fa5c",
+  "green": "#41a638",
+  "brightGreen": "#aefa86",
+  "yellow": "#2efaeb",
+  "brightYellow": "#dafa87",
+  "blue": "#2ec3b9",
+  "brightBlue": "#2efaeb",
+  "purple": "#50a096",
+  "brightPurple": "#50fafa",
+  "cyan": "#3ca078",
+  "brightCyan": "#3cfac8",
+  "white": "#add5b6",
+  "brightWhite": "#e0f1dc"
+}

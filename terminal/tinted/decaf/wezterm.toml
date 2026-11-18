@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#2d2d2d"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#2d2d2d"
+selection_bg = "#515151"
+selection_fg = "#cccccc"
+ansi = ["#393939", "#ff7f7b", "#beda78", "#ffd67c", "#90bee1", "#efb3f7", "#bed6ff", "#cccccc"]
+brights = ["#777777", "#ff7f7b", "#beda78", "#ffd67c", "#90bee1", "#efb3f7", "#bed6ff", "#ffffff"]
+
+[metadata]
+name = "Decaf"

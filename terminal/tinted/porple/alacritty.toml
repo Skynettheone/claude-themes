@@ -1,0 +1,32 @@
+# Porple
+[colors.primary]
+background = "#292c36"
+foreground = "#d8d8d8"
+
+[colors.cursor]
+cursor = "#d8d8d8"
+text = "#292c36"
+
+[colors.selection]
+background = "#474160"
+text = "#d8d8d8"
+
+[colors.normal]
+black = "#333344"
+red = "#f84547"
+green = "#95c76f"
+yellow = "#efa16b"
+blue = "#8485ce"
+magenta = "#b74989"
+cyan = "#64878f"
+white = "#d8d8d8"
+
+[colors.bright]
+black = "#65568a"
+red = "#f84547"
+green = "#95c76f"
+yellow = "#efa16b"
+blue = "#8485ce"
+magenta = "#b74989"
+cyan = "#64878f"
+white = "#f8f8f8"

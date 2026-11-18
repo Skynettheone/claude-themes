@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3d3cd"
+background = "#1b1d1e"
+cursor_bg = "#d3d3cd"
+cursor_border = "#d3d3cd"
+cursor_fg = "#1b1d1e"
+selection_bg = "#505354"
+selection_fg = "#d3d3cd"
+ansi = ["#1b1d1e", "#e60712", "#e22828", "#1d4fff", "#2b3fff", "#2435db", "#3255ff", "#d3d3cd"]
+brights = ["#7b7d7c", "#ff0325", "#ff3238", "#fe3935", "#1d4fff", "#737bff", "#6083ff", "#fefff9"]
+
+[metadata]
+name = "Spiderman"

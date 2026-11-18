@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a6afb8"
+background = "#18262f"
+cursor_bg = "#a6afb8"
+cursor_border = "#a6afb8"
+cursor_fg = "#18262f"
+selection_bg = "#586875"
+selection_fg = "#a6afb8"
+ansi = ["#222e38", "#ef5253", "#7cc844", "#e4b51c", "#33b5e1", "#a363d5", "#52cbb0", "#a6afb8"]
+brights = ["#667581", "#ef5253", "#7cc844", "#e4b51c", "#33b5e1", "#a363d5", "#52cbb0", "#f5f7fa"]
+
+[metadata]
+name = "Solar Flare"

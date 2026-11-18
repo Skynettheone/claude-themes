@@ -1,0 +1,32 @@
+# Mezcal
+[colors.primary]
+background = "#13110e"
+foreground = "#e0d8c8"
+
+[colors.cursor]
+cursor = "#e0d8c8"
+text = "#13110e"
+
+[colors.selection]
+background = "#36301e"
+text = "#e0d8c8"
+
+[colors.normal]
+black = "#221f14"
+red = "#da6e54"
+green = "#a8b84a"
+yellow = "#d9a441"
+blue = "#8aa6c0"
+magenta = "#c28aa8"
+cyan = "#6fc8ae"
+white = "#e0d8c8"
+
+[colors.bright]
+black = "#6e6450"
+red = "#da6e54"
+green = "#a8b84a"
+yellow = "#d9a441"
+blue = "#8aa6c0"
+magenta = "#c28aa8"
+cyan = "#6fc8ae"
+white = "#f2ead6"

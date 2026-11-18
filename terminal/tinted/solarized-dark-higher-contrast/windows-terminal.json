@@ -1,0 +1,23 @@
+{
+  "name": "Solarized Dark Higher Contrast",
+  "background": "#001e26",
+  "foreground": "#aec2ba",
+  "cursorColor": "#aec2ba",
+  "selectionBackground": "#006388",
+  "black": "#002731",
+  "brightBlack": "#3a8298",
+  "red": "#d01b24",
+  "brightRed": "#f4153b",
+  "green": "#6bbe6c",
+  "brightGreen": "#50ee84",
+  "yellow": "#178dc7",
+  "brightYellow": "#b17e28",
+  "blue": "#2075c7",
+  "brightBlue": "#178dc7",
+  "purple": "#c61b6e",
+  "brightPurple": "#e14d8e",
+  "cyan": "#259185",
+  "brightCyan": "#00b29e",
+  "white": "#aec2ba",
+  "brightWhite": "#fcf4dc"
+}

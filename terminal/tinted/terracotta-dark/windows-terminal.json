@@ -1,0 +1,23 @@
+{
+  "name": "Terracotta Dark",
+  "background": "#241d1a",
+  "foreground": "#b8a59d",
+  "cursorColor": "#b8a59d",
+  "selectionBackground": "#473933",
+  "black": "#362b27",
+  "brightBlack": "#594740",
+  "red": "#f6998f",
+  "brightRed": "#f6998f",
+  "green": "#b6c68a",
+  "brightGreen": "#b6c68a",
+  "yellow": "#ffc37a",
+  "brightYellow": "#ffc37a",
+  "blue": "#b0a4c3",
+  "brightBlue": "#b0a4c3",
+  "purple": "#d8a2b0",
+  "brightPurple": "#d8a2b0",
+  "cyan": "#c0bcdb",
+  "brightCyan": "#c0bcdb",
+  "white": "#b8a59d",
+  "brightWhite": "#dcd2ce"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#695d69"
+background = "#f7f3f7"
+cursor_bg = "#695d69"
+cursor_border = "#695d69"
+cursor_fg = "#f7f3f7"
+selection_bg = "#ab9bab"
+selection_fg = "#695d69"
+ansi = ["#d8cad8", "#ca402b", "#918b3b", "#bb8a35", "#516aec", "#7b59c0", "#159393", "#695d69"]
+brights = ["#9e8f9e", "#ca402b", "#918b3b", "#bb8a35", "#516aec", "#7b59c0", "#159393", "#1b181b"]
+
+[metadata]
+name = "Atelier Heath Light"

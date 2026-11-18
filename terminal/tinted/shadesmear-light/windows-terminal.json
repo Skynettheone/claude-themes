@@ -1,0 +1,23 @@
+{
+  "name": "ShadeSmear Light",
+  "background": "#dbdbdb",
+  "foreground": "#232323",
+  "cursorColor": "#232323",
+  "selectionBackground": "#c0c0c0",
+  "black": "#e4e4e4",
+  "brightBlack": "#4e4e4e",
+  "red": "#cc5450",
+  "brightRed": "#cc5450",
+  "green": "#71983b",
+  "brightGreen": "#71983b",
+  "yellow": "#307878",
+  "brightYellow": "#307878",
+  "blue": "#376388",
+  "brightBlue": "#376388",
+  "purple": "#d7ab54",
+  "brightPurple": "#d7ab54",
+  "cyan": "#c57d42",
+  "brightCyan": "#c57d42",
+  "white": "#232323",
+  "brightWhite": "#e4e4e4"
+}

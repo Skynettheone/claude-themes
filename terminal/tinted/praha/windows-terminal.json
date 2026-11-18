@@ -1,0 +1,23 @@
+{
+  "name": "Praha",
+  "background": "#1a1a1a",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#353535",
+  "black": "#2a2a2a",
+  "brightBlack": "#6272a4",
+  "red": "#ff5555",
+  "brightRed": "#ff6e6e",
+  "green": "#b8e6a0",
+  "brightGreen": "#b8e6a0",
+  "yellow": "#ffe4a3",
+  "brightYellow": "#ffe4a3",
+  "blue": "#bd93f9",
+  "brightBlue": "#d6acff",
+  "purple": "#ff9aa2",
+  "brightPurple": "#ff9aa2",
+  "cyan": "#8be9fd",
+  "brightCyan": "#a4ffff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

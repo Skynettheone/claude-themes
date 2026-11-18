@@ -1,0 +1,32 @@
+# Square
+[colors.primary]
+background = "#1a1a1a"
+foreground = "#bababa"
+
+[colors.cursor]
+cursor = "#bababa"
+text = "#1a1a1a"
+
+[colors.selection]
+background = "#141414"
+text = "#bababa"
+
+[colors.normal]
+black = "#050505"
+red = "#e9897c"
+green = "#b6377d"
+yellow = "#b6defb"
+blue = "#a9cdeb"
+magenta = "#75507b"
+cyan = "#c9caec"
+white = "#bababa"
+
+[colors.bright]
+black = "#4b4b4b"
+red = "#f99286"
+green = "#c3f786"
+yellow = "#fcfbcc"
+blue = "#b6defb"
+magenta = "#ad7fa8"
+cyan = "#d7d9fc"
+white = "#e2e2e2"

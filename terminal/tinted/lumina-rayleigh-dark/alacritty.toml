@@ -1,0 +1,32 @@
+# Lumina Rayleigh Dark
+[colors.primary]
+background = "#091d30"
+foreground = "#d4dfeb"
+
+[colors.cursor]
+cursor = "#d4dfeb"
+text = "#091d30"
+
+[colors.selection]
+background = "#152c42"
+text = "#d4dfeb"
+
+[colors.normal]
+black = "#0b2237"
+red = "#d96d65"
+green = "#96d2a2"
+yellow = "#f1cc79"
+blue = "#6fc3ff"
+magenta = "#bf9ef1"
+cyan = "#afdee6"
+white = "#d4dfeb"
+
+[colors.bright]
+black = "#1f364d"
+red = "#e59088"
+green = "#aeedbb"
+yellow = "#ffe5ad"
+blue = "#aadaff"
+magenta = "#ffc3e0"
+cyan = "#b6f4ff"
+white = "#d4dfeb"

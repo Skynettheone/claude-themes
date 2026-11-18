@@ -1,0 +1,32 @@
+# Mountain
+[colors.primary]
+background = "#0f0f0f"
+foreground = "#cacaca"
+
+[colors.cursor]
+cursor = "#cacaca"
+text = "#0f0f0f"
+
+[colors.selection]
+background = "#262626"
+text = "#cacaca"
+
+[colors.normal]
+black = "#191919"
+red = "#ac8a8c"
+green = "#8aac8b"
+yellow = "#aca98a"
+blue = "#8f8aac"
+magenta = "#ac8aac"
+cyan = "#8aabac"
+white = "#cacaca"
+
+[colors.bright]
+black = "#393939"
+red = "#c49ea0"
+green = "#9ec49f"
+yellow = "#c4c19e"
+blue = "#a39ec4"
+magenta = "#c49ec4"
+cyan = "#9ec3c4"
+white = "#f0f0f0"

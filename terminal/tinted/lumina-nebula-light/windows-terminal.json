@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Nebula Light",
+  "background": "#f8f4ff",
+  "foreground": "#2d2c46",
+  "cursorColor": "#2d2c46",
+  "selectionBackground": "#e6e1ef",
+  "black": "#f2edfb",
+  "brightBlack": "#d6d1df",
+  "red": "#932222",
+  "brightRed": "#6c2421",
+  "green": "#007650",
+  "brightGreen": "#005f40",
+  "yellow": "#955b01",
+  "brightYellow": "#7a4a00",
+  "blue": "#3f5777",
+  "brightBlue": "#0e417f",
+  "purple": "#5d40b1",
+  "brightPurple": "#72356e",
+  "cyan": "#016e90",
+  "brightCyan": "#005975",
+  "white": "#2d2c46",
+  "brightWhite": "#2d2c46"
+}

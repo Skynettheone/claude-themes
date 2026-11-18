@@ -1,0 +1,32 @@
+# Spiderman
+[colors.primary]
+background = "#1b1d1e"
+foreground = "#d3d3cd"
+
+[colors.cursor]
+cursor = "#d3d3cd"
+text = "#1b1d1e"
+
+[colors.selection]
+background = "#505354"
+text = "#d3d3cd"
+
+[colors.normal]
+black = "#1b1d1e"
+red = "#e60712"
+green = "#e22828"
+yellow = "#1d4fff"
+blue = "#2b3fff"
+magenta = "#2435db"
+cyan = "#3255ff"
+white = "#d3d3cd"
+
+[colors.bright]
+black = "#7b7d7c"
+red = "#ff0325"
+green = "#ff3238"
+yellow = "#fe3935"
+blue = "#1d4fff"
+magenta = "#737bff"
+cyan = "#6083ff"
+white = "#fefff9"

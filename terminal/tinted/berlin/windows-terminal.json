@@ -1,0 +1,23 @@
+{
+  "name": "Berlin",
+  "background": "#000000",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#181818",
+  "black": "#0e0e0e",
+  "brightBlack": "#333333",
+  "red": "#999999",
+  "brightRed": "#bbbbbb",
+  "green": "#bbbbbb",
+  "brightGreen": "#dddddd",
+  "yellow": "#dddddd",
+  "brightYellow": "#ffffff",
+  "blue": "#888888",
+  "brightBlue": "#aaaaaa",
+  "purple": "#aaaaaa",
+  "brightPurple": "#cccccc",
+  "cyan": "#cccccc",
+  "brightCyan": "#eeeeee",
+  "white": "#cccccc",
+  "brightWhite": "#ffffff"
+}

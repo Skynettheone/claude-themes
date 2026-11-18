@@ -1,0 +1,23 @@
+{
+  "name": "Railscasts",
+  "background": "#2b2b2b",
+  "foreground": "#e6e1dc",
+  "cursorColor": "#e6e1dc",
+  "selectionBackground": "#3a4055",
+  "black": "#272935",
+  "brightBlack": "#5a647e",
+  "red": "#da4939",
+  "brightRed": "#da4939",
+  "green": "#a5c261",
+  "brightGreen": "#a5c261",
+  "yellow": "#ffc66d",
+  "brightYellow": "#ffc66d",
+  "blue": "#6d9cbe",
+  "brightBlue": "#6d9cbe",
+  "purple": "#b6b3eb",
+  "brightPurple": "#b6b3eb",
+  "cyan": "#519f50",
+  "brightCyan": "#519f50",
+  "white": "#e6e1dc",
+  "brightWhite": "#f9f7f3"
+}

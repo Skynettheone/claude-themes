@@ -1,0 +1,32 @@
+# Earthsong
+[colors.primary]
+background = "#282420"
+foreground = "#c5ab93"
+
+[colors.cursor]
+cursor = "#c5ab93"
+text = "#282420"
+
+[colors.selection]
+background = "#665e54"
+text = "#c5ab93"
+
+[colors.normal]
+black = "#111417"
+red = "#c84134"
+green = "#84c44b"
+yellow = "#5ed9ff"
+blue = "#1397b9"
+magenta = "#d0623c"
+cyan = "#4f9452"
+white = "#c5ab93"
+
+[colors.bright]
+black = "#857769"
+red = "#ff6459"
+green = "#97e035"
+yellow = "#dfd561"
+blue = "#5ed9ff"
+magenta = "#ff9168"
+cyan = "#83ef88"
+white = "#f6f6ec"

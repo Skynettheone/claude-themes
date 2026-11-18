@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Dusk Dark",
+  "background": "#1a1825",
+  "foreground": "#e0dcea",
+  "cursorColor": "#e0dcea",
+  "selectionBackground": "#282635",
+  "black": "#1f1c2b",
+  "brightBlack": "#323040",
+  "red": "#d0746c",
+  "brightRed": "#de958d",
+  "green": "#a0d1a9",
+  "brightGreen": "#b9ecc2",
+  "yellow": "#efcb7b",
+  "brightYellow": "#ffe5ad",
+  "blue": "#9bbef2",
+  "brightBlue": "#bdd8ff",
+  "purple": "#c1bbf0",
+  "brightPurple": "#fcc9f7",
+  "cyan": "#90cfd7",
+  "brightCyan": "#a9e9f2",
+  "white": "#e0dcea",
+  "brightWhite": "#e0dcea"
+}

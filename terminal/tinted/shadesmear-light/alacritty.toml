@@ -1,0 +1,32 @@
+# ShadeSmear Light
+[colors.primary]
+background = "#dbdbdb"
+foreground = "#232323"
+
+[colors.cursor]
+cursor = "#232323"
+text = "#dbdbdb"
+
+[colors.selection]
+background = "#c0c0c0"
+text = "#232323"
+
+[colors.normal]
+black = "#e4e4e4"
+red = "#cc5450"
+green = "#71983b"
+yellow = "#307878"
+blue = "#376388"
+magenta = "#d7ab54"
+cyan = "#c57d42"
+white = "#232323"
+
+[colors.bright]
+black = "#4e4e4e"
+red = "#cc5450"
+green = "#71983b"
+yellow = "#307878"
+blue = "#376388"
+magenta = "#d7ab54"
+cyan = "#c57d42"
+white = "#e4e4e4"

@@ -1,0 +1,23 @@
+{
+  "name": "Fish Tank",
+  "background": "#222436",
+  "foreground": "#ccc9c9",
+  "cursorColor": "#ccc9c9",
+  "selectionBackground": "#6c5a30",
+  "black": "#03063c",
+  "brightBlack": "#8c7f63",
+  "red": "#c60049",
+  "brightRed": "#d94a8a",
+  "green": "#abf157",
+  "brightGreen": "#daffa8",
+  "yellow": "#b1bdf9",
+  "brightYellow": "#fee6a8",
+  "blue": "#525fb8",
+  "brightBlue": "#b1bdf9",
+  "purple": "#976f81",
+  "brightPurple": "#fda4cc",
+  "cyan": "#968662",
+  "brightCyan": "#a4bc86",
+  "white": "#ccc9c9",
+  "brightWhite": "#f6ffec"
+}

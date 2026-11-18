@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a7b8af"
+background = "#1e2a24"
+cursor_bg = "#a7b8af"
+cursor_border = "#a7b8af"
+cursor_fg = "#1e2a24"
+selection_bg = "#364c40"
+selection_fg = "#a7b8af"
+ansi = ["#2a3b32", "#c60c30", "#009b3a", "#f9e300", "#522398", "#e27ea6", "#00a1de", "#a7b8af"]
+brights = ["#5f7368", "#c60c30", "#009b3a", "#f9e300", "#522398", "#e27ea6", "#00a1de", "#dbe3de"]
+
+[metadata]
+name = "Chicago Night"

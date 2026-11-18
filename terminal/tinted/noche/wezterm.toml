@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cbd4ec"
+background = "#0c0e16"
+cursor_bg = "#cbd4ec"
+cursor_border = "#cbd4ec"
+cursor_fg = "#0c0e16"
+selection_bg = "#232a40"
+selection_fg = "#cbd4ec"
+ansi = ["#181c2c", "#e2727e", "#7cc596", "#d8c062", "#7aa0e8", "#b79ae0", "#6dd8d0", "#cbd4ec"]
+brights = ["#5a6178", "#e2727e", "#7cc596", "#d8c062", "#7aa0e8", "#b79ae0", "#6dd8d0", "#e6ecfa"]
+
+[metadata]
+name = "Noche"

@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Espresso Light",
+  "background": "#fcf0e3",
+  "foreground": "#39261b",
+  "cursorColor": "#39261b",
+  "selectionBackground": "#e9ded2",
+  "black": "#f5eade",
+  "brightBlack": "#d9cec2",
+  "red": "#842120",
+  "brightRed": "#5f201e",
+  "green": "#15744d",
+  "brightGreen": "#005e3c",
+  "yellow": "#6d4e36",
+  "brightYellow": "#653400",
+  "blue": "#2868a3",
+  "brightBlue": "#1a5488",
+  "purple": "#7049a1",
+  "brightPurple": "#70386b",
+  "cyan": "#007083",
+  "brightCyan": "#005a6a",
+  "white": "#39261b",
+  "brightWhite": "#39261b"
+}

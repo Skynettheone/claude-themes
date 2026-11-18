@@ -1,0 +1,32 @@
+# carbonfox
+[colors.primary]
+background = "#161616"
+foreground = "#f2f4f8"
+
+[colors.cursor]
+cursor = "#f2f4f8"
+text = "#161616"
+
+[colors.selection]
+background = "#353535"
+text = "#f2f4f8"
+
+[colors.normal]
+black = "#252525"
+red = "#ee5396"
+green = "#25be6a"
+yellow = "#08bdba"
+blue = "#78a9ff"
+magenta = "#be95ff"
+cyan = "#33b1ff"
+white = "#f2f4f8"
+
+[colors.bright]
+black = "#484848"
+red = "#ee5396"
+green = "#25be6a"
+yellow = "#08bdba"
+blue = "#78a9ff"
+magenta = "#be95ff"
+cyan = "#33b1ff"
+white = "#e4e4e5"

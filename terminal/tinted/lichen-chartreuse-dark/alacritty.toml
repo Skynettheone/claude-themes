@@ -1,0 +1,32 @@
+# Lichen Chartreuse Dark
+[colors.primary]
+background = "#151613"
+foreground = "#e0e5da"
+
+[colors.cursor]
+cursor = "#e0e5da"
+text = "#151613"
+
+[colors.selection]
+background = "#3e5123"
+text = "#e0e5da"
+
+[colors.normal]
+black = "#1c1e1a"
+red = "#e28b82"
+green = "#83bda5"
+yellow = "#b2d084"
+blue = "#78adc4"
+magenta = "#bfa6d4"
+cyan = "#9cc6c9"
+white = "#e0e5da"
+
+[colors.bright]
+black = "#899282"
+red = "#e28b82"
+green = "#cfe4ae"
+yellow = "#d5ad73"
+blue = "#a3b8c2"
+magenta = "#d2a0b2"
+cyan = "#97c9c9"
+white = "#fcfcfa"

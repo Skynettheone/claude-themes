@@ -1,0 +1,32 @@
+# Lumina Espresso Light
+[colors.primary]
+background = "#fcf0e3"
+foreground = "#39261b"
+
+[colors.cursor]
+cursor = "#39261b"
+text = "#fcf0e3"
+
+[colors.selection]
+background = "#e9ded2"
+text = "#39261b"
+
+[colors.normal]
+black = "#f5eade"
+red = "#842120"
+green = "#15744d"
+yellow = "#6d4e36"
+blue = "#2868a3"
+magenta = "#7049a1"
+cyan = "#007083"
+white = "#39261b"
+
+[colors.bright]
+black = "#d9cec2"
+red = "#5f201e"
+green = "#005e3c"
+yellow = "#653400"
+blue = "#1a5488"
+magenta = "#70386b"
+cyan = "#005a6a"
+white = "#39261b"

@@ -1,0 +1,32 @@
+# Windows 95
+[colors.primary]
+background = "#000000"
+foreground = "#a8a8a8"
+
+[colors.cursor]
+cursor = "#a8a8a8"
+text = "#000000"
+
+[colors.selection]
+background = "#383838"
+text = "#a8a8a8"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#fc5454"
+green = "#54fc54"
+yellow = "#fcfc54"
+blue = "#5454fc"
+magenta = "#fc54fc"
+cyan = "#54fcfc"
+white = "#a8a8a8"
+
+[colors.bright]
+black = "#545454"
+red = "#fc5454"
+green = "#54fc54"
+yellow = "#fcfc54"
+blue = "#5454fc"
+magenta = "#fc54fc"
+cyan = "#54fcfc"
+white = "#fcfcfc"

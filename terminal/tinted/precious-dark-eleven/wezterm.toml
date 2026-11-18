@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b8b7b6"
+background = "#1c1e20"
+cursor_bg = "#b8b7b6"
+cursor_border = "#b8b7b6"
+cursor_fg = "#1c1e20"
+selection_bg = "#37393a"
+selection_fg = "#b8b7b6"
+ansi = ["#292b2d", "#ff8782", "#95b658", "#d0a543", "#68b0ee", "#b799fe", "#42bda7", "#b8b7b6"]
+brights = ["#858585", "#ff8782", "#95b658", "#d0a543", "#68b0ee", "#b799fe", "#42bda7", "#b8b7b6"]
+
+[metadata]
+name = "Precious Dark Eleven"

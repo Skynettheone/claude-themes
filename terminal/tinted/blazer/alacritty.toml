@@ -1,0 +1,32 @@
+# Blazer
+[colors.primary]
+background = "#0d1926"
+foreground = "#acacac"
+
+[colors.cursor]
+cursor = "#acacac"
+text = "#0d1926"
+
+[colors.selection]
+background = "#262626"
+text = "#acacac"
+
+[colors.normal]
+black = "#000000"
+red = "#b87a7a"
+green = "#7ab87a"
+yellow = "#bdbddb"
+blue = "#7a7ab8"
+magenta = "#b87ab8"
+cyan = "#7ab8b8"
+white = "#acacac"
+
+[colors.bright]
+black = "#525252"
+red = "#dbbdbd"
+green = "#bddbbd"
+yellow = "#dbdbbd"
+blue = "#bdbddb"
+magenta = "#dbbddb"
+cyan = "#bddbdb"
+white = "#ffffff"

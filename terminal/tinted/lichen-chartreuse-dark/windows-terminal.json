@@ -1,0 +1,23 @@
+{
+  "name": "Lichen Chartreuse Dark",
+  "background": "#151613",
+  "foreground": "#e0e5da",
+  "cursorColor": "#e0e5da",
+  "selectionBackground": "#3e5123",
+  "black": "#1c1e1a",
+  "brightBlack": "#899282",
+  "red": "#e28b82",
+  "brightRed": "#e28b82",
+  "green": "#83bda5",
+  "brightGreen": "#cfe4ae",
+  "yellow": "#b2d084",
+  "brightYellow": "#d5ad73",
+  "blue": "#78adc4",
+  "brightBlue": "#a3b8c2",
+  "purple": "#bfa6d4",
+  "brightPurple": "#d2a0b2",
+  "cyan": "#9cc6c9",
+  "brightCyan": "#97c9c9",
+  "white": "#e0e5da",
+  "brightWhite": "#fcfcfa"
+}

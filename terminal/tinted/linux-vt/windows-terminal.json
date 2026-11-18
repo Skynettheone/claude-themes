@@ -1,0 +1,23 @@
+{
+  "name": "linux-vt",
+  "background": "#000000",
+  "foreground": "#aaaaaa",
+  "cursorColor": "#aaaaaa",
+  "selectionBackground": "#444444",
+  "black": "#333333",
+  "brightBlack": "#555555",
+  "red": "#aa0000",
+  "brightRed": "#aa0000",
+  "green": "#00aa00",
+  "brightGreen": "#00aa00",
+  "yellow": "#ffff55",
+  "brightYellow": "#ffff55",
+  "blue": "#5555ff",
+  "brightBlue": "#5555ff",
+  "purple": "#ff55ff",
+  "brightPurple": "#ff55ff",
+  "cyan": "#00aaaa",
+  "brightCyan": "#00aaaa",
+  "white": "#aaaaaa",
+  "brightWhite": "#ffffff"
+}

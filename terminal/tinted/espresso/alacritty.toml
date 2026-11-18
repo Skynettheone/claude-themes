@@ -1,0 +1,32 @@
+# Espresso
+[colors.primary]
+background = "#262626"
+foreground = "#c7c7c5"
+
+[colors.cursor]
+cursor = "#c7c7c5"
+text = "#262626"
+
+[colors.selection]
+background = "#535353"
+text = "#c7c7c5"
+
+[colors.normal]
+black = "#343434"
+red = "#d25151"
+green = "#a5c261"
+yellow = "#8ab7d9"
+blue = "#6c99bb"
+magenta = "#d197d9"
+cyan = "#bed6ff"
+white = "#c7c7c5"
+
+[colors.bright]
+black = "#797979"
+red = "#f00c0c"
+green = "#c2e075"
+yellow = "#e1e38b"
+blue = "#8ab7d9"
+magenta = "#efb5f7"
+cyan = "#dcf3ff"
+white = "#ffffff"

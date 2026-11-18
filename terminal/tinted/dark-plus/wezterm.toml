@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5c5c5"
+background = "#0e0e0e"
+cursor_bg = "#c5c5c5"
+cursor_border = "#c5c5c5"
+cursor_fg = "#0e0e0e"
+selection_bg = "#666666"
+selection_fg = "#c5c5c5"
+ansi = ["#000000", "#cd3131", "#0dbc79", "#3b8eea", "#2472c8", "#bc3fbc", "#11a8cd", "#c5c5c5"]
+brights = ["#858585", "#f14c4c", "#23d18b", "#f5f543", "#3b8eea", "#d670d6", "#29b8db", "#e5e5e5"]
+
+[metadata]
+name = "Dark Plus"

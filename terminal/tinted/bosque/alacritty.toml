@@ -1,0 +1,32 @@
+# Bosque
+[colors.primary]
+background = "#0e1410"
+foreground = "#cfe5d2"
+
+[colors.cursor]
+cursor = "#cfe5d2"
+text = "#0e1410"
+
+[colors.selection]
+background = "#1e3023"
+text = "#cfe5d2"
+
+[colors.normal]
+black = "#16211a"
+red = "#e2706a"
+green = "#6fc56e"
+yellow = "#c8b84a"
+blue = "#6dae9e"
+magenta = "#b894d0"
+cyan = "#5fd0b8"
+white = "#cfe5d2"
+
+[colors.bright]
+black = "#5c6e5e"
+red = "#e2706a"
+green = "#6fc56e"
+yellow = "#c8b84a"
+blue = "#6dae9e"
+magenta = "#b894d0"
+cyan = "#5fd0b8"
+white = "#e4f0e2"

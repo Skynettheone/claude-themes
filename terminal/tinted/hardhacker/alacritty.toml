@@ -1,0 +1,32 @@
+# Hardhacker
+[colors.primary]
+background = "#211e2a"
+foreground = "#e4dee9"
+
+[colors.cursor]
+cursor = "#e4dee9"
+text = "#211e2a"
+
+[colors.selection]
+background = "#3f3951"
+text = "#e4dee9"
+
+[colors.normal]
+black = "#2c2737"
+red = "#e965a5"
+green = "#b1f2a7"
+yellow = "#ebde76"
+blue = "#95a6f4"
+magenta = "#ff79c6"
+cyan = "#b3f4f3"
+white = "#e4dee9"
+
+[colors.bright]
+black = "#6e6780"
+red = "#e965a5"
+green = "#b1f2a7"
+yellow = "#ebde76"
+blue = "#95a6f4"
+magenta = "#ff79c6"
+cyan = "#b3f4f3"
+white = "#ffffff"

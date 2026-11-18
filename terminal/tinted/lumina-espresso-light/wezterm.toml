@@ -1,0 +1,13 @@
+[colors]
+foreground = "#39261b"
+background = "#fcf0e3"
+cursor_bg = "#39261b"
+cursor_border = "#39261b"
+cursor_fg = "#fcf0e3"
+selection_bg = "#e9ded2"
+selection_fg = "#39261b"
+ansi = ["#f5eade", "#842120", "#15744d", "#6d4e36", "#2868a3", "#7049a1", "#007083", "#39261b"]
+brights = ["#d9cec2", "#5f201e", "#005e3c", "#653400", "#1a5488", "#70386b", "#005a6a", "#39261b"]
+
+[metadata]
+name = "Lumina Espresso Light"

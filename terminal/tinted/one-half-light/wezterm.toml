@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfd0d2"
+background = "#2a2b32"
+cursor_bg = "#cfd0d2"
+cursor_border = "#cfd0d2"
+cursor_fg = "#2a2b32"
+selection_bg = "#4f525d"
+selection_fg = "#cfd0d2"
+ansi = ["#373942", "#e45649", "#4fa14f", "#c0aa00", "#0084bc", "#a625a4", "#0996b3", "#cfd0d2"]
+brights = ["#797c84", "#df6c75", "#98c379", "#e4c07a", "#61afef", "#c577dd", "#56b5c1", "#ffffff"]
+
+[metadata]
+name = "One Half Light"

@@ -1,0 +1,32 @@
+# One Half Light
+[colors.primary]
+background = "#2a2b32"
+foreground = "#cfd0d2"
+
+[colors.cursor]
+cursor = "#cfd0d2"
+text = "#2a2b32"
+
+[colors.selection]
+background = "#4f525d"
+text = "#cfd0d2"
+
+[colors.normal]
+black = "#373942"
+red = "#e45649"
+green = "#4fa14f"
+yellow = "#c0aa00"
+blue = "#0084bc"
+magenta = "#a625a4"
+cyan = "#0996b3"
+white = "#cfd0d2"
+
+[colors.bright]
+black = "#797c84"
+red = "#df6c75"
+green = "#98c379"
+yellow = "#e4c07a"
+blue = "#61afef"
+magenta = "#c577dd"
+cyan = "#56b5c1"
+white = "#ffffff"

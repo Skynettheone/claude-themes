@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c7dbdd"
+background = "#0e3c46"
+cursor_bg = "#c7dbdd"
+cursor_border = "#c7dbdd"
+cursor_fg = "#0e3c46"
+selection_bg = "#2a5054"
+selection_fg = "#c7dbdd"
+ansi = ["#1d494e", "#fb6953", "#73d8ad", "#fce380", "#46bddd", "#756b8a", "#3fb2b9", "#c7dbdd"]
+brights = ["#587073", "#fb6953", "#73d8ad", "#fce380", "#46bddd", "#756b8a", "#3fb2b9", "#d2faff"]
+
+[metadata]
+name = "Silk Dark"

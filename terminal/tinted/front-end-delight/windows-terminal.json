@@ -1,0 +1,23 @@
+{
+  "name": "Front End Delight",
+  "background": "#1b1b1d",
+  "foreground": "#98ac9c",
+  "cursorColor": "#98ac9c",
+  "selectionBackground": "#5eac6c",
+  "black": "#242426",
+  "brightBlack": "#71ac7c",
+  "red": "#f8501a",
+  "brightRed": "#f64319",
+  "green": "#565746",
+  "brightGreen": "#74eb4c",
+  "yellow": "#3393c9",
+  "brightYellow": "#fcc224",
+  "blue": "#2c70b7",
+  "brightBlue": "#3393c9",
+  "purple": "#f02d4e",
+  "brightPurple": "#e75e4e",
+  "cyan": "#3ba0a5",
+  "brightCyan": "#4ebce5",
+  "white": "#98ac9c",
+  "brightWhite": "#acacac"
+}

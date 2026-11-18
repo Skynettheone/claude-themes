@@ -1,0 +1,23 @@
+{
+  "name": "deep",
+  "background": "#080808",
+  "foreground": "#bcbcbc",
+  "cursorColor": "#bcbcbc",
+  "selectionBackground": "#535353",
+  "black": "#000000",
+  "brightBlack": "#767676",
+  "red": "#d60005",
+  "brightRed": "#fb0006",
+  "green": "#1cd815",
+  "brightGreen": "#21fe17",
+  "yellow": "#9fa8fe",
+  "brightYellow": "#fedc2b",
+  "blue": "#5665fe",
+  "brightBlue": "#9fa8fe",
+  "purple": "#af51d9",
+  "brightPurple": "#e099fe",
+  "cyan": "#4fd2d9",
+  "brightCyan": "#8cf9fe",
+  "white": "#bcbcbc",
+  "brightWhite": "#fffefe"
+}

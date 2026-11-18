@@ -1,0 +1,32 @@
+# Atelier Cave Light
+[colors.primary]
+background = "#efecf4"
+foreground = "#585260"
+
+[colors.cursor]
+cursor = "#585260"
+text = "#efecf4"
+
+[colors.selection]
+background = "#8b8792"
+text = "#585260"
+
+[colors.normal]
+black = "#e2dfe7"
+red = "#be4678"
+green = "#2a9292"
+yellow = "#a06e3b"
+blue = "#576ddb"
+magenta = "#955ae7"
+cyan = "#398bc6"
+white = "#585260"
+
+[colors.bright]
+black = "#7e7887"
+red = "#be4678"
+green = "#2a9292"
+yellow = "#a06e3b"
+blue = "#576ddb"
+magenta = "#955ae7"
+cyan = "#398bc6"
+white = "#19171c"

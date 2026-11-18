@@ -1,0 +1,23 @@
+{
+  "name": "Cupertino",
+  "background": "#ffffff",
+  "foreground": "#404040",
+  "cursorColor": "#404040",
+  "selectionBackground": "#c0c0c0",
+  "black": "#c0c0c0",
+  "brightBlack": "#808080",
+  "red": "#c41a15",
+  "brightRed": "#c41a15",
+  "green": "#007400",
+  "brightGreen": "#007400",
+  "yellow": "#826b28",
+  "brightYellow": "#826b28",
+  "blue": "#0000ff",
+  "brightBlue": "#0000ff",
+  "purple": "#a90d91",
+  "brightPurple": "#a90d91",
+  "cyan": "#318495",
+  "brightCyan": "#318495",
+  "white": "#404040",
+  "brightWhite": "#5e5e5e"
+}

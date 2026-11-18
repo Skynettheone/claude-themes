@@ -1,0 +1,32 @@
+# Twilight
+[colors.primary]
+background = "#141414"
+foreground = "#c8c8a7"
+
+[colors.cursor]
+cursor = "#c8c8a7"
+text = "#141414"
+
+[colors.selection]
+background = "#262626"
+text = "#c8c8a7"
+
+[colors.normal]
+black = "#141414"
+red = "#c06c43"
+green = "#afb979"
+yellow = "#5a5d61"
+blue = "#444649"
+magenta = "#b4be7b"
+cyan = "#778284"
+white = "#c8c8a7"
+
+[colors.bright]
+black = "#5c5c51"
+red = "#dd7c4c"
+green = "#cbd88c"
+yellow = "#e1c47d"
+blue = "#5a5d61"
+magenta = "#d0db8e"
+cyan = "#8a989a"
+white = "#feffd3"

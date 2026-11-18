@@ -1,0 +1,23 @@
+{
+  "name": "Pastelón de Amarillos",
+  "background": "#fff4d6",
+  "foreground": "#432c3b",
+  "cursorColor": "#432c3b",
+  "selectionBackground": "#d69b45",
+  "black": "#f2d083",
+  "brightBlack": "#80616b",
+  "red": "#a63d4a",
+  "brightRed": "#a86e00",
+  "green": "#327056",
+  "brightGreen": "#007b78",
+  "yellow": "#846600",
+  "brightYellow": "#007b4e",
+  "blue": "#365f91",
+  "brightBlue": "#9b3395",
+  "purple": "#784a78",
+  "brightPurple": "#87301f",
+  "cyan": "#276e6c",
+  "brightCyan": "#005eb8",
+  "white": "#432c3b",
+  "brightWhite": "#1c0f20"
+}

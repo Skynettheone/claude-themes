@@ -1,0 +1,32 @@
+# Synth Midnight Terminal Dark
+[colors.primary]
+background = "#050608"
+foreground = "#c1c3c4"
+
+[colors.cursor]
+cursor = "#c1c3c4"
+text = "#050608"
+
+[colors.selection]
+background = "#28292a"
+text = "#c1c3c4"
+
+[colors.normal]
+black = "#1a1b1c"
+red = "#b53b50"
+green = "#06ea61"
+yellow = "#c9d364"
+blue = "#03aeff"
+magenta = "#ea5ce2"
+cyan = "#42fff9"
+white = "#c1c3c4"
+
+[colors.bright]
+black = "#474849"
+red = "#b53b50"
+green = "#06ea61"
+yellow = "#c9d364"
+blue = "#03aeff"
+magenta = "#ea5ce2"
+cyan = "#42fff9"
+white = "#dddfe0"

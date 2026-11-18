@@ -1,0 +1,13 @@
+[colors]
+foreground = "#faf0e6"
+background = "#1f1c16"
+cursor_bg = "#faf0e6"
+cursor_border = "#faf0e6"
+cursor_fg = "#1f1c16"
+selection_bg = "#47443f"
+selection_fg = "#faf0e6"
+ansi = ["#35322d", "#e87777", "#8cb870", "#eac67a", "#7fa8d4", "#b094cc", "#6ab8b0", "#faf0e6"]
+brights = ["#b8a48c", "#e87777", "#8cb870", "#eac67a", "#7fa8d4", "#b094cc", "#6ab8b0", "#fef4e4"]
+
+[metadata]
+name = "Kissa Macchiato"

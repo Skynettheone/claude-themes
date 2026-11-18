@@ -1,0 +1,22 @@
+# Lumina Oxblood Light
+palette = 0=#fbeaed
+palette = 1=#9b2827
+palette = 2=#237742
+palette = 3=#a1600a
+palette = 4=#3166a6
+palette = 5=#6556a3
+palette = 6=#087380
+palette = 7=#42222f
+palette = 8=#deced1
+palette = 9=#732926
+palette = 10=#0f6131
+palette = 11=#874e00
+palette = 12=#1c5290
+palette = 13=#683a7d
+palette = 14=#005d68
+palette = 15=#42222f
+background = #fef2f4
+foreground = #42222f
+cursor-color = #42222f
+selection-background = #efdee1
+selection-foreground = #42222f

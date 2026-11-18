@@ -1,0 +1,23 @@
+{
+  "name": "Birds Of Paradise",
+  "background": "#2a1e1d",
+  "foreground": "#cdbe9b",
+  "cursorColor": "#cdbe9b",
+  "selectionBackground": "#9a6b49",
+  "black": "#573d25",
+  "brightBlack": "#ab8664",
+  "red": "#be2d26",
+  "brightRed": "#e84526",
+  "green": "#6ba08a",
+  "brightGreen": "#94d7ba",
+  "yellow": "#b8d3ed",
+  "brightYellow": "#d0d04f",
+  "blue": "#5a86ac",
+  "brightBlue": "#b8d3ed",
+  "purple": "#ab80a6",
+  "brightPurple": "#d09dca",
+  "cyan": "#74a5ac",
+  "brightCyan": "#92ced6",
+  "white": "#cdbe9b",
+  "brightWhite": "#fff9d4"
+}

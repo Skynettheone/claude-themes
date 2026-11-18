@@ -1,0 +1,23 @@
+{
+  "name": "Summerfruit Dark",
+  "background": "#151515",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#303030",
+  "black": "#202020",
+  "brightBlack": "#505050",
+  "red": "#ff0086",
+  "brightRed": "#ff0086",
+  "green": "#00c918",
+  "brightGreen": "#00c918",
+  "yellow": "#aba800",
+  "brightYellow": "#aba800",
+  "blue": "#3777e6",
+  "brightBlue": "#3777e6",
+  "purple": "#ad00a1",
+  "brightPurple": "#ad00a1",
+  "cyan": "#1faaaa",
+  "brightCyan": "#1faaaa",
+  "white": "#d0d0d0",
+  "brightWhite": "#ffffff"
+}

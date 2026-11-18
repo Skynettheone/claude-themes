@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#585858"
+selection_fg = "#ffffff"
+ansi = ["#282828", "#fa7883", "#98c379", "#ff9470", "#6bb8ff", "#e799ff", "#8af5ff", "#ffffff"]
+brights = ["#888888", "#fa7883", "#98c379", "#ff9470", "#6bb8ff", "#e799ff", "#8af5ff", "#ffffff"]
+
+[metadata]
+name = "Da One Black"

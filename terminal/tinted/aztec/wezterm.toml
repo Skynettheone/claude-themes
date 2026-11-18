@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffda51"
+background = "#101600"
+cursor_bg = "#ffda51"
+cursor_border = "#ffda51"
+cursor_fg = "#101600"
+selection_bg = "#242604"
+selection_fg = "#ffda51"
+ansi = ["#1a1e01", "#ee2e00", "#63d932", "#eebb00", "#5b4a9f", "#883e9f", "#3d94a5", "#ffda51"]
+brights = ["#2e2e05", "#ee2e00", "#63d932", "#eebb00", "#5b4a9f", "#883e9f", "#3d94a5", "#ffeba0"]
+
+[metadata]
+name = "Aztec"

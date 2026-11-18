@@ -1,0 +1,23 @@
+{
+  "name": "Jackie Brown",
+  "background": "#2c1c15",
+  "foreground": "#a8a8a8",
+  "cursorColor": "#a8a8a8",
+  "selectionBackground": "#666666",
+  "black": "#2c1d16",
+  "brightBlack": "#7c7c7c",
+  "red": "#ef5734",
+  "brightRed": "#e50000",
+  "green": "#2baf2b",
+  "brightGreen": "#86a83e",
+  "yellow": "#0000ff",
+  "brightYellow": "#e5e500",
+  "blue": "#246db2",
+  "brightBlue": "#0000ff",
+  "purple": "#cf5ec0",
+  "brightPurple": "#e500e5",
+  "cyan": "#00acee",
+  "brightCyan": "#00e5e5",
+  "white": "#a8a8a8",
+  "brightWhite": "#e5e5e5"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cacaca"
+background = "#000000"
+cursor_bg = "#cacaca"
+cursor_border = "#cacaca"
+cursor_fg = "#000000"
+selection_bg = "#555555"
+selection_fg = "#cacaca"
+ansi = ["#000000", "#e52222", "#a6e32d", "#5555ff", "#c48dff", "#fa2573", "#67d9f0", "#cacaca"]
+brights = ["#7c7c7c", "#ff5555", "#55ff55", "#ffff55", "#5555ff", "#ff55ff", "#55ffff", "#ffffff"]
+
+[metadata]
+name = "Mathias"

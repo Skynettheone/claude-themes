@@ -1,0 +1,32 @@
+# Lumina Polaire Light
+[colors.primary]
+background = "#f0f9fa"
+foreground = "#17323f"
+
+[colors.cursor]
+cursor = "#17323f"
+text = "#f0f9fa"
+
+[colors.selection]
+background = "#dbe8e9"
+text = "#17323f"
+
+[colors.normal]
+black = "#e7f3f5"
+red = "#882322"
+green = "#327645"
+yellow = "#965a1c"
+blue = "#3e5372"
+magenta = "#6754bb"
+cyan = "#06677c"
+white = "#17323f"
+
+[colors.bright]
+black = "#cbd7d9"
+red = "#63221f"
+green = "#1f6133"
+yellow = "#7f4700"
+blue = "#173e76"
+magenta = "#723a6e"
+cyan = "#005264"
+white = "#17323f"

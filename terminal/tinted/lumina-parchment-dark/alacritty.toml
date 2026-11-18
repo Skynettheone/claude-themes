@@ -1,0 +1,32 @@
+# Lumina Parchment Dark
+[colors.primary]
+background = "#2a2116"
+foreground = "#efe5d0"
+
+[colors.cursor]
+cursor = "#efe5d0"
+text = "#2a2116"
+
+[colors.selection]
+background = "#3a3023"
+text = "#efe5d0"
+
+[colors.normal]
+black = "#302619"
+red = "#d47169"
+green = "#92d3b9"
+yellow = "#e0ba6a"
+blue = "#97bdf4"
+magenta = "#bcb5ee"
+cyan = "#85cbd3"
+white = "#efe5d0"
+
+[colors.bright]
+black = "#443a2d"
+red = "#e1938b"
+green = "#aaeed2"
+yellow = "#fad484"
+blue = "#bbd7ff"
+magenta = "#ecbef3"
+cyan = "#9ee5ee"
+white = "#efe5d0"

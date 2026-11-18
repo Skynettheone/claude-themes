@@ -1,0 +1,22 @@
+# Sequoia Moonlight Light
+palette = 0=#e2e3e8
+palette = 1=#c94da8
+palette = 2=#4a85d4
+palette = 3=#6a6a78
+palette = 4=#9a5fd9
+palette = 5=#6a6a78
+palette = 6=#d9884a
+palette = 7=#282930
+palette = 8=#565760
+palette = 9=#c94da8
+palette = 10=#4a85d4
+palette = 11=#6a6a78
+palette = 12=#9a5fd9
+palette = 13=#6a6a78
+palette = 14=#d9884a
+palette = 15=#0f1014
+background = #edeef2
+foreground = #282930
+cursor-color = #282930
+selection-background = #e2e3e8
+selection-foreground = #282930

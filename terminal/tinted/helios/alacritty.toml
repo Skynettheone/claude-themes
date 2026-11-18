@@ -1,0 +1,32 @@
+# Helios
+[colors.primary]
+background = "#1d2021"
+foreground = "#d5d5d5"
+
+[colors.cursor]
+cursor = "#d5d5d5"
+text = "#1d2021"
+
+[colors.selection]
+background = "#53585b"
+text = "#d5d5d5"
+
+[colors.normal]
+black = "#383c3e"
+red = "#d72638"
+green = "#88b92d"
+yellow = "#f19d1a"
+blue = "#1e8bac"
+magenta = "#be4264"
+cyan = "#1ba595"
+white = "#d5d5d5"
+
+[colors.bright]
+black = "#6f7579"
+red = "#d72638"
+green = "#88b92d"
+yellow = "#f19d1a"
+blue = "#1e8bac"
+magenta = "#be4264"
+cyan = "#1ba595"
+white = "#e5e5e5"

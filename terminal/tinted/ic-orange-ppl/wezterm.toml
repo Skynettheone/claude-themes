@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9a971"
+background = "#262626"
+cursor_bg = "#d9a971"
+cursor_border = "#d9a971"
+cursor_fg = "#262626"
+selection_bg = "#6a4e29"
+selection_fg = "#d9a971"
+ansi = ["#000000", "#c03900", "#a3a900", "#ffbd54", "#bd6c00", "#fb5d00", "#f79400", "#d9a971"]
+brights = ["#8f6c41", "#ff8b67", "#f6ff3f", "#ffe36e", "#ffbd54", "#fc874f", "#c59752", "#f9f9fe"]
+
+[metadata]
+name = "IC-Orange-PPL"

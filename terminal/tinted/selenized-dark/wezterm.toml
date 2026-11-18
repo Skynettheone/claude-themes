@@ -1,0 +1,13 @@
+[colors]
+foreground = "#adbcbc"
+background = "#103c48"
+cursor_bg = "#adbcbc"
+cursor_border = "#adbcbc"
+cursor_fg = "#103c48"
+selection_bg = "#2d5b69"
+selection_fg = "#adbcbc"
+ansi = ["#184956", "#fa5750", "#75b938", "#dbb32d", "#4695f7", "#af88eb", "#41c7b9", "#adbcbc"]
+brights = ["#72898f", "#fa5750", "#75b938", "#dbb32d", "#4695f7", "#af88eb", "#41c7b9", "#cad8d9"]
+
+[metadata]
+name = "selenized-dark"

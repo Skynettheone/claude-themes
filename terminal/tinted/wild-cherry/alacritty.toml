@@ -1,0 +1,32 @@
+# Wild Cherry
+[colors.primary]
+background = "#1f1626"
+foreground = "#bfe1d8"
+
+[colors.cursor]
+cursor = "#bfe1d8"
+text = "#1f1626"
+
+[colors.selection]
+background = "#009cc9"
+text = "#bfe1d8"
+
+[colors.normal]
+black = "#000506"
+red = "#d94085"
+green = "#2ab250"
+yellow = "#2f8bb9"
+blue = "#883cdc"
+magenta = "#ececec"
+cyan = "#c1b8b7"
+white = "#bfe1d8"
+
+[colors.bright]
+black = "#3fb3ce"
+red = "#da6bab"
+green = "#f4dba5"
+yellow = "#eac066"
+blue = "#2f8bb9"
+magenta = "#ae636b"
+cyan = "#ff919d"
+white = "#e4838d"

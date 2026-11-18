@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffeeff"
+background = "#1e0528"
+cursor_bg = "#ffeeff"
+cursor_border = "#ffeeff"
+cursor_fg = "#1e0528"
+selection_bg = "#331354"
+selection_fg = "#ffeeff"
+ansi = ["#1a092d", "#00d9e9", "#05cb0d", "#955ae7", "#550068", "#8991bb", "#b900b1", "#ffeeff"]
+brights = ["#320f55", "#00d9e9", "#05cb0d", "#955ae7", "#550068", "#8991bb", "#b900b1", "#f8c0ff"]
+
+[metadata]
+name = "Mellow Purple"

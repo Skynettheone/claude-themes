@@ -1,0 +1,13 @@
+[colors]
+foreground = "#444444"
+background = "#eeeeee"
+cursor_bg = "#444444"
+cursor_border = "#444444"
+cursor_fg = "#eeeeee"
+selection_bg = "#d0d0d0"
+selection_fg = "#444444"
+ansi = ["#e4e4e4", "#af0000", "#008700", "#5f8700", "#0087af", "#8700af", "#d75f00", "#444444"]
+brights = ["#878787", "#d70000", "#87af00", "#ff00af", "#ff8700", "#5fafff", "#00af00", "#0087af"]
+
+[metadata]
+name = "PaperColor Light"

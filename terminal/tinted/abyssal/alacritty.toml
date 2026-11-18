@@ -1,0 +1,32 @@
+# Abyssal
+[colors.primary]
+background = "#000000"
+foreground = "#e0e4e7"
+
+[colors.cursor]
+cursor = "#e0e4e7"
+text = "#000000"
+
+[colors.selection]
+background = "#343d46"
+text = "#e0e4e7"
+
+[colors.normal]
+black = "#1b2b34"
+red = "#ff7518"
+green = "#39aa62"
+yellow = "#ffcc00"
+blue = "#01a0e4"
+magenta = "#ab5ccb"
+cyan = "#40e0d0"
+white = "#e0e4e7"
+
+[colors.bright]
+black = "#4f5b66"
+red = "#feac57"
+green = "#4ce070"
+yellow = "#ffee50"
+blue = "#4b97c8"
+magenta = "#ba8efa"
+cyan = "#20b2aa"
+white = "#f7f7ff"

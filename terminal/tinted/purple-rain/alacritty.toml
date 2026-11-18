@@ -1,0 +1,32 @@
+# Purple Rain
+[colors.primary]
+background = "#20084a"
+foreground = "#d3d4d4"
+
+[colors.cursor]
+cursor = "#d3d4d4"
+text = "#20084a"
+
+[colors.selection]
+background = "#555555"
+text = "#d3d4d4"
+
+[colors.normal]
+black = "#000000"
+red = "#ff260d"
+green = "#9ae204"
+yellow = "#00a5ff"
+blue = "#00a1f9"
+magenta = "#805bb5"
+cyan = "#00ddef"
+white = "#d3d4d4"
+
+[colors.bright]
+black = "#7f7f7f"
+red = "#ff4250"
+green = "#b8e36d"
+yellow = "#ffd852"
+blue = "#00a5ff"
+magenta = "#ab7aef"
+cyan = "#74fcf3"
+white = "#feffff"

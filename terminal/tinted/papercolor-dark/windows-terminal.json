@@ -1,0 +1,23 @@
+{
+  "name": "PaperColor Dark",
+  "background": "#1c1c1c",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#3a3a3a",
+  "black": "#303030",
+  "brightBlack": "#808080",
+  "red": "#af005f",
+  "brightRed": "#d7005f",
+  "green": "#5faf00",
+  "brightGreen": "#ffd75f",
+  "yellow": "#d7af5f",
+  "brightYellow": "#87d75f",
+  "blue": "#5fafd7",
+  "brightBlue": "#ffd700",
+  "purple": "#af87d7",
+  "brightPurple": "#87d7ff",
+  "cyan": "#ffaf00",
+  "brightCyan": "#87d700",
+  "white": "#d0d0d0",
+  "brightWhite": "#c6c6c6"
+}

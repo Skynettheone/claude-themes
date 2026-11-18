@@ -1,0 +1,32 @@
+# Solar Flare Light
+[colors.primary]
+background = "#f5f7fa"
+foreground = "#586875"
+
+[colors.cursor]
+cursor = "#586875"
+text = "#f5f7fa"
+
+[colors.selection]
+background = "#a6afb8"
+text = "#586875"
+
+[colors.normal]
+black = "#e8e9ed"
+red = "#ef5253"
+green = "#7cc844"
+yellow = "#e4b51c"
+blue = "#33b5e1"
+magenta = "#a363d5"
+cyan = "#52cbb0"
+white = "#586875"
+
+[colors.bright]
+black = "#85939e"
+red = "#ef5253"
+green = "#7cc844"
+yellow = "#e4b51c"
+blue = "#33b5e1"
+magenta = "#a363d5"
+cyan = "#52cbb0"
+white = "#18262f"

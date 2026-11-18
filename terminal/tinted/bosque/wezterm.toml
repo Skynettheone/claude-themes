@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfe5d2"
+background = "#0e1410"
+cursor_bg = "#cfe5d2"
+cursor_border = "#cfe5d2"
+cursor_fg = "#0e1410"
+selection_bg = "#1e3023"
+selection_fg = "#cfe5d2"
+ansi = ["#16211a", "#e2706a", "#6fc56e", "#c8b84a", "#6dae9e", "#b894d0", "#5fd0b8", "#cfe5d2"]
+brights = ["#5c6e5e", "#e2706a", "#6fc56e", "#c8b84a", "#6dae9e", "#b894d0", "#5fd0b8", "#e4f0e2"]
+
+[metadata]
+name = "Bosque"

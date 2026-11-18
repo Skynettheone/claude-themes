@@ -1,0 +1,32 @@
+# Atelier Seaside Light
+[colors.primary]
+background = "#f4fbf4"
+foreground = "#5e6e5e"
+
+[colors.cursor]
+cursor = "#5e6e5e"
+text = "#f4fbf4"
+
+[colors.selection]
+background = "#8ca68c"
+text = "#5e6e5e"
+
+[colors.normal]
+black = "#cfe8cf"
+red = "#e6193c"
+green = "#29a329"
+yellow = "#98981b"
+blue = "#3d62f5"
+magenta = "#ad2bee"
+cyan = "#1999b3"
+white = "#5e6e5e"
+
+[colors.bright]
+black = "#809980"
+red = "#e6193c"
+green = "#29a329"
+yellow = "#98981b"
+blue = "#3d62f5"
+magenta = "#ad2bee"
+cyan = "#1999b3"
+white = "#131513"

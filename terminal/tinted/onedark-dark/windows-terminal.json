@@ -1,0 +1,23 @@
+{
+  "name": "OneDark Dark",
+  "background": "#000000",
+  "foreground": "#abb2bf",
+  "cursorColor": "#abb2bf",
+  "selectionBackground": "#2c313a",
+  "black": "#1c1f24",
+  "brightBlack": "#434852",
+  "red": "#ef596f",
+  "brightRed": "#ef596f",
+  "green": "#89ca78",
+  "brightGreen": "#89ca78",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#61afef",
+  "brightBlue": "#61afef",
+  "purple": "#d55fde",
+  "brightPurple": "#d55fde",
+  "cyan": "#2bbac5",
+  "brightCyan": "#2bbac5",
+  "white": "#abb2bf",
+  "brightWhite": "#c8ccd4"
+}

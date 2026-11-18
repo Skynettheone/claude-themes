@@ -1,0 +1,32 @@
+# Nord Light
+[colors.primary]
+background = "#e5e9f0"
+foreground = "#2e3440"
+
+[colors.cursor]
+cursor = "#2e3440"
+text = "#e5e9f0"
+
+[colors.selection]
+background = "#b8c5db"
+text = "#2e3440"
+
+[colors.normal]
+black = "#c2d0e7"
+red = "#99324b"
+green = "#4f894c"
+yellow = "#9a7500"
+blue = "#3b6ea8"
+magenta = "#97365b"
+cyan = "#398eac"
+white = "#2e3440"
+
+[colors.bright]
+black = "#aebacf"
+red = "#99324b"
+green = "#4f894c"
+yellow = "#9a7500"
+blue = "#3b6ea8"
+magenta = "#97365b"
+cyan = "#398eac"
+white = "#29838d"

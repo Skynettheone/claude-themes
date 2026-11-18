@@ -1,0 +1,32 @@
+# Purpledream
+[colors.primary]
+background = "#100510"
+foreground = "#ddd0dd"
+
+[colors.cursor]
+cursor = "#ddd0dd"
+text = "#100510"
+
+[colors.selection]
+background = "#403040"
+text = "#ddd0dd"
+
+[colors.normal]
+black = "#302030"
+red = "#ff1d0d"
+green = "#14cc64"
+yellow = "#f000a0"
+blue = "#00a0f0"
+magenta = "#b000d0"
+cyan = "#0075b0"
+white = "#ddd0dd"
+
+[colors.bright]
+black = "#605060"
+red = "#ff1d0d"
+green = "#14cc64"
+yellow = "#f000a0"
+blue = "#00a0f0"
+magenta = "#b000d0"
+cyan = "#0075b0"
+white = "#fff0ff"

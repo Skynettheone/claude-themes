@@ -1,0 +1,13 @@
+[colors]
+foreground = "#385156"
+background = "#e9f1ef"
+cursor_bg = "#385156"
+cursor_border = "#385156"
+cursor_fg = "#e9f1ef"
+selection_bg = "#90b7b6"
+selection_fg = "#385156"
+ansi = ["#ccd4d3", "#cf432e", "#6ca38c", "#cfad25", "#39aac9", "#6e6582", "#329ca2", "#385156"]
+brights = ["#5c787b", "#cf432e", "#6ca38c", "#cfad25", "#39aac9", "#6e6582", "#329ca2", "#d2faff"]
+
+[metadata]
+name = "Silk Light"

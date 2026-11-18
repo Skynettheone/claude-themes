@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aeaeae"
+background = "#000000"
+cursor_bg = "#aeaeae"
+cursor_border = "#aeaeae"
+cursor_fg = "#000000"
+selection_bg = "#555555"
+selection_fg = "#aeaeae"
+ansi = ["#000000", "#cc5555", "#55cc55", "#5555ff", "#5455cb", "#cc55cc", "#7acaca", "#aeaeae"]
+brights = ["#727272", "#ff5555", "#55ff55", "#ffff55", "#5555ff", "#ff55ff", "#55ffff", "#ffffff"]
+
+[metadata]
+name = "Wez"

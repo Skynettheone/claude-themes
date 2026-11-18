@@ -1,0 +1,23 @@
+{
+  "name": "Brewer",
+  "background": "#0c0d0e",
+  "foreground": "#b7b8b9",
+  "cursorColor": "#b7b8b9",
+  "selectionBackground": "#515253",
+  "black": "#2e2f30",
+  "brightBlack": "#737475",
+  "red": "#e31a1c",
+  "brightRed": "#e31a1c",
+  "green": "#31a354",
+  "brightGreen": "#31a354",
+  "yellow": "#dca060",
+  "brightYellow": "#dca060",
+  "blue": "#3182bd",
+  "brightBlue": "#3182bd",
+  "purple": "#756bb1",
+  "brightPurple": "#756bb1",
+  "cyan": "#80b1d3",
+  "brightCyan": "#80b1d3",
+  "white": "#b7b8b9",
+  "brightWhite": "#fcfdfe"
+}

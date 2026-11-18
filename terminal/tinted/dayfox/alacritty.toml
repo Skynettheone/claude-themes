@@ -1,0 +1,32 @@
+# dayfox
+[colors.primary]
+background = "#f6f2ee"
+foreground = "#3d2b5a"
+
+[colors.cursor]
+cursor = "#3d2b5a"
+text = "#f6f2ee"
+
+[colors.selection]
+background = "#d3c7bb"
+text = "#3d2b5a"
+
+[colors.normal]
+black = "#dbd1dd"
+red = "#a5222f"
+green = "#396847"
+yellow = "#ac5402"
+blue = "#2848a9"
+magenta = "#6e33ce"
+cyan = "#287980"
+white = "#3d2b5a"
+
+[colors.bright]
+black = "#534c45"
+red = "#a5222f"
+green = "#396847"
+yellow = "#ac5402"
+blue = "#2848a9"
+magenta = "#6e33ce"
+cyan = "#287980"
+white = "#f4ece6"

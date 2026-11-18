@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d2ce"
+background = "#1d1d1d"
+cursor_bg = "#d0d2ce"
+cursor_border = "#d0d2ce"
+cursor_fg = "#1d1d1d"
+selection_bg = "#585a58"
+selection_fg = "#d0d2ce"
+ansi = ["#343835", "#ce3e60", "#7bb75b", "#135879", "#4c99d3", "#a57fc4", "#389aac", "#d0d2ce"]
+brights = ["#80827f", "#d18ea6", "#767e2b", "#77592e", "#135879", "#5f4190", "#76bbca", "#b1b5ae"]
+
+[metadata]
+name = "Japanesque"

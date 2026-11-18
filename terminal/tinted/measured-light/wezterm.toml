@@ -1,0 +1,13 @@
+[colors]
+foreground = "#292929"
+background = "#fdf9f5"
+cursor_bg = "#292929"
+cursor_border = "#292929"
+cursor_fg = "#fdf9f5"
+selection_bg = "#ffeada"
+selection_fg = "#292929"
+ansi = ["#f9f5f1", "#ac1f35", "#0c680c", "#645a00", "#0158ad", "#6645c2", "#01716f", "#292929"]
+brights = ["#5a5a5a", "#ac1f35", "#0c680c", "#645a00", "#0158ad", "#6645c2", "#01716f", "#000000"]
+
+[metadata]
+name = "Measured Light"

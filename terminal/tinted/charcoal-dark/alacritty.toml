@@ -1,0 +1,32 @@
+# Charcoal Dark
+[colors.primary]
+background = "#0f0b05"
+foreground = "#c3a983"
+
+[colors.cursor]
+cursor = "#c3a983"
+text = "#0f0b05"
+
+[colors.selection]
+background = "#2a2012"
+text = "#c3a983"
+
+[colors.normal]
+black = "#231b0e"
+red = "#a88c62"
+green = "#dec8a7"
+yellow = "#dec8a7"
+blue = "#c3a983"
+magenta = "#a88c62"
+cyan = "#dec8a7"
+white = "#c3a983"
+
+[colors.bright]
+black = "#57462c"
+red = "#a88c62"
+green = "#dec8a7"
+yellow = "#dec8a7"
+blue = "#c3a983"
+magenta = "#a88c62"
+cyan = "#dec8a7"
+white = "#231b0e"

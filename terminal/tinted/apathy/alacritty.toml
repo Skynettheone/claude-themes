@@ -1,0 +1,32 @@
+# Apathy
+[colors.primary]
+background = "#031a16"
+foreground = "#81b5ac"
+
+[colors.cursor]
+cursor = "#81b5ac"
+text = "#031a16"
+
+[colors.selection]
+background = "#184e45"
+text = "#81b5ac"
+
+[colors.normal]
+black = "#0b342d"
+red = "#3e9688"
+green = "#883e96"
+yellow = "#3e4c96"
+blue = "#96883e"
+magenta = "#4c963e"
+cyan = "#963e4c"
+white = "#81b5ac"
+
+[colors.bright]
+black = "#2b685e"
+red = "#3e9688"
+green = "#883e96"
+yellow = "#3e4c96"
+blue = "#96883e"
+magenta = "#4c963e"
+cyan = "#963e4c"
+white = "#d2e7e4"

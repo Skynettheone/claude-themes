@@ -1,0 +1,23 @@
+{
+  "name": "Pop",
+  "background": "#000000",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#303030",
+  "black": "#202020",
+  "brightBlack": "#505050",
+  "red": "#eb008a",
+  "brightRed": "#eb008a",
+  "green": "#37b349",
+  "brightGreen": "#37b349",
+  "yellow": "#f8ca12",
+  "brightYellow": "#f8ca12",
+  "blue": "#0e5a94",
+  "brightBlue": "#0e5a94",
+  "purple": "#b31e8d",
+  "brightPurple": "#b31e8d",
+  "cyan": "#00aabb",
+  "brightCyan": "#00aabb",
+  "white": "#d0d0d0",
+  "brightWhite": "#ffffff"
+}

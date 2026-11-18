@@ -1,0 +1,23 @@
+{
+  "name": "Thayer Bright",
+  "background": "#1b1d1e",
+  "foreground": "#adada9",
+  "cursorColor": "#adada9",
+  "selectionBackground": "#505354",
+  "black": "#1b1d1e",
+  "brightBlack": "#6f7170",
+  "red": "#f92672",
+  "brightRed": "#ff5995",
+  "green": "#4df740",
+  "brightGreen": "#b6e354",
+  "yellow": "#3f78ff",
+  "brightYellow": "#feed6c",
+  "blue": "#2656d6",
+  "brightBlue": "#3f78ff",
+  "purple": "#8c54fe",
+  "brightPurple": "#9e6ffe",
+  "cyan": "#37c8b4",
+  "brightCyan": "#23ced4",
+  "white": "#adada9",
+  "brightWhite": "#f8f8f2"
+}

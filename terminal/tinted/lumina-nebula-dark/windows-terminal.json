@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Nebula Dark",
+  "background": "#161826",
+  "foreground": "#dde1ec",
+  "cursorColor": "#dde1ec",
+  "selectionBackground": "#242636",
+  "black": "#1a1c2c",
+  "brightBlack": "#2d3041",
+  "red": "#d57068",
+  "brightRed": "#e2928a",
+  "green": "#8fdcba",
+  "brightGreen": "#b0f5d5",
+  "yellow": "#f3c085",
+  "brightYellow": "#ffdfba",
+  "blue": "#c6d6e8",
+  "brightBlue": "#d8eaff",
+  "purple": "#b0a4f8",
+  "brightPurple": "#ffc8f9",
+  "cyan": "#88d2da",
+  "brightCyan": "#a1ecf5",
+  "white": "#dde1ec",
+  "brightWhite": "#dde1ec"
+}

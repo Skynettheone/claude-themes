@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#151515"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#151515"
+selection_bg = "#303030"
+selection_fg = "#d0d0d0"
+ansi = ["#202020", "#ac4142", "#90a959", "#f4bf75", "#6a9fb5", "#aa759f", "#75b5aa", "#d0d0d0"]
+brights = ["#505050", "#ac4142", "#90a959", "#f4bf75", "#6a9fb5", "#aa759f", "#75b5aa", "#f5f5f5"]
+
+[metadata]
+name = "Classic Dark"

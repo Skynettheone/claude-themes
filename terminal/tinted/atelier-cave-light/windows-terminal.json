@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Cave Light",
+  "background": "#efecf4",
+  "foreground": "#585260",
+  "cursorColor": "#585260",
+  "selectionBackground": "#8b8792",
+  "black": "#e2dfe7",
+  "brightBlack": "#7e7887",
+  "red": "#be4678",
+  "brightRed": "#be4678",
+  "green": "#2a9292",
+  "brightGreen": "#2a9292",
+  "yellow": "#a06e3b",
+  "brightYellow": "#a06e3b",
+  "blue": "#576ddb",
+  "brightBlue": "#576ddb",
+  "purple": "#955ae7",
+  "brightPurple": "#955ae7",
+  "cyan": "#398bc6",
+  "brightCyan": "#398bc6",
+  "white": "#585260",
+  "brightWhite": "#19171c"
+}

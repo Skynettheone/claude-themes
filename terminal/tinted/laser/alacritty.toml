@@ -1,0 +1,32 @@
+# Laser
+[colors.primary]
+background = "#030d18"
+foreground = "#d8d8d8"
+
+[colors.cursor]
+cursor = "#d8d8d8"
+text = "#030d18"
+
+[colors.selection]
+background = "#8e8e8e"
+text = "#d8d8d8"
+
+[colors.normal]
+black = "#616161"
+red = "#ff8272"
+green = "#b4fa72"
+yellow = "#f92883"
+blue = "#fed300"
+magenta = "#ff8ffd"
+cyan = "#d0d1fe"
+white = "#d8d8d8"
+
+[colors.bright]
+black = "#a6a6a6"
+red = "#ffc4bd"
+green = "#d6fcb9"
+yellow = "#fefdd5"
+blue = "#f92883"
+magenta = "#ffb1fe"
+cyan = "#e5e6fe"
+white = "#feffff"

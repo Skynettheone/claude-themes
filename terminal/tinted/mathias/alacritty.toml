@@ -1,0 +1,32 @@
+# Mathias
+[colors.primary]
+background = "#000000"
+foreground = "#cacaca"
+
+[colors.cursor]
+cursor = "#cacaca"
+text = "#000000"
+
+[colors.selection]
+background = "#555555"
+text = "#cacaca"
+
+[colors.normal]
+black = "#000000"
+red = "#e52222"
+green = "#a6e32d"
+yellow = "#5555ff"
+blue = "#c48dff"
+magenta = "#fa2573"
+cyan = "#67d9f0"
+white = "#cacaca"
+
+[colors.bright]
+black = "#7c7c7c"
+red = "#ff5555"
+green = "#55ff55"
+yellow = "#ffff55"
+blue = "#5555ff"
+magenta = "#ff55ff"
+cyan = "#55ffff"
+white = "#ffffff"

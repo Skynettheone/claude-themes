@@ -1,0 +1,23 @@
+{
+  "name": "Alucard",
+  "background": "#fffbeb",
+  "foreground": "#1f1f1f",
+  "cursorColor": "#1f1f1f",
+  "selectionBackground": "#cfcfde",
+  "black": "#ceccc0",
+  "brightBlack": "#6c664b",
+  "red": "#cb3a2a",
+  "brightRed": "#d74c3d",
+  "green": "#14710a",
+  "brightGreen": "#198d0c",
+  "yellow": "#846e15",
+  "brightYellow": "#9e841a",
+  "blue": "#644ac9",
+  "brightBlue": "#7862d0",
+  "purple": "#a3144d",
+  "brightPurple": "#bf185a",
+  "cyan": "#036a96",
+  "brightCyan": "#047fb4",
+  "white": "#1f1f1f",
+  "brightWhite": "#2c2b31"
+}

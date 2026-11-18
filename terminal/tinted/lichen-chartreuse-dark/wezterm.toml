@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e5da"
+background = "#151613"
+cursor_bg = "#e0e5da"
+cursor_border = "#e0e5da"
+cursor_fg = "#151613"
+selection_bg = "#3e5123"
+selection_fg = "#e0e5da"
+ansi = ["#1c1e1a", "#e28b82", "#83bda5", "#b2d084", "#78adc4", "#bfa6d4", "#9cc6c9", "#e0e5da"]
+brights = ["#899282", "#e28b82", "#cfe4ae", "#d5ad73", "#a3b8c2", "#d2a0b2", "#97c9c9", "#fcfcfa"]
+
+[metadata]
+name = "Lichen Chartreuse Dark"

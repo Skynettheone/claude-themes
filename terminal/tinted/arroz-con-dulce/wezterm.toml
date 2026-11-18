@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4a2c20"
+background = "#fff8e7"
+cursor_bg = "#4a2c20"
+cursor_border = "#4a2c20"
+cursor_fg = "#fff8e7"
+selection_bg = "#ead6b8"
+selection_fg = "#4a2c20"
+ansi = ["#f7ebd3", "#a11d48", "#a2380c", "#855500", "#5940a0", "#8c1f68", "#98263e", "#4a2c20"]
+brights = ["#c8a77a", "#a11d48", "#a2380c", "#855500", "#5940a0", "#8c1f68", "#98263e", "#21110b"]
+
+[metadata]
+name = "Arroz con Dulce"

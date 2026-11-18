@@ -1,0 +1,32 @@
+# Edge Light
+[colors.primary]
+background = "#fafafa"
+foreground = "#474752"
+
+[colors.cursor]
+cursor = "#474752"
+text = "#fafafa"
+
+[colors.selection]
+background = "#acb1b9"
+text = "#474752"
+
+[colors.normal]
+black = "#e3e5e8"
+red = "#db7070"
+green = "#7c9f4b"
+yellow = "#ebcc1a"
+blue = "#6587bf"
+magenta = "#b870ce"
+cyan = "#509c93"
+white = "#474752"
+
+[colors.bright]
+black = "#9197a1"
+red = "#db7070"
+green = "#7c9f4b"
+yellow = "#ebcc1a"
+blue = "#6587bf"
+magenta = "#b870ce"
+cyan = "#509c93"
+white = "#2e2e38"

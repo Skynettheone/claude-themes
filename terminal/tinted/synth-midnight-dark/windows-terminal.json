@@ -1,0 +1,23 @@
+{
+  "name": "Synth Midnight Terminal Dark",
+  "background": "#050608",
+  "foreground": "#c1c3c4",
+  "cursorColor": "#c1c3c4",
+  "selectionBackground": "#28292a",
+  "black": "#1a1b1c",
+  "brightBlack": "#474849",
+  "red": "#b53b50",
+  "brightRed": "#b53b50",
+  "green": "#06ea61",
+  "brightGreen": "#06ea61",
+  "yellow": "#c9d364",
+  "brightYellow": "#c9d364",
+  "blue": "#03aeff",
+  "brightBlue": "#03aeff",
+  "purple": "#ea5ce2",
+  "brightPurple": "#ea5ce2",
+  "cyan": "#42fff9",
+  "brightCyan": "#42fff9",
+  "white": "#c1c3c4",
+  "brightWhite": "#dddfe0"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Elementary",
+  "background": "#181818",
+  "foreground": "#c5c5c5",
+  "cursorColor": "#c5c5c5",
+  "selectionBackground": "#4a4a4a",
+  "black": "#242424",
+  "brightBlack": "#737373",
+  "red": "#d61b15",
+  "brightRed": "#fb1b18",
+  "green": "#59a413",
+  "brightGreen": "#6ac118",
+  "yellow": "#0855fe",
+  "brightYellow": "#fdc70e",
+  "blue": "#053a8c",
+  "brightBlue": "#0855fe",
+  "purple": "#e40038",
+  "brightPurple": "#fb004f",
+  "cyan": "#2594e0",
+  "brightCyan": "#3ea7fc",
+  "white": "#c5c5c5",
+  "brightWhite": "#eeeeee"
+}

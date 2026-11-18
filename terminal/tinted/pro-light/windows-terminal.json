@@ -1,0 +1,23 @@
+{
+  "name": "Pro Light",
+  "background": "#feffff",
+  "foreground": "#4f4f4f",
+  "cursorColor": "#4f4f4f",
+  "selectionBackground": "#dcdcdc",
+  "black": "#f1f1f1",
+  "brightBlack": "#cccccc",
+  "red": "#e4492b",
+  "brightRed": "#ff6640",
+  "green": "#50d048",
+  "brightGreen": "#61ee56",
+  "yellow": "#c5c340",
+  "brightYellow": "#f2f055",
+  "blue": "#3a75ff",
+  "brightBlue": "#0081ff",
+  "purple": "#ec65e7",
+  "brightPurple": "#ff7dfe",
+  "cyan": "#4ed1dd",
+  "brightCyan": "#60f6f8",
+  "white": "#4f4f4f",
+  "brightWhite": "#000000"
+}

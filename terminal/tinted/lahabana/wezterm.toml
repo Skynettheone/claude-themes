@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f7f1ff"
+background = "#19191a"
+cursor_bg = "#f7f1ff"
+cursor_border = "#f7f1ff"
+cursor_fg = "#19191a"
+selection_bg = "#343335"
+selection_fg = "#f7f1ff"
+ansi = ["#29282a", "#fc618d", "#7bd88f", "#e5ff9d", "#fd9353", "#948ae3", "#5ad4e6", "#f7f1ff"]
+brights = ["#76747a", "#fc618d", "#7bd88f", "#e5ff9d", "#fd9353", "#948ae3", "#5ad4e6", "#f7f1ff"]
+
+[metadata]
+name = "Lahabana"

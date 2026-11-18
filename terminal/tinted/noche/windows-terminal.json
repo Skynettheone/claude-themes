@@ -1,0 +1,23 @@
+{
+  "name": "Noche",
+  "background": "#0c0e16",
+  "foreground": "#cbd4ec",
+  "cursorColor": "#cbd4ec",
+  "selectionBackground": "#232a40",
+  "black": "#181c2c",
+  "brightBlack": "#5a6178",
+  "red": "#e2727e",
+  "brightRed": "#e2727e",
+  "green": "#7cc596",
+  "brightGreen": "#7cc596",
+  "yellow": "#d8c062",
+  "brightYellow": "#d8c062",
+  "blue": "#7aa0e8",
+  "brightBlue": "#7aa0e8",
+  "purple": "#b79ae0",
+  "brightPurple": "#b79ae0",
+  "cyan": "#6dd8d0",
+  "brightCyan": "#6dd8d0",
+  "white": "#cbd4ec",
+  "brightWhite": "#e6ecfa"
+}

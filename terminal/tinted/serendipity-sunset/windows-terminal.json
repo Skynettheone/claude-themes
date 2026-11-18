@@ -1,0 +1,23 @@
+{
+  "name": "Serendipity Sunset",
+  "background": "#202231",
+  "foreground": "#dee0ef",
+  "cursorColor": "#dee0ef",
+  "selectionBackground": "#272938",
+  "black": "#272938",
+  "brightBlack": "#8d8f9e",
+  "red": "#d1918f",
+  "brightRed": "#d1918f",
+  "green": "#709bbd",
+  "brightGreen": "#709bbd",
+  "yellow": "#a392dc",
+  "brightYellow": "#a392dc",
+  "blue": "#a0b6e8",
+  "brightBlue": "#a0b6e8",
+  "purple": "#a392dc",
+  "brightPurple": "#a392dc",
+  "cyan": "#d6b4b4",
+  "brightCyan": "#d6b4b4",
+  "white": "#dee0ef",
+  "brightWhite": "#202231"
+}

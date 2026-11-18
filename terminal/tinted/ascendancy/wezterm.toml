@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5c7a1"
+background = "#282828"
+cursor_bg = "#d5c7a1"
+cursor_border = "#d5c7a1"
+cursor_fg = "#282828"
+selection_bg = "#504945"
+selection_fg = "#d5c7a1"
+ansi = ["#212f3d", "#d05000", "#b8bb26", "#ffcc1b", "#458588", "#fabd2f", "#8f3f71", "#d5c7a1"]
+brights = ["#928374", "#d05000", "#b8bb26", "#ffcc1b", "#458588", "#fabd2f", "#8f3f71", "#fbf1c7"]
+
+[metadata]
+name = "Ascendancy"

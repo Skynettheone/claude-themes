@@ -1,0 +1,32 @@
+# Ultra Violet
+[colors.primary]
+background = "#242728"
+foreground = "#c1c2c2"
+
+[colors.cursor]
+cursor = "#c1c2c2"
+text = "#242728"
+
+[colors.selection]
+background = "#626566"
+text = "#c1c2c2"
+
+[colors.normal]
+black = "#232628"
+red = "#ff0090"
+green = "#b5ff00"
+yellow = "#7febff"
+blue = "#47dffb"
+magenta = "#d630ff"
+cyan = "#0effbb"
+white = "#c1c2c2"
+
+[colors.bright]
+black = "#818484"
+red = "#fb57b4"
+green = "#deff8b"
+yellow = "#ebdf86"
+blue = "#7febff"
+magenta = "#e681ff"
+cyan = "#68fcd2"
+white = "#f9f9f4"

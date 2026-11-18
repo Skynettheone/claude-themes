@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0f0ef"
+background = "#2d302f"
+cursor_bg = "#e0f0ef"
+cursor_border = "#e0f0ef"
+cursor_fg = "#2d302f"
+selection_bg = "#5a605d"
+selection_fg = "#e0f0ef"
+ansi = ["#434846", "#f9906f", "#8ab361", "#f0c239", "#b0a4e3", "#cca4e3", "#30dff3", "#e0f0ef"]
+brights = ["#9da8a3", "#f9906f", "#8ab361", "#f0c239", "#b0a4e3", "#cca4e3", "#30dff3", "#fcfefd"]
+
+[metadata]
+name = "DanQing"

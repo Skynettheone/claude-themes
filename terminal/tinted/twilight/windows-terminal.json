@@ -1,0 +1,23 @@
+{
+  "name": "Twilight",
+  "background": "#141414",
+  "foreground": "#c8c8a7",
+  "cursorColor": "#c8c8a7",
+  "selectionBackground": "#262626",
+  "black": "#141414",
+  "brightBlack": "#5c5c51",
+  "red": "#c06c43",
+  "brightRed": "#dd7c4c",
+  "green": "#afb979",
+  "brightGreen": "#cbd88c",
+  "yellow": "#5a5d61",
+  "brightYellow": "#e1c47d",
+  "blue": "#444649",
+  "brightBlue": "#5a5d61",
+  "purple": "#b4be7b",
+  "brightPurple": "#d0db8e",
+  "cyan": "#778284",
+  "brightCyan": "#8a989a",
+  "white": "#c8c8a7",
+  "brightWhite": "#feffd3"
+}

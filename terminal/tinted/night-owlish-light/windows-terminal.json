@@ -1,0 +1,23 @@
+{
+  "name": "Night Owlish Light",
+  "background": "#ffffff",
+  "foreground": "#585b5b",
+  "cursorColor": "#585b5b",
+  "selectionBackground": "#cbcdcd",
+  "black": "#e5e6e6",
+  "brightBlack": "#b1b4b4",
+  "red": "#d3423e",
+  "brightRed": "#f76e6e",
+  "green": "#2aa298",
+  "brightGreen": "#49d0c5",
+  "yellow": "#dac801",
+  "brightYellow": "#dac26b",
+  "blue": "#4876d6",
+  "brightBlue": "#5ca7e4",
+  "purple": "#403f53",
+  "brightPurple": "#697098",
+  "cyan": "#08916a",
+  "brightCyan": "#00c990",
+  "white": "#585b5b",
+  "brightWhite": "#011627"
+}

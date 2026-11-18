@@ -1,0 +1,32 @@
+# Atelier Savanna Light
+[colors.primary]
+background = "#ecf4ee"
+foreground = "#526057"
+
+[colors.cursor]
+cursor = "#526057"
+text = "#ecf4ee"
+
+[colors.selection]
+background = "#87928a"
+text = "#526057"
+
+[colors.normal]
+black = "#dfe7e2"
+red = "#b16139"
+green = "#489963"
+yellow = "#a07e3b"
+blue = "#478c90"
+magenta = "#55859b"
+cyan = "#1c9aa0"
+white = "#526057"
+
+[colors.bright]
+black = "#78877d"
+red = "#b16139"
+green = "#489963"
+yellow = "#a07e3b"
+blue = "#478c90"
+magenta = "#55859b"
+cyan = "#1c9aa0"
+white = "#171c19"

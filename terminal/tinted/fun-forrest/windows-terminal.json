@@ -1,0 +1,23 @@
+{
+  "name": "Fun Forrest",
+  "background": "#241200",
+  "foreground": "#c5ab60",
+  "cursorColor": "#c5ab60",
+  "selectionBackground": "#7e6954",
+  "black": "#000000",
+  "brightBlack": "#957f58",
+  "red": "#d5252b",
+  "brightRed": "#e4591b",
+  "green": "#909b00",
+  "brightGreen": "#bfc659",
+  "yellow": "#7cc9ce",
+  "brightYellow": "#ffca1b",
+  "blue": "#4698a2",
+  "brightBlue": "#7cc9ce",
+  "purple": "#8c4231",
+  "brightPurple": "#d16349",
+  "cyan": "#d98112",
+  "brightCyan": "#e6a96b",
+  "white": "#c5ab60",
+  "brightWhite": "#ffe9a3"
+}

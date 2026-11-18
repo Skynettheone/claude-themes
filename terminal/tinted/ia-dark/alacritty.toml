@@ -1,0 +1,32 @@
+# iA Dark
+[colors.primary]
+background = "#1a1a1a"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#1a1a1a"
+
+[colors.selection]
+background = "#1d414d"
+text = "#cccccc"
+
+[colors.normal]
+black = "#222222"
+red = "#d88568"
+green = "#83a471"
+yellow = "#b99353"
+blue = "#8eccdd"
+magenta = "#b98eb2"
+cyan = "#7c9cae"
+white = "#cccccc"
+
+[colors.bright]
+black = "#767676"
+red = "#d88568"
+green = "#83a471"
+yellow = "#b99353"
+blue = "#8eccdd"
+magenta = "#b98eb2"
+cyan = "#7c9cae"
+white = "#f8f8f8"

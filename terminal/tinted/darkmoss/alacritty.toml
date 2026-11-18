@@ -1,0 +1,32 @@
+# darkmoss
+[colors.primary]
+background = "#171e1f"
+foreground = "#c7c7a5"
+
+[colors.cursor]
+cursor = "#c7c7a5"
+text = "#171e1f"
+
+[colors.selection]
+background = "#373c3d"
+text = "#c7c7a5"
+
+[colors.normal]
+black = "#252c2d"
+red = "#ff4658"
+green = "#499180"
+yellow = "#fdb11f"
+blue = "#498091"
+magenta = "#9bc0c8"
+cyan = "#66d9ef"
+white = "#c7c7a5"
+
+[colors.bright]
+black = "#555e5f"
+red = "#ff4658"
+green = "#499180"
+yellow = "#fdb11f"
+blue = "#498091"
+magenta = "#9bc0c8"
+cyan = "#66d9ef"
+white = "#e1eaef"

@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Harbor Light",
+  "background": "#fbf5ec",
+  "foreground": "#1c2d4f",
+  "cursorColor": "#1c2d4f",
+  "selectionBackground": "#ebe2d6",
+  "black": "#f6eee1",
+  "brightBlack": "#dad2c6",
+  "red": "#8c1c1d",
+  "brightRed": "#651f1d",
+  "green": "#19784d",
+  "brightGreen": "#00623c",
+  "yellow": "#a25f06",
+  "brightYellow": "#874e00",
+  "blue": "#0468a4",
+  "brightBlue": "#005486",
+  "purple": "#6758a8",
+  "brightPurple": "#713b7d",
+  "cyan": "#046871",
+  "brightCyan": "#00535a",
+  "white": "#1c2d4f",
+  "brightWhite": "#1c2d4f"
+}

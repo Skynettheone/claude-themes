@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ddd8df"
+background = "#141016"
+cursor_bg = "#ddd8df"
+cursor_border = "#ddd8df"
+cursor_fg = "#141016"
+selection_bg = "#221a26"
+selection_fg = "#ddd8df"
+ansi = ["#1b151e", "#e8758a", "#55a0a0", "#f0bd9c", "#dc92a3", "#cf98c4", "#f0a89b", "#ddd8df"]
+brights = ["#7d7082", "#e8758a", "#55a0a0", "#f0bd9c", "#dc92a3", "#cf98c4", "#f0a89b", "#5a5160"]
+
+[metadata]
+name = "Corduroy Dark"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2e2945"
+background = "#f6f3fe"
+cursor_bg = "#2e2945"
+cursor_border = "#2e2945"
+cursor_fg = "#f6f3fe"
+selection_bg = "#e4e0ef"
+selection_fg = "#2e2945"
+ansi = ["#f0ecfa", "#872423", "#357545", "#9e611b", "#3163ad", "#7b46a4", "#007185", "#2e2945"]
+brights = ["#d4d0de", "#622320", "#216033", "#854e07", "#2b5088", "#713a6c", "#005b6c", "#2e2945"]
+
+[metadata]
+name = "Lumina Dusk Light"

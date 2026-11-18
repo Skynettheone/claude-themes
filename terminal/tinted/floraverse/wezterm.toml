@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c3af9d"
+background = "#0e0c15"
+cursor_bg = "#c3af9d"
+cursor_border = "#c3af9d"
+cursor_fg = "#0e0c15"
+selection_bg = "#331e4d"
+selection_fg = "#c3af9d"
+ansi = ["#08002e", "#64002c", "#5d731a", "#40a4cf", "#1d6da1", "#b7077e", "#42a38c", "#c3af9d"]
+brights = ["#634e67", "#d02063", "#b4ce59", "#fac357", "#40a4cf", "#f12aae", "#62caa8", "#fff5db"]
+
+[metadata]
+name = "Floraverse"

@@ -1,0 +1,22 @@
+# Lumina Ember Light
+palette = 0=#f4eddf
+palette = 1=#811d1d
+palette = 2=#437329
+palette = 3=#a06116
+palette = 4=#256b99
+palette = 5=#6559a1
+palette = 6=#007285
+palette = 7=#372b1e
+palette = 8=#d8d1c4
+palette = 9=#5c1d1b
+palette = 10=#355d20
+palette = 11=#874e01
+palette = 12=#005785
+palette = 13=#783763
+palette = 14=#005c6c
+palette = 15=#372b1e
+background = #f9f4ea
+foreground = #372b1e
+cursor-color = #372b1e
+selection-background = #e9e2d4
+selection-foreground = #372b1e

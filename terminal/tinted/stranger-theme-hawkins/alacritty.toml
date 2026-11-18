@@ -1,0 +1,32 @@
+# Stranger Theme Hawkins
+[colors.primary]
+background = "#2c2218"
+foreground = "#e8dcc8"
+
+[colors.cursor]
+cursor = "#e8dcc8"
+text = "#2c2218"
+
+[colors.selection]
+background = "#4d4339"
+text = "#e8dcc8"
+
+[colors.normal]
+black = "#40362c"
+red = "#bf616a"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#88c0d0"
+white = "#e8dcc8"
+
+[colors.bright]
+black = "#9e8766"
+red = "#dd7f88"
+green = "#c1dcaa"
+yellow = "#ffe9a9"
+blue = "#9fbfdf"
+magenta = "#d2accb"
+cyan = "#a6deee"
+white = "#ffffff"

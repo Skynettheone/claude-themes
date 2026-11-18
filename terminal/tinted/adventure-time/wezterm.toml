@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdc3bf"
+background = "#1e1c44"
+cursor_bg = "#cdc3bf"
+cursor_border = "#cdc3bf"
+cursor_fg = "#1e1c44"
+selection_bg = "#4e7bbf"
+selection_fg = "#cdc3bf"
+ansi = ["#050404", "#bc0013", "#49b117", "#1896c6", "#0f49c6", "#665992", "#6fa497", "#cdc3bf"]
+brights = ["#7893bf", "#fc5e59", "#9dff6e", "#efc11a", "#1896c6", "#9a5952", "#c8f9f3", "#f5f4fb"]
+
+[metadata]
+name = "Adventure Time"

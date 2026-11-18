@@ -1,0 +1,23 @@
+{
+  "name": "Measured Light",
+  "background": "#fdf9f5",
+  "foreground": "#292929",
+  "cursorColor": "#292929",
+  "selectionBackground": "#ffeada",
+  "black": "#f9f5f1",
+  "brightBlack": "#5a5a5a",
+  "red": "#ac1f35",
+  "brightRed": "#ac1f35",
+  "green": "#0c680c",
+  "brightGreen": "#0c680c",
+  "yellow": "#645a00",
+  "brightYellow": "#645a00",
+  "blue": "#0158ad",
+  "brightBlue": "#0158ad",
+  "purple": "#6645c2",
+  "brightPurple": "#6645c2",
+  "cyan": "#01716f",
+  "brightCyan": "#01716f",
+  "white": "#292929",
+  "brightWhite": "#000000"
+}

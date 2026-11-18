@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3d7d8"
+background = "#31363b"
+cursor_bg = "#d3d7d8"
+cursor_border = "#d3d7d8"
+cursor_fg = "#31363b"
+selection_bg = "#7f8c8d"
+selection_fg = "#d3d7d8"
+ansi = ["#31363b", "#ed1515", "#11d116", "#3daee9", "#1d99f3", "#9b59b6", "#1abc9c", "#d3d7d8"]
+brights = ["#9ba5a6", "#c0392b", "#1cdc9a", "#fdbc4b", "#3daee9", "#8e44ad", "#16a085", "#fcfcfc"]
+
+[metadata]
+name = "Breeze"

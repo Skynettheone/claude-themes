@@ -1,0 +1,32 @@
+# Isotope
+[colors.primary]
+background = "#000000"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#000000"
+
+[colors.selection]
+background = "#606060"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#404040"
+red = "#ff0000"
+green = "#33ff00"
+yellow = "#ff0099"
+blue = "#0066ff"
+magenta = "#cc00ff"
+cyan = "#00ffff"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#808080"
+red = "#ff0000"
+green = "#33ff00"
+yellow = "#ff0099"
+blue = "#0066ff"
+magenta = "#cc00ff"
+cyan = "#00ffff"
+white = "#ffffff"

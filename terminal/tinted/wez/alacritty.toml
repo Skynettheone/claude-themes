@@ -1,0 +1,32 @@
+# Wez
+[colors.primary]
+background = "#000000"
+foreground = "#aeaeae"
+
+[colors.cursor]
+cursor = "#aeaeae"
+text = "#000000"
+
+[colors.selection]
+background = "#555555"
+text = "#aeaeae"
+
+[colors.normal]
+black = "#000000"
+red = "#cc5555"
+green = "#55cc55"
+yellow = "#5555ff"
+blue = "#5455cb"
+magenta = "#cc55cc"
+cyan = "#7acaca"
+white = "#aeaeae"
+
+[colors.bright]
+black = "#727272"
+red = "#ff5555"
+green = "#55ff55"
+yellow = "#ffff55"
+blue = "#5555ff"
+magenta = "#ff55ff"
+cyan = "#55ffff"
+white = "#ffffff"

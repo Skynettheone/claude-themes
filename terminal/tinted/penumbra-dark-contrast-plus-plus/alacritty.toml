@@ -1,0 +1,32 @@
+# Penumbra Dark Contrast Plus Plus
+[colors.primary]
+background = "#0d0f13"
+foreground = "#dedede"
+
+[colors.cursor]
+cursor = "#dedede"
+text = "#0d0f13"
+
+[colors.selection]
+background = "#3e4044"
+text = "#dedede"
+
+[colors.normal]
+black = "#181b1f"
+red = "#f58c81"
+green = "#54c794"
+yellow = "#a9b852"
+blue = "#6eb2fd"
+magenta = "#b69cf6"
+cyan = "#00c4d7"
+white = "#dedede"
+
+[colors.bright]
+black = "#636363"
+red = "#f58c81"
+green = "#54c794"
+yellow = "#a9b852"
+blue = "#6eb2fd"
+magenta = "#b69cf6"
+cyan = "#00c4d7"
+white = "#fffdfb"

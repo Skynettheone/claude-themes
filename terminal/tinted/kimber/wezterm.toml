@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dedee7"
+background = "#222222"
+cursor_bg = "#dedee7"
+cursor_border = "#dedee7"
+cursor_fg = "#222222"
+selection_bg = "#555d55"
+selection_fg = "#dedee7"
+ansi = ["#313131", "#c88c8c", "#99c899", "#d8b56d", "#537c9c", "#86cacd", "#78b4b4", "#dedee7"]
+brights = ["#644646", "#c88c8c", "#99c899", "#d8b56d", "#537c9c", "#86cacd", "#78b4b4", "#ffffe6"]
+
+[metadata]
+name = "Kimber"

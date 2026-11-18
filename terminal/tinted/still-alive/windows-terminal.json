@@ -1,0 +1,23 @@
+{
+  "name": "Still Alive",
+  "background": "#f0f0f0",
+  "foreground": "#4c383b",
+  "cursorColor": "#4c383b",
+  "selectionBackground": "#bdbdbd",
+  "black": "#d6d6d6",
+  "brightBlack": "#a3a3a3",
+  "red": "#d80000",
+  "brightRed": "#d80000",
+  "green": "#30a860",
+  "brightGreen": "#30a860",
+  "yellow": "#fff018",
+  "brightYellow": "#fff018",
+  "blue": "#365eff",
+  "brightBlue": "#365eff",
+  "purple": "#9036ff",
+  "brightPurple": "#9036ff",
+  "cyan": "#36d3ff",
+  "brightCyan": "#36d3ff",
+  "white": "#4c383b",
+  "brightWhite": "#140c0d"
+}

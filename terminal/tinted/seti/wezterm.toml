@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6d6d6"
+background = "#151718"
+cursor_bg = "#d6d6d6"
+cursor_border = "#d6d6d6"
+cursor_fg = "#151718"
+selection_bg = "#3b758c"
+selection_fg = "#d6d6d6"
+ansi = ["#282a2b", "#cd3f45", "#9fca56", "#e6cd69", "#55b5db", "#a074c4", "#55dbbe", "#d6d6d6"]
+brights = ["#41535b", "#cd3f45", "#9fca56", "#e6cd69", "#55b5db", "#a074c4", "#55dbbe", "#ffffff"]
+
+[metadata]
+name = "Seti UI"

@@ -1,0 +1,23 @@
+{
+  "name": "Precious Light Warm",
+  "background": "#fff5e5",
+  "foreground": "#4e5359",
+  "cursorColor": "#4e5359",
+  "selectionBackground": "#d9d3c8",
+  "black": "#ece4d6",
+  "brightBlack": "#7f8080",
+  "red": "#b14745",
+  "brightRed": "#b14745",
+  "green": "#557300",
+  "brightGreen": "#557300",
+  "yellow": "#876500",
+  "brightYellow": "#876500",
+  "blue": "#246da5",
+  "brightBlue": "#246da5",
+  "purple": "#7a50c6",
+  "brightPurple": "#7a50c6",
+  "cyan": "#0e7767",
+  "brightCyan": "#0e7767",
+  "white": "#4e5359",
+  "brightWhite": "#4e5359"
+}

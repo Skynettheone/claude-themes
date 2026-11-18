@@ -1,0 +1,22 @@
+# Sequoia Monochrome Light
+palette = 0=#e2e3e8
+palette = 1=#525666
+palette = 2=#2e3038
+palette = 3=#50535e
+palette = 4=#5f6370
+palette = 5=#50535e
+palette = 6=#454752
+palette = 7=#282930
+palette = 8=#9da2ad
+palette = 9=#525666
+palette = 10=#2e3038
+palette = 11=#50535e
+palette = 12=#5f6370
+palette = 13=#50535e
+palette = 14=#454752
+palette = 15=#0f1014
+background = #edeef2
+foreground = #282930
+cursor-color = #282930
+selection-background = #e2e3e8
+selection-foreground = #282930

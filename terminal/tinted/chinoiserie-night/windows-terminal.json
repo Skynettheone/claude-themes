@@ -1,0 +1,23 @@
+{
+  "name": "Chinoiserie Night",
+  "background": "#1d1d1d",
+  "foreground": "#c4cbcf",
+  "cursorColor": "#c4cbcf",
+  "selectionBackground": "#373737",
+  "black": "#282828",
+  "brightBlack": "#918072",
+  "red": "#f07c82",
+  "brightRed": "#f07c82",
+  "green": "#b2cf87",
+  "brightGreen": "#b2cf87",
+  "yellow": "#f4ce69",
+  "brightYellow": "#f4ce69",
+  "blue": "#8fb2c9",
+  "brightBlue": "#8fb2c9",
+  "purple": "#be9db9",
+  "brightPurple": "#be9db9",
+  "cyan": "#b0d5df",
+  "brightCyan": "#b0d5df",
+  "white": "#c4cbcf",
+  "brightWhite": "#fffef9"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mona Lisa",
+  "background": "#110b0d",
+  "foreground": "#dab14e",
+  "cursorColor": "#dab14e",
+  "selectionBackground": "#874227",
+  "black": "#341a0d",
+  "brightBlack": "#a26734",
+  "red": "#9b281b",
+  "brightRed": "#ff4230",
+  "green": "#626132",
+  "brightGreen": "#b3b163",
+  "yellow": "#9eb2b3",
+  "brightYellow": "#ff9565",
+  "blue": "#515b5c",
+  "brightBlue": "#9eb2b3",
+  "purple": "#9b1d29",
+  "brightPurple": "#ff5b6a",
+  "cyan": "#588056",
+  "brightCyan": "#89cc8e",
+  "white": "#dab14e",
+  "brightWhite": "#ffe597"
+}

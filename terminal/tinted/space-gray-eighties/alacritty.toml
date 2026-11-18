@@ -1,0 +1,32 @@
+# Space Gray Eighties
+[colors.primary]
+background = "#212121"
+foreground = "#c7c6c2"
+
+[colors.cursor]
+cursor = "#c7c6c2"
+text = "#212121"
+
+[colors.selection]
+background = "#555555"
+text = "#c7c6c2"
+
+[colors.normal]
+black = "#15171c"
+red = "#ec5f67"
+green = "#80a763"
+yellow = "#4d83d0"
+blue = "#5485c0"
+magenta = "#bf83c0"
+cyan = "#57c2c0"
+white = "#c7c6c2"
+
+[colors.bright]
+black = "#7b7a79"
+red = "#ff6973"
+green = "#93d393"
+yellow = "#ffd156"
+blue = "#4d83d0"
+magenta = "#ff55ff"
+cyan = "#83e8e4"
+white = "#ffffff"

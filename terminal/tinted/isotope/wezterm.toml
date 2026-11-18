@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#000000"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#000000"
+selection_bg = "#606060"
+selection_fg = "#d0d0d0"
+ansi = ["#404040", "#ff0000", "#33ff00", "#ff0099", "#0066ff", "#cc00ff", "#00ffff", "#d0d0d0"]
+brights = ["#808080", "#ff0000", "#33ff00", "#ff0099", "#0066ff", "#cc00ff", "#00ffff", "#ffffff"]
+
+[metadata]
+name = "Isotope"

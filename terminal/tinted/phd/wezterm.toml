@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b8bbc2"
+background = "#061229"
+cursor_bg = "#b8bbc2"
+cursor_border = "#b8bbc2"
+cursor_fg = "#061229"
+selection_bg = "#4d5666"
+selection_fg = "#b8bbc2"
+ansi = ["#2a3448", "#d07346", "#99bf52", "#fbd461", "#5299bf", "#9989cc", "#72b9bf", "#b8bbc2"]
+brights = ["#717885", "#d07346", "#99bf52", "#fbd461", "#5299bf", "#9989cc", "#72b9bf", "#ffffff"]
+
+[metadata]
+name = "PhD"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5ab93"
+background = "#282420"
+cursor_bg = "#c5ab93"
+cursor_border = "#c5ab93"
+cursor_fg = "#282420"
+selection_bg = "#665e54"
+selection_fg = "#c5ab93"
+ansi = ["#111417", "#c84134", "#84c44b", "#5ed9ff", "#1397b9", "#d0623c", "#4f9452", "#c5ab93"]
+brights = ["#857769", "#ff6459", "#97e035", "#dfd561", "#5ed9ff", "#ff9168", "#83ef88", "#f6f6ec"]
+
+[metadata]
+name = "Earthsong"

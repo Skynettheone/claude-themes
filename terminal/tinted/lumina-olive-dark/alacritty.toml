@@ -1,0 +1,32 @@
+# Lumina Olive Dark
+[colors.primary]
+background = "#1a1b0c"
+foreground = "#e1dfce"
+
+[colors.cursor]
+cursor = "#e1dfce"
+text = "#1a1b0c"
+
+[colors.selection]
+background = "#282918"
+text = "#e1dfce"
+
+[colors.normal]
+black = "#1f200f"
+red = "#d3726a"
+green = "#b5d5c6"
+yellow = "#ebc27c"
+blue = "#a2c4f0"
+magenta = "#c0baf2"
+cyan = "#8bcfd7"
+white = "#e1dfce"
+
+[colors.bright]
+black = "#323422"
+red = "#e0938c"
+green = "#b5f7da"
+yellow = "#ffdea7"
+blue = "#c4ddff"
+magenta = "#f0bbeb"
+cyan = "#a3e9f2"
+white = "#e1dfce"

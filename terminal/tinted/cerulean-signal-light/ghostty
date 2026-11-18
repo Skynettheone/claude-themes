@@ -1,0 +1,22 @@
+# Cerulean Signal Light
+palette = 0=#eef4fb
+palette = 1=#b4233d
+palette = 2=#17795e
+palette = 3=#6f6300
+palette = 4=#006fa8
+palette = 5=#a0007d
+palette = 6=#00727e
+palette = 7=#232b38
+palette = 8=#637287
+palette = 9=#c7354d
+palette = 10=#247b4e
+palette = 11=#7b6500
+palette = 12=#0078b5
+palette = 13=#b5149e
+palette = 14=#007787
+palette = 15=#141d2a
+background = #f7f9fc
+foreground = #232b38
+cursor-color = #232b38
+selection-background = #dde7f1
+selection-foreground = #232b38

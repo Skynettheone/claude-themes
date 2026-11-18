@@ -1,0 +1,23 @@
+{
+  "name": "Cerulean Signal Light",
+  "background": "#f7f9fc",
+  "foreground": "#232b38",
+  "cursorColor": "#232b38",
+  "selectionBackground": "#dde7f1",
+  "black": "#eef4fb",
+  "brightBlack": "#637287",
+  "red": "#b4233d",
+  "brightRed": "#c7354d",
+  "green": "#17795e",
+  "brightGreen": "#247b4e",
+  "yellow": "#6f6300",
+  "brightYellow": "#7b6500",
+  "blue": "#006fa8",
+  "brightBlue": "#0078b5",
+  "purple": "#a0007d",
+  "brightPurple": "#b5149e",
+  "cyan": "#00727e",
+  "brightCyan": "#007787",
+  "white": "#232b38",
+  "brightWhite": "#141d2a"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Equilibrium Dark",
+  "background": "#0c1118",
+  "foreground": "#afaba2",
+  "cursorColor": "#afaba2",
+  "selectionBackground": "#22262d",
+  "black": "#181c22",
+  "brightBlack": "#7b776e",
+  "red": "#f04339",
+  "brightRed": "#f04339",
+  "green": "#7f8b00",
+  "brightGreen": "#7f8b00",
+  "yellow": "#bb8801",
+  "brightYellow": "#bb8801",
+  "blue": "#008dd1",
+  "brightBlue": "#008dd1",
+  "purple": "#6a7fd2",
+  "brightPurple": "#6a7fd2",
+  "cyan": "#00948b",
+  "brightCyan": "#00948b",
+  "white": "#afaba2",
+  "brightWhite": "#e7e2d9"
+}

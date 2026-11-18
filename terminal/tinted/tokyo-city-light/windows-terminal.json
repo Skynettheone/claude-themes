@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo City Light",
+  "background": "#fbfbfd",
+  "foreground": "#343b59",
+  "cursorColor": "#343b59",
+  "selectionBackground": "#edeff6",
+  "black": "#f6f6f8",
+  "brightBlack": "#9699a3",
+  "red": "#8c4351",
+  "brightRed": "#8c4351",
+  "green": "#485e30",
+  "brightGreen": "#485e30",
+  "yellow": "#4c505e",
+  "brightYellow": "#4c505e",
+  "blue": "#34548a",
+  "brightBlue": "#34548a",
+  "purple": "#5a4a78",
+  "brightPurple": "#5a4a78",
+  "cyan": "#4c505e",
+  "brightCyan": "#4c505e",
+  "white": "#343b59",
+  "brightWhite": "#171d23"
+}

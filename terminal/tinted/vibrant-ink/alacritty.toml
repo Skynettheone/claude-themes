@@ -1,0 +1,32 @@
+# Vibrant Ink
+[colors.primary]
+background = "#000000"
+foreground = "#cdcdcd"
+
+[colors.cursor]
+cursor = "#cdcdcd"
+text = "#000000"
+
+[colors.selection]
+background = "#555555"
+text = "#cdcdcd"
+
+[colors.normal]
+black = "#878787"
+red = "#ff6600"
+green = "#ccff04"
+yellow = "#0000ff"
+blue = "#44b3cc"
+magenta = "#9933cc"
+cyan = "#44b3cc"
+white = "#cdcdcd"
+
+[colors.bright]
+black = "#7d7d7d"
+red = "#ff0000"
+green = "#00ff00"
+yellow = "#ffff00"
+blue = "#0000ff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#e5e5e5"

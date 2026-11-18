@@ -1,0 +1,23 @@
+{
+  "name": "Builtin Solarized Dark",
+  "background": "#002b36",
+  "foreground": "#b2b8ad",
+  "cursorColor": "#b2b8ad",
+  "selectionBackground": "#002b36",
+  "black": "#073642",
+  "brightBlack": "#3b5a5d",
+  "red": "#dc322f",
+  "brightRed": "#cb4b16",
+  "green": "#859900",
+  "brightGreen": "#586e75",
+  "yellow": "#839496",
+  "brightYellow": "#657b83",
+  "blue": "#268bd2",
+  "brightBlue": "#839496",
+  "purple": "#d33682",
+  "brightPurple": "#6c71c4",
+  "cyan": "#2aa198",
+  "brightCyan": "#93a1a1",
+  "white": "#b2b8ad",
+  "brightWhite": "#fdf6e3"
+}

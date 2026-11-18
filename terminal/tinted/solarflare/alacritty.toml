@@ -1,0 +1,32 @@
+# Solar Flare
+[colors.primary]
+background = "#18262f"
+foreground = "#a6afb8"
+
+[colors.cursor]
+cursor = "#a6afb8"
+text = "#18262f"
+
+[colors.selection]
+background = "#586875"
+text = "#a6afb8"
+
+[colors.normal]
+black = "#222e38"
+red = "#ef5253"
+green = "#7cc844"
+yellow = "#e4b51c"
+blue = "#33b5e1"
+magenta = "#a363d5"
+cyan = "#52cbb0"
+white = "#a6afb8"
+
+[colors.bright]
+black = "#667581"
+red = "#ef5253"
+green = "#7cc844"
+yellow = "#e4b51c"
+blue = "#33b5e1"
+magenta = "#a363d5"
+cyan = "#52cbb0"
+white = "#f5f7fa"

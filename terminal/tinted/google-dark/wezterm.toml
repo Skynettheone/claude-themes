@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5c8c6"
+background = "#1d1f21"
+cursor_bg = "#c5c8c6"
+cursor_border = "#c5c8c6"
+cursor_fg = "#1d1f21"
+selection_bg = "#373b41"
+selection_fg = "#c5c8c6"
+ansi = ["#282a2e", "#cc342b", "#198844", "#fba922", "#3971ed", "#a36ac7", "#3971ed", "#c5c8c6"]
+brights = ["#969896", "#cc342b", "#198844", "#fba922", "#3971ed", "#a36ac7", "#3971ed", "#ffffff"]
+
+[metadata]
+name = "Google Dark"

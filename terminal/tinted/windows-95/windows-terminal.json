@@ -1,0 +1,23 @@
+{
+  "name": "Windows 95",
+  "background": "#000000",
+  "foreground": "#a8a8a8",
+  "cursorColor": "#a8a8a8",
+  "selectionBackground": "#383838",
+  "black": "#1c1c1c",
+  "brightBlack": "#545454",
+  "red": "#fc5454",
+  "brightRed": "#fc5454",
+  "green": "#54fc54",
+  "brightGreen": "#54fc54",
+  "yellow": "#fcfc54",
+  "brightYellow": "#fcfc54",
+  "blue": "#5454fc",
+  "brightBlue": "#5454fc",
+  "purple": "#fc54fc",
+  "brightPurple": "#fc54fc",
+  "cyan": "#54fcfc",
+  "brightCyan": "#54fcfc",
+  "white": "#a8a8a8",
+  "brightWhite": "#fcfcfc"
+}

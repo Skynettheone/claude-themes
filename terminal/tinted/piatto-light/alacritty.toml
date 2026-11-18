@@ -1,0 +1,32 @@
+# Piatto Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#515151"
+
+[colors.cursor]
+cursor = "#515151"
+text = "#ffffff"
+
+[colors.selection]
+background = "#e1e1e1"
+text = "#515151"
+
+[colors.normal]
+black = "#f1f1f1"
+red = "#b23771"
+green = "#66781e"
+yellow = "#cda434"
+blue = "#3c5ea8"
+magenta = "#a454b2"
+cyan = "#1e7878"
+white = "#515151"
+
+[colors.bright]
+black = "#c1c1c1"
+red = "#db3365"
+green = "#829429"
+yellow = "#cd6f34"
+blue = "#3c5ea8"
+magenta = "#a454b2"
+cyan = "#175e5e"
+white = "#212121"

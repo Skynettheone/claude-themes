@@ -1,0 +1,32 @@
+# Classic Light
+[colors.primary]
+background = "#f5f5f5"
+foreground = "#303030"
+
+[colors.cursor]
+cursor = "#303030"
+text = "#f5f5f5"
+
+[colors.selection]
+background = "#d0d0d0"
+text = "#303030"
+
+[colors.normal]
+black = "#e0e0e0"
+red = "#ac4142"
+green = "#90a959"
+yellow = "#f4bf75"
+blue = "#6a9fb5"
+magenta = "#aa759f"
+cyan = "#75b5aa"
+white = "#303030"
+
+[colors.bright]
+black = "#b0b0b0"
+red = "#ac4142"
+green = "#90a959"
+yellow = "#f4bf75"
+blue = "#6a9fb5"
+magenta = "#aa759f"
+cyan = "#75b5aa"
+white = "#151515"

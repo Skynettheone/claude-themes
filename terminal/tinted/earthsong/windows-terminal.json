@@ -1,0 +1,23 @@
+{
+  "name": "Earthsong",
+  "background": "#282420",
+  "foreground": "#c5ab93",
+  "cursorColor": "#c5ab93",
+  "selectionBackground": "#665e54",
+  "black": "#111417",
+  "brightBlack": "#857769",
+  "red": "#c84134",
+  "brightRed": "#ff6459",
+  "green": "#84c44b",
+  "brightGreen": "#97e035",
+  "yellow": "#5ed9ff",
+  "brightYellow": "#dfd561",
+  "blue": "#1397b9",
+  "brightBlue": "#5ed9ff",
+  "purple": "#d0623c",
+  "brightPurple": "#ff9168",
+  "cyan": "#4f9452",
+  "brightCyan": "#83ef88",
+  "white": "#c5ab93",
+  "brightWhite": "#f6f6ec"
+}

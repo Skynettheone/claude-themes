@@ -1,0 +1,32 @@
+# Lab Fox
+[colors.primary]
+background = "#2e2e2e"
+foreground = "#cfd0d0"
+
+[colors.cursor]
+cursor = "#cfd0d0"
+text = "#2e2e2e"
+
+[colors.selection]
+background = "#454545"
+text = "#cfd0d0"
+
+[colors.normal]
+black = "#2e2e2e"
+red = "#fc6d26"
+green = "#3eb383"
+yellow = "#db501f"
+blue = "#db3b21"
+magenta = "#380d75"
+cyan = "#6e49cb"
+white = "#cfd0d0"
+
+[colors.bright]
+black = "#737373"
+red = "#ff6517"
+green = "#52e9a8"
+yellow = "#fca012"
+blue = "#db501f"
+magenta = "#441090"
+cyan = "#7d53e7"
+white = "#feffff"

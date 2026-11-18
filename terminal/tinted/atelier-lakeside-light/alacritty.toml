@@ -1,0 +1,32 @@
+# Atelier Lakeside Light
+[colors.primary]
+background = "#ebf8ff"
+foreground = "#516d7b"
+
+[colors.cursor]
+cursor = "#516d7b"
+text = "#ebf8ff"
+
+[colors.selection]
+background = "#7ea2b4"
+text = "#516d7b"
+
+[colors.normal]
+black = "#c1e4f6"
+red = "#d22d72"
+green = "#568c3b"
+yellow = "#8a8a0f"
+blue = "#257fad"
+magenta = "#6b6bb8"
+cyan = "#2d8f6f"
+white = "#516d7b"
+
+[colors.bright]
+black = "#7195a8"
+red = "#d22d72"
+green = "#568c3b"
+yellow = "#8a8a0f"
+blue = "#257fad"
+magenta = "#6b6bb8"
+cyan = "#2d8f6f"
+white = "#161b1d"

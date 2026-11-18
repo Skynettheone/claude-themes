@@ -1,0 +1,23 @@
+{
+  "name": "Gruvbox Material Light, Hard",
+  "background": "#f9f5d7",
+  "foreground": "#654735",
+  "cursorColor": "#654735",
+  "selectionBackground": "#e0cfa9",
+  "black": "#fbf1c7",
+  "brightBlack": "#a89984",
+  "red": "#c14a4a",
+  "brightRed": "#c14a4a",
+  "green": "#6c782e",
+  "brightGreen": "#6c782e",
+  "yellow": "#b47109",
+  "brightYellow": "#b47109",
+  "blue": "#45707a",
+  "brightBlue": "#45707a",
+  "purple": "#945e80",
+  "brightPurple": "#945e80",
+  "cyan": "#4c7a5d",
+  "brightCyan": "#4c7a5d",
+  "white": "#654735",
+  "brightWhite": "#282828"
+}

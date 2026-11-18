@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f7f1ff"
+background = "#000000"
+cursor_bg = "#f7f1ff"
+cursor_border = "#f7f1ff"
+cursor_fg = "#000000"
+selection_bg = "#1e1d1f"
+selection_fg = "#f7f1ff"
+ansi = ["#111112", "#ff4c8b", "#7fffd4", "#ffd84c", "#00ffa8", "#d36cff", "#47cfff", "#f7f1ff"]
+brights = ["#69676c", "#ff4c8b", "#7fffd4", "#ffd84c", "#00ffa8", "#d36cff", "#47cfff", "#f7f1ff"]
+
+[metadata]
+name = "Miami"

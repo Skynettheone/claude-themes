@@ -1,0 +1,23 @@
+{
+  "name": "Isotope",
+  "background": "#000000",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#606060",
+  "black": "#404040",
+  "brightBlack": "#808080",
+  "red": "#ff0000",
+  "brightRed": "#ff0000",
+  "green": "#33ff00",
+  "brightGreen": "#33ff00",
+  "yellow": "#ff0099",
+  "brightYellow": "#ff0099",
+  "blue": "#0066ff",
+  "brightBlue": "#0066ff",
+  "purple": "#cc00ff",
+  "brightPurple": "#cc00ff",
+  "cyan": "#00ffff",
+  "brightCyan": "#00ffff",
+  "white": "#d0d0d0",
+  "brightWhite": "#ffffff"
+}

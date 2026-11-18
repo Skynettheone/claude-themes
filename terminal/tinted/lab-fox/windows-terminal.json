@@ -1,0 +1,23 @@
+{
+  "name": "Lab Fox",
+  "background": "#2e2e2e",
+  "foreground": "#cfd0d0",
+  "cursorColor": "#cfd0d0",
+  "selectionBackground": "#454545",
+  "black": "#2e2e2e",
+  "brightBlack": "#737373",
+  "red": "#fc6d26",
+  "brightRed": "#ff6517",
+  "green": "#3eb383",
+  "brightGreen": "#52e9a8",
+  "yellow": "#db501f",
+  "brightYellow": "#fca012",
+  "blue": "#db3b21",
+  "brightBlue": "#db501f",
+  "purple": "#380d75",
+  "brightPurple": "#441090",
+  "cyan": "#6e49cb",
+  "brightCyan": "#7d53e7",
+  "white": "#cfd0d0",
+  "brightWhite": "#feffff"
+}

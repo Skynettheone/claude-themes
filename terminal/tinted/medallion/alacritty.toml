@@ -1,0 +1,32 @@
+# Medallion
+[colors.primary]
+background = "#1d1808"
+foreground = "#aea578"
+
+[colors.cursor]
+cursor = "#aea578"
+text = "#1d1808"
+
+[colors.selection]
+background = "#5e5118"
+text = "#aea578"
+
+[colors.normal]
+black = "#000000"
+red = "#b54c00"
+green = "#7c8a16"
+yellow = "#abb8ff"
+blue = "#606baf"
+magenta = "#8b5990"
+cyan = "#906b25"
+white = "#aea578"
+
+[colors.bright]
+black = "#786d38"
+red = "#ff9148"
+green = "#b1c93a"
+yellow = "#ffe449"
+blue = "#abb8ff"
+magenta = "#fe9fff"
+cyan = "#ffbb51"
+white = "#fed597"

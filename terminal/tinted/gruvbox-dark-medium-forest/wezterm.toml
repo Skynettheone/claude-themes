@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5c4a1"
+background = "#282828"
+cursor_bg = "#d5c4a1"
+cursor_border = "#d5c4a1"
+cursor_fg = "#282828"
+selection_bg = "#504945"
+selection_fg = "#d5c4a1"
+ansi = ["#3c3836", "#fb4934", "#b8bb26", "#fabd2f", "#b8bb26", "#96bda2", "#5f6c1f", "#d5c4a1"]
+brights = ["#665c50", "#fb4934", "#b8bb26", "#fabd2f", "#b8bb26", "#96bda2", "#5f6c1f", "#fbf1c7"]
+
+[metadata]
+name = "Gruvbox Dark Medium (Forest)"

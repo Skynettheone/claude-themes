@@ -1,0 +1,13 @@
+[colors]
+foreground = "#28323a"
+background = "#fbfbfd"
+cursor_bg = "#28323a"
+cursor_border = "#28323a"
+cursor_fg = "#fbfbfd"
+selection_bg = "#d8e2ec"
+selection_fg = "#28323a"
+ansi = ["#f6f6f8", "#8c4351", "#33635c", "#8f5e15", "#34548a", "#5a4a78", "#0f4b6e", "#28323a"]
+brights = ["#b7c5d3", "#8c4351", "#33635c", "#8f5e15", "#34548a", "#5a4a78", "#0f4b6e", "#171d23"]
+
+[metadata]
+name = "Tokyo City Terminal Light"

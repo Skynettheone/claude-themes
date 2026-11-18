@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Aurora Light",
+  "background": "#f2faf9",
+  "foreground": "#163236",
+  "cursorColor": "#163236",
+  "selectionBackground": "#dde9e7",
+  "black": "#e9f4f3",
+  "brightBlack": "#cdd8d7",
+  "red": "#942a28",
+  "brightRed": "#6d2926",
+  "green": "#026d43",
+  "brightGreen": "#005734",
+  "yellow": "#9f6116",
+  "brightYellow": "#864e01",
+  "blue": "#425b7a",
+  "brightBlue": "#17467d",
+  "purple": "#754fa5",
+  "brightPurple": "#733a6e",
+  "cyan": "#007386",
+  "brightCyan": "#005d6d",
+  "white": "#163236",
+  "brightWhite": "#163236"
+}

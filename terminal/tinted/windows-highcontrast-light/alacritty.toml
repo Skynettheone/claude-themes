@@ -1,0 +1,32 @@
+# Windows High Contrast Light
+[colors.primary]
+background = "#fcfcfc"
+foreground = "#545454"
+
+[colors.cursor]
+cursor = "#545454"
+text = "#fcfcfc"
+
+[colors.selection]
+background = "#d4d4d4"
+text = "#545454"
+
+[colors.normal]
+black = "#e8e8e8"
+red = "#800000"
+green = "#008000"
+yellow = "#808000"
+blue = "#000080"
+magenta = "#800080"
+cyan = "#008080"
+white = "#545454"
+
+[colors.bright]
+black = "#c0c0c0"
+red = "#800000"
+green = "#008000"
+yellow = "#808000"
+blue = "#000080"
+magenta = "#800080"
+cyan = "#008080"
+white = "#000000"

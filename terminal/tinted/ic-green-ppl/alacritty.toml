@@ -1,0 +1,32 @@
+# IC-Green-PPL
+[colors.primary]
+background = "#2c2c2c"
+foreground = "#add5b6"
+
+[colors.cursor]
+cursor = "#add5b6"
+text = "#2c2c2c"
+
+[colors.selection]
+background = "#025c02"
+text = "#add5b6"
+
+[colors.normal]
+black = "#014401"
+red = "#fe2635"
+green = "#41a638"
+yellow = "#2efaeb"
+blue = "#2ec3b9"
+magenta = "#50a096"
+cyan = "#3ca078"
+white = "#add5b6"
+
+[colors.bright]
+black = "#3b843e"
+red = "#b4fa5c"
+green = "#aefa86"
+yellow = "#dafa87"
+blue = "#2efaeb"
+magenta = "#50fafa"
+cyan = "#3cfac8"
+white = "#e0f1dc"

@@ -1,0 +1,32 @@
+# Nocturnal Winter
+[colors.primary]
+background = "#0d0d17"
+foreground = "#dcdcdc"
+
+[colors.cursor]
+cursor = "#dcdcdc"
+text = "#0d0d17"
+
+[colors.selection]
+background = "#7f7f7f"
+text = "#dcdcdc"
+
+[colors.normal]
+black = "#4c4c4c"
+red = "#f12d52"
+green = "#08cd7d"
+yellow = "#6095fe"
+blue = "#3081df"
+magenta = "#fe2a6c"
+cyan = "#09c87a"
+white = "#dcdcdc"
+
+[colors.bright]
+black = "#9e9e9e"
+red = "#f16c85"
+green = "#0ae78d"
+yellow = "#fefb67"
+blue = "#6095fe"
+magenta = "#ff78a2"
+cyan = "#0ae78d"
+white = "#ffffff"

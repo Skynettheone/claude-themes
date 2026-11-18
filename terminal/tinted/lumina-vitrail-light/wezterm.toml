@@ -1,0 +1,13 @@
+[colors]
+foreground = "#0f141d"
+background = "#fcfaf4"
+cursor_bg = "#0f141d"
+cursor_border = "#0f141d"
+cursor_fg = "#fcfaf4"
+selection_bg = "#eae8df"
+selection_fg = "#0f141d"
+ansi = ["#f6f3eb", "#752200", "#00490f", "#7c4700", "#1729b2", "#49318e", "#005b72", "#0f141d"]
+brights = ["#dad7cf", "#581700", "#003408", "#623700", "#12247b", "#480d5e", "#004659", "#0f141d"]
+
+[metadata]
+name = "Lumina Vitrail Light"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8d3f5"
+background = "#222436"
+cursor_bg = "#c8d3f5"
+cursor_border = "#c8d3f5"
+cursor_fg = "#222436"
+selection_bg = "#2f334d"
+selection_fg = "#c8d3f5"
+ansi = ["#1e2030", "#c099ff", "#c3e88d", "#ffc777", "#82aaff", "#fca7ea", "#86e1fc", "#c8d3f5"]
+brights = ["#444a73", "#ff757f", "#c3e88d", "#ffd793", "#82aaff", "#fca7ea", "#86e1fc", "#c8d3f5"]
+
+[metadata]
+name = "Tokyo Night Moon"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8e2ec"
+background = "#171d23"
+cursor_bg = "#d8e2ec"
+cursor_border = "#d8e2ec"
+cursor_fg = "#171d23"
+selection_bg = "#28323a"
+selection_fg = "#d8e2ec"
+ansi = ["#1d252c", "#d95468", "#8bd49c", "#ebbf83", "#539afc", "#b62d65", "#70e1e8", "#d8e2ec"]
+brights = ["#526270", "#d95468", "#8bd49c", "#ebbf83", "#539afc", "#b62d65", "#70e1e8", "#fbfbfd"]
+
+[metadata]
+name = "Tokyo City Terminal Dark"

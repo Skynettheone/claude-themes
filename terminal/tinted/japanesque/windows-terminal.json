@@ -1,0 +1,23 @@
+{
+  "name": "Japanesque",
+  "background": "#1d1d1d",
+  "foreground": "#d0d2ce",
+  "cursorColor": "#d0d2ce",
+  "selectionBackground": "#585a58",
+  "black": "#343835",
+  "brightBlack": "#80827f",
+  "red": "#ce3e60",
+  "brightRed": "#d18ea6",
+  "green": "#7bb75b",
+  "brightGreen": "#767e2b",
+  "yellow": "#135879",
+  "brightYellow": "#77592e",
+  "blue": "#4c99d3",
+  "brightBlue": "#135879",
+  "purple": "#a57fc4",
+  "brightPurple": "#5f4190",
+  "cyan": "#389aac",
+  "brightCyan": "#76bbca",
+  "white": "#d0d2ce",
+  "brightWhite": "#b1b5ae"
+}

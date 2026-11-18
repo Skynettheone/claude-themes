@@ -1,0 +1,32 @@
+# Argonaut
+[colors.primary]
+background = "#0d0f18"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#0d0f18"
+
+[colors.selection]
+background = "#444444"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#222222"
+red = "#ff000f"
+green = "#8ce00a"
+yellow = "#0092ff"
+blue = "#008df8"
+magenta = "#6c43a5"
+cyan = "#00d7eb"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#727272"
+red = "#ff273f"
+green = "#abe05a"
+yellow = "#ffd141"
+blue = "#0092ff"
+magenta = "#9a5feb"
+cyan = "#67ffef"
+white = "#ffffff"

@@ -1,0 +1,23 @@
+{
+  "name": "selenized-white",
+  "background": "#ffffff",
+  "foreground": "#474747",
+  "cursorColor": "#474747",
+  "selectionBackground": "#cdcdcd",
+  "black": "#ebebeb",
+  "brightBlack": "#878787",
+  "red": "#bf0000",
+  "brightRed": "#bf0000",
+  "green": "#008400",
+  "brightGreen": "#008400",
+  "yellow": "#af8500",
+  "brightYellow": "#af8500",
+  "blue": "#0054cf",
+  "brightBlue": "#0054cf",
+  "purple": "#6b40c3",
+  "brightPurple": "#6b40c3",
+  "cyan": "#009a8a",
+  "brightCyan": "#009a8a",
+  "white": "#474747",
+  "brightWhite": "#282828"
+}

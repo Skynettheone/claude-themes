@@ -1,0 +1,32 @@
+# Seti UI
+[colors.primary]
+background = "#151718"
+foreground = "#d6d6d6"
+
+[colors.cursor]
+cursor = "#d6d6d6"
+text = "#151718"
+
+[colors.selection]
+background = "#3b758c"
+text = "#d6d6d6"
+
+[colors.normal]
+black = "#282a2b"
+red = "#cd3f45"
+green = "#9fca56"
+yellow = "#e6cd69"
+blue = "#55b5db"
+magenta = "#a074c4"
+cyan = "#55dbbe"
+white = "#d6d6d6"
+
+[colors.bright]
+black = "#41535b"
+red = "#cd3f45"
+green = "#9fca56"
+yellow = "#e6cd69"
+blue = "#55b5db"
+magenta = "#a074c4"
+cyan = "#55dbbe"
+white = "#ffffff"

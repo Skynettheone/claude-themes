@@ -1,0 +1,32 @@
+# Qualia
+[colors.primary]
+background = "#101010"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+cursor = "#c0c0c0"
+text = "#101010"
+
+[colors.selection]
+background = "#454545"
+text = "#c0c0c0"
+
+[colors.normal]
+black = "#454545"
+red = "#efa6a2"
+green = "#80c990"
+yellow = "#e6a3dc"
+blue = "#50cacd"
+magenta = "#e0af85"
+cyan = "#c8c874"
+white = "#c0c0c0"
+
+[colors.bright]
+black = "#454545"
+red = "#efa6a2"
+green = "#80c990"
+yellow = "#e6a3dc"
+blue = "#50cacd"
+magenta = "#e0af85"
+cyan = "#c8c874"
+white = "#454545"

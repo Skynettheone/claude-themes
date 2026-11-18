@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Ember Light",
+  "background": "#f9f4ea",
+  "foreground": "#372b1e",
+  "cursorColor": "#372b1e",
+  "selectionBackground": "#e9e2d4",
+  "black": "#f4eddf",
+  "brightBlack": "#d8d1c4",
+  "red": "#811d1d",
+  "brightRed": "#5c1d1b",
+  "green": "#437329",
+  "brightGreen": "#355d20",
+  "yellow": "#a06116",
+  "brightYellow": "#874e01",
+  "blue": "#256b99",
+  "brightBlue": "#005785",
+  "purple": "#6559a1",
+  "brightPurple": "#783763",
+  "cyan": "#007285",
+  "brightCyan": "#005c6c",
+  "white": "#372b1e",
+  "brightWhite": "#372b1e"
+}

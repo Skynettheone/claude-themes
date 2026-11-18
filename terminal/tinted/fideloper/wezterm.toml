@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b1b1a3"
+background = "#282f32"
+cursor_bg = "#b1b1a3"
+cursor_border = "#b1b1a3"
+cursor_fg = "#282f32"
+selection_bg = "#092027"
+selection_fg = "#b1b1a3"
+ansi = ["#282f32", "#ca1d2c", "#edb7ab", "#7c84c4", "#2e78c1", "#c0226e", "#309185", "#b1b1a3"]
+brights = ["#415050", "#d35f5a", "#d35f5a", "#a86571", "#7c84c4", "#5b5db2", "#81908f", "#fcf4de"]
+
+[metadata]
+name = "Fideloper"

@@ -1,0 +1,23 @@
+{
+  "name": "Idle Toes",
+  "background": "#323232",
+  "foreground": "#c7c7c5",
+  "cursorColor": "#c7c7c5",
+  "selectionBackground": "#535353",
+  "black": "#323232",
+  "brightBlack": "#797979",
+  "red": "#d25252",
+  "brightRed": "#f07070",
+  "green": "#7fe173",
+  "brightGreen": "#9dff90",
+  "yellow": "#5eb7f7",
+  "brightYellow": "#ffe48b",
+  "blue": "#4098ff",
+  "brightBlue": "#5eb7f7",
+  "purple": "#f57fff",
+  "brightPurple": "#ff9dff",
+  "cyan": "#bed6ff",
+  "brightCyan": "#dcf4ff",
+  "white": "#c7c7c5",
+  "brightWhite": "#ffffff"
+}

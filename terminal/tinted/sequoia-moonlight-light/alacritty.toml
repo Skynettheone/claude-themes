@@ -1,0 +1,32 @@
+# Sequoia Moonlight Light
+[colors.primary]
+background = "#edeef2"
+foreground = "#282930"
+
+[colors.cursor]
+cursor = "#282930"
+text = "#edeef2"
+
+[colors.selection]
+background = "#e2e3e8"
+text = "#282930"
+
+[colors.normal]
+black = "#e2e3e8"
+red = "#c94da8"
+green = "#4a85d4"
+yellow = "#6a6a78"
+blue = "#9a5fd9"
+magenta = "#6a6a78"
+cyan = "#d9884a"
+white = "#282930"
+
+[colors.bright]
+black = "#565760"
+red = "#c94da8"
+green = "#4a85d4"
+yellow = "#6a6a78"
+blue = "#9a5fd9"
+magenta = "#6a6a78"
+cyan = "#d9884a"
+white = "#0f1014"

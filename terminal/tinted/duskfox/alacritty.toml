@@ -1,0 +1,32 @@
+# duskfox
+[colors.primary]
+background = "#232136"
+foreground = "#e0def4"
+
+[colors.cursor]
+cursor = "#e0def4"
+text = "#232136"
+
+[colors.selection]
+background = "#373354"
+text = "#e0def4"
+
+[colors.normal]
+black = "#2d2a45"
+red = "#eb6f92"
+green = "#a3be8c"
+yellow = "#f6c177"
+blue = "#569fba"
+magenta = "#c4a7e7"
+cyan = "#9ccfd8"
+white = "#e0def4"
+
+[colors.bright]
+black = "#47407d"
+red = "#eb6f92"
+green = "#a3be8c"
+yellow = "#f6c177"
+blue = "#569fba"
+magenta = "#c4a7e7"
+cyan = "#9ccfd8"
+white = "#e2e0f7"

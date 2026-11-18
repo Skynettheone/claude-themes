@@ -1,0 +1,23 @@
+{
+  "name": "Da One Black",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#585858",
+  "black": "#282828",
+  "brightBlack": "#888888",
+  "red": "#fa7883",
+  "brightRed": "#fa7883",
+  "green": "#98c379",
+  "brightGreen": "#98c379",
+  "yellow": "#ff9470",
+  "brightYellow": "#ff9470",
+  "blue": "#6bb8ff",
+  "brightBlue": "#6bb8ff",
+  "purple": "#e799ff",
+  "brightPurple": "#e799ff",
+  "cyan": "#8af5ff",
+  "brightCyan": "#8af5ff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Heath",
+  "background": "#1b181b",
+  "foreground": "#ab9bab",
+  "cursorColor": "#ab9bab",
+  "selectionBackground": "#695d69",
+  "black": "#292329",
+  "brightBlack": "#776977",
+  "red": "#ca402b",
+  "brightRed": "#ca402b",
+  "green": "#918b3b",
+  "brightGreen": "#918b3b",
+  "yellow": "#bb8a35",
+  "brightYellow": "#bb8a35",
+  "blue": "#516aec",
+  "brightBlue": "#516aec",
+  "purple": "#7b59c0",
+  "brightPurple": "#7b59c0",
+  "cyan": "#159393",
+  "brightCyan": "#159393",
+  "white": "#ab9bab",
+  "brightWhite": "#f7f3f7"
+}

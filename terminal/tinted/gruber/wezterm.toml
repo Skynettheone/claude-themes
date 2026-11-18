@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f4f4ff"
+background = "#181818"
+cursor_bg = "#f4f4ff"
+cursor_border = "#f4f4ff"
+cursor_fg = "#181818"
+selection_bg = "#484848"
+selection_fg = "#f4f4ff"
+ansi = ["#453d41", "#f43841", "#73c936", "#ffdd33", "#96a6c8", "#9e95c7", "#95a99f", "#f4f4ff"]
+brights = ["#52494e", "#f43841", "#73c936", "#ffdd33", "#96a6c8", "#9e95c7", "#95a99f", "#e4e4ef"]
+
+[metadata]
+name = "Gruber"

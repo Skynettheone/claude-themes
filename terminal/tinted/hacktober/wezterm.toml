@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfbdb7"
+background = "#141414"
+cursor_bg = "#bfbdb7"
+cursor_border = "#bfbdb7"
+cursor_fg = "#141414"
+selection_bg = "#2c2b2a"
+selection_fg = "#bfbdb7"
+ansi = ["#191918", "#b34538", "#587744", "#5389c5", "#206ec5", "#864651", "#ac9166", "#bfbdb7"]
+brights = ["#5d5b59", "#b33323", "#42824a", "#c75a22", "#5389c5", "#e795a5", "#ebc587", "#ffffff"]
+
+[metadata]
+name = "Hacktober"

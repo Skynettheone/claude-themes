@@ -1,0 +1,23 @@
+{
+  "name": "Space Gray Eighties",
+  "background": "#212121",
+  "foreground": "#c7c6c2",
+  "cursorColor": "#c7c6c2",
+  "selectionBackground": "#555555",
+  "black": "#15171c",
+  "brightBlack": "#7b7a79",
+  "red": "#ec5f67",
+  "brightRed": "#ff6973",
+  "green": "#80a763",
+  "brightGreen": "#93d393",
+  "yellow": "#4d83d0",
+  "brightYellow": "#ffd156",
+  "blue": "#5485c0",
+  "brightBlue": "#4d83d0",
+  "purple": "#bf83c0",
+  "brightPurple": "#ff55ff",
+  "cyan": "#57c2c0",
+  "brightCyan": "#83e8e4",
+  "white": "#c7c6c2",
+  "brightWhite": "#ffffff"
+}

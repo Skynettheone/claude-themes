@@ -1,0 +1,22 @@
+# Eldritch
+palette = 0=#323449
+palette = 1=#f16c75
+palette = 2=#37f499
+palette = 3=#f1fc79
+palette = 4=#39ddfd
+palette = 5=#a48cf2
+palette = 6=#04d1f9
+palette = 7=#ebfafa
+palette = 8=#7081d0
+palette = 9=#f89a9d
+palette = 10=#6fffc1
+palette = 11=#f9e9a1
+palette = 12=#7ae9ff
+palette = 13=#d4b3ff
+palette = 14=#6ce9ff
+palette = 15=#ffffff
+background = #212337
+foreground = #ebfafa
+cursor-color = #ebfafa
+selection-background = #3b4261
+selection-foreground = #ebfafa

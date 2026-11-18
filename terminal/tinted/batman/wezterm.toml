@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a7a8a3"
+background = "#1b1d1e"
+cursor_bg = "#a7a8a3"
+cursor_border = "#a7a8a3"
+cursor_fg = "#1b1d1e"
+selection_bg = "#505354"
+selection_fg = "#a7a8a3"
+ansi = ["#1b1d1e", "#e6db43", "#c8be46", "#909495", "#737074", "#737271", "#615f5e", "#a7a8a3"]
+brights = ["#6d6f6e", "#fff68d", "#fff27c", "#feed6c", "#909495", "#9a999d", "#a2a2a5", "#dadad5"]
+
+[metadata]
+name = "Batman"

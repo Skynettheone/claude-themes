@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ceced3"
+background = "#1d1f28"
+cursor_bg = "#ceced3"
+cursor_border = "#ceced3"
+cursor_fg = "#1d1f28"
+selection_bg = "#414458"
+selection_fg = "#ceced3"
+ansi = ["#282a36", "#f37f97", "#5adecd", "#556fff", "#8897f4", "#c574dd", "#79e6f3", "#ceced3"]
+brights = ["#707281", "#ff4971", "#18e3c8", "#ff8037", "#556fff", "#b043d1", "#3fdcee", "#bebec1"]
+
+[metadata]
+name = "Lovelace"

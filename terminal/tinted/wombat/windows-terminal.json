@@ -1,0 +1,23 @@
+{
+  "name": "Wombat",
+  "background": "#171717",
+  "foreground": "#b2afa6",
+  "cursorColor": "#b2afa6",
+  "selectionBackground": "#313131",
+  "black": "#000000",
+  "brightBlack": "#5c5b58",
+  "red": "#ff605a",
+  "brightRed": "#f58b7f",
+  "green": "#b1e869",
+  "brightGreen": "#dcf88f",
+  "yellow": "#a5c7ff",
+  "brightYellow": "#eee5b2",
+  "blue": "#5da9f6",
+  "brightBlue": "#a5c7ff",
+  "purple": "#e86aff",
+  "brightPurple": "#ddaaff",
+  "cyan": "#82fff6",
+  "brightCyan": "#b6fff9",
+  "white": "#b2afa6",
+  "brightWhite": "#fefffe"
+}

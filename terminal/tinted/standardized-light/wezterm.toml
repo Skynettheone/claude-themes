@@ -1,0 +1,13 @@
+[colors]
+foreground = "#444444"
+background = "#ffffff"
+cursor_bg = "#444444"
+cursor_border = "#444444"
+cursor_fg = "#ffffff"
+selection_bg = "#cccccc"
+selection_fg = "#444444"
+ansi = ["#eeeeee", "#d03e3e", "#31861f", "#ad8200", "#3173c5", "#9e57c2", "#00998f", "#444444"]
+brights = ["#767676", "#d03e3e", "#31861f", "#ad8200", "#3173c5", "#9e57c2", "#00998f", "#222222"]
+
+[metadata]
+name = "standardized-light"

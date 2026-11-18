@@ -1,0 +1,13 @@
+[colors]
+foreground = "#364c40"
+background = "#e8f0ea"
+cursor_bg = "#364c40"
+cursor_border = "#364c40"
+cursor_fg = "#e8f0ea"
+selection_bg = "#b9d0c3"
+selection_fg = "#364c40"
+ansi = ["#d1e0d7", "#c60c30", "#009b3a", "#968400", "#522398", "#e27ea6", "#00a1de", "#364c40"]
+brights = ["#8a9a91", "#c60c30", "#009b3a", "#968400", "#522398", "#e27ea6", "#00a1de", "#1e2a24"]
+
+[metadata]
+name = "Chicago Day"

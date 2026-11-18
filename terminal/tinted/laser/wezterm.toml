@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8d8d8"
+background = "#030d18"
+cursor_bg = "#d8d8d8"
+cursor_border = "#d8d8d8"
+cursor_fg = "#030d18"
+selection_bg = "#8e8e8e"
+selection_fg = "#d8d8d8"
+ansi = ["#616161", "#ff8272", "#b4fa72", "#f92883", "#fed300", "#ff8ffd", "#d0d1fe", "#d8d8d8"]
+brights = ["#a6a6a6", "#ffc4bd", "#d6fcb9", "#fefdd5", "#f92883", "#ffb1fe", "#e5e6fe", "#feffff"]
+
+[metadata]
+name = "Laser"

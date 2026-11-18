@@ -1,0 +1,32 @@
+# Pastelón de Amarillos Dark
+[colors.primary]
+background = "#180d18"
+foreground = "#ffe0a3"
+
+[colors.cursor]
+cursor = "#ffe0a3"
+text = "#180d18"
+
+[colors.selection]
+background = "#432031"
+text = "#ffe0a3"
+
+[colors.normal]
+black = "#2a1424"
+red = "#d95361"
+green = "#36aa72"
+yellow = "#d8a93a"
+blue = "#4c84bd"
+magenta = "#b765b0"
+cyan = "#31a99e"
+white = "#ffe0a3"
+
+[colors.bright]
+black = "#a0747c"
+red = "#ffd052"
+green = "#3ed2c3"
+yellow = "#43d98d"
+blue = "#e581dc"
+magenta = "#ed7d51"
+cyan = "#64abf4"
+white = "#fff7e6"

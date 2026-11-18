@@ -1,0 +1,23 @@
+{
+  "name": "Outrun Dark",
+  "background": "#00002a",
+  "foreground": "#d0d0fa",
+  "cursorColor": "#d0d0fa",
+  "selectionBackground": "#30305a",
+  "black": "#20204a",
+  "brightBlack": "#50507a",
+  "red": "#ff4242",
+  "brightRed": "#ff4242",
+  "green": "#59f176",
+  "brightGreen": "#59f176",
+  "yellow": "#f3e877",
+  "brightYellow": "#f3e877",
+  "blue": "#66b0ff",
+  "brightBlue": "#66b0ff",
+  "purple": "#f10596",
+  "brightPurple": "#f10596",
+  "cyan": "#0ef0f0",
+  "brightCyan": "#0ef0f0",
+  "white": "#d0d0fa",
+  "brightWhite": "#f5f5ff"
+}

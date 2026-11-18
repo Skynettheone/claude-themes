@@ -1,0 +1,32 @@
+# Deep Oceanic Next
+[colors.primary]
+background = "#001c1f"
+foreground = "#d4e1e8"
+
+[colors.cursor]
+cursor = "#d4e1e8"
+text = "#001c1f"
+
+[colors.selection]
+background = "#003640"
+text = "#d4e1e8"
+
+[colors.normal]
+black = "#002931"
+red = "#d3464d"
+green = "#63b784"
+yellow = "#f3b863"
+blue = "#568ccf"
+magenta = "#8b66d6"
+cyan = "#4fb7ae"
+white = "#d4e1e8"
+
+[colors.bright]
+black = "#004852"
+red = "#ff6670"
+green = "#72e1a6"
+yellow = "#ffe08a"
+blue = "#5caeff"
+magenta = "#b788ff"
+cyan = "#4de3e3"
+white = "#f2f7f9"

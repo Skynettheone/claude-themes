@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Dusk Light",
+  "background": "#f6f3fe",
+  "foreground": "#2e2945",
+  "cursorColor": "#2e2945",
+  "selectionBackground": "#e4e0ef",
+  "black": "#f0ecfa",
+  "brightBlack": "#d4d0de",
+  "red": "#872423",
+  "brightRed": "#622320",
+  "green": "#357545",
+  "brightGreen": "#216033",
+  "yellow": "#9e611b",
+  "brightYellow": "#854e07",
+  "blue": "#3163ad",
+  "brightBlue": "#2b5088",
+  "purple": "#7b46a4",
+  "brightPurple": "#713a6c",
+  "cyan": "#007185",
+  "brightCyan": "#005b6c",
+  "white": "#2e2945",
+  "brightWhite": "#2e2945"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Valua",
+  "background": "#131f1f",
+  "foreground": "#98c1a3",
+  "cursorColor": "#98c1a3",
+  "selectionBackground": "#273d3c",
+  "black": "#213132",
+  "brightBlack": "#3e5c53",
+  "red": "#d7586e",
+  "brightRed": "#d7586e",
+  "green": "#59d678",
+  "brightGreen": "#59d678",
+  "yellow": "#dfe754",
+  "brightYellow": "#dfe754",
+  "blue": "#4ed2d2",
+  "brightBlue": "#4ed2d2",
+  "purple": "#a874e0",
+  "brightPurple": "#a874e0",
+  "cyan": "#76dbd2",
+  "brightCyan": "#76dbd2",
+  "white": "#98c1a3",
+  "brightWhite": "#aacbcb"
+}

@@ -1,0 +1,32 @@
+# Yesterday
+[colors.primary]
+background = "#1d1f21"
+foreground = "#d6d6d6"
+
+[colors.cursor]
+cursor = "#d6d6d6"
+text = "#1d1f21"
+
+[colors.selection]
+background = "#4d4d4c"
+text = "#d6d6d6"
+
+[colors.normal]
+black = "#282a2e"
+red = "#c82829"
+green = "#718c00"
+yellow = "#eab700"
+blue = "#4271ae"
+magenta = "#8959a8"
+cyan = "#3e999f"
+white = "#d6d6d6"
+
+[colors.bright]
+black = "#969896"
+red = "#c82829"
+green = "#718c00"
+yellow = "#eab700"
+blue = "#4271ae"
+magenta = "#8959a8"
+cyan = "#3e999f"
+white = "#ffffff"

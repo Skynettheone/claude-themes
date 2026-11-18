@@ -1,0 +1,32 @@
+# Serendipity Morning
+[colors.primary]
+background = "#f6f7fb"
+foreground = "#3f4363"
+
+[colors.cursor]
+cursor = "#3f4363"
+text = "#f6f7fb"
+
+[colors.selection]
+background = "#eaebee"
+text = "#3f4363"
+
+[colors.normal]
+black = "#eaebee"
+red = "#c25a4d"
+green = "#2f7aab"
+yellow = "#785fd0"
+blue = "#6288d8"
+magenta = "#785fd0"
+cyan = "#e58678"
+white = "#3f4363"
+
+[colors.bright]
+black = "#6d7296"
+red = "#c25a4d"
+green = "#2f7aab"
+yellow = "#785fd0"
+blue = "#6288d8"
+magenta = "#785fd0"
+cyan = "#e58678"
+white = "#f6f7fb"

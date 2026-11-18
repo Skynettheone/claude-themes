@@ -1,0 +1,32 @@
+# Serendipity Sunset
+[colors.primary]
+background = "#202231"
+foreground = "#dee0ef"
+
+[colors.cursor]
+cursor = "#dee0ef"
+text = "#202231"
+
+[colors.selection]
+background = "#272938"
+text = "#dee0ef"
+
+[colors.normal]
+black = "#272938"
+red = "#d1918f"
+green = "#709bbd"
+yellow = "#a392dc"
+blue = "#a0b6e8"
+magenta = "#a392dc"
+cyan = "#d6b4b4"
+white = "#dee0ef"
+
+[colors.bright]
+black = "#8d8f9e"
+red = "#d1918f"
+green = "#709bbd"
+yellow = "#a392dc"
+blue = "#a0b6e8"
+magenta = "#a392dc"
+cyan = "#d6b4b4"
+white = "#202231"

@@ -1,0 +1,23 @@
+{
+  "name": "Flexoki Dark",
+  "background": "#100f0f",
+  "foreground": "#cecdc3",
+  "cursorColor": "#cecdc3",
+  "selectionBackground": "#282726",
+  "black": "#1c1b1a",
+  "brightBlack": "#575653",
+  "red": "#d14d41",
+  "brightRed": "#af3029",
+  "green": "#879a39",
+  "brightGreen": "#ad8301",
+  "yellow": "#d0a215",
+  "brightYellow": "#bc5215",
+  "blue": "#4385be",
+  "brightBlue": "#24837b",
+  "purple": "#8b7ec8",
+  "brightPurple": "#205ea6",
+  "cyan": "#3aa99f",
+  "brightCyan": "#66800b",
+  "white": "#cecdc3",
+  "brightWhite": "#fffcf0"
+}

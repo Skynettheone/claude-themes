@@ -1,0 +1,23 @@
+{
+  "name": "Espresso",
+  "background": "#262626",
+  "foreground": "#c7c7c5",
+  "cursorColor": "#c7c7c5",
+  "selectionBackground": "#535353",
+  "black": "#343434",
+  "brightBlack": "#797979",
+  "red": "#d25151",
+  "brightRed": "#f00c0c",
+  "green": "#a5c261",
+  "brightGreen": "#c2e075",
+  "yellow": "#8ab7d9",
+  "brightYellow": "#e1e38b",
+  "blue": "#6c99bb",
+  "brightBlue": "#8ab7d9",
+  "purple": "#d197d9",
+  "brightPurple": "#efb5f7",
+  "cyan": "#bed6ff",
+  "brightCyan": "#dcf3ff",
+  "white": "#c7c7c5",
+  "brightWhite": "#ffffff"
+}

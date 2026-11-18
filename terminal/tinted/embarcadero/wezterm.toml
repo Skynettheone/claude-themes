@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcbdc0"
+background = "#252a2f"
+cursor_bg = "#bcbdc0"
+cursor_border = "#bcbdc0"
+cursor_fg = "#252a2f"
+selection_bg = "#616568"
+selection_fg = "#bcbdc0"
+ansi = ["#43474c", "#ed5d86", "#20c290", "#eb824d", "#4080d0", "#a070d0", "#02efef", "#bcbdc0"]
+brights = ["#7f8285", "#f57d9a", "#a0d0a0", "#ffe089", "#80b0f0", "#c090f0", "#40c0c0", "#f8f8f8"]
+
+[metadata]
+name = "Embarcadero"

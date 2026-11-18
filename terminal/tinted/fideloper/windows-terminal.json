@@ -1,0 +1,23 @@
+{
+  "name": "Fideloper",
+  "background": "#282f32",
+  "foreground": "#b1b1a3",
+  "cursorColor": "#b1b1a3",
+  "selectionBackground": "#092027",
+  "black": "#282f32",
+  "brightBlack": "#415050",
+  "red": "#ca1d2c",
+  "brightRed": "#d35f5a",
+  "green": "#edb7ab",
+  "brightGreen": "#d35f5a",
+  "yellow": "#7c84c4",
+  "brightYellow": "#a86571",
+  "blue": "#2e78c1",
+  "brightBlue": "#7c84c4",
+  "purple": "#c0226e",
+  "brightPurple": "#5b5db2",
+  "cyan": "#309185",
+  "brightCyan": "#81908f",
+  "white": "#b1b1a3",
+  "brightWhite": "#fcf4de"
+}

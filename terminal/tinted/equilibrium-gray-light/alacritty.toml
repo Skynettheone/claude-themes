@@ -1,0 +1,32 @@
+# Equilibrium Gray Light
+[colors.primary]
+background = "#f1f1f1"
+foreground = "#474747"
+
+[colors.cursor]
+cursor = "#474747"
+text = "#f1f1f1"
+
+[colors.selection]
+background = "#d4d4d4"
+text = "#474747"
+
+[colors.normal]
+black = "#e2e2e2"
+red = "#d02023"
+green = "#637200"
+yellow = "#9d6f00"
+blue = "#0073b5"
+magenta = "#4e66b6"
+cyan = "#007a72"
+white = "#474747"
+
+[colors.bright]
+black = "#777777"
+red = "#d02023"
+green = "#637200"
+yellow = "#9d6f00"
+blue = "#0073b5"
+magenta = "#4e66b6"
+cyan = "#007a72"
+white = "#1b1b1b"

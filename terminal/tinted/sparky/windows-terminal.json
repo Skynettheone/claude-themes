@@ -1,0 +1,23 @@
+{
+  "name": "Sparky",
+  "background": "#072b31",
+  "foreground": "#f4f5f0",
+  "cursorColor": "#f4f5f0",
+  "selectionBackground": "#003c46",
+  "black": "#00313c",
+  "brightBlack": "#003b49",
+  "red": "#ff585d",
+  "brightRed": "#ff7276",
+  "green": "#78d64b",
+  "brightGreen": "#8edd65",
+  "yellow": "#fbdd40",
+  "brightYellow": "#f6eb61",
+  "blue": "#4698cb",
+  "brightBlue": "#69b3e7",
+  "purple": "#d59ed7",
+  "brightPurple": "#f99fc9",
+  "cyan": "#2dccd3",
+  "brightCyan": "#00c1d5",
+  "white": "#f4f5f0",
+  "brightWhite": "#ffffff"
+}

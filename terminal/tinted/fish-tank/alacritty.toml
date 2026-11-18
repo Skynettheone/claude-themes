@@ -1,0 +1,32 @@
+# Fish Tank
+[colors.primary]
+background = "#222436"
+foreground = "#ccc9c9"
+
+[colors.cursor]
+cursor = "#ccc9c9"
+text = "#222436"
+
+[colors.selection]
+background = "#6c5a30"
+text = "#ccc9c9"
+
+[colors.normal]
+black = "#03063c"
+red = "#c60049"
+green = "#abf157"
+yellow = "#b1bdf9"
+blue = "#525fb8"
+magenta = "#976f81"
+cyan = "#968662"
+white = "#ccc9c9"
+
+[colors.bright]
+black = "#8c7f63"
+red = "#d94a8a"
+green = "#daffa8"
+yellow = "#fee6a8"
+blue = "#b1bdf9"
+magenta = "#fda4cc"
+cyan = "#a4bc86"
+white = "#f6ffec"

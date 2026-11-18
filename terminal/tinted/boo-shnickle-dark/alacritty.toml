@@ -1,0 +1,32 @@
+# boo-shnickle
+[colors.primary]
+background = "#191914"
+foreground = "#bdbd97"
+
+[colors.cursor]
+cursor = "#bdbd97"
+text = "#191914"
+
+[colors.selection]
+background = "#5b5b49"
+text = "#bdbd97"
+
+[colors.normal]
+black = "#3a3a2e"
+red = "#ffbfa5"
+green = "#e7ff99"
+yellow = "#fff299"
+blue = "#bfbfd9"
+magenta = "#f2bfd9"
+cyan = "#bfffc5"
+white = "#bdbd97"
+
+[colors.bright]
+black = "#7c7c63"
+red = "#ffbfa5"
+green = "#e7ff99"
+yellow = "#fff299"
+blue = "#bfbfd9"
+magenta = "#f2bfd9"
+cyan = "#bfffc5"
+white = "#ffffcc"

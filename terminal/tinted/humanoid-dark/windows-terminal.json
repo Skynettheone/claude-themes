@@ -1,0 +1,23 @@
+{
+  "name": "Humanoid dark",
+  "background": "#232629",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#f8f8f2",
+  "selectionBackground": "#484e54",
+  "black": "#333b3d",
+  "brightBlack": "#60615d",
+  "red": "#f11235",
+  "brightRed": "#f11235",
+  "green": "#02d849",
+  "brightGreen": "#02d849",
+  "yellow": "#ffb627",
+  "brightYellow": "#ffb627",
+  "blue": "#00a6fb",
+  "brightBlue": "#00a6fb",
+  "purple": "#f15ee3",
+  "brightPurple": "#f15ee3",
+  "cyan": "#0dd9d6",
+  "brightCyan": "#0dd9d6",
+  "white": "#f8f8f2",
+  "brightWhite": "#fcfcfc"
+}

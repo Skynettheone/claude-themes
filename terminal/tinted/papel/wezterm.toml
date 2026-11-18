@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3a2e20"
+background = "#f5efe2"
+cursor_bg = "#3a2e20"
+cursor_border = "#3a2e20"
+cursor_fg = "#f5efe2"
+selection_bg = "#e0d0ac"
+selection_fg = "#3a2e20"
+ansi = ["#8e8576", "#c0392b", "#5e7a28", "#a8761a", "#2c6ca0", "#9b4d8e", "#2a8a7a", "#3a2e20"]
+brights = ["#9a8c76", "#c0392b", "#5e7a28", "#a8761a", "#2c6ca0", "#9b4d8e", "#2a8a7a", "#efe8d8"]
+
+[metadata]
+name = "Papel"

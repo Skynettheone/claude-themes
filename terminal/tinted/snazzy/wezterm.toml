@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e2e4e5"
+background = "#282a36"
+cursor_bg = "#e2e4e5"
+cursor_border = "#e2e4e5"
+cursor_fg = "#282a36"
+selection_bg = "#43454f"
+selection_fg = "#e2e4e5"
+ansi = ["#34353e", "#ff5c57", "#5af78e", "#f3f99d", "#57c7ff", "#ff6ac1", "#9aedfe", "#e2e4e5"]
+brights = ["#78787e", "#ff5c57", "#5af78e", "#f3f99d", "#57c7ff", "#ff6ac1", "#9aedfe", "#f1f1f0"]
+
+[metadata]
+name = "Snazzy"

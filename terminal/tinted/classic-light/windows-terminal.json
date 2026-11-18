@@ -1,0 +1,23 @@
+{
+  "name": "Classic Light",
+  "background": "#f5f5f5",
+  "foreground": "#303030",
+  "cursorColor": "#303030",
+  "selectionBackground": "#d0d0d0",
+  "black": "#e0e0e0",
+  "brightBlack": "#b0b0b0",
+  "red": "#ac4142",
+  "brightRed": "#ac4142",
+  "green": "#90a959",
+  "brightGreen": "#90a959",
+  "yellow": "#f4bf75",
+  "brightYellow": "#f4bf75",
+  "blue": "#6a9fb5",
+  "brightBlue": "#6a9fb5",
+  "purple": "#aa759f",
+  "brightPurple": "#aa759f",
+  "cyan": "#75b5aa",
+  "brightCyan": "#75b5aa",
+  "white": "#303030",
+  "brightWhite": "#151515"
+}

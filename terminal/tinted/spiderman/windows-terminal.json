@@ -1,0 +1,23 @@
+{
+  "name": "Spiderman",
+  "background": "#1b1d1e",
+  "foreground": "#d3d3cd",
+  "cursorColor": "#d3d3cd",
+  "selectionBackground": "#505354",
+  "black": "#1b1d1e",
+  "brightBlack": "#7b7d7c",
+  "red": "#e60712",
+  "brightRed": "#ff0325",
+  "green": "#e22828",
+  "brightGreen": "#ff3238",
+  "yellow": "#1d4fff",
+  "brightYellow": "#fe3935",
+  "blue": "#2b3fff",
+  "brightBlue": "#1d4fff",
+  "purple": "#2435db",
+  "brightPurple": "#737bff",
+  "cyan": "#3255ff",
+  "brightCyan": "#6083ff",
+  "white": "#d3d3cd",
+  "brightWhite": "#fefff9"
+}

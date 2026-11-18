@@ -1,0 +1,23 @@
+{
+  "name": "Aztec",
+  "background": "#101600",
+  "foreground": "#ffda51",
+  "cursorColor": "#ffda51",
+  "selectionBackground": "#242604",
+  "black": "#1a1e01",
+  "brightBlack": "#2e2e05",
+  "red": "#ee2e00",
+  "brightRed": "#ee2e00",
+  "green": "#63d932",
+  "brightGreen": "#63d932",
+  "yellow": "#eebb00",
+  "brightYellow": "#eebb00",
+  "blue": "#5b4a9f",
+  "brightBlue": "#5b4a9f",
+  "purple": "#883e9f",
+  "brightPurple": "#883e9f",
+  "cyan": "#3d94a5",
+  "brightCyan": "#3d94a5",
+  "white": "#ffda51",
+  "brightWhite": "#ffeba0"
+}

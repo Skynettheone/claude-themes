@@ -1,0 +1,23 @@
+{
+  "name": "Laser",
+  "background": "#030d18",
+  "foreground": "#d8d8d8",
+  "cursorColor": "#d8d8d8",
+  "selectionBackground": "#8e8e8e",
+  "black": "#616161",
+  "brightBlack": "#a6a6a6",
+  "red": "#ff8272",
+  "brightRed": "#ffc4bd",
+  "green": "#b4fa72",
+  "brightGreen": "#d6fcb9",
+  "yellow": "#f92883",
+  "brightYellow": "#fefdd5",
+  "blue": "#fed300",
+  "brightBlue": "#f92883",
+  "purple": "#ff8ffd",
+  "brightPurple": "#ffb1fe",
+  "cyan": "#d0d1fe",
+  "brightCyan": "#e5e6fe",
+  "white": "#d8d8d8",
+  "brightWhite": "#feffff"
+}

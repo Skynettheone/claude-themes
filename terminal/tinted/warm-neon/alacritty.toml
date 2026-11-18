@@ -1,0 +1,32 @@
+# Warm Neon
+[colors.primary]
+background = "#3f3f3f"
+foreground = "#dcc9ba"
+
+[colors.cursor]
+cursor = "#dcc9ba"
+text = "#3f3f3f"
+
+[colors.selection]
+background = "#fdfcfc"
+text = "#dcc9ba"
+
+[colors.normal]
+black = "#000000"
+red = "#e24345"
+green = "#38b139"
+yellow = "#7a90d5"
+blue = "#4260c5"
+magenta = "#f81ffb"
+cyan = "#29bad3"
+white = "#dcc9ba"
+
+[colors.bright]
+black = "#f2ebe6"
+red = "#e86f71"
+green = "#9bc08f"
+yellow = "#ddd979"
+blue = "#7a90d5"
+magenta = "#f674b9"
+cyan = "#5ed1e4"
+white = "#d8c8bb"

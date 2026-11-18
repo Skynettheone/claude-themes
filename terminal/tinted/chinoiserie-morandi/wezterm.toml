@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c4cbcf"
+background = "#1d1d1d"
+cursor_bg = "#c4cbcf"
+cursor_border = "#c4cbcf"
+cursor_fg = "#1d1d1d"
+selection_bg = "#373737"
+selection_fg = "#c4cbcf"
+ansi = ["#282828", "#c06061", "#8ca07b", "#e5bc84", "#839ec9", "#98a1d8", "#5e8c9b", "#c4cbcf"]
+brights = ["#918072", "#c06061", "#8ca07b", "#e5bc84", "#839ec9", "#98a1d8", "#5e8c9b", "#fffef9"]
+
+[metadata]
+name = "Chinoiserie Morandi"

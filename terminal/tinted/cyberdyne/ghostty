@@ -1,0 +1,22 @@
+# Cyberdyne
+palette = 0=#080808
+palette = 1=#ff8272
+palette = 2=#00c172
+palette = 3=#c1e3fe
+palette = 4=#0071cf
+palette = 5=#ff8ffd
+palette = 6=#6bffdc
+palette = 7=#c0c0c0
+palette = 8=#5e5e5e
+palette = 9=#ffc4bd
+palette = 10=#d6fcb9
+palette = 11=#fefdd5
+palette = 12=#c1e3fe
+palette = 13=#ffb1fe
+palette = 14=#e5e6fe
+palette = 15=#feffff
+background = #151144
+foreground = #c0c0c0
+cursor-color = #c0c0c0
+selection-background = #2d2d2d
+selection-foreground = #c0c0c0

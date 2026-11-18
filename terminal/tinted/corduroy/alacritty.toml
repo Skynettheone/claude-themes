@@ -1,0 +1,32 @@
+# Corduroy
+[colors.primary]
+background = "#1d1920"
+foreground = "#cdc8d0"
+
+[colors.cursor]
+cursor = "#cdc8d0"
+text = "#1d1920"
+
+[colors.selection]
+background = "#2e2533"
+text = "#cdc8d0"
+
+[colors.normal]
+black = "#261e2a"
+red = "#e06278"
+green = "#4b8686"
+yellow = "#edb392"
+blue = "#d27f91"
+magenta = "#c285b2"
+cyan = "#e99d90"
+white = "#cdc8d0"
+
+[colors.bright]
+black = "#6f6373"
+red = "#e06278"
+green = "#4b8686"
+yellow = "#edb392"
+blue = "#d27f91"
+magenta = "#c285b2"
+cyan = "#e99d90"
+white = "#504757"

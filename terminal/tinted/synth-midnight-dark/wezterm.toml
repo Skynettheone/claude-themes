@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c1c3c4"
+background = "#050608"
+cursor_bg = "#c1c3c4"
+cursor_border = "#c1c3c4"
+cursor_fg = "#050608"
+selection_bg = "#28292a"
+selection_fg = "#c1c3c4"
+ansi = ["#1a1b1c", "#b53b50", "#06ea61", "#c9d364", "#03aeff", "#ea5ce2", "#42fff9", "#c1c3c4"]
+brights = ["#474849", "#b53b50", "#06ea61", "#c9d364", "#03aeff", "#ea5ce2", "#42fff9", "#dddfe0"]
+
+[metadata]
+name = "Synth Midnight Terminal Dark"

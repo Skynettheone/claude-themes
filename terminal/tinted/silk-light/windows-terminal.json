@@ -1,0 +1,23 @@
+{
+  "name": "Silk Light",
+  "background": "#e9f1ef",
+  "foreground": "#385156",
+  "cursorColor": "#385156",
+  "selectionBackground": "#90b7b6",
+  "black": "#ccd4d3",
+  "brightBlack": "#5c787b",
+  "red": "#cf432e",
+  "brightRed": "#cf432e",
+  "green": "#6ca38c",
+  "brightGreen": "#6ca38c",
+  "yellow": "#cfad25",
+  "brightYellow": "#cfad25",
+  "blue": "#39aac9",
+  "brightBlue": "#39aac9",
+  "purple": "#6e6582",
+  "brightPurple": "#6e6582",
+  "cyan": "#329ca2",
+  "brightCyan": "#329ca2",
+  "white": "#385156",
+  "brightWhite": "#d2faff"
+}

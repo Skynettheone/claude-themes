@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Cherenkov Dark",
+  "background": "#021129",
+  "foreground": "#d7e7f5",
+  "cursorColor": "#d7e7f5",
+  "selectionBackground": "#0a1f3b",
+  "black": "#031530",
+  "brightBlack": "#142946",
+  "red": "#db6c64",
+  "brightRed": "#e79088",
+  "green": "#9ad8a6",
+  "brightGreen": "#b2f3bf",
+  "yellow": "#ead293",
+  "brightYellow": "#ffe6a4",
+  "blue": "#4ca1ff",
+  "brightBlue": "#90bbee",
+  "purple": "#c7aefe",
+  "brightPurple": "#ffcefa",
+  "cyan": "#8fe7fd",
+  "brightCyan": "#bff2ff",
+  "white": "#d7e7f5",
+  "brightWhite": "#d7e7f5"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Charcoal Dark",
+  "background": "#0f0b05",
+  "foreground": "#c3a983",
+  "cursorColor": "#c3a983",
+  "selectionBackground": "#2a2012",
+  "black": "#231b0e",
+  "brightBlack": "#57462c",
+  "red": "#a88c62",
+  "brightRed": "#a88c62",
+  "green": "#dec8a7",
+  "brightGreen": "#dec8a7",
+  "yellow": "#dec8a7",
+  "brightYellow": "#dec8a7",
+  "blue": "#c3a983",
+  "brightBlue": "#c3a983",
+  "purple": "#a88c62",
+  "brightPurple": "#a88c62",
+  "cyan": "#dec8a7",
+  "brightCyan": "#dec8a7",
+  "white": "#c3a983",
+  "brightWhite": "#231b0e"
+}

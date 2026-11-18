@@ -1,0 +1,22 @@
+# carbonfox
+palette = 0=#252525
+palette = 1=#ee5396
+palette = 2=#25be6a
+palette = 3=#08bdba
+palette = 4=#78a9ff
+palette = 5=#be95ff
+palette = 6=#33b1ff
+palette = 7=#f2f4f8
+palette = 8=#484848
+palette = 9=#ee5396
+palette = 10=#25be6a
+palette = 11=#08bdba
+palette = 12=#78a9ff
+palette = 13=#be95ff
+palette = 14=#33b1ff
+palette = 15=#e4e4e5
+background = #161616
+foreground = #f2f4f8
+cursor-color = #f2f4f8
+selection-background = #353535
+selection-foreground = #f2f4f8

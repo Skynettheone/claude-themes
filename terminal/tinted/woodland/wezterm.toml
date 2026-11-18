@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cabcb1"
+background = "#231e18"
+cursor_bg = "#cabcb1"
+cursor_border = "#cabcb1"
+cursor_fg = "#231e18"
+selection_bg = "#48413a"
+selection_fg = "#cabcb1"
+ansi = ["#302b25", "#d35c5c", "#b7ba53", "#e0ac16", "#88a4d3", "#bb90e2", "#6eb958", "#cabcb1"]
+brights = ["#9d8b70", "#d35c5c", "#b7ba53", "#e0ac16", "#88a4d3", "#bb90e2", "#6eb958", "#e4d4c8"]
+
+[metadata]
+name = "Woodland"

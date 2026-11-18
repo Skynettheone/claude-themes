@@ -1,0 +1,23 @@
+{
+  "name": "Builtin Tango Dark",
+  "background": "#000000",
+  "foreground": "#b3b7b0",
+  "cursorColor": "#b3b7b0",
+  "selectionBackground": "#545753",
+  "black": "#000000",
+  "brightBlack": "#737772",
+  "red": "#cc0000",
+  "brightRed": "#ef2828",
+  "green": "#4e9a05",
+  "brightGreen": "#8ae234",
+  "yellow": "#719ecf",
+  "brightYellow": "#fce94e",
+  "blue": "#3464a4",
+  "brightBlue": "#719ecf",
+  "purple": "#74507a",
+  "brightPurple": "#ad7ea7",
+  "cyan": "#05989a",
+  "brightCyan": "#34e2e2",
+  "white": "#b3b7b0",
+  "brightWhite": "#ededec"
+}

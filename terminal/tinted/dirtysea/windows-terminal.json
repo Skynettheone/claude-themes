@@ -1,0 +1,23 @@
+{
+  "name": "dirtysea",
+  "background": "#e0e0e0",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#d0d0d0",
+  "black": "#d0dad0",
+  "brightBlack": "#707070",
+  "red": "#840000",
+  "brightRed": "#840000",
+  "green": "#730073",
+  "brightGreen": "#730073",
+  "yellow": "#755b00",
+  "brightYellow": "#755b00",
+  "blue": "#007300",
+  "brightBlue": "#007300",
+  "purple": "#000090",
+  "brightPurple": "#000090",
+  "cyan": "#755b00",
+  "brightCyan": "#755b00",
+  "white": "#000000",
+  "brightWhite": "#c4d9c4"
+}

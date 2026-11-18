@@ -1,0 +1,23 @@
+{
+  "name": "Edge Dark",
+  "background": "#262729",
+  "foreground": "#afb2b5",
+  "cursorColor": "#afb2b5",
+  "selectionBackground": "#3d3f42",
+  "black": "#313235",
+  "brightBlack": "#4a4c4f",
+  "red": "#e77171",
+  "brightRed": "#e77171",
+  "green": "#a1bf78",
+  "brightGreen": "#a1bf78",
+  "yellow": "#dbb774",
+  "brightYellow": "#dbb774",
+  "blue": "#73b3e7",
+  "brightBlue": "#73b3e7",
+  "purple": "#d390e7",
+  "brightPurple": "#d390e7",
+  "cyan": "#5ebaa5",
+  "brightCyan": "#5ebaa5",
+  "white": "#afb2b5",
+  "brightWhite": "#e4e5e6"
+}

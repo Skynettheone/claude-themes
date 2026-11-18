@@ -1,0 +1,23 @@
+{
+  "name": "UwUnicorn",
+  "background": "#241b26",
+  "foreground": "#eed5d9",
+  "cursorColor": "#eed5d9",
+  "selectionBackground": "#46354a",
+  "black": "#2f2a3f",
+  "brightBlack": "#6c3cb2",
+  "red": "#877bb6",
+  "brightRed": "#877bb6",
+  "green": "#c965bf",
+  "brightGreen": "#c965bf",
+  "yellow": "#a84a73",
+  "brightYellow": "#a84a73",
+  "blue": "#6a9eb5",
+  "brightBlue": "#6a9eb5",
+  "purple": "#78a38f",
+  "brightPurple": "#78a38f",
+  "cyan": "#9c5fce",
+  "brightCyan": "#9c5fce",
+  "white": "#eed5d9",
+  "brightWhite": "#e4ccd0"
+}

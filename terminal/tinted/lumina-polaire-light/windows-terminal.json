@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Polaire Light",
+  "background": "#f0f9fa",
+  "foreground": "#17323f",
+  "cursorColor": "#17323f",
+  "selectionBackground": "#dbe8e9",
+  "black": "#e7f3f5",
+  "brightBlack": "#cbd7d9",
+  "red": "#882322",
+  "brightRed": "#63221f",
+  "green": "#327645",
+  "brightGreen": "#1f6133",
+  "yellow": "#965a1c",
+  "brightYellow": "#7f4700",
+  "blue": "#3e5372",
+  "brightBlue": "#173e76",
+  "purple": "#6754bb",
+  "brightPurple": "#723a6e",
+  "cyan": "#06677c",
+  "brightCyan": "#005264",
+  "white": "#17323f",
+  "brightWhite": "#17323f"
+}

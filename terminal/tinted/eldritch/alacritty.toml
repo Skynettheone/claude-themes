@@ -1,0 +1,32 @@
+# Eldritch
+[colors.primary]
+background = "#212337"
+foreground = "#ebfafa"
+
+[colors.cursor]
+cursor = "#ebfafa"
+text = "#212337"
+
+[colors.selection]
+background = "#3b4261"
+text = "#ebfafa"
+
+[colors.normal]
+black = "#323449"
+red = "#f16c75"
+green = "#37f499"
+yellow = "#f1fc79"
+blue = "#39ddfd"
+magenta = "#a48cf2"
+cyan = "#04d1f9"
+white = "#ebfafa"
+
+[colors.bright]
+black = "#7081d0"
+red = "#f89a9d"
+green = "#6fffc1"
+yellow = "#f9e9a1"
+blue = "#7ae9ff"
+magenta = "#d4b3ff"
+cyan = "#6ce9ff"
+white = "#ffffff"

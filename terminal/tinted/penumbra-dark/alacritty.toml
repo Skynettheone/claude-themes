@@ -1,0 +1,32 @@
+# Penumbra Dark
+[colors.primary]
+background = "#24272b"
+foreground = "#bebebe"
+
+[colors.cursor]
+cursor = "#bebebe"
+text = "#24272b"
+
+[colors.selection]
+background = "#3e4044"
+text = "#bebebe"
+
+[colors.normal]
+black = "#303338"
+red = "#ca736c"
+green = "#47a477"
+yellow = "#8d9741"
+blue = "#5794d0"
+magenta = "#9481cc"
+cyan = "#00a2af"
+white = "#bebebe"
+
+[colors.bright]
+black = "#636363"
+red = "#ca736c"
+green = "#47a477"
+yellow = "#8d9741"
+blue = "#5794d0"
+magenta = "#9481cc"
+cyan = "#00a2af"
+white = "#fffdfb"

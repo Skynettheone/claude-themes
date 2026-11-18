@@ -1,0 +1,32 @@
+# Sequoia Monochrome Light
+[colors.primary]
+background = "#edeef2"
+foreground = "#282930"
+
+[colors.cursor]
+cursor = "#282930"
+text = "#edeef2"
+
+[colors.selection]
+background = "#e2e3e8"
+text = "#282930"
+
+[colors.normal]
+black = "#e2e3e8"
+red = "#525666"
+green = "#2e3038"
+yellow = "#50535e"
+blue = "#5f6370"
+magenta = "#50535e"
+cyan = "#454752"
+white = "#282930"
+
+[colors.bright]
+black = "#9da2ad"
+red = "#525666"
+green = "#2e3038"
+yellow = "#50535e"
+blue = "#5f6370"
+magenta = "#50535e"
+cyan = "#454752"
+white = "#0f1014"

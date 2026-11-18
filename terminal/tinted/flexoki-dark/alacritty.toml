@@ -1,0 +1,32 @@
+# Flexoki Dark
+[colors.primary]
+background = "#100f0f"
+foreground = "#cecdc3"
+
+[colors.cursor]
+cursor = "#cecdc3"
+text = "#100f0f"
+
+[colors.selection]
+background = "#282726"
+text = "#cecdc3"
+
+[colors.normal]
+black = "#1c1b1a"
+red = "#d14d41"
+green = "#879a39"
+yellow = "#d0a215"
+blue = "#4385be"
+magenta = "#8b7ec8"
+cyan = "#3aa99f"
+white = "#cecdc3"
+
+[colors.bright]
+black = "#575653"
+red = "#af3029"
+green = "#ad8301"
+yellow = "#bc5215"
+blue = "#24837b"
+magenta = "#205ea6"
+cyan = "#66800b"
+white = "#fffcf0"

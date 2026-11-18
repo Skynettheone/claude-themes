@@ -1,0 +1,32 @@
+# Lumina Cherenkov Dark
+[colors.primary]
+background = "#021129"
+foreground = "#d7e7f5"
+
+[colors.cursor]
+cursor = "#d7e7f5"
+text = "#021129"
+
+[colors.selection]
+background = "#0a1f3b"
+text = "#d7e7f5"
+
+[colors.normal]
+black = "#031530"
+red = "#db6c64"
+green = "#9ad8a6"
+yellow = "#ead293"
+blue = "#4ca1ff"
+magenta = "#c7aefe"
+cyan = "#8fe7fd"
+white = "#d7e7f5"
+
+[colors.bright]
+black = "#142946"
+red = "#e79088"
+green = "#b2f3bf"
+yellow = "#ffe6a4"
+blue = "#90bbee"
+magenta = "#ffcefa"
+cyan = "#bff2ff"
+white = "#d7e7f5"

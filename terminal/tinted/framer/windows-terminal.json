@@ -1,0 +1,23 @@
+{
+  "name": "Framer",
+  "background": "#111111",
+  "foreground": "#a9a9a9",
+  "cursorColor": "#a9a9a9",
+  "selectionBackground": "#414141",
+  "black": "#141414",
+  "brightBlack": "#636363",
+  "red": "#ff5555",
+  "brightRed": "#ff8888",
+  "green": "#98ec65",
+  "brightGreen": "#b6f292",
+  "yellow": "#33bbff",
+  "brightYellow": "#ffd966",
+  "blue": "#00aaff",
+  "brightBlue": "#33bbff",
+  "purple": "#aa88ff",
+  "brightPurple": "#cebbff",
+  "cyan": "#88ddff",
+  "brightCyan": "#bbecff",
+  "white": "#a9a9a9",
+  "brightWhite": "#ffffff"
+}

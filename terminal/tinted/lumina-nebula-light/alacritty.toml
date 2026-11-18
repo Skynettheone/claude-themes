@@ -1,0 +1,32 @@
+# Lumina Nebula Light
+[colors.primary]
+background = "#f8f4ff"
+foreground = "#2d2c46"
+
+[colors.cursor]
+cursor = "#2d2c46"
+text = "#f8f4ff"
+
+[colors.selection]
+background = "#e6e1ef"
+text = "#2d2c46"
+
+[colors.normal]
+black = "#f2edfb"
+red = "#932222"
+green = "#007650"
+yellow = "#955b01"
+blue = "#3f5777"
+magenta = "#5d40b1"
+cyan = "#016e90"
+white = "#2d2c46"
+
+[colors.bright]
+black = "#d6d1df"
+red = "#6c2421"
+green = "#005f40"
+yellow = "#7a4a00"
+blue = "#0e417f"
+magenta = "#72356e"
+cyan = "#005975"
+white = "#2d2c46"

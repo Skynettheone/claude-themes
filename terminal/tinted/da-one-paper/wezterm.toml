@@ -1,0 +1,13 @@
+[colors]
+foreground = "#181818"
+background = "#faf0dc"
+cursor_bg = "#181818"
+cursor_border = "#181818"
+cursor_fg = "#faf0dc"
+selection_bg = "#888888"
+selection_fg = "#181818"
+ansi = ["#c8c8c8", "#de5d6e", "#76a85d", "#b3684f", "#5890f8", "#c173d1", "#64b5a7", "#181818"]
+brights = ["#585858", "#de5d6e", "#76a85d", "#b3684f", "#5890f8", "#c173d1", "#64b5a7", "#000000"]
+
+[metadata]
+name = "Da One Paper"

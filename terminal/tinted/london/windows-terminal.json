@@ -1,0 +1,23 @@
+{
+  "name": "London",
+  "background": "#ffffff",
+  "foreground": "#333333",
+  "cursorColor": "#333333",
+  "selectionBackground": "#e7e7e7",
+  "black": "#f1f1f1",
+  "brightBlack": "#333333",
+  "red": "#333333",
+  "brightRed": "#444444",
+  "green": "#444444",
+  "brightGreen": "#555555",
+  "yellow": "#555555",
+  "brightYellow": "#666666",
+  "blue": "#666666",
+  "brightBlue": "#777777",
+  "purple": "#777777",
+  "brightPurple": "#888888",
+  "cyan": "#888888",
+  "brightCyan": "#999999",
+  "white": "#333333",
+  "brightWhite": "#aaaaaa"
+}

@@ -1,0 +1,22 @@
+# Bosque
+palette = 0=#16211a
+palette = 1=#e2706a
+palette = 2=#6fc56e
+palette = 3=#c8b84a
+palette = 4=#6dae9e
+palette = 5=#b894d0
+palette = 6=#5fd0b8
+palette = 7=#cfe5d2
+palette = 8=#5c6e5e
+palette = 9=#e2706a
+palette = 10=#6fc56e
+palette = 11=#c8b84a
+palette = 12=#6dae9e
+palette = 13=#b894d0
+palette = 14=#5fd0b8
+palette = 15=#e4f0e2
+background = #0e1410
+foreground = #cfe5d2
+cursor-color = #cfe5d2
+selection-background = #1e3023
+selection-foreground = #cfe5d2

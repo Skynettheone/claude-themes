@@ -1,0 +1,32 @@
+# Lumina Ember Dark
+[colors.primary]
+background = "#171511"
+foreground = "#e4ddd0"
+
+[colors.cursor]
+cursor = "#e4ddd0"
+text = "#171511"
+
+[colors.selection]
+background = "#25231e"
+text = "#e4ddd0"
+
+[colors.normal]
+black = "#1c1a15"
+red = "#cb7870"
+green = "#a9cc97"
+yellow = "#e5cc88"
+blue = "#94bedc"
+magenta = "#bbb5e3"
+cyan = "#91c7cd"
+white = "#e4ddd0"
+
+[colors.bright]
+black = "#2f2d28"
+red = "#da9890"
+green = "#c5e5b5"
+yellow = "#ffe6a2"
+blue = "#b0d7f4"
+magenta = "#f0bcdf"
+cyan = "#aae1e7"
+white = "#e4ddd0"

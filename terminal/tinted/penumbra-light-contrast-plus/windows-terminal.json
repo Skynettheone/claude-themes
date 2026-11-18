@@ -1,0 +1,23 @@
+{
+  "name": "Penumbra Light Contrast Plus",
+  "background": "#fffdfb",
+  "foreground": "#636363",
+  "cursorColor": "#636363",
+  "selectionBackground": "#f2e6d4",
+  "black": "#fff7ed",
+  "brightBlack": "#cecece",
+  "red": "#df7f78",
+  "brightRed": "#df7f78",
+  "green": "#50b584",
+  "brightGreen": "#50b584",
+  "yellow": "#9ca748",
+  "brightYellow": "#9ca748",
+  "blue": "#61a3e6",
+  "brightBlue": "#61a3e6",
+  "purple": "#a48fe1",
+  "brightPurple": "#a48fe1",
+  "cyan": "#00b3c2",
+  "brightCyan": "#00b3c2",
+  "white": "#636363",
+  "brightWhite": "#181b1f"
+}

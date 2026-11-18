@@ -1,0 +1,32 @@
+# Stranger Theme Dimension X
+[colors.primary]
+background = "#1e1a1a"
+foreground = "#e8d5d5"
+
+[colors.cursor]
+cursor = "#e8d5d5"
+text = "#1e1a1a"
+
+[colors.selection]
+background = "#523535"
+text = "#e8d5d5"
+
+[colors.normal]
+black = "#322e2e"
+red = "#ff6b6b"
+green = "#8fae7e"
+yellow = "#d19a66"
+blue = "#c678dd"
+magenta = "#ff55aa"
+cyan = "#7fb5b0"
+white = "#e8d5d5"
+
+[colors.bright]
+black = "#9a7c7c"
+red = "#ff8989"
+green = "#adcc9c"
+yellow = "#efb884"
+blue = "#e496fb"
+magenta = "#ff73c8"
+cyan = "#9dd3ce"
+white = "#ffffff"

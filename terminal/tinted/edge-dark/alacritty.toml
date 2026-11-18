@@ -1,0 +1,32 @@
+# Edge Dark
+[colors.primary]
+background = "#262729"
+foreground = "#afb2b5"
+
+[colors.cursor]
+cursor = "#afb2b5"
+text = "#262729"
+
+[colors.selection]
+background = "#3d3f42"
+text = "#afb2b5"
+
+[colors.normal]
+black = "#313235"
+red = "#e77171"
+green = "#a1bf78"
+yellow = "#dbb774"
+blue = "#73b3e7"
+magenta = "#d390e7"
+cyan = "#5ebaa5"
+white = "#afb2b5"
+
+[colors.bright]
+black = "#4a4c4f"
+red = "#e77171"
+green = "#a1bf78"
+yellow = "#dbb774"
+blue = "#73b3e7"
+magenta = "#d390e7"
+cyan = "#5ebaa5"
+white = "#e4e5e6"

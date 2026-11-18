@@ -1,0 +1,23 @@
+{
+  "name": "Mezcal",
+  "background": "#13110e",
+  "foreground": "#e0d8c8",
+  "cursorColor": "#e0d8c8",
+  "selectionBackground": "#36301e",
+  "black": "#221f14",
+  "brightBlack": "#6e6450",
+  "red": "#da6e54",
+  "brightRed": "#da6e54",
+  "green": "#a8b84a",
+  "brightGreen": "#a8b84a",
+  "yellow": "#d9a441",
+  "brightYellow": "#d9a441",
+  "blue": "#8aa6c0",
+  "brightBlue": "#8aa6c0",
+  "purple": "#c28aa8",
+  "brightPurple": "#c28aa8",
+  "cyan": "#6fc8ae",
+  "brightCyan": "#6fc8ae",
+  "white": "#e0d8c8",
+  "brightWhite": "#f2ead6"
+}

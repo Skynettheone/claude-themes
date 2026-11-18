@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bbbbbb"
+background = "#111111"
+cursor_bg = "#bbbbbb"
+cursor_border = "#bbbbbb"
+cursor_fg = "#111111"
+selection_bg = "#555555"
+selection_fg = "#bbbbbb"
+ansi = ["#333333", "#ff4136", "#2ecc40", "#ffdc00", "#0074d9", "#b10dc9", "#7fdbff", "#bbbbbb"]
+brights = ["#777777", "#ff4136", "#2ecc40", "#ffdc00", "#0074d9", "#b10dc9", "#7fdbff", "#ffffff"]
+
+[metadata]
+name = "Colors"

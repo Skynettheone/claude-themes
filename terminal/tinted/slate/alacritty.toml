@@ -1,0 +1,32 @@
+# Slate
+[colors.primary]
+background = "#212121"
+foreground = "#42d3e8"
+
+[colors.cursor]
+cursor = "#42d3e8"
+text = "#212121"
+
+[colors.selection]
+background = "#ffffff"
+text = "#42d3e8"
+
+[colors.normal]
+black = "#212121"
+red = "#e1a7bf"
+green = "#80d778"
+yellow = "#79afd2"
+blue = "#254a49"
+magenta = "#a380d3"
+cyan = "#14ab9c"
+white = "#42d3e8"
+
+[colors.bright]
+black = "#c0f1f8"
+red = "#ffccd8"
+green = "#bdffa8"
+yellow = "#d0cbc9"
+blue = "#79afd2"
+magenta = "#c4a7d8"
+cyan = "#8bdee0"
+white = "#e0e0e0"

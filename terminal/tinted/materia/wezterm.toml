@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdd3de"
+background = "#263238"
+cursor_bg = "#cdd3de"
+cursor_border = "#cdd3de"
+cursor_fg = "#263238"
+selection_bg = "#37474f"
+selection_fg = "#cdd3de"
+ansi = ["#2c393f", "#ec5f67", "#8bd649", "#ffcc00", "#89ddff", "#82aaff", "#80cbc4", "#cdd3de"]
+brights = ["#707880", "#ec5f67", "#8bd649", "#ffcc00", "#89ddff", "#82aaff", "#80cbc4", "#ffffff"]
+
+[metadata]
+name = "Materia"

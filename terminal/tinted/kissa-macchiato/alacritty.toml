@@ -1,0 +1,32 @@
+# Kissa Macchiato
+[colors.primary]
+background = "#1f1c16"
+foreground = "#faf0e6"
+
+[colors.cursor]
+cursor = "#faf0e6"
+text = "#1f1c16"
+
+[colors.selection]
+background = "#47443f"
+text = "#faf0e6"
+
+[colors.normal]
+black = "#35322d"
+red = "#e87777"
+green = "#8cb870"
+yellow = "#eac67a"
+blue = "#7fa8d4"
+magenta = "#b094cc"
+cyan = "#6ab8b0"
+white = "#faf0e6"
+
+[colors.bright]
+black = "#b8a48c"
+red = "#e87777"
+green = "#8cb870"
+yellow = "#eac67a"
+blue = "#7fa8d4"
+magenta = "#b094cc"
+cyan = "#6ab8b0"
+white = "#fef4e4"

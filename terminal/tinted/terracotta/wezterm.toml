@@ -1,0 +1,13 @@
+[colors]
+foreground = "#473731"
+background = "#efeae8"
+cursor_bg = "#473731"
+cursor_border = "#473731"
+cursor_fg = "#efeae8"
+selection_bg = "#d0c1bb"
+selection_fg = "#473731"
+ansi = ["#dfd6d1", "#a75045", "#7a894a", "#ce943e", "#625574", "#8d5968", "#847f9e", "#473731"]
+brights = ["#c0aca4", "#a75045", "#7a894a", "#ce943e", "#625574", "#8d5968", "#847f9e", "#241c19"]
+
+[metadata]
+name = "Terracotta"

@@ -1,0 +1,23 @@
+{
+  "name": "Floraverse",
+  "background": "#0e0c15",
+  "foreground": "#c3af9d",
+  "cursorColor": "#c3af9d",
+  "selectionBackground": "#331e4d",
+  "black": "#08002e",
+  "brightBlack": "#634e67",
+  "red": "#64002c",
+  "brightRed": "#d02063",
+  "green": "#5d731a",
+  "brightGreen": "#b4ce59",
+  "yellow": "#40a4cf",
+  "brightYellow": "#fac357",
+  "blue": "#1d6da1",
+  "brightBlue": "#40a4cf",
+  "purple": "#b7077e",
+  "brightPurple": "#f12aae",
+  "cyan": "#42a38c",
+  "brightCyan": "#62caa8",
+  "white": "#c3af9d",
+  "brightWhite": "#fff5db"
+}

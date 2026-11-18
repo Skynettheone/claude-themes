@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5b5b49"
+background = "#ffffcc"
+cursor_bg = "#5b5b49"
+cursor_border = "#5b5b49"
+cursor_fg = "#ffffcc"
+selection_bg = "#bdbd97"
+selection_fg = "#5b5b49"
+ansi = ["#dedeb2", "#ffbfa5", "#e7ff99", "#fff299", "#bfbfd9", "#f2bfd9", "#bfffc5", "#5b5b49"]
+brights = ["#9c9c7d", "#ffbfa5", "#e7ff99", "#fff299", "#bfbfd9", "#f2bfd9", "#bfffc5", "#191914"]
+
+[metadata]
+name = "boo-shnickle-light"

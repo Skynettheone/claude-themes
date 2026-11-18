@@ -1,0 +1,32 @@
+# Outrun Dark
+[colors.primary]
+background = "#00002a"
+foreground = "#d0d0fa"
+
+[colors.cursor]
+cursor = "#d0d0fa"
+text = "#00002a"
+
+[colors.selection]
+background = "#30305a"
+text = "#d0d0fa"
+
+[colors.normal]
+black = "#20204a"
+red = "#ff4242"
+green = "#59f176"
+yellow = "#f3e877"
+blue = "#66b0ff"
+magenta = "#f10596"
+cyan = "#0ef0f0"
+white = "#d0d0fa"
+
+[colors.bright]
+black = "#50507a"
+red = "#ff4242"
+green = "#59f176"
+yellow = "#f3e877"
+blue = "#66b0ff"
+magenta = "#f10596"
+cyan = "#0ef0f0"
+white = "#f5f5ff"

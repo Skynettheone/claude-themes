@@ -1,0 +1,32 @@
+# Oxocarbon Dark
+[colors.primary]
+background = "#161616"
+foreground = "#f2f4f8"
+
+[colors.cursor]
+cursor = "#f2f4f8"
+text = "#161616"
+
+[colors.selection]
+background = "#393939"
+text = "#f2f4f8"
+
+[colors.normal]
+black = "#262626"
+red = "#ee5396"
+green = "#42be65"
+yellow = "#ff6f00"
+blue = "#33b1ff"
+magenta = "#be95ff"
+cyan = "#3ddbd9"
+white = "#f2f4f8"
+
+[colors.bright]
+black = "#525252"
+red = "#ee5396"
+green = "#42be65"
+yellow = "#ff6f00"
+blue = "#33b1ff"
+magenta = "#be95ff"
+cyan = "#3ddbd9"
+white = "#08bdba"

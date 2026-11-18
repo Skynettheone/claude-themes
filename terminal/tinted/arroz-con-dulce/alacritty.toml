@@ -1,0 +1,32 @@
+# Arroz con Dulce
+[colors.primary]
+background = "#fff8e7"
+foreground = "#4a2c20"
+
+[colors.cursor]
+cursor = "#4a2c20"
+text = "#fff8e7"
+
+[colors.selection]
+background = "#ead6b8"
+text = "#4a2c20"
+
+[colors.normal]
+black = "#f7ebd3"
+red = "#a11d48"
+green = "#a2380c"
+yellow = "#855500"
+blue = "#5940a0"
+magenta = "#8c1f68"
+cyan = "#98263e"
+white = "#4a2c20"
+
+[colors.bright]
+black = "#c8a77a"
+red = "#a11d48"
+green = "#a2380c"
+yellow = "#855500"
+blue = "#5940a0"
+magenta = "#8c1f68"
+cyan = "#98263e"
+white = "#21110b"

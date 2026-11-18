@@ -1,0 +1,32 @@
+# Tokyo Night Moon
+[colors.primary]
+background = "#222436"
+foreground = "#c8d3f5"
+
+[colors.cursor]
+cursor = "#c8d3f5"
+text = "#222436"
+
+[colors.selection]
+background = "#2f334d"
+text = "#c8d3f5"
+
+[colors.normal]
+black = "#1e2030"
+red = "#c099ff"
+green = "#c3e88d"
+yellow = "#ffc777"
+blue = "#82aaff"
+magenta = "#fca7ea"
+cyan = "#86e1fc"
+white = "#c8d3f5"
+
+[colors.bright]
+black = "#444a73"
+red = "#ff757f"
+green = "#c3e88d"
+yellow = "#ffd793"
+blue = "#82aaff"
+magenta = "#fca7ea"
+cyan = "#86e1fc"
+white = "#c8d3f5"

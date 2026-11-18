@@ -1,0 +1,32 @@
+# Floraverse
+[colors.primary]
+background = "#0e0c15"
+foreground = "#c3af9d"
+
+[colors.cursor]
+cursor = "#c3af9d"
+text = "#0e0c15"
+
+[colors.selection]
+background = "#331e4d"
+text = "#c3af9d"
+
+[colors.normal]
+black = "#08002e"
+red = "#64002c"
+green = "#5d731a"
+yellow = "#40a4cf"
+blue = "#1d6da1"
+magenta = "#b7077e"
+cyan = "#42a38c"
+white = "#c3af9d"
+
+[colors.bright]
+black = "#634e67"
+red = "#d02063"
+green = "#b4ce59"
+yellow = "#fac357"
+blue = "#40a4cf"
+magenta = "#f12aae"
+cyan = "#62caa8"
+white = "#fff5db"

@@ -1,0 +1,32 @@
+# Oxocarbon Light
+[colors.primary]
+background = "#f2f4f8"
+foreground = "#525f70"
+
+[colors.cursor]
+cursor = "#525f70"
+text = "#f2f4f8"
+
+[colors.selection]
+background = "#bec6cf"
+text = "#525f70"
+
+[colors.normal]
+black = "#dde1e6"
+red = "#ff7eb6"
+green = "#42be65"
+yellow = "#ff6f00"
+blue = "#0f62fe"
+magenta = "#be95ff"
+cyan = "#673ab7"
+white = "#525f70"
+
+[colors.bright]
+black = "#a1acba"
+red = "#ff7eb6"
+green = "#42be65"
+yellow = "#ff6f00"
+blue = "#0f62fe"
+magenta = "#be95ff"
+cyan = "#673ab7"
+white = "#272d35"

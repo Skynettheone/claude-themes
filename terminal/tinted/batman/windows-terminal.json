@@ -1,0 +1,23 @@
+{
+  "name": "Batman",
+  "background": "#1b1d1e",
+  "foreground": "#a7a8a3",
+  "cursorColor": "#a7a8a3",
+  "selectionBackground": "#505354",
+  "black": "#1b1d1e",
+  "brightBlack": "#6d6f6e",
+  "red": "#e6db43",
+  "brightRed": "#fff68d",
+  "green": "#c8be46",
+  "brightGreen": "#fff27c",
+  "yellow": "#909495",
+  "brightYellow": "#feed6c",
+  "blue": "#737074",
+  "brightBlue": "#909495",
+  "purple": "#737271",
+  "brightPurple": "#9a999d",
+  "cyan": "#615f5e",
+  "brightCyan": "#a2a2a5",
+  "white": "#a7a8a3",
+  "brightWhite": "#dadad5"
+}

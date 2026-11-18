@@ -1,0 +1,23 @@
+{
+  "name": "Bosque",
+  "background": "#0e1410",
+  "foreground": "#cfe5d2",
+  "cursorColor": "#cfe5d2",
+  "selectionBackground": "#1e3023",
+  "black": "#16211a",
+  "brightBlack": "#5c6e5e",
+  "red": "#e2706a",
+  "brightRed": "#e2706a",
+  "green": "#6fc56e",
+  "brightGreen": "#6fc56e",
+  "yellow": "#c8b84a",
+  "brightYellow": "#c8b84a",
+  "blue": "#6dae9e",
+  "brightBlue": "#6dae9e",
+  "purple": "#b894d0",
+  "brightPurple": "#b894d0",
+  "cyan": "#5fd0b8",
+  "brightCyan": "#5fd0b8",
+  "white": "#cfe5d2",
+  "brightWhite": "#e4f0e2"
+}

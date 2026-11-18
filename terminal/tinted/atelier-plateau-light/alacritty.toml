@@ -1,0 +1,32 @@
+# Atelier Plateau Light
+[colors.primary]
+background = "#f4ecec"
+foreground = "#585050"
+
+[colors.cursor]
+cursor = "#585050"
+text = "#f4ecec"
+
+[colors.selection]
+background = "#8a8585"
+text = "#585050"
+
+[colors.normal]
+black = "#e7dfdf"
+red = "#ca4949"
+green = "#4b8b8b"
+yellow = "#a06e3b"
+blue = "#7272ca"
+magenta = "#8464c4"
+cyan = "#5485b6"
+white = "#585050"
+
+[colors.bright]
+black = "#7e7777"
+red = "#ca4949"
+green = "#4b8b8b"
+yellow = "#a06e3b"
+blue = "#7272ca"
+magenta = "#8464c4"
+cyan = "#5485b6"
+white = "#1b1818"

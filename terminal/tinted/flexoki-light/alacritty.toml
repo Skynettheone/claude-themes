@@ -1,0 +1,32 @@
+# Flexoki Light
+[colors.primary]
+background = "#fffcf0"
+foreground = "#403e3c"
+
+[colors.cursor]
+cursor = "#403e3c"
+text = "#fffcf0"
+
+[colors.selection]
+background = "#e6e4d9"
+text = "#403e3c"
+
+[colors.normal]
+black = "#f2f0e5"
+red = "#af3029"
+green = "#66800b"
+yellow = "#ad8301"
+blue = "#205ea6"
+magenta = "#5e409d"
+cyan = "#24837b"
+white = "#403e3c"
+
+[colors.bright]
+black = "#cecdc3"
+red = "#d14d41"
+green = "#d0a215"
+yellow = "#da702c"
+blue = "#3aa99f"
+magenta = "#4385be"
+cyan = "#879a39"
+white = "#100f0f"

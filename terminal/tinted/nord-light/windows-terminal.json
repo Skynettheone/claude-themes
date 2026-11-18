@@ -1,0 +1,23 @@
+{
+  "name": "Nord Light",
+  "background": "#e5e9f0",
+  "foreground": "#2e3440",
+  "cursorColor": "#2e3440",
+  "selectionBackground": "#b8c5db",
+  "black": "#c2d0e7",
+  "brightBlack": "#aebacf",
+  "red": "#99324b",
+  "brightRed": "#99324b",
+  "green": "#4f894c",
+  "brightGreen": "#4f894c",
+  "yellow": "#9a7500",
+  "brightYellow": "#9a7500",
+  "blue": "#3b6ea8",
+  "brightBlue": "#3b6ea8",
+  "purple": "#97365b",
+  "brightPurple": "#97365b",
+  "cyan": "#398eac",
+  "brightCyan": "#398eac",
+  "white": "#2e3440",
+  "brightWhite": "#29838d"
+}

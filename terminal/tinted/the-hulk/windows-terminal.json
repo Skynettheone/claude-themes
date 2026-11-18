@@ -1,0 +1,23 @@
+{
+  "name": "The Hulk",
+  "background": "#1b1d1e",
+  "foreground": "#b6b6b1",
+  "cursorColor": "#b6b6b1",
+  "selectionBackground": "#505354",
+  "black": "#1b1d1e",
+  "brightBlack": "#727473",
+  "red": "#259d1a",
+  "brightRed": "#8dff2a",
+  "green": "#13ce2f",
+  "brightGreen": "#48ff76",
+  "yellow": "#4f6a95",
+  "brightYellow": "#3afe15",
+  "blue": "#2424f4",
+  "brightBlue": "#4f6a95",
+  "purple": "#641e73",
+  "brightPurple": "#72579d",
+  "cyan": "#378ca9",
+  "brightCyan": "#3f85a5",
+  "white": "#b6b6b1",
+  "brightWhite": "#e5e5e0"
+}

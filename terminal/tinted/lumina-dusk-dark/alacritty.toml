@@ -1,0 +1,32 @@
+# Lumina Dusk Dark
+[colors.primary]
+background = "#1a1825"
+foreground = "#e0dcea"
+
+[colors.cursor]
+cursor = "#e0dcea"
+text = "#1a1825"
+
+[colors.selection]
+background = "#282635"
+text = "#e0dcea"
+
+[colors.normal]
+black = "#1f1c2b"
+red = "#d0746c"
+green = "#a0d1a9"
+yellow = "#efcb7b"
+blue = "#9bbef2"
+magenta = "#c1bbf0"
+cyan = "#90cfd7"
+white = "#e0dcea"
+
+[colors.bright]
+black = "#323040"
+red = "#de958d"
+green = "#b9ecc2"
+yellow = "#ffe5ad"
+blue = "#bdd8ff"
+magenta = "#fcc9f7"
+cyan = "#a9e9f2"
+white = "#e0dcea"

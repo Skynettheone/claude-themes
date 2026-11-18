@@ -1,0 +1,23 @@
+{
+  "name": "One Half Light",
+  "background": "#2a2b32",
+  "foreground": "#cfd0d2",
+  "cursorColor": "#cfd0d2",
+  "selectionBackground": "#4f525d",
+  "black": "#373942",
+  "brightBlack": "#797c84",
+  "red": "#e45649",
+  "brightRed": "#df6c75",
+  "green": "#4fa14f",
+  "brightGreen": "#98c379",
+  "yellow": "#c0aa00",
+  "brightYellow": "#e4c07a",
+  "blue": "#0084bc",
+  "brightBlue": "#61afef",
+  "purple": "#a625a4",
+  "brightPurple": "#c577dd",
+  "cyan": "#0996b3",
+  "brightCyan": "#56b5c1",
+  "white": "#cfd0d2",
+  "brightWhite": "#ffffff"
+}

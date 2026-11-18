@@ -1,0 +1,23 @@
+{
+  "name": "Piatto Light",
+  "background": "#ffffff",
+  "foreground": "#515151",
+  "cursorColor": "#515151",
+  "selectionBackground": "#e1e1e1",
+  "black": "#f1f1f1",
+  "brightBlack": "#c1c1c1",
+  "red": "#b23771",
+  "brightRed": "#db3365",
+  "green": "#66781e",
+  "brightGreen": "#829429",
+  "yellow": "#cda434",
+  "brightYellow": "#cd6f34",
+  "blue": "#3c5ea8",
+  "brightBlue": "#3c5ea8",
+  "purple": "#a454b2",
+  "brightPurple": "#a454b2",
+  "cyan": "#1e7878",
+  "brightCyan": "#175e5e",
+  "white": "#515151",
+  "brightWhite": "#212121"
+}

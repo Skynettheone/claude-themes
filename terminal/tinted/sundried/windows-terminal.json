@@ -1,0 +1,23 @@
+{
+  "name": "Sundried",
+  "background": "#1a1818",
+  "foreground": "#a9a9a7",
+  "cursorColor": "#a9a9a7",
+  "selectionBackground": "#4d4d47",
+  "black": "#302b2a",
+  "brightBlack": "#6b6b67",
+  "red": "#a6463d",
+  "brightRed": "#aa000c",
+  "green": "#577644",
+  "brightGreen": "#128c20",
+  "yellow": "#7898f7",
+  "brightYellow": "#fc6a20",
+  "blue": "#485a98",
+  "brightBlue": "#7898f7",
+  "purple": "#854551",
+  "brightPurple": "#fc89a0",
+  "cyan": "#9c814e",
+  "brightCyan": "#fad384",
+  "white": "#a9a9a7",
+  "brightWhite": "#fffefe"
+}

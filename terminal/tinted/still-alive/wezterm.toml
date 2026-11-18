@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4c383b"
+background = "#f0f0f0"
+cursor_bg = "#4c383b"
+cursor_border = "#4c383b"
+cursor_fg = "#f0f0f0"
+selection_bg = "#bdbdbd"
+selection_fg = "#4c383b"
+ansi = ["#d6d6d6", "#d80000", "#30a860", "#fff018", "#365eff", "#9036ff", "#36d3ff", "#4c383b"]
+brights = ["#a3a3a3", "#d80000", "#30a860", "#fff018", "#365eff", "#9036ff", "#36d3ff", "#140c0d"]
+
+[metadata]
+name = "Still Alive"

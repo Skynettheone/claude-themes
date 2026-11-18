@@ -1,0 +1,32 @@
+# Precious Light Warm
+[colors.primary]
+background = "#fff5e5"
+foreground = "#4e5359"
+
+[colors.cursor]
+cursor = "#4e5359"
+text = "#fff5e5"
+
+[colors.selection]
+background = "#d9d3c8"
+text = "#4e5359"
+
+[colors.normal]
+black = "#ece4d6"
+red = "#b14745"
+green = "#557300"
+yellow = "#876500"
+blue = "#246da5"
+magenta = "#7a50c6"
+cyan = "#0e7767"
+white = "#4e5359"
+
+[colors.bright]
+black = "#7f8080"
+red = "#b14745"
+green = "#557300"
+yellow = "#876500"
+blue = "#246da5"
+magenta = "#7a50c6"
+cyan = "#0e7767"
+white = "#4e5359"

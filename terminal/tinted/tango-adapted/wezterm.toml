@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4f4f4f"
+background = "#feffff"
+cursor_bg = "#4f4f4f"
+cursor_border = "#4f4f4f"
+cursor_fg = "#feffff"
+selection_bg = "#dcdcdc"
+selection_fg = "#4f4f4f"
+ansi = ["#f1f1f1", "#ff0000", "#59d500", "#efca00", "#00a1ff", "#c17ecb", "#00d0d6", "#4f4f4f"]
+brights = ["#cccccc", "#ff0012", "#93fe00", "#fff021", "#88c9ff", "#e8a6e1", "#00fdff", "#000000"]
+
+[metadata]
+name = "Tango Adapted"

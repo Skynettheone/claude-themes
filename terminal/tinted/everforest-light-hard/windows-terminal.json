@@ -1,0 +1,23 @@
+{
+  "name": "Everforest Light (Hard)",
+  "background": "#fffbef",
+  "foreground": "#5c6a72",
+  "cursorColor": "#5c6a72",
+  "selectionBackground": "#edeada",
+  "black": "#f8f5e4",
+  "brightBlack": "#939f91",
+  "red": "#f85552",
+  "brightRed": "#f85552",
+  "green": "#8da101",
+  "brightGreen": "#8da101",
+  "yellow": "#dfa000",
+  "brightYellow": "#dfa000",
+  "blue": "#3a94c5",
+  "brightBlue": "#3a94c5",
+  "purple": "#df69ba",
+  "brightPurple": "#df69ba",
+  "cyan": "#35a77c",
+  "brightCyan": "#35a77c",
+  "white": "#5c6a72",
+  "brightWhite": "#272e33"
+}

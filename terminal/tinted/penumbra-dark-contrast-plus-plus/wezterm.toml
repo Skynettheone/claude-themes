@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dedede"
+background = "#0d0f13"
+cursor_bg = "#dedede"
+cursor_border = "#dedede"
+cursor_fg = "#0d0f13"
+selection_bg = "#3e4044"
+selection_fg = "#dedede"
+ansi = ["#181b1f", "#f58c81", "#54c794", "#a9b852", "#6eb2fd", "#b69cf6", "#00c4d7", "#dedede"]
+brights = ["#636363", "#f58c81", "#54c794", "#a9b852", "#6eb2fd", "#b69cf6", "#00c4d7", "#fffdfb"]
+
+[metadata]
+name = "Penumbra Dark Contrast Plus Plus"

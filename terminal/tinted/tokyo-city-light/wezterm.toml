@@ -1,0 +1,13 @@
+[colors]
+foreground = "#343b59"
+background = "#fbfbfd"
+cursor_bg = "#343b59"
+cursor_border = "#343b59"
+cursor_fg = "#fbfbfd"
+selection_bg = "#edeff6"
+selection_fg = "#343b59"
+ansi = ["#f6f6f8", "#8c4351", "#485e30", "#4c505e", "#34548a", "#5a4a78", "#4c505e", "#343b59"]
+brights = ["#9699a3", "#8c4351", "#485e30", "#4c505e", "#34548a", "#5a4a78", "#4c505e", "#171d23"]
+
+[metadata]
+name = "Tokyo City Light"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffe0a3"
+background = "#180d18"
+cursor_bg = "#ffe0a3"
+cursor_border = "#ffe0a3"
+cursor_fg = "#180d18"
+selection_bg = "#432031"
+selection_fg = "#ffe0a3"
+ansi = ["#2a1424", "#d95361", "#36aa72", "#d8a93a", "#4c84bd", "#b765b0", "#31a99e", "#ffe0a3"]
+brights = ["#a0747c", "#ffd052", "#3ed2c3", "#43d98d", "#e581dc", "#ed7d51", "#64abf4", "#fff7e6"]
+
+[metadata]
+name = "Pastelón de Amarillos Dark"

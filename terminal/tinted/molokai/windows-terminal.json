@@ -1,0 +1,23 @@
+{
+  "name": "Molokai",
+  "background": "#121212",
+  "foreground": "#a1a1a1",
+  "cursorColor": "#a1a1a1",
+  "selectionBackground": "#555555",
+  "black": "#121212",
+  "brightBlack": "#6e6e6e",
+  "red": "#fa2573",
+  "brightRed": "#f5669c",
+  "green": "#97e123",
+  "brightGreen": "#b0e05e",
+  "yellow": "#00afff",
+  "brightYellow": "#fef26c",
+  "blue": "#0f7fcf",
+  "brightBlue": "#00afff",
+  "purple": "#8700ff",
+  "brightPurple": "#af87ff",
+  "cyan": "#42a7cf",
+  "brightCyan": "#50cdfe",
+  "white": "#a1a1a1",
+  "brightWhite": "#ffffff"
+}

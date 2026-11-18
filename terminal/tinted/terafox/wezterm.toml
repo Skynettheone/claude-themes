@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6eaea"
+background = "#152528"
+cursor_bg = "#e6eaea"
+cursor_border = "#e6eaea"
+cursor_fg = "#152528"
+selection_bg = "#254147"
+selection_fg = "#e6eaea"
+ansi = ["#1d3337", "#e85c51", "#7aa4a1", "#fda47f", "#5a93aa", "#ad5c7c", "#a1cdd8", "#e6eaea"]
+brights = ["#4e5157", "#e85c51", "#7aa4a1", "#fda47f", "#5a93aa", "#ad5c7c", "#a1cdd8", "#eeeeee"]
+
+[metadata]
+name = "terafox"

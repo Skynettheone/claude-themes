@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Quartz Dark",
+  "background": "#161719",
+  "foreground": "#ccd0d3",
+  "cursorColor": "#ccd0d3",
+  "selectionBackground": "#242527",
+  "black": "#1a1c1e",
+  "brightBlack": "#2e2f31",
+  "red": "#c57c74",
+  "brightRed": "#d59a93",
+  "green": "#9dd7b7",
+  "brightGreen": "#c2edd5",
+  "yellow": "#dfcfb0",
+  "brightYellow": "#ffe5b1",
+  "blue": "#b6ceed",
+  "brightBlue": "#d6e8ff",
+  "purple": "#cbb4ef",
+  "brightPurple": "#ffd7fa",
+  "cyan": "#a8d5db",
+  "brightCyan": "#c1eff6",
+  "white": "#ccd0d3",
+  "brightWhite": "#ccd0d3"
+}

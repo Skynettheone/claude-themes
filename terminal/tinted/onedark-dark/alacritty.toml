@@ -1,0 +1,32 @@
+# OneDark Dark
+[colors.primary]
+background = "#000000"
+foreground = "#abb2bf"
+
+[colors.cursor]
+cursor = "#abb2bf"
+text = "#000000"
+
+[colors.selection]
+background = "#2c313a"
+text = "#abb2bf"
+
+[colors.normal]
+black = "#1c1f24"
+red = "#ef596f"
+green = "#89ca78"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#d55fde"
+cyan = "#2bbac5"
+white = "#abb2bf"
+
+[colors.bright]
+black = "#434852"
+red = "#ef596f"
+green = "#89ca78"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#d55fde"
+cyan = "#2bbac5"
+white = "#c8ccd4"

@@ -1,0 +1,32 @@
+# Da One Paper
+[colors.primary]
+background = "#faf0dc"
+foreground = "#181818"
+
+[colors.cursor]
+cursor = "#181818"
+text = "#faf0dc"
+
+[colors.selection]
+background = "#888888"
+text = "#181818"
+
+[colors.normal]
+black = "#c8c8c8"
+red = "#de5d6e"
+green = "#76a85d"
+yellow = "#b3684f"
+blue = "#5890f8"
+magenta = "#c173d1"
+cyan = "#64b5a7"
+white = "#181818"
+
+[colors.bright]
+black = "#585858"
+red = "#de5d6e"
+green = "#76a85d"
+yellow = "#b3684f"
+blue = "#5890f8"
+magenta = "#c173d1"
+cyan = "#64b5a7"
+white = "#000000"

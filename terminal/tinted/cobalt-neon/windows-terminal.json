@@ -1,0 +1,23 @@
+{
+  "name": "Cobalt Neon",
+  "background": "#142838",
+  "foreground": "#cc72a6",
+  "cursorColor": "#cc72a6",
+  "selectionBackground": "#fff688",
+  "black": "#142630",
+  "brightBlack": "#eeca92",
+  "red": "#ff2320",
+  "brightRed": "#d4312e",
+  "green": "#3aa5ff",
+  "brightGreen": "#8ff586",
+  "yellow": "#3c7dd2",
+  "brightYellow": "#e9f06d",
+  "blue": "#8ff586",
+  "brightBlue": "#3c7dd2",
+  "purple": "#781aa0",
+  "brightPurple": "#8230a7",
+  "cyan": "#8ff586",
+  "brightCyan": "#6cbc67",
+  "white": "#cc72a6",
+  "brightWhite": "#8ff586"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#000000"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#000000"
+selection_bg = "#303030"
+selection_fg = "#d0d0d0"
+ansi = ["#202020", "#f5708a", "#54bc5c", "#b8a300", "#00aff2", "#9095ff", "#00bab3", "#d0d0d0"]
+brights = ["#505050", "#f5708a", "#54bc5c", "#b8a300", "#00aff2", "#9095ff", "#00bab3", "#ffffff"]
+
+[metadata]
+name = "Evenok Dark"

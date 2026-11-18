@@ -1,0 +1,23 @@
+{
+  "name": "Windows NT",
+  "background": "#000000",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#c0c0c0",
+  "selectionBackground": "#555555",
+  "black": "#2a2a2a",
+  "brightBlack": "#808080",
+  "red": "#ff0000",
+  "brightRed": "#ff0000",
+  "green": "#00ff00",
+  "brightGreen": "#00ff00",
+  "yellow": "#ffff00",
+  "brightYellow": "#ffff00",
+  "blue": "#0000ff",
+  "brightBlue": "#0000ff",
+  "purple": "#ff00ff",
+  "brightPurple": "#ff00ff",
+  "cyan": "#00ffff",
+  "brightCyan": "#00ffff",
+  "white": "#c0c0c0",
+  "brightWhite": "#ffffff"
+}

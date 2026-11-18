@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f2"
+background = "#232629"
+cursor_bg = "#f8f8f2"
+cursor_border = "#f8f8f2"
+cursor_fg = "#232629"
+selection_bg = "#484e54"
+selection_fg = "#f8f8f2"
+ansi = ["#333b3d", "#f11235", "#02d849", "#ffb627", "#00a6fb", "#f15ee3", "#0dd9d6", "#f8f8f2"]
+brights = ["#60615d", "#f11235", "#02d849", "#ffb627", "#00a6fb", "#f15ee3", "#0dd9d6", "#fcfcfc"]
+
+[metadata]
+name = "Humanoid dark"

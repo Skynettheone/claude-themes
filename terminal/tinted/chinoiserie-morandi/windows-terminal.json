@@ -1,0 +1,23 @@
+{
+  "name": "Chinoiserie Morandi",
+  "background": "#1d1d1d",
+  "foreground": "#c4cbcf",
+  "cursorColor": "#c4cbcf",
+  "selectionBackground": "#373737",
+  "black": "#282828",
+  "brightBlack": "#918072",
+  "red": "#c06061",
+  "brightRed": "#c06061",
+  "green": "#8ca07b",
+  "brightGreen": "#8ca07b",
+  "yellow": "#e5bc84",
+  "brightYellow": "#e5bc84",
+  "blue": "#839ec9",
+  "brightBlue": "#839ec9",
+  "purple": "#98a1d8",
+  "brightPurple": "#98a1d8",
+  "cyan": "#5e8c9b",
+  "brightCyan": "#5e8c9b",
+  "white": "#c4cbcf",
+  "brightWhite": "#fffef9"
+}

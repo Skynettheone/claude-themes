@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#1c1c1c"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#1c1c1c"
+selection_bg = "#3a3a3a"
+selection_fg = "#d0d0d0"
+ansi = ["#303030", "#af005f", "#5faf00", "#d7af5f", "#5fafd7", "#af87d7", "#ffaf00", "#d0d0d0"]
+brights = ["#808080", "#d7005f", "#ffd75f", "#87d75f", "#ffd700", "#87d7ff", "#87d700", "#c6c6c6"]
+
+[metadata]
+name = "PaperColor Dark"

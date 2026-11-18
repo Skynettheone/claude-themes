@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdc8d0"
+background = "#1d1920"
+cursor_bg = "#cdc8d0"
+cursor_border = "#cdc8d0"
+cursor_fg = "#1d1920"
+selection_bg = "#2e2533"
+selection_fg = "#cdc8d0"
+ansi = ["#261e2a", "#e06278", "#4b8686", "#edb392", "#d27f91", "#c285b2", "#e99d90", "#cdc8d0"]
+brights = ["#6f6373", "#e06278", "#4b8686", "#edb392", "#d27f91", "#c285b2", "#e99d90", "#504757"]
+
+[metadata]
+name = "Corduroy"

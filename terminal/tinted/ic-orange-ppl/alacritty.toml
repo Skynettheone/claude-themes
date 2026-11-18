@@ -1,0 +1,32 @@
+# IC-Orange-PPL
+[colors.primary]
+background = "#262626"
+foreground = "#d9a971"
+
+[colors.cursor]
+cursor = "#d9a971"
+text = "#262626"
+
+[colors.selection]
+background = "#6a4e29"
+text = "#d9a971"
+
+[colors.normal]
+black = "#000000"
+red = "#c03900"
+green = "#a3a900"
+yellow = "#ffbd54"
+blue = "#bd6c00"
+magenta = "#fb5d00"
+cyan = "#f79400"
+white = "#d9a971"
+
+[colors.bright]
+black = "#8f6c41"
+red = "#ff8b67"
+green = "#f6ff3f"
+yellow = "#ffe36e"
+blue = "#ffbd54"
+magenta = "#fc874f"
+cyan = "#c59752"
+white = "#f9f9fe"

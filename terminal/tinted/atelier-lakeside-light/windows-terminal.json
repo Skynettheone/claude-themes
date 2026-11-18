@@ -1,0 +1,23 @@
+{
+  "name": "Atelier Lakeside Light",
+  "background": "#ebf8ff",
+  "foreground": "#516d7b",
+  "cursorColor": "#516d7b",
+  "selectionBackground": "#7ea2b4",
+  "black": "#c1e4f6",
+  "brightBlack": "#7195a8",
+  "red": "#d22d72",
+  "brightRed": "#d22d72",
+  "green": "#568c3b",
+  "brightGreen": "#568c3b",
+  "yellow": "#8a8a0f",
+  "brightYellow": "#8a8a0f",
+  "blue": "#257fad",
+  "brightBlue": "#257fad",
+  "purple": "#6b6bb8",
+  "brightPurple": "#6b6bb8",
+  "cyan": "#2d8f6f",
+  "brightCyan": "#2d8f6f",
+  "white": "#516d7b",
+  "brightWhite": "#161b1d"
+}

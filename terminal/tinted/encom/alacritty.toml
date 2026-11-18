@@ -1,0 +1,32 @@
+# ENCOM
+[colors.primary]
+background = "#000000"
+foreground = "#a1a1a1"
+
+[colors.cursor]
+cursor = "#a1a1a1"
+text = "#000000"
+
+[colors.selection]
+background = "#555555"
+text = "#a1a1a1"
+
+[colors.normal]
+black = "#000000"
+red = "#9f0000"
+green = "#008b00"
+yellow = "#0000ff"
+blue = "#0081ff"
+magenta = "#bc00ca"
+cyan = "#008b8b"
+white = "#a1a1a1"
+
+[colors.bright]
+black = "#6e6e6e"
+red = "#ff0000"
+green = "#00ee00"
+yellow = "#ffff00"
+blue = "#0000ff"
+magenta = "#ff00ff"
+cyan = "#00cdcd"
+white = "#ffffff"

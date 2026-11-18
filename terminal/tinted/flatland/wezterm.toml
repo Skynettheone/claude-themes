@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5c6c4"
+background = "#1c1e20"
+cursor_bg = "#c5c6c4"
+cursor_border = "#c5c6c4"
+cursor_fg = "#1c1e20"
+selection_bg = "#1c1d19"
+selection_fg = "#c5c6c4"
+ansi = ["#1c1d19", "#f18238", "#9ed264", "#61b8d0", "#4f96be", "#695abb", "#d53864", "#c5c6c4"]
+brights = ["#545552", "#d12a24", "#a7d32c", "#ff8948", "#61b8d0", "#695abb", "#d53864", "#fefffe"]
+
+[metadata]
+name = "Flatland"

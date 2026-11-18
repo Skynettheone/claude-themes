@@ -1,0 +1,23 @@
+{
+  "name": "Precious Dark Eleven",
+  "background": "#1c1e20",
+  "foreground": "#b8b7b6",
+  "cursorColor": "#b8b7b6",
+  "selectionBackground": "#37393a",
+  "black": "#292b2d",
+  "brightBlack": "#858585",
+  "red": "#ff8782",
+  "brightRed": "#ff8782",
+  "green": "#95b658",
+  "brightGreen": "#95b658",
+  "yellow": "#d0a543",
+  "brightYellow": "#d0a543",
+  "blue": "#68b0ee",
+  "brightBlue": "#68b0ee",
+  "purple": "#b799fe",
+  "brightPurple": "#b799fe",
+  "cyan": "#42bda7",
+  "brightCyan": "#42bda7",
+  "white": "#b8b7b6",
+  "brightWhite": "#b8b7b6"
+}

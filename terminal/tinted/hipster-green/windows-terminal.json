@@ -1,0 +1,23 @@
+{
+  "name": "Hipster Green",
+  "background": "#0f0a05",
+  "foreground": "#a8a8a8",
+  "cursorColor": "#a8a8a8",
+  "selectionBackground": "#666666",
+  "black": "#000000",
+  "brightBlack": "#7c7c7c",
+  "red": "#b6204a",
+  "brightRed": "#e50000",
+  "green": "#00a600",
+  "brightGreen": "#86a83e",
+  "yellow": "#0000ff",
+  "brightYellow": "#e5e500",
+  "blue": "#246db2",
+  "brightBlue": "#0000ff",
+  "purple": "#b200b2",
+  "brightPurple": "#e500e5",
+  "cyan": "#00a6b2",
+  "brightCyan": "#00e5e5",
+  "white": "#a8a8a8",
+  "brightWhite": "#e5e5e5"
+}

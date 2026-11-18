@@ -1,0 +1,32 @@
+# Summerfruit Dark
+[colors.primary]
+background = "#151515"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#151515"
+
+[colors.selection]
+background = "#303030"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#202020"
+red = "#ff0086"
+green = "#00c918"
+yellow = "#aba800"
+blue = "#3777e6"
+magenta = "#ad00a1"
+cyan = "#1faaaa"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#505050"
+red = "#ff0086"
+green = "#00c918"
+yellow = "#aba800"
+blue = "#3777e6"
+magenta = "#ad00a1"
+cyan = "#1faaaa"
+white = "#ffffff"

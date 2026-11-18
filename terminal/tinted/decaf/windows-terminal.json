@@ -1,0 +1,23 @@
+{
+  "name": "Decaf",
+  "background": "#2d2d2d",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#515151",
+  "black": "#393939",
+  "brightBlack": "#777777",
+  "red": "#ff7f7b",
+  "brightRed": "#ff7f7b",
+  "green": "#beda78",
+  "brightGreen": "#beda78",
+  "yellow": "#ffd67c",
+  "brightYellow": "#ffd67c",
+  "blue": "#90bee1",
+  "brightBlue": "#90bee1",
+  "purple": "#efb3f7",
+  "brightPurple": "#efb3f7",
+  "cyan": "#bed6ff",
+  "brightCyan": "#bed6ff",
+  "white": "#cccccc",
+  "brightWhite": "#ffffff"
+}

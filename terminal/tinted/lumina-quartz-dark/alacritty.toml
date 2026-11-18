@@ -1,0 +1,32 @@
+# Lumina Quartz Dark
+[colors.primary]
+background = "#161719"
+foreground = "#ccd0d3"
+
+[colors.cursor]
+cursor = "#ccd0d3"
+text = "#161719"
+
+[colors.selection]
+background = "#242527"
+text = "#ccd0d3"
+
+[colors.normal]
+black = "#1a1c1e"
+red = "#c57c74"
+green = "#9dd7b7"
+yellow = "#dfcfb0"
+blue = "#b6ceed"
+magenta = "#cbb4ef"
+cyan = "#a8d5db"
+white = "#ccd0d3"
+
+[colors.bright]
+black = "#2e2f31"
+red = "#d59a93"
+green = "#c2edd5"
+yellow = "#ffe5b1"
+blue = "#d6e8ff"
+magenta = "#ffd7fa"
+cyan = "#c1eff6"
+white = "#ccd0d3"

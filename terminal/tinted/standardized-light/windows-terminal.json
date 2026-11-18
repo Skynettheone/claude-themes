@@ -1,0 +1,23 @@
+{
+  "name": "standardized-light",
+  "background": "#ffffff",
+  "foreground": "#444444",
+  "cursorColor": "#444444",
+  "selectionBackground": "#cccccc",
+  "black": "#eeeeee",
+  "brightBlack": "#767676",
+  "red": "#d03e3e",
+  "brightRed": "#d03e3e",
+  "green": "#31861f",
+  "brightGreen": "#31861f",
+  "yellow": "#ad8200",
+  "brightYellow": "#ad8200",
+  "blue": "#3173c5",
+  "brightBlue": "#3173c5",
+  "purple": "#9e57c2",
+  "brightPurple": "#9e57c2",
+  "cyan": "#00998f",
+  "brightCyan": "#00998f",
+  "white": "#444444",
+  "brightWhite": "#222222"
+}

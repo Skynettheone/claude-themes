@@ -1,0 +1,23 @@
+{
+  "name": "Square",
+  "background": "#1a1a1a",
+  "foreground": "#bababa",
+  "cursorColor": "#bababa",
+  "selectionBackground": "#141414",
+  "black": "#050505",
+  "brightBlack": "#4b4b4b",
+  "red": "#e9897c",
+  "brightRed": "#f99286",
+  "green": "#b6377d",
+  "brightGreen": "#c3f786",
+  "yellow": "#b6defb",
+  "brightYellow": "#fcfbcc",
+  "blue": "#a9cdeb",
+  "brightBlue": "#b6defb",
+  "purple": "#75507b",
+  "brightPurple": "#ad7fa8",
+  "cyan": "#c9caec",
+  "brightCyan": "#d7d9fc",
+  "white": "#bababa",
+  "brightWhite": "#e2e2e2"
+}

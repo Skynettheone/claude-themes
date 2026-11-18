@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4e5359"
+background = "#fff5e5"
+cursor_bg = "#4e5359"
+cursor_border = "#4e5359"
+cursor_fg = "#fff5e5"
+selection_bg = "#d9d3c8"
+selection_fg = "#4e5359"
+ansi = ["#ece4d6", "#b14745", "#557300", "#876500", "#246da5", "#7a50c6", "#0e7767", "#4e5359"]
+brights = ["#7f8080", "#b14745", "#557300", "#876500", "#246da5", "#7a50c6", "#0e7767", "#4e5359"]
+
+[metadata]
+name = "Precious Light Warm"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfe1d8"
+background = "#1f1626"
+cursor_bg = "#bfe1d8"
+cursor_border = "#bfe1d8"
+cursor_fg = "#1f1626"
+selection_bg = "#009cc9"
+selection_fg = "#bfe1d8"
+ansi = ["#000506", "#d94085", "#2ab250", "#2f8bb9", "#883cdc", "#ececec", "#c1b8b7", "#bfe1d8"]
+brights = ["#3fb3ce", "#da6bab", "#f4dba5", "#eac066", "#2f8bb9", "#ae636b", "#ff919d", "#e4838d"]
+
+[metadata]
+name = "Wild Cherry"

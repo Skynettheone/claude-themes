@@ -1,0 +1,23 @@
+{
+  "name": "Brogrammer",
+  "background": "#131313",
+  "foreground": "#c1c8d7",
+  "cursorColor": "#c1c8d7",
+  "selectionBackground": "#2a3141",
+  "black": "#1f1f1f",
+  "brightBlack": "#343d50",
+  "red": "#f71118",
+  "brightRed": "#de342e",
+  "green": "#2cc55d",
+  "brightGreen": "#1dd260",
+  "yellow": "#0f80d5",
+  "brightYellow": "#f2bd09",
+  "blue": "#2a84d2",
+  "brightBlue": "#509bdc",
+  "purple": "#4e59b7",
+  "brightPurple": "#524fb9",
+  "cyan": "#0f80d5",
+  "brightCyan": "#289af0",
+  "white": "#c1c8d7",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# Molokai
+[colors.primary]
+background = "#121212"
+foreground = "#a1a1a1"
+
+[colors.cursor]
+cursor = "#a1a1a1"
+text = "#121212"
+
+[colors.selection]
+background = "#555555"
+text = "#a1a1a1"
+
+[colors.normal]
+black = "#121212"
+red = "#fa2573"
+green = "#97e123"
+yellow = "#00afff"
+blue = "#0f7fcf"
+magenta = "#8700ff"
+cyan = "#42a7cf"
+white = "#a1a1a1"
+
+[colors.bright]
+black = "#6e6e6e"
+red = "#f5669c"
+green = "#b0e05e"
+yellow = "#fef26c"
+blue = "#00afff"
+magenta = "#af87ff"
+cyan = "#50cdfe"
+white = "#ffffff"

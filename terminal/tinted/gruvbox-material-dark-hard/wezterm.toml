@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ddc7a1"
+background = "#202020"
+cursor_bg = "#ddc7a1"
+cursor_border = "#ddc7a1"
+cursor_fg = "#202020"
+selection_bg = "#504945"
+selection_fg = "#ddc7a1"
+ansi = ["#2a2827", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#ddc7a1"]
+brights = ["#5a524c", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#fbf1c7"]
+
+[metadata]
+name = "Gruvbox Material Dark, Hard"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1f1f1f"
+background = "#fffbeb"
+cursor_bg = "#1f1f1f"
+cursor_border = "#1f1f1f"
+cursor_fg = "#fffbeb"
+selection_bg = "#cfcfde"
+selection_fg = "#1f1f1f"
+ansi = ["#ceccc0", "#cb3a2a", "#14710a", "#846e15", "#644ac9", "#a3144d", "#036a96", "#1f1f1f"]
+brights = ["#6c664b", "#d74c3d", "#198d0c", "#9e841a", "#7862d0", "#bf185a", "#047fb4", "#2c2b31"]
+
+[metadata]
+name = "Alucard"

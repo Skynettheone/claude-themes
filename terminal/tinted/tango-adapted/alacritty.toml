@@ -1,0 +1,32 @@
+# Tango Adapted
+[colors.primary]
+background = "#feffff"
+foreground = "#4f4f4f"
+
+[colors.cursor]
+cursor = "#4f4f4f"
+text = "#feffff"
+
+[colors.selection]
+background = "#dcdcdc"
+text = "#4f4f4f"
+
+[colors.normal]
+black = "#f1f1f1"
+red = "#ff0000"
+green = "#59d500"
+yellow = "#efca00"
+blue = "#00a1ff"
+magenta = "#c17ecb"
+cyan = "#00d0d6"
+white = "#4f4f4f"
+
+[colors.bright]
+black = "#cccccc"
+red = "#ff0012"
+green = "#93fe00"
+yellow = "#fff021"
+blue = "#88c9ff"
+magenta = "#e8a6e1"
+cyan = "#00fdff"
+white = "#000000"

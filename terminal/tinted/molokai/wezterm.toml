@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a1a1a1"
+background = "#121212"
+cursor_bg = "#a1a1a1"
+cursor_border = "#a1a1a1"
+cursor_fg = "#121212"
+selection_bg = "#555555"
+selection_fg = "#a1a1a1"
+ansi = ["#121212", "#fa2573", "#97e123", "#00afff", "#0f7fcf", "#8700ff", "#42a7cf", "#a1a1a1"]
+brights = ["#6e6e6e", "#f5669c", "#b0e05e", "#fef26c", "#00afff", "#af87ff", "#50cdfe", "#ffffff"]
+
+[metadata]
+name = "Molokai"

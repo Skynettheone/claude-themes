@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ddd0dd"
+background = "#100510"
+cursor_bg = "#ddd0dd"
+cursor_border = "#ddd0dd"
+cursor_fg = "#100510"
+selection_bg = "#403040"
+selection_fg = "#ddd0dd"
+ansi = ["#302030", "#ff1d0d", "#14cc64", "#f000a0", "#00a0f0", "#b000d0", "#0075b0", "#ddd0dd"]
+brights = ["#605060", "#ff1d0d", "#14cc64", "#f000a0", "#00a0f0", "#b000d0", "#0075b0", "#fff0ff"]
+
+[metadata]
+name = "Purpledream"

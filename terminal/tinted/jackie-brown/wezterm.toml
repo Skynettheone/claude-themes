@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a8a8a8"
+background = "#2c1c15"
+cursor_bg = "#a8a8a8"
+cursor_border = "#a8a8a8"
+cursor_fg = "#2c1c15"
+selection_bg = "#666666"
+selection_fg = "#a8a8a8"
+ansi = ["#2c1d16", "#ef5734", "#2baf2b", "#0000ff", "#246db2", "#cf5ec0", "#00acee", "#a8a8a8"]
+brights = ["#7c7c7c", "#e50000", "#86a83e", "#e5e500", "#0000ff", "#e500e5", "#00e5e5", "#e5e5e5"]
+
+[metadata]
+name = "Jackie Brown"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fcfcfc"
+background = "#262427"
+cursor_bg = "#fcfcfc"
+cursor_border = "#fcfcfc"
+cursor_fg = "#262427"
+selection_bg = "#514f52"
+selection_fg = "#fcfcfc"
+ansi = ["#3b393c", "#ff7272", "#bcdf59", "#ffca58", "#49cae4", "#a093e2", "#aee8f4", "#fcfcfc"]
+brights = ["#676567", "#ff8787", "#c6e472", "#ffd271", "#64d2e8", "#aea3e6", "#baebf6", "#fcfcfc"]
+
+[metadata]
+name = "0x96f"

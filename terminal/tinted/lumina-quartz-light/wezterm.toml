@@ -1,0 +1,13 @@
+[colors]
+foreground = "#30353b"
+background = "#f5f7fa"
+cursor_bg = "#30353b"
+cursor_border = "#30353b"
+cursor_fg = "#f5f7fa"
+selection_bg = "#e2e5e9"
+selection_fg = "#30353b"
+ansi = ["#eef0f5", "#7d2b28", "#217550", "#9a642c", "#446894", "#7653a5", "#007092", "#30353b"]
+brights = ["#d2d4d9", "#5a2522", "#215e41", "#82511c", "#31547e", "#6c3f69", "#115a74", "#30353b"]
+
+[metadata]
+name = "Lumina Quartz Light"

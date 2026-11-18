@@ -1,0 +1,32 @@
+# Atelier Heath
+[colors.primary]
+background = "#1b181b"
+foreground = "#ab9bab"
+
+[colors.cursor]
+cursor = "#ab9bab"
+text = "#1b181b"
+
+[colors.selection]
+background = "#695d69"
+text = "#ab9bab"
+
+[colors.normal]
+black = "#292329"
+red = "#ca402b"
+green = "#918b3b"
+yellow = "#bb8a35"
+blue = "#516aec"
+magenta = "#7b59c0"
+cyan = "#159393"
+white = "#ab9bab"
+
+[colors.bright]
+black = "#776977"
+red = "#ca402b"
+green = "#918b3b"
+yellow = "#bb8a35"
+blue = "#516aec"
+magenta = "#7b59c0"
+cyan = "#159393"
+white = "#f7f3f7"

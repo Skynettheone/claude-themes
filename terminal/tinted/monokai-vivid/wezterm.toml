@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dfdfdf"
+background = "#121212"
+cursor_bg = "#dfdfdf"
+cursor_border = "#dfdfdf"
+cursor_fg = "#121212"
+selection_bg = "#424242"
+selection_fg = "#dfdfdf"
+ansi = ["#323232", "#fa2834", "#97e123", "#fef20a", "#0442fe", "#f800f8", "#01b6ed", "#dfdfdf"]
+brights = ["#525252", "#f5669c", "#b0e05e", "#fef26c", "#0442fe", "#f200f5", "#50cdfe", "#ffffff"]
+
+[metadata]
+name = "Monokai Vivid"

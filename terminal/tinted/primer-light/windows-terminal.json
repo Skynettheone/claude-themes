@@ -1,0 +1,23 @@
+{
+  "name": "Primer Light",
+  "background": "#fafbfc",
+  "foreground": "#2f363d",
+  "cursorColor": "#2f363d",
+  "selectionBackground": "#d1d5da",
+  "black": "#e1e4e8",
+  "brightBlack": "#959da5",
+  "red": "#d73a49",
+  "brightRed": "#d73a49",
+  "green": "#28a745",
+  "brightGreen": "#28a745",
+  "yellow": "#ffd33d",
+  "brightYellow": "#ffd33d",
+  "blue": "#0366d6",
+  "brightBlue": "#0366d6",
+  "purple": "#ea4aaa",
+  "brightPurple": "#ea4aaa",
+  "cyan": "#79b8ff",
+  "brightCyan": "#79b8ff",
+  "white": "#2f363d",
+  "brightWhite": "#1b1f23"
+}

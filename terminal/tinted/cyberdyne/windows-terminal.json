@@ -1,0 +1,23 @@
+{
+  "name": "Cyberdyne",
+  "background": "#151144",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#c0c0c0",
+  "selectionBackground": "#2d2d2d",
+  "black": "#080808",
+  "brightBlack": "#5e5e5e",
+  "red": "#ff8272",
+  "brightRed": "#ffc4bd",
+  "green": "#00c172",
+  "brightGreen": "#d6fcb9",
+  "yellow": "#c1e3fe",
+  "brightYellow": "#fefdd5",
+  "blue": "#0071cf",
+  "brightBlue": "#c1e3fe",
+  "purple": "#ff8ffd",
+  "brightPurple": "#ffb1fe",
+  "cyan": "#6bffdc",
+  "brightCyan": "#e5e6fe",
+  "white": "#c0c0c0",
+  "brightWhite": "#feffff"
+}

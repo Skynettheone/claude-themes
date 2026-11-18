@@ -1,0 +1,22 @@
+# Cerulean Signal Dark
+palette = 0=#131c29
+palette = 1=#ff8a9a
+palette = 2=#70e1b0
+palette = 3=#e2c85f
+palette = 4=#7dd3ff
+palette = 5=#ff74d4
+palette = 6=#58d9df
+palette = 7=#dce6f2
+palette = 8=#8fa0b5
+palette = 9=#ff9cac
+palette = 10=#8be7bd
+palette = 11=#f4dc76
+palette = 12=#9adfff
+palette = 13=#ff8bdd
+palette = 14=#72e7eb
+palette = 15=#f7f9fc
+background = #101722
+foreground = #dce6f2
+cursor-color = #dce6f2
+selection-background = #173a5a
+selection-foreground = #dce6f2

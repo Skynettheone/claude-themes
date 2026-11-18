@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dee0ef"
+background = "#202231"
+cursor_bg = "#dee0ef"
+cursor_border = "#dee0ef"
+cursor_fg = "#202231"
+selection_bg = "#272938"
+selection_fg = "#dee0ef"
+ansi = ["#272938", "#d1918f", "#709bbd", "#a392dc", "#a0b6e8", "#a392dc", "#d6b4b4", "#dee0ef"]
+brights = ["#8d8f9e", "#d1918f", "#709bbd", "#a392dc", "#a0b6e8", "#a392dc", "#d6b4b4", "#202231"]
+
+[metadata]
+name = "Serendipity Sunset"

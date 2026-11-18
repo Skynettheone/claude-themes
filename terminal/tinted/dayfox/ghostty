@@ -1,0 +1,22 @@
+# dayfox
+palette = 0=#dbd1dd
+palette = 1=#a5222f
+palette = 2=#396847
+palette = 3=#ac5402
+palette = 4=#2848a9
+palette = 5=#6e33ce
+palette = 6=#287980
+palette = 7=#3d2b5a
+palette = 8=#534c45
+palette = 9=#a5222f
+palette = 10=#396847
+palette = 11=#ac5402
+palette = 12=#2848a9
+palette = 13=#6e33ce
+palette = 14=#287980
+palette = 15=#f4ece6
+background = #f6f2ee
+foreground = #3d2b5a
+cursor-color = #3d2b5a
+selection-background = #d3c7bb
+selection-foreground = #3d2b5a

@@ -1,0 +1,32 @@
+# Pro Light
+[colors.primary]
+background = "#feffff"
+foreground = "#4f4f4f"
+
+[colors.cursor]
+cursor = "#4f4f4f"
+text = "#feffff"
+
+[colors.selection]
+background = "#dcdcdc"
+text = "#4f4f4f"
+
+[colors.normal]
+black = "#f1f1f1"
+red = "#e4492b"
+green = "#50d048"
+yellow = "#c5c340"
+blue = "#3a75ff"
+magenta = "#ec65e7"
+cyan = "#4ed1dd"
+white = "#4f4f4f"
+
+[colors.bright]
+black = "#cccccc"
+red = "#ff6640"
+green = "#61ee56"
+yellow = "#f2f055"
+blue = "#0081ff"
+magenta = "#ff7dfe"
+cyan = "#60f6f8"
+white = "#000000"

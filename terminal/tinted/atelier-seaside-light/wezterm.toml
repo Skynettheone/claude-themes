@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5e6e5e"
+background = "#f4fbf4"
+cursor_bg = "#5e6e5e"
+cursor_border = "#5e6e5e"
+cursor_fg = "#f4fbf4"
+selection_bg = "#8ca68c"
+selection_fg = "#5e6e5e"
+ansi = ["#cfe8cf", "#e6193c", "#29a329", "#98981b", "#3d62f5", "#ad2bee", "#1999b3", "#5e6e5e"]
+brights = ["#809980", "#e6193c", "#29a329", "#98981b", "#3d62f5", "#ad2bee", "#1999b3", "#131513"]
+
+[metadata]
+name = "Atelier Seaside Light"

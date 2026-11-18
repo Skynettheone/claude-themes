@@ -1,0 +1,23 @@
+{
+  "name": "iA Light",
+  "background": "#f6f6f6",
+  "foreground": "#181818",
+  "cursorColor": "#181818",
+  "selectionBackground": "#bde5f2",
+  "black": "#dedede",
+  "brightBlack": "#898989",
+  "red": "#9c5a02",
+  "brightRed": "#9c5a02",
+  "green": "#38781c",
+  "brightGreen": "#38781c",
+  "yellow": "#c48218",
+  "brightYellow": "#c48218",
+  "blue": "#48bac2",
+  "brightBlue": "#48bac2",
+  "purple": "#a94598",
+  "brightPurple": "#a94598",
+  "cyan": "#2d6bb1",
+  "brightCyan": "#2d6bb1",
+  "white": "#181818",
+  "brightWhite": "#f8f8f8"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Flatland",
+  "background": "#1c1e20",
+  "foreground": "#c5c6c4",
+  "cursorColor": "#c5c6c4",
+  "selectionBackground": "#1c1d19",
+  "black": "#1c1d19",
+  "brightBlack": "#545552",
+  "red": "#f18238",
+  "brightRed": "#d12a24",
+  "green": "#9ed264",
+  "brightGreen": "#a7d32c",
+  "yellow": "#61b8d0",
+  "brightYellow": "#ff8948",
+  "blue": "#4f96be",
+  "brightBlue": "#61b8d0",
+  "purple": "#695abb",
+  "brightPurple": "#695abb",
+  "cyan": "#d53864",
+  "brightCyan": "#d53864",
+  "white": "#c5c6c4",
+  "brightWhite": "#fefffe"
+}

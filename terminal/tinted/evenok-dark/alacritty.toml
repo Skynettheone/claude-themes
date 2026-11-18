@@ -1,0 +1,32 @@
+# Evenok Dark
+[colors.primary]
+background = "#000000"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#000000"
+
+[colors.selection]
+background = "#303030"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#202020"
+red = "#f5708a"
+green = "#54bc5c"
+yellow = "#b8a300"
+blue = "#00aff2"
+magenta = "#9095ff"
+cyan = "#00bab3"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#505050"
+red = "#f5708a"
+green = "#54bc5c"
+yellow = "#b8a300"
+blue = "#00aff2"
+magenta = "#9095ff"
+cyan = "#00bab3"
+white = "#ffffff"

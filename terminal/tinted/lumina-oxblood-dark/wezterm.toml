@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8d6dc"
+background = "#200f16"
+cursor_bg = "#e8d6dc"
+cursor_border = "#e8d6dc"
+cursor_fg = "#200f16"
+selection_bg = "#301c24"
+selection_fg = "#e8d6dc"
+ansi = ["#26131b", "#db6c63", "#7dc797", "#f9c875", "#9ac3f8", "#bfb6f9", "#6fcad4", "#e8d6dc"]
+brights = ["#3b262e", "#e78f86", "#9ce0b2", "#ffe4b8", "#c2dcff", "#f2d5ff", "#8de4ed", "#e8d6dc"]
+
+[metadata]
+name = "Lumina Oxblood Dark"

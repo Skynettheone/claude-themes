@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0c0"
+background = "#151144"
+cursor_bg = "#c0c0c0"
+cursor_border = "#c0c0c0"
+cursor_fg = "#151144"
+selection_bg = "#2d2d2d"
+selection_fg = "#c0c0c0"
+ansi = ["#080808", "#ff8272", "#00c172", "#c1e3fe", "#0071cf", "#ff8ffd", "#6bffdc", "#c0c0c0"]
+brights = ["#5e5e5e", "#ffc4bd", "#d6fcb9", "#fefdd5", "#c1e3fe", "#ffb1fe", "#e5e6fe", "#feffff"]
+
+[metadata]
+name = "Cyberdyne"

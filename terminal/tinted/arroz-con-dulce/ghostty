@@ -1,0 +1,22 @@
+# Arroz con Dulce
+palette = 0=#f7ebd3
+palette = 1=#a11d48
+palette = 2=#a2380c
+palette = 3=#855500
+palette = 4=#5940a0
+palette = 5=#8c1f68
+palette = 6=#98263e
+palette = 7=#4a2c20
+palette = 8=#c8a77a
+palette = 9=#a11d48
+palette = 10=#a2380c
+palette = 11=#855500
+palette = 12=#5940a0
+palette = 13=#8c1f68
+palette = 14=#98263e
+palette = 15=#21110b
+background = #fff8e7
+foreground = #4a2c20
+cursor-color = #4a2c20
+selection-background = #ead6b8
+selection-foreground = #4a2c20

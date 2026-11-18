@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4a4035"
+background = "#ffffff"
+cursor_bg = "#4a4035"
+cursor_border = "#4a4035"
+cursor_fg = "#ffffff"
+selection_bg = "#d6d6d6"
+selection_fg = "#4a4035"
+ansi = ["#e0e0e0", "#c04851", "#428675", "#d6a01d", "#815c94", "#c08eaf", "#2b73af", "#4a4035"]
+brights = ["#80766e", "#c04851", "#428675", "#d6a01d", "#815c94", "#c08eaf", "#2b73af", "#131124"]
+
+[metadata]
+name = "Chinoiserie"

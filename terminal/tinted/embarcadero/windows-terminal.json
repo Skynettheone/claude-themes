@@ -1,0 +1,23 @@
+{
+  "name": "Embarcadero",
+  "background": "#252a2f",
+  "foreground": "#bcbdc0",
+  "cursorColor": "#bcbdc0",
+  "selectionBackground": "#616568",
+  "black": "#43474c",
+  "brightBlack": "#7f8285",
+  "red": "#ed5d86",
+  "brightRed": "#f57d9a",
+  "green": "#20c290",
+  "brightGreen": "#a0d0a0",
+  "yellow": "#eb824d",
+  "brightYellow": "#ffe089",
+  "blue": "#4080d0",
+  "brightBlue": "#80b0f0",
+  "purple": "#a070d0",
+  "brightPurple": "#c090f0",
+  "cyan": "#02efef",
+  "brightCyan": "#40c0c0",
+  "white": "#bcbdc0",
+  "brightWhite": "#f8f8f8"
+}

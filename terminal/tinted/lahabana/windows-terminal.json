@@ -1,0 +1,23 @@
+{
+  "name": "Lahabana",
+  "background": "#19191a",
+  "foreground": "#f7f1ff",
+  "cursorColor": "#f7f1ff",
+  "selectionBackground": "#343335",
+  "black": "#29282a",
+  "brightBlack": "#76747a",
+  "red": "#fc618d",
+  "brightRed": "#fc618d",
+  "green": "#7bd88f",
+  "brightGreen": "#7bd88f",
+  "yellow": "#e5ff9d",
+  "brightYellow": "#e5ff9d",
+  "blue": "#fd9353",
+  "brightBlue": "#fd9353",
+  "purple": "#948ae3",
+  "brightPurple": "#948ae3",
+  "cyan": "#5ad4e6",
+  "brightCyan": "#5ad4e6",
+  "white": "#f7f1ff",
+  "brightWhite": "#f7f1ff"
+}

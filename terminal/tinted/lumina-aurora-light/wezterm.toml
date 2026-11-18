@@ -1,0 +1,13 @@
+[colors]
+foreground = "#163236"
+background = "#f2faf9"
+cursor_bg = "#163236"
+cursor_border = "#163236"
+cursor_fg = "#f2faf9"
+selection_bg = "#dde9e7"
+selection_fg = "#163236"
+ansi = ["#e9f4f3", "#942a28", "#026d43", "#9f6116", "#425b7a", "#754fa5", "#007386", "#163236"]
+brights = ["#cdd8d7", "#6d2926", "#005734", "#864e01", "#17467d", "#733a6e", "#005d6d", "#163236"]
+
+[metadata]
+name = "Lumina Aurora Light"

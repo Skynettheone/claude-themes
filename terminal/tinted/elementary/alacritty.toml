@@ -1,0 +1,32 @@
+# Elementary
+[colors.primary]
+background = "#181818"
+foreground = "#c5c5c5"
+
+[colors.cursor]
+cursor = "#c5c5c5"
+text = "#181818"
+
+[colors.selection]
+background = "#4a4a4a"
+text = "#c5c5c5"
+
+[colors.normal]
+black = "#242424"
+red = "#d61b15"
+green = "#59a413"
+yellow = "#0855fe"
+blue = "#053a8c"
+magenta = "#e40038"
+cyan = "#2594e0"
+white = "#c5c5c5"
+
+[colors.bright]
+black = "#737373"
+red = "#fb1b18"
+green = "#6ac118"
+yellow = "#fdc70e"
+blue = "#0855fe"
+magenta = "#fb004f"
+cyan = "#3ea7fc"
+white = "#eeeeee"

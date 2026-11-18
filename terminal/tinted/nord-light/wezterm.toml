@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2e3440"
+background = "#e5e9f0"
+cursor_bg = "#2e3440"
+cursor_border = "#2e3440"
+cursor_fg = "#e5e9f0"
+selection_bg = "#b8c5db"
+selection_fg = "#2e3440"
+ansi = ["#c2d0e7", "#99324b", "#4f894c", "#9a7500", "#3b6ea8", "#97365b", "#398eac", "#2e3440"]
+brights = ["#aebacf", "#99324b", "#4f894c", "#9a7500", "#3b6ea8", "#97365b", "#398eac", "#29838d"]
+
+[metadata]
+name = "Nord Light"

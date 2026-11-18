@@ -1,0 +1,23 @@
+{
+  "name": "Macintosh",
+  "background": "#000000",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#c0c0c0",
+  "selectionBackground": "#404040",
+  "black": "#404040",
+  "brightBlack": "#808080",
+  "red": "#dd0907",
+  "brightRed": "#dd0907",
+  "green": "#1fb714",
+  "brightGreen": "#1fb714",
+  "yellow": "#fbf305",
+  "brightYellow": "#fbf305",
+  "blue": "#0000d3",
+  "brightBlue": "#0000d3",
+  "purple": "#4700a5",
+  "brightPurple": "#4700a5",
+  "cyan": "#02abea",
+  "brightCyan": "#02abea",
+  "white": "#c0c0c0",
+  "brightWhite": "#ffffff"
+}

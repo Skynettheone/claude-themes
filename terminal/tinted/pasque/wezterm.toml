@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dedcdf"
+background = "#271c3a"
+cursor_bg = "#dedcdf"
+cursor_border = "#dedcdf"
+cursor_fg = "#271c3a"
+selection_bg = "#3e2d5c"
+selection_fg = "#dedcdf"
+ansi = ["#100323", "#a92258", "#c6914b", "#804ead", "#8e7dc6", "#953b9d", "#7263aa", "#dedcdf"]
+brights = ["#5d5766", "#a92258", "#c6914b", "#804ead", "#8e7dc6", "#953b9d", "#7263aa", "#bbaadd"]
+
+[metadata]
+name = "Pasque"

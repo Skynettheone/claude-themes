@@ -1,0 +1,13 @@
+[colors]
+foreground = "#585050"
+background = "#f4ecec"
+cursor_bg = "#585050"
+cursor_border = "#585050"
+cursor_fg = "#f4ecec"
+selection_bg = "#8a8585"
+selection_fg = "#585050"
+ansi = ["#e7dfdf", "#ca4949", "#4b8b8b", "#a06e3b", "#7272ca", "#8464c4", "#5485b6", "#585050"]
+brights = ["#7e7777", "#ca4949", "#4b8b8b", "#a06e3b", "#7272ca", "#8464c4", "#5485b6", "#1b1818"]
+
+[metadata]
+name = "Atelier Plateau Light"

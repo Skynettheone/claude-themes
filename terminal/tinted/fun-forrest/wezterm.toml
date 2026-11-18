@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5ab60"
+background = "#241200"
+cursor_bg = "#c5ab60"
+cursor_border = "#c5ab60"
+cursor_fg = "#241200"
+selection_bg = "#7e6954"
+selection_fg = "#c5ab60"
+ansi = ["#000000", "#d5252b", "#909b00", "#7cc9ce", "#4698a2", "#8c4231", "#d98112", "#c5ab60"]
+brights = ["#957f58", "#e4591b", "#bfc659", "#ffca1b", "#7cc9ce", "#d16349", "#e6a96b", "#ffe9a3"]
+
+[metadata]
+name = "Fun Forrest"

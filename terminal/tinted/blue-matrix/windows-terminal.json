@@ -1,0 +1,23 @@
+{
+  "name": "Blue Matrix",
+  "background": "#0f1115",
+  "foreground": "#afafaf",
+  "cursorColor": "#afafaf",
+  "selectionBackground": "#676767",
+  "black": "#101116",
+  "brightBlack": "#7f7f7f",
+  "red": "#ff567f",
+  "brightRed": "#ff6d67",
+  "green": "#00ff9b",
+  "brightGreen": "#5ff967",
+  "yellow": "#6871ff",
+  "brightYellow": "#fefb67",
+  "blue": "#00b0fe",
+  "brightBlue": "#6871ff",
+  "purple": "#d47bfe",
+  "brightPurple": "#d582eb",
+  "cyan": "#75c1fe",
+  "brightCyan": "#5ffdff",
+  "white": "#afafaf",
+  "brightWhite": "#feffff"
+}

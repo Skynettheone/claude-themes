@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1dfce"
+background = "#1a1b0c"
+cursor_bg = "#e1dfce"
+cursor_border = "#e1dfce"
+cursor_fg = "#1a1b0c"
+selection_bg = "#282918"
+selection_fg = "#e1dfce"
+ansi = ["#1f200f", "#d3726a", "#b5d5c6", "#ebc27c", "#a2c4f0", "#c0baf2", "#8bcfd7", "#e1dfce"]
+brights = ["#323422", "#e0938c", "#b5f7da", "#ffdea7", "#c4ddff", "#f0bbeb", "#a3e9f2", "#e1dfce"]
+
+[metadata]
+name = "Lumina Olive Dark"

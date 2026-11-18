@@ -1,0 +1,13 @@
+[colors]
+foreground = "#382e1b"
+background = "#cabda0"
+cursor_bg = "#382e1b"
+cursor_border = "#382e1b"
+cursor_fg = "#cabda0"
+selection_bg = "#af9f7d"
+selection_fg = "#382e1b"
+ansi = ["#bcad8c", "#382e1b", "#110e06", "#110e06", "#251e0f", "#382e1b", "#110e06", "#382e1b"]
+brights = ["#645538", "#382e1b", "#110e06", "#110e06", "#251e0f", "#382e1b", "#110e06", "#bcad8c"]
+
+[metadata]
+name = "Charcoal Light"

@@ -1,0 +1,23 @@
+{
+  "name": "3024 Night",
+  "background": "#090300",
+  "foreground": "#928f8e",
+  "cursorColor": "#928f8e",
+  "selectionBackground": "#5c5855",
+  "black": "#090300",
+  "brightBlack": "#6e6a68",
+  "red": "#db2d20",
+  "brightRed": "#e8bbd0",
+  "green": "#01a252",
+  "brightGreen": "#3a3432",
+  "yellow": "#807d7c",
+  "brightYellow": "#4a4543",
+  "blue": "#01a0e4",
+  "brightBlue": "#807d7c",
+  "purple": "#a16a94",
+  "brightPurple": "#d6d5d4",
+  "cyan": "#b5e4f4",
+  "brightCyan": "#cdab53",
+  "white": "#928f8e",
+  "brightWhite": "#f7f7f7"
+}

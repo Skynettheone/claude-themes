@@ -1,0 +1,32 @@
+# Jackie Brown
+[colors.primary]
+background = "#2c1c15"
+foreground = "#a8a8a8"
+
+[colors.cursor]
+cursor = "#a8a8a8"
+text = "#2c1c15"
+
+[colors.selection]
+background = "#666666"
+text = "#a8a8a8"
+
+[colors.normal]
+black = "#2c1d16"
+red = "#ef5734"
+green = "#2baf2b"
+yellow = "#0000ff"
+blue = "#246db2"
+magenta = "#cf5ec0"
+cyan = "#00acee"
+white = "#a8a8a8"
+
+[colors.bright]
+black = "#7c7c7c"
+red = "#e50000"
+green = "#86a83e"
+yellow = "#e5e500"
+blue = "#0000ff"
+magenta = "#e500e5"
+cyan = "#00e5e5"
+white = "#e5e5e5"

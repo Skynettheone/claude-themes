@@ -1,0 +1,23 @@
+{
+  "name": "Miami",
+  "background": "#000000",
+  "foreground": "#f7f1ff",
+  "cursorColor": "#f7f1ff",
+  "selectionBackground": "#1e1d1f",
+  "black": "#111112",
+  "brightBlack": "#69676c",
+  "red": "#ff4c8b",
+  "brightRed": "#ff4c8b",
+  "green": "#7fffd4",
+  "brightGreen": "#7fffd4",
+  "yellow": "#ffd84c",
+  "brightYellow": "#ffd84c",
+  "blue": "#00ffa8",
+  "brightBlue": "#00ffa8",
+  "purple": "#d36cff",
+  "brightPurple": "#d36cff",
+  "cyan": "#47cfff",
+  "brightCyan": "#47cfff",
+  "white": "#f7f1ff",
+  "brightWhite": "#f7f1ff"
+}

@@ -1,0 +1,32 @@
+# Sequoia Retro Light
+[colors.primary]
+background = "#edeef2"
+foreground = "#282930"
+
+[colors.cursor]
+cursor = "#282930"
+text = "#edeef2"
+
+[colors.selection]
+background = "#e2e3e8"
+text = "#282930"
+
+[colors.normal]
+black = "#e2e3e8"
+red = "#5f7982"
+green = "#4a704e"
+yellow = "#bf5238"
+blue = "#456a82"
+magenta = "#bf5238"
+cyan = "#8a6539"
+white = "#282930"
+
+[colors.bright]
+black = "#565760"
+red = "#5f7982"
+green = "#4a704e"
+yellow = "#bf5238"
+blue = "#456a82"
+magenta = "#bf5238"
+cyan = "#8a6539"
+white = "#0f1014"

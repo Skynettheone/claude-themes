@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bababa"
+background = "#1a1a1a"
+cursor_bg = "#bababa"
+cursor_border = "#bababa"
+cursor_fg = "#1a1a1a"
+selection_bg = "#141414"
+selection_fg = "#bababa"
+ansi = ["#050505", "#e9897c", "#b6377d", "#b6defb", "#a9cdeb", "#75507b", "#c9caec", "#bababa"]
+brights = ["#4b4b4b", "#f99286", "#c3f786", "#fcfbcc", "#b6defb", "#ad7fa8", "#d7d9fc", "#e2e2e2"]
+
+[metadata]
+name = "Square"

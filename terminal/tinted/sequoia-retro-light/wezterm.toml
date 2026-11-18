@@ -1,0 +1,13 @@
+[colors]
+foreground = "#282930"
+background = "#edeef2"
+cursor_bg = "#282930"
+cursor_border = "#282930"
+cursor_fg = "#edeef2"
+selection_bg = "#e2e3e8"
+selection_fg = "#282930"
+ansi = ["#e2e3e8", "#5f7982", "#4a704e", "#bf5238", "#456a82", "#bf5238", "#8a6539", "#282930"]
+brights = ["#565760", "#5f7982", "#4a704e", "#bf5238", "#456a82", "#bf5238", "#8a6539", "#0f1014"]
+
+[metadata]
+name = "Sequoia Retro Light"

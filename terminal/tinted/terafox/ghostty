@@ -1,0 +1,22 @@
+# terafox
+palette = 0=#1d3337
+palette = 1=#e85c51
+palette = 2=#7aa4a1
+palette = 3=#fda47f
+palette = 4=#5a93aa
+palette = 5=#ad5c7c
+palette = 6=#a1cdd8
+palette = 7=#e6eaea
+palette = 8=#4e5157
+palette = 9=#e85c51
+palette = 10=#7aa4a1
+palette = 11=#fda47f
+palette = 12=#5a93aa
+palette = 13=#ad5c7c
+palette = 14=#a1cdd8
+palette = 15=#eeeeee
+background = #152528
+foreground = #e6eaea
+cursor-color = #e6eaea
+selection-background = #254147
+selection-foreground = #e6eaea

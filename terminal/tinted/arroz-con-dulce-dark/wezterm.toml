@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f2dfc0"
+background = "#21140f"
+cursor_bg = "#f2dfc0"
+cursor_border = "#f2dfc0"
+cursor_fg = "#21140f"
+selection_bg = "#3b241a"
+selection_fg = "#f2dfc0"
+ansi = ["#2c1a13", "#e07a8a", "#d47a50", "#d9a441", "#b99ac8", "#d58ab4", "#d98276", "#f2dfc0"]
+brights = ["#a98568", "#e07a8a", "#d47a50", "#d9a441", "#b99ac8", "#d58ab4", "#d98276", "#fff8e7"]
+
+[metadata]
+name = "Arroz con Dulce Dark"

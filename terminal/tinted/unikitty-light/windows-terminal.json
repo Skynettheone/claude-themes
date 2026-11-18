@@ -1,0 +1,23 @@
+{
+  "name": "Unikitty Light",
+  "background": "#ffffff",
+  "foreground": "#6c696e",
+  "cursorColor": "#6c696e",
+  "selectionBackground": "#c4c3c5",
+  "black": "#e1e1e2",
+  "brightBlack": "#a7a5a8",
+  "red": "#d8137f",
+  "brightRed": "#d8137f",
+  "green": "#17ad98",
+  "brightGreen": "#17ad98",
+  "yellow": "#dc8a0e",
+  "brightYellow": "#dc8a0e",
+  "blue": "#775dff",
+  "brightBlue": "#775dff",
+  "purple": "#aa17e6",
+  "brightPurple": "#aa17e6",
+  "cyan": "#149bda",
+  "brightCyan": "#149bda",
+  "white": "#6c696e",
+  "brightWhite": "#322d34"
+}

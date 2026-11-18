@@ -1,0 +1,23 @@
+{
+  "name": "boo-shnickle-light",
+  "background": "#ffffcc",
+  "foreground": "#5b5b49",
+  "cursorColor": "#5b5b49",
+  "selectionBackground": "#bdbd97",
+  "black": "#dedeb2",
+  "brightBlack": "#9c9c7d",
+  "red": "#ffbfa5",
+  "brightRed": "#ffbfa5",
+  "green": "#e7ff99",
+  "brightGreen": "#e7ff99",
+  "yellow": "#fff299",
+  "brightYellow": "#fff299",
+  "blue": "#bfbfd9",
+  "brightBlue": "#bfbfd9",
+  "purple": "#f2bfd9",
+  "brightPurple": "#f2bfd9",
+  "cyan": "#bfffc5",
+  "brightCyan": "#bfffc5",
+  "white": "#5b5b49",
+  "brightWhite": "#191914"
+}

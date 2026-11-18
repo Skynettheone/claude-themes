@@ -1,0 +1,32 @@
+# Paris
+[colors.primary]
+background = "#1a0a30"
+foreground = "#f7f1ff"
+
+[colors.cursor]
+cursor = "#f7f1ff"
+text = "#1a0a30"
+
+[colors.selection]
+background = "#352649"
+text = "#f7f1ff"
+
+[colors.normal]
+black = "#291a3e"
+red = "#fc618d"
+green = "#7bd88f"
+yellow = "#fce566"
+blue = "#a3f3ff"
+magenta = "#c4bdff"
+cyan = "#a3f3ff"
+white = "#f7f1ff"
+
+[colors.bright]
+black = "#c4bdff"
+red = "#fc618d"
+green = "#7bd88f"
+yellow = "#fce566"
+blue = "#a3f3ff"
+magenta = "#c4bdff"
+cyan = "#a3f3ff"
+white = "#f7f1ff"

@@ -1,0 +1,32 @@
+# Shapeshifter
+[colors.primary]
+background = "#f9f9f9"
+foreground = "#102015"
+
+[colors.cursor]
+cursor = "#102015"
+text = "#f9f9f9"
+
+[colors.selection]
+background = "#ababab"
+text = "#102015"
+
+[colors.normal]
+black = "#e0e0e0"
+red = "#e92f2f"
+green = "#0ed839"
+yellow = "#dddd13"
+blue = "#3b48e3"
+magenta = "#f996e2"
+cyan = "#23edda"
+white = "#102015"
+
+[colors.bright]
+black = "#555555"
+red = "#e92f2f"
+green = "#0ed839"
+yellow = "#dddd13"
+blue = "#3b48e3"
+magenta = "#f996e2"
+cyan = "#23edda"
+white = "#000000"

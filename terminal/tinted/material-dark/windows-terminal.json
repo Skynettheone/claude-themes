@@ -1,0 +1,23 @@
+{
+  "name": "Material Dark",
+  "background": "#222221",
+  "foreground": "#c3c3c3",
+  "cursorColor": "#c3c3c3",
+  "selectionBackground": "#424242",
+  "black": "#212121",
+  "brightBlack": "#6d6d6d",
+  "red": "#b7141e",
+  "brightRed": "#e83a3f",
+  "green": "#457b23",
+  "brightGreen": "#7aba39",
+  "yellow": "#53a4f3",
+  "brightYellow": "#fee92e",
+  "blue": "#134eb2",
+  "brightBlue": "#53a4f3",
+  "purple": "#550087",
+  "brightPurple": "#a94dbb",
+  "cyan": "#0e707c",
+  "brightCyan": "#26bad1",
+  "white": "#c3c3c3",
+  "brightWhite": "#d8d8d8"
+}

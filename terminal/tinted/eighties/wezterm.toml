@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3d0c8"
+background = "#2d2d2d"
+cursor_bg = "#d3d0c8"
+cursor_border = "#d3d0c8"
+cursor_fg = "#2d2d2d"
+selection_bg = "#515151"
+selection_fg = "#d3d0c8"
+ansi = ["#393939", "#f2777a", "#99cc99", "#ffcc66", "#6699cc", "#cc99cc", "#66cccc", "#d3d0c8"]
+brights = ["#747369", "#f2777a", "#99cc99", "#ffcc66", "#6699cc", "#cc99cc", "#66cccc", "#f2f0ec"]
+
+[metadata]
+name = "Eighties"

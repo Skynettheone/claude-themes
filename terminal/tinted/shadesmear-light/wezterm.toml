@@ -1,0 +1,13 @@
+[colors]
+foreground = "#232323"
+background = "#dbdbdb"
+cursor_bg = "#232323"
+cursor_border = "#232323"
+cursor_fg = "#dbdbdb"
+selection_bg = "#c0c0c0"
+selection_fg = "#232323"
+ansi = ["#e4e4e4", "#cc5450", "#71983b", "#307878", "#376388", "#d7ab54", "#c57d42", "#232323"]
+brights = ["#4e4e4e", "#cc5450", "#71983b", "#307878", "#376388", "#d7ab54", "#c57d42", "#e4e4e4"]
+
+[metadata]
+name = "ShadeSmear Light"

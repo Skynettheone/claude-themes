@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6e3e2"
+background = "#041212"
+cursor_bg = "#d6e3e2"
+cursor_border = "#d6e3e2"
+cursor_fg = "#041212"
+selection_bg = "#0f2020"
+selection_fg = "#d6e3e2"
+ansi = ["#061717", "#d86f66", "#6cd79d", "#e9d487", "#c5d8ed", "#bf9ef1", "#84d2db", "#d6e3e2"]
+brights = ["#182a2a", "#e59289", "#a7eac2", "#ffe791", "#d7eaff", "#ffc9f9", "#9decf6", "#d6e3e2"]
+
+[metadata]
+name = "Lumina Aurora Dark"

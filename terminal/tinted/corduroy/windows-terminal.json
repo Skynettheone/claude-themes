@@ -1,0 +1,23 @@
+{
+  "name": "Corduroy",
+  "background": "#1d1920",
+  "foreground": "#cdc8d0",
+  "cursorColor": "#cdc8d0",
+  "selectionBackground": "#2e2533",
+  "black": "#261e2a",
+  "brightBlack": "#6f6373",
+  "red": "#e06278",
+  "brightRed": "#e06278",
+  "green": "#4b8686",
+  "brightGreen": "#4b8686",
+  "yellow": "#edb392",
+  "brightYellow": "#edb392",
+  "blue": "#d27f91",
+  "brightBlue": "#d27f91",
+  "purple": "#c285b2",
+  "brightPurple": "#c285b2",
+  "cyan": "#e99d90",
+  "brightCyan": "#e99d90",
+  "white": "#cdc8d0",
+  "brightWhite": "#504757"
+}

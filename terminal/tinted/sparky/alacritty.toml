@@ -1,0 +1,32 @@
+# Sparky
+[colors.primary]
+background = "#072b31"
+foreground = "#f4f5f0"
+
+[colors.cursor]
+cursor = "#f4f5f0"
+text = "#072b31"
+
+[colors.selection]
+background = "#003c46"
+text = "#f4f5f0"
+
+[colors.normal]
+black = "#00313c"
+red = "#ff585d"
+green = "#78d64b"
+yellow = "#fbdd40"
+blue = "#4698cb"
+magenta = "#d59ed7"
+cyan = "#2dccd3"
+white = "#f4f5f0"
+
+[colors.bright]
+black = "#003b49"
+red = "#ff7276"
+green = "#8edd65"
+yellow = "#f6eb61"
+blue = "#69b3e7"
+magenta = "#f99fc9"
+cyan = "#00c1d5"
+white = "#ffffff"

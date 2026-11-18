@@ -1,0 +1,23 @@
+{
+  "name": "Lovelace",
+  "background": "#1d1f28",
+  "foreground": "#ceced3",
+  "cursorColor": "#ceced3",
+  "selectionBackground": "#414458",
+  "black": "#282a36",
+  "brightBlack": "#707281",
+  "red": "#f37f97",
+  "brightRed": "#ff4971",
+  "green": "#5adecd",
+  "brightGreen": "#18e3c8",
+  "yellow": "#556fff",
+  "brightYellow": "#ff8037",
+  "blue": "#8897f4",
+  "brightBlue": "#556fff",
+  "purple": "#c574dd",
+  "brightPurple": "#b043d1",
+  "cyan": "#79e6f3",
+  "brightCyan": "#3fdcee",
+  "white": "#ceced3",
+  "brightWhite": "#bebec1"
+}

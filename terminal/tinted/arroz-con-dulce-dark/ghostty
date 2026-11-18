@@ -1,0 +1,22 @@
+# Arroz con Dulce Dark
+palette = 0=#2c1a13
+palette = 1=#e07a8a
+palette = 2=#d47a50
+palette = 3=#d9a441
+palette = 4=#b99ac8
+palette = 5=#d58ab4
+palette = 6=#d98276
+palette = 7=#f2dfc0
+palette = 8=#a98568
+palette = 9=#e07a8a
+palette = 10=#d47a50
+palette = 11=#d9a441
+palette = 12=#b99ac8
+palette = 13=#d58ab4
+palette = 14=#d98276
+palette = 15=#fff8e7
+background = #21140f
+foreground = #f2dfc0
+cursor-color = #f2dfc0
+selection-background = #3b241a
+selection-foreground = #f2dfc0

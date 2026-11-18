@@ -1,0 +1,32 @@
+# Lumina Lagoon Light
+[colors.primary]
+background = "#e9fafa"
+foreground = "#0b323b"
+
+[colors.cursor]
+cursor = "#0b323b"
+text = "#e9fafa"
+
+[colors.selection]
+background = "#d5e8e8"
+text = "#0b323b"
+
+[colors.normal]
+black = "#e1f4f4"
+red = "#8f2121"
+green = "#2e6147"
+yellow = "#a1600d"
+blue = "#185ca9"
+magenta = "#7153b5"
+cyan = "#006e71"
+white = "#0b323b"
+
+[colors.bright]
+black = "#c5d8d8"
+red = "#682220"
+green = "#005031"
+yellow = "#874e00"
+blue = "#154986"
+magenta = "#72366e"
+cyan = "#00585b"
+white = "#0b323b"

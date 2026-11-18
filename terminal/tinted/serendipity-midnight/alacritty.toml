@@ -1,0 +1,32 @@
+# Serendipity Midnight
+[colors.primary]
+background = "#151726"
+foreground = "#dee0ef"
+
+[colors.cursor]
+cursor = "#dee0ef"
+text = "#151726"
+
+[colors.selection]
+background = "#1c1e2d"
+text = "#dee0ef"
+
+[colors.normal]
+black = "#1c1e2d"
+red = "#ee8679"
+green = "#5ba2d0"
+yellow = "#a78bfa"
+blue = "#94b8ff"
+magenta = "#a78bfa"
+cyan = "#f8d2c9"
+white = "#dee0ef"
+
+[colors.bright]
+black = "#6b6d7c"
+red = "#ee8679"
+green = "#5ba2d0"
+yellow = "#a78bfa"
+blue = "#94b8ff"
+magenta = "#a78bfa"
+cyan = "#f8d2c9"
+white = "#151726"

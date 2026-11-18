@@ -1,0 +1,23 @@
+{
+  "name": "Tango Adapted",
+  "background": "#feffff",
+  "foreground": "#4f4f4f",
+  "cursorColor": "#4f4f4f",
+  "selectionBackground": "#dcdcdc",
+  "black": "#f1f1f1",
+  "brightBlack": "#cccccc",
+  "red": "#ff0000",
+  "brightRed": "#ff0012",
+  "green": "#59d500",
+  "brightGreen": "#93fe00",
+  "yellow": "#efca00",
+  "brightYellow": "#fff021",
+  "blue": "#00a1ff",
+  "brightBlue": "#88c9ff",
+  "purple": "#c17ecb",
+  "brightPurple": "#e8a6e1",
+  "cyan": "#00d0d6",
+  "brightCyan": "#00fdff",
+  "white": "#4f4f4f",
+  "brightWhite": "#000000"
+}

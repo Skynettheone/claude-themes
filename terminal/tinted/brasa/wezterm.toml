@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f0d8c0"
+background = "#1a0f0a"
+cursor_bg = "#f0d8c0"
+cursor_border = "#f0d8c0"
+cursor_fg = "#1a0f0a"
+selection_bg = "#45261a"
+selection_fg = "#f0d8c0"
+ansi = ["#2b1c14", "#f2685a", "#b8c24a", "#f0b23a", "#9aa6e0", "#e68aa2", "#6bc8b8", "#f0d8c0"]
+brights = ["#7a6150", "#f2685a", "#b8c24a", "#f0b23a", "#9aa6e0", "#e68aa2", "#6bc8b8", "#fbead8"]
+
+[metadata]
+name = "Brasa"

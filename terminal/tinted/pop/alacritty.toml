@@ -1,0 +1,32 @@
+# Pop
+[colors.primary]
+background = "#000000"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#000000"
+
+[colors.selection]
+background = "#303030"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#202020"
+red = "#eb008a"
+green = "#37b349"
+yellow = "#f8ca12"
+blue = "#0e5a94"
+magenta = "#b31e8d"
+cyan = "#00aabb"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#505050"
+red = "#eb008a"
+green = "#37b349"
+yellow = "#f8ca12"
+blue = "#0e5a94"
+magenta = "#b31e8d"
+cyan = "#00aabb"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Chinoiserie
+[colors.primary]
+background = "#ffffff"
+foreground = "#4a4035"
+
+[colors.cursor]
+cursor = "#4a4035"
+text = "#ffffff"
+
+[colors.selection]
+background = "#d6d6d6"
+text = "#4a4035"
+
+[colors.normal]
+black = "#e0e0e0"
+red = "#c04851"
+green = "#428675"
+yellow = "#d6a01d"
+blue = "#815c94"
+magenta = "#c08eaf"
+cyan = "#2b73af"
+white = "#4a4035"
+
+[colors.bright]
+black = "#80766e"
+red = "#c04851"
+green = "#428675"
+yellow = "#d6a01d"
+blue = "#815c94"
+magenta = "#c08eaf"
+cyan = "#2b73af"
+white = "#131124"

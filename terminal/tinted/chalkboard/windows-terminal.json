@@ -1,0 +1,23 @@
+{
+  "name": "Chalkboard",
+  "background": "#29262f",
+  "foreground": "#afafaf",
+  "cursorColor": "#afafaf",
+  "selectionBackground": "#323232",
+  "black": "#000000",
+  "brightBlack": "#5b5b5b",
+  "red": "#c37372",
+  "brightRed": "#dbaaaa",
+  "green": "#72c373",
+  "brightGreen": "#aadbaa",
+  "yellow": "#aaaadb",
+  "brightYellow": "#dadbaa",
+  "blue": "#7372c3",
+  "brightBlue": "#aaaadb",
+  "purple": "#c372c2",
+  "brightPurple": "#dbaada",
+  "cyan": "#72c2c3",
+  "brightCyan": "#aadadb",
+  "white": "#afafaf",
+  "brightWhite": "#ffffff"
+}

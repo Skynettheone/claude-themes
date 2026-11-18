@@ -1,0 +1,23 @@
+{
+  "name": "Dark Violet",
+  "background": "#000000",
+  "foreground": "#b08ae6",
+  "cursorColor": "#b08ae6",
+  "selectionBackground": "#432d59",
+  "black": "#231a40",
+  "brightBlack": "#593380",
+  "red": "#a82ee6",
+  "brightRed": "#a82ee6",
+  "green": "#4595e6",
+  "brightGreen": "#4595e6",
+  "yellow": "#f29df2",
+  "brightYellow": "#f29df2",
+  "blue": "#4136d9",
+  "brightBlue": "#4136d9",
+  "purple": "#7e5ce6",
+  "brightPurple": "#7e5ce6",
+  "cyan": "#40dfff",
+  "brightCyan": "#40dfff",
+  "white": "#b08ae6",
+  "brightWhite": "#a366ff"
+}

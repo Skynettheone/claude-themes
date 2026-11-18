@@ -1,0 +1,23 @@
+{
+  "name": "Edge Light",
+  "background": "#fafafa",
+  "foreground": "#474752",
+  "cursorColor": "#474752",
+  "selectionBackground": "#acb1b9",
+  "black": "#e3e5e8",
+  "brightBlack": "#9197a1",
+  "red": "#db7070",
+  "brightRed": "#db7070",
+  "green": "#7c9f4b",
+  "brightGreen": "#7c9f4b",
+  "yellow": "#ebcc1a",
+  "brightYellow": "#ebcc1a",
+  "blue": "#6587bf",
+  "brightBlue": "#6587bf",
+  "purple": "#b870ce",
+  "brightPurple": "#b870ce",
+  "cyan": "#509c93",
+  "brightCyan": "#509c93",
+  "white": "#474752",
+  "brightWhite": "#2e2e38"
+}

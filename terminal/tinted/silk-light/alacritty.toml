@@ -1,0 +1,32 @@
+# Silk Light
+[colors.primary]
+background = "#e9f1ef"
+foreground = "#385156"
+
+[colors.cursor]
+cursor = "#385156"
+text = "#e9f1ef"
+
+[colors.selection]
+background = "#90b7b6"
+text = "#385156"
+
+[colors.normal]
+black = "#ccd4d3"
+red = "#cf432e"
+green = "#6ca38c"
+yellow = "#cfad25"
+blue = "#39aac9"
+magenta = "#6e6582"
+cyan = "#329ca2"
+white = "#385156"
+
+[colors.bright]
+black = "#5c787b"
+red = "#cf432e"
+green = "#6ca38c"
+yellow = "#cfad25"
+blue = "#39aac9"
+magenta = "#6e6582"
+cyan = "#329ca2"
+white = "#d2faff"

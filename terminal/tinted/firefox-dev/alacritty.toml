@@ -1,0 +1,32 @@
+# Firefox Dev
+[colors.primary]
+background = "#0e1011"
+foreground = "#a5acae"
+
+[colors.cursor]
+cursor = "#a5acae"
+text = "#0e1011"
+
+[colors.selection]
+background = "#001e26"
+text = "#a5acae"
+
+[colors.normal]
+black = "#002731"
+red = "#e63853"
+green = "#5eb83c"
+yellow = "#006fc0"
+blue = "#359ddf"
+magenta = "#d75cff"
+cyan = "#4b73a2"
+white = "#a5acae"
+
+[colors.bright]
+black = "#374d53"
+red = "#e1003f"
+green = "#1d9000"
+yellow = "#cc9308"
+blue = "#006fc0"
+magenta = "#a200da"
+cyan = "#005794"
+white = "#e2e2e2"

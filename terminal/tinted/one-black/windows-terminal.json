@@ -1,0 +1,23 @@
+{
+  "name": "One Black",
+  "background": "#000000",
+  "foreground": "#abb2bf",
+  "cursorColor": "#abb2bf",
+  "selectionBackground": "#4f5666",
+  "black": "#000000",
+  "brightBlack": "#545862",
+  "red": "#e05561",
+  "brightRed": "#ff616e",
+  "green": "#8cc265",
+  "brightGreen": "#a5e075",
+  "yellow": "#e6b965",
+  "brightYellow": "#f0a45d",
+  "blue": "#4aa5f0",
+  "brightBlue": "#4dc4ff",
+  "purple": "#c162de",
+  "brightPurple": "#de73ff",
+  "cyan": "#42b3c2",
+  "brightCyan": "#4cd1e0",
+  "white": "#abb2bf",
+  "brightWhite": "#ffffff"
+}

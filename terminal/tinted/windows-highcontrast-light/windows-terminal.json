@@ -1,0 +1,23 @@
+{
+  "name": "Windows High Contrast Light",
+  "background": "#fcfcfc",
+  "foreground": "#545454",
+  "cursorColor": "#545454",
+  "selectionBackground": "#d4d4d4",
+  "black": "#e8e8e8",
+  "brightBlack": "#c0c0c0",
+  "red": "#800000",
+  "brightRed": "#800000",
+  "green": "#008000",
+  "brightGreen": "#008000",
+  "yellow": "#808000",
+  "brightYellow": "#808000",
+  "blue": "#000080",
+  "brightBlue": "#000080",
+  "purple": "#800080",
+  "brightPurple": "#800080",
+  "cyan": "#008080",
+  "brightCyan": "#008080",
+  "white": "#545454",
+  "brightWhite": "#000000"
+}

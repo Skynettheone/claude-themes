@@ -1,0 +1,32 @@
+# Chicago Night
+[colors.primary]
+background = "#1e2a24"
+foreground = "#a7b8af"
+
+[colors.cursor]
+cursor = "#a7b8af"
+text = "#1e2a24"
+
+[colors.selection]
+background = "#364c40"
+text = "#a7b8af"
+
+[colors.normal]
+black = "#2a3b32"
+red = "#c60c30"
+green = "#009b3a"
+yellow = "#f9e300"
+blue = "#522398"
+magenta = "#e27ea6"
+cyan = "#00a1de"
+white = "#a7b8af"
+
+[colors.bright]
+black = "#5f7368"
+red = "#c60c30"
+green = "#009b3a"
+yellow = "#f9e300"
+blue = "#522398"
+magenta = "#e27ea6"
+cyan = "#00a1de"
+white = "#dbe3de"

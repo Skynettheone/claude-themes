@@ -1,0 +1,23 @@
+{
+  "name": "Charcoal Light",
+  "background": "#cabda0",
+  "foreground": "#382e1b",
+  "cursorColor": "#382e1b",
+  "selectionBackground": "#af9f7d",
+  "black": "#bcad8c",
+  "brightBlack": "#645538",
+  "red": "#382e1b",
+  "brightRed": "#382e1b",
+  "green": "#110e06",
+  "brightGreen": "#110e06",
+  "yellow": "#110e06",
+  "brightYellow": "#110e06",
+  "blue": "#251e0f",
+  "brightBlue": "#251e0f",
+  "purple": "#382e1b",
+  "brightPurple": "#382e1b",
+  "cyan": "#110e06",
+  "brightCyan": "#110e06",
+  "white": "#382e1b",
+  "brightWhite": "#bcad8c"
+}

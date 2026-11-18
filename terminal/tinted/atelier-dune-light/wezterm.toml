@@ -1,0 +1,13 @@
+[colors]
+foreground = "#6e6b5e"
+background = "#fefbec"
+cursor_bg = "#6e6b5e"
+cursor_border = "#6e6b5e"
+cursor_fg = "#fefbec"
+selection_bg = "#a6a28c"
+selection_fg = "#6e6b5e"
+ansi = ["#e8e4cf", "#d73737", "#60ac39", "#ae9513", "#6684e1", "#b854d4", "#1fad83", "#6e6b5e"]
+brights = ["#999580", "#d73737", "#60ac39", "#ae9513", "#6684e1", "#b854d4", "#1fad83", "#20201d"]
+
+[metadata]
+name = "Atelier Dune Light"

@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo City Terminal Light",
+  "background": "#fbfbfd",
+  "foreground": "#28323a",
+  "cursorColor": "#28323a",
+  "selectionBackground": "#d8e2ec",
+  "black": "#f6f6f8",
+  "brightBlack": "#b7c5d3",
+  "red": "#8c4351",
+  "brightRed": "#8c4351",
+  "green": "#33635c",
+  "brightGreen": "#33635c",
+  "yellow": "#8f5e15",
+  "brightYellow": "#8f5e15",
+  "blue": "#34548a",
+  "brightBlue": "#34548a",
+  "purple": "#5a4a78",
+  "brightPurple": "#5a4a78",
+  "cyan": "#0f4b6e",
+  "brightCyan": "#0f4b6e",
+  "white": "#28323a",
+  "brightWhite": "#171d23"
+}

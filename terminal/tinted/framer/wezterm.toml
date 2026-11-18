@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a9a9a9"
+background = "#111111"
+cursor_bg = "#a9a9a9"
+cursor_border = "#a9a9a9"
+cursor_fg = "#111111"
+selection_bg = "#414141"
+selection_fg = "#a9a9a9"
+ansi = ["#141414", "#ff5555", "#98ec65", "#33bbff", "#00aaff", "#aa88ff", "#88ddff", "#a9a9a9"]
+brights = ["#636363", "#ff8888", "#b6f292", "#ffd966", "#33bbff", "#cebbff", "#bbecff", "#ffffff"]
+
+[metadata]
+name = "Framer"

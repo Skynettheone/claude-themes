@@ -1,0 +1,23 @@
+{
+  "name": "Scarlet Protocol",
+  "background": "#1b153c",
+  "foreground": "#afafaf",
+  "cursorColor": "#afafaf",
+  "selectionBackground": "#676767",
+  "black": "#101116",
+  "brightBlack": "#7f7f7f",
+  "red": "#ff0051",
+  "brightRed": "#ff6d67",
+  "green": "#00dc84",
+  "brightGreen": "#5ff967",
+  "yellow": "#6871ff",
+  "brightYellow": "#fefb67",
+  "blue": "#0271b6",
+  "brightBlue": "#6871ff",
+  "purple": "#c930c7",
+  "brightPurple": "#bc35eb",
+  "cyan": "#00c5c7",
+  "brightCyan": "#5ffdff",
+  "white": "#afafaf",
+  "brightWhite": "#feffff"
+}

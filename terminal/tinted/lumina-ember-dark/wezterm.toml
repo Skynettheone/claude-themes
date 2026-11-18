@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4ddd0"
+background = "#171511"
+cursor_bg = "#e4ddd0"
+cursor_border = "#e4ddd0"
+cursor_fg = "#171511"
+selection_bg = "#25231e"
+selection_fg = "#e4ddd0"
+ansi = ["#1c1a15", "#cb7870", "#a9cc97", "#e5cc88", "#94bedc", "#bbb5e3", "#91c7cd", "#e4ddd0"]
+brights = ["#2f2d28", "#da9890", "#c5e5b5", "#ffe6a2", "#b0d7f4", "#f0bcdf", "#aae1e7", "#e4ddd0"]
+
+[metadata]
+name = "Lumina Ember Dark"

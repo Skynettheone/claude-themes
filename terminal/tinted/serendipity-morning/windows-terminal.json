@@ -1,0 +1,23 @@
+{
+  "name": "Serendipity Morning",
+  "background": "#f6f7fb",
+  "foreground": "#3f4363",
+  "cursorColor": "#3f4363",
+  "selectionBackground": "#eaebee",
+  "black": "#eaebee",
+  "brightBlack": "#6d7296",
+  "red": "#c25a4d",
+  "brightRed": "#c25a4d",
+  "green": "#2f7aab",
+  "brightGreen": "#2f7aab",
+  "yellow": "#785fd0",
+  "brightYellow": "#785fd0",
+  "blue": "#6288d8",
+  "brightBlue": "#6288d8",
+  "purple": "#785fd0",
+  "brightPurple": "#785fd0",
+  "cyan": "#e58678",
+  "brightCyan": "#e58678",
+  "white": "#3f4363",
+  "brightWhite": "#f6f7fb"
+}

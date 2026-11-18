@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3d4d4"
+background = "#20084a"
+cursor_bg = "#d3d4d4"
+cursor_border = "#d3d4d4"
+cursor_fg = "#20084a"
+selection_bg = "#555555"
+selection_fg = "#d3d4d4"
+ansi = ["#000000", "#ff260d", "#9ae204", "#00a5ff", "#00a1f9", "#805bb5", "#00ddef", "#d3d4d4"]
+brights = ["#7f7f7f", "#ff4250", "#b8e36d", "#ffd852", "#00a5ff", "#ab7aef", "#74fcf3", "#feffff"]
+
+[metadata]
+name = "Purple Rain"

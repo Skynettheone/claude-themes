@@ -1,0 +1,23 @@
+{
+  "name": "emil",
+  "background": "#efefef",
+  "foreground": "#313145",
+  "cursorColor": "#313145",
+  "selectionBackground": "#9e9eaf",
+  "black": "#bebed2",
+  "brightBlack": "#7c7c98",
+  "red": "#f43979",
+  "brightRed": "#f43979",
+  "green": "#0073a8",
+  "brightGreen": "#0073a8",
+  "yellow": "#ff669b",
+  "brightYellow": "#ff669b",
+  "blue": "#471397",
+  "brightBlue": "#471397",
+  "purple": "#6916b6",
+  "brightPurple": "#6916b6",
+  "cyan": "#2155d6",
+  "brightCyan": "#2155d6",
+  "white": "#313145",
+  "brightWhite": "#1a1a2f"
+}

@@ -1,0 +1,32 @@
+# Lumina Cherenkov Light
+[colors.primary]
+background = "#f5f8ff"
+foreground = "#1f2e53"
+
+[colors.cursor]
+cursor = "#1f2e53"
+text = "#f5f8ff"
+
+[colors.selection]
+background = "#e2e6ef"
+text = "#1f2e53"
+
+[colors.normal]
+black = "#edf1fb"
+red = "#a32224"
+green = "#227a3e"
+yellow = "#a35f00"
+blue = "#0a4fcc"
+magenta = "#7849c1"
+cyan = "#087181"
+white = "#1f2e53"
+
+[colors.bright]
+black = "#d1d5df"
+red = "#792825"
+green = "#07652c"
+yellow = "#874e00"
+blue = "#1d448f"
+magenta = "#793474"
+cyan = "#005c69"
+white = "#1f2e53"

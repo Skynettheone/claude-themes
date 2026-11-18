@@ -1,0 +1,32 @@
+# Scarlet Protocol
+[colors.primary]
+background = "#1b153c"
+foreground = "#afafaf"
+
+[colors.cursor]
+cursor = "#afafaf"
+text = "#1b153c"
+
+[colors.selection]
+background = "#676767"
+text = "#afafaf"
+
+[colors.normal]
+black = "#101116"
+red = "#ff0051"
+green = "#00dc84"
+yellow = "#6871ff"
+blue = "#0271b6"
+magenta = "#c930c7"
+cyan = "#00c5c7"
+white = "#afafaf"
+
+[colors.bright]
+black = "#7f7f7f"
+red = "#ff6d67"
+green = "#5ff967"
+yellow = "#fefb67"
+blue = "#6871ff"
+magenta = "#bc35eb"
+cyan = "#5ffdff"
+white = "#feffff"

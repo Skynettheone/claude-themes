@@ -1,0 +1,23 @@
+{
+  "name": "Lumina Vitrail Light",
+  "background": "#fcfaf4",
+  "foreground": "#0f141d",
+  "cursorColor": "#0f141d",
+  "selectionBackground": "#eae8df",
+  "black": "#f6f3eb",
+  "brightBlack": "#dad7cf",
+  "red": "#752200",
+  "brightRed": "#581700",
+  "green": "#00490f",
+  "brightGreen": "#003408",
+  "yellow": "#7c4700",
+  "brightYellow": "#623700",
+  "blue": "#1729b2",
+  "brightBlue": "#12247b",
+  "purple": "#49318e",
+  "brightPurple": "#480d5e",
+  "cyan": "#005b72",
+  "brightCyan": "#004659",
+  "white": "#0f141d",
+  "brightWhite": "#0f141d"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#928f8e"
+background = "#090300"
+cursor_bg = "#928f8e"
+cursor_border = "#928f8e"
+cursor_fg = "#090300"
+selection_bg = "#5c5855"
+selection_fg = "#928f8e"
+ansi = ["#090300", "#db2d20", "#01a252", "#807d7c", "#01a0e4", "#a16a94", "#b5e4f4", "#928f8e"]
+brights = ["#6e6a68", "#e8bbd0", "#3a3432", "#4a4543", "#807d7c", "#d6d5d4", "#cdab53", "#f7f7f7"]
+
+[metadata]
+name = "3024 Night"

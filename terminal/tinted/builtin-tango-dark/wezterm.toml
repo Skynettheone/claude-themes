@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b3b7b0"
+background = "#000000"
+cursor_bg = "#b3b7b0"
+cursor_border = "#b3b7b0"
+cursor_fg = "#000000"
+selection_bg = "#545753"
+selection_fg = "#b3b7b0"
+ansi = ["#000000", "#cc0000", "#4e9a05", "#719ecf", "#3464a4", "#74507a", "#05989a", "#b3b7b0"]
+brights = ["#737772", "#ef2828", "#8ae234", "#fce94e", "#719ecf", "#ad7ea7", "#34e2e2", "#ededec"]
+
+[metadata]
+name = "Builtin Tango Dark"

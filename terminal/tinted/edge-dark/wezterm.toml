@@ -1,0 +1,13 @@
+[colors]
+foreground = "#afb2b5"
+background = "#262729"
+cursor_bg = "#afb2b5"
+cursor_border = "#afb2b5"
+cursor_fg = "#262729"
+selection_bg = "#3d3f42"
+selection_fg = "#afb2b5"
+ansi = ["#313235", "#e77171", "#a1bf78", "#dbb774", "#73b3e7", "#d390e7", "#5ebaa5", "#afb2b5"]
+brights = ["#4a4c4f", "#e77171", "#a1bf78", "#dbb774", "#73b3e7", "#d390e7", "#5ebaa5", "#e4e5e6"]
+
+[metadata]
+name = "Edge Dark"

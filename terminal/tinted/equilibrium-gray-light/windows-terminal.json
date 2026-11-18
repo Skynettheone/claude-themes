@@ -1,0 +1,23 @@
+{
+  "name": "Equilibrium Gray Light",
+  "background": "#f1f1f1",
+  "foreground": "#474747",
+  "cursorColor": "#474747",
+  "selectionBackground": "#d4d4d4",
+  "black": "#e2e2e2",
+  "brightBlack": "#777777",
+  "red": "#d02023",
+  "brightRed": "#d02023",
+  "green": "#637200",
+  "brightGreen": "#637200",
+  "yellow": "#9d6f00",
+  "brightYellow": "#9d6f00",
+  "blue": "#0073b5",
+  "brightBlue": "#0073b5",
+  "purple": "#4e66b6",
+  "brightPurple": "#4e66b6",
+  "cyan": "#007a72",
+  "brightCyan": "#007a72",
+  "white": "#474747",
+  "brightWhite": "#1b1b1b"
+}

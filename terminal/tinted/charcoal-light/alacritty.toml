@@ -1,0 +1,32 @@
+# Charcoal Light
+[colors.primary]
+background = "#cabda0"
+foreground = "#382e1b"
+
+[colors.cursor]
+cursor = "#382e1b"
+text = "#cabda0"
+
+[colors.selection]
+background = "#af9f7d"
+text = "#382e1b"
+
+[colors.normal]
+black = "#bcad8c"
+red = "#382e1b"
+green = "#110e06"
+yellow = "#110e06"
+blue = "#251e0f"
+magenta = "#382e1b"
+cyan = "#110e06"
+white = "#382e1b"
+
+[colors.bright]
+black = "#645538"
+red = "#382e1b"
+green = "#110e06"
+yellow = "#110e06"
+blue = "#251e0f"
+magenta = "#382e1b"
+cyan = "#110e06"
+white = "#bcad8c"

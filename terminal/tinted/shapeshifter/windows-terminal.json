@@ -1,0 +1,23 @@
+{
+  "name": "Shapeshifter",
+  "background": "#f9f9f9",
+  "foreground": "#102015",
+  "cursorColor": "#102015",
+  "selectionBackground": "#ababab",
+  "black": "#e0e0e0",
+  "brightBlack": "#555555",
+  "red": "#e92f2f",
+  "brightRed": "#e92f2f",
+  "green": "#0ed839",
+  "brightGreen": "#0ed839",
+  "yellow": "#dddd13",
+  "brightYellow": "#dddd13",
+  "blue": "#3b48e3",
+  "brightBlue": "#3b48e3",
+  "purple": "#f996e2",
+  "brightPurple": "#f996e2",
+  "cyan": "#23edda",
+  "brightCyan": "#23edda",
+  "white": "#102015",
+  "brightWhite": "#000000"
+}

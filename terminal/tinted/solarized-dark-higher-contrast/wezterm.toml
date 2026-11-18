@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aec2ba"
+background = "#001e26"
+cursor_bg = "#aec2ba"
+cursor_border = "#aec2ba"
+cursor_fg = "#001e26"
+selection_bg = "#006388"
+selection_fg = "#aec2ba"
+ansi = ["#002731", "#d01b24", "#6bbe6c", "#178dc7", "#2075c7", "#c61b6e", "#259185", "#aec2ba"]
+brights = ["#3a8298", "#f4153b", "#50ee84", "#b17e28", "#178dc7", "#e14d8e", "#00b29e", "#fcf4dc"]
+
+[metadata]
+name = "Solarized Dark Higher Contrast"

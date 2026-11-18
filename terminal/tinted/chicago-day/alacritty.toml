@@ -1,0 +1,32 @@
+# Chicago Day
+[colors.primary]
+background = "#e8f0ea"
+foreground = "#364c40"
+
+[colors.cursor]
+cursor = "#364c40"
+text = "#e8f0ea"
+
+[colors.selection]
+background = "#b9d0c3"
+text = "#364c40"
+
+[colors.normal]
+black = "#d1e0d7"
+red = "#c60c30"
+green = "#009b3a"
+yellow = "#968400"
+blue = "#522398"
+magenta = "#e27ea6"
+cyan = "#00a1de"
+white = "#364c40"
+
+[colors.bright]
+black = "#8a9a91"
+red = "#c60c30"
+green = "#009b3a"
+yellow = "#968400"
+blue = "#522398"
+magenta = "#e27ea6"
+cyan = "#00a1de"
+white = "#1e2a24"

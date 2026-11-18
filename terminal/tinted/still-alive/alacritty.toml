@@ -1,0 +1,32 @@
+# Still Alive
+[colors.primary]
+background = "#f0f0f0"
+foreground = "#4c383b"
+
+[colors.cursor]
+cursor = "#4c383b"
+text = "#f0f0f0"
+
+[colors.selection]
+background = "#bdbdbd"
+text = "#4c383b"
+
+[colors.normal]
+black = "#d6d6d6"
+red = "#d80000"
+green = "#30a860"
+yellow = "#fff018"
+blue = "#365eff"
+magenta = "#9036ff"
+cyan = "#36d3ff"
+white = "#4c383b"
+
+[colors.bright]
+black = "#a3a3a3"
+red = "#d80000"
+green = "#30a860"
+yellow = "#fff018"
+blue = "#365eff"
+magenta = "#9036ff"
+cyan = "#36d3ff"
+white = "#140c0d"

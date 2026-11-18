@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8e2ec"
+background = "#171d23"
+cursor_bg = "#d8e2ec"
+cursor_border = "#d8e2ec"
+cursor_fg = "#171d23"
+selection_bg = "#28323a"
+selection_fg = "#d8e2ec"
+ansi = ["#1d252c", "#f7768e", "#9ece6a", "#b7c5d3", "#7aa2f7", "#bb9af7", "#89ddff", "#d8e2ec"]
+brights = ["#526270", "#f7768e", "#9ece6a", "#b7c5d3", "#7aa2f7", "#bb9af7", "#89ddff", "#fbfbfd"]
+
+[metadata]
+name = "Tokyo City Dark"

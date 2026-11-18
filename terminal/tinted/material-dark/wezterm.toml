@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c3c3c3"
+background = "#222221"
+cursor_bg = "#c3c3c3"
+cursor_border = "#c3c3c3"
+cursor_fg = "#222221"
+selection_bg = "#424242"
+selection_fg = "#c3c3c3"
+ansi = ["#212121", "#b7141e", "#457b23", "#53a4f3", "#134eb2", "#550087", "#0e707c", "#c3c3c3"]
+brights = ["#6d6d6d", "#e83a3f", "#7aba39", "#fee92e", "#53a4f3", "#a94dbb", "#26bad1", "#d8d8d8"]
+
+[metadata]
+name = "Material Dark"

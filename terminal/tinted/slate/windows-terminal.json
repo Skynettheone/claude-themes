@@ -1,0 +1,23 @@
+{
+  "name": "Slate",
+  "background": "#212121",
+  "foreground": "#42d3e8",
+  "cursorColor": "#42d3e8",
+  "selectionBackground": "#ffffff",
+  "black": "#212121",
+  "brightBlack": "#c0f1f8",
+  "red": "#e1a7bf",
+  "brightRed": "#ffccd8",
+  "green": "#80d778",
+  "brightGreen": "#bdffa8",
+  "yellow": "#79afd2",
+  "brightYellow": "#d0cbc9",
+  "blue": "#254a49",
+  "brightBlue": "#79afd2",
+  "purple": "#a380d3",
+  "brightPurple": "#c4a7d8",
+  "cyan": "#14ab9c",
+  "brightCyan": "#8bdee0",
+  "white": "#42d3e8",
+  "brightWhite": "#e0e0e0"
+}

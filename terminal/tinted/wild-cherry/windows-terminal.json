@@ -1,0 +1,23 @@
+{
+  "name": "Wild Cherry",
+  "background": "#1f1626",
+  "foreground": "#bfe1d8",
+  "cursorColor": "#bfe1d8",
+  "selectionBackground": "#009cc9",
+  "black": "#000506",
+  "brightBlack": "#3fb3ce",
+  "red": "#d94085",
+  "brightRed": "#da6bab",
+  "green": "#2ab250",
+  "brightGreen": "#f4dba5",
+  "yellow": "#2f8bb9",
+  "brightYellow": "#eac066",
+  "blue": "#883cdc",
+  "brightBlue": "#2f8bb9",
+  "purple": "#ececec",
+  "brightPurple": "#ae636b",
+  "cyan": "#c1b8b7",
+  "brightCyan": "#ff919d",
+  "white": "#bfe1d8",
+  "brightWhite": "#e4838d"
+}

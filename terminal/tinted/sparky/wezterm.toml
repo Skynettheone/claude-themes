@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f4f5f0"
+background = "#072b31"
+cursor_bg = "#f4f5f0"
+cursor_border = "#f4f5f0"
+cursor_fg = "#072b31"
+selection_bg = "#003c46"
+selection_fg = "#f4f5f0"
+ansi = ["#00313c", "#ff585d", "#78d64b", "#fbdd40", "#4698cb", "#d59ed7", "#2dccd3", "#f4f5f0"]
+brights = ["#003b49", "#ff7276", "#8edd65", "#f6eb61", "#69b3e7", "#f99fc9", "#00c1d5", "#ffffff"]
+
+[metadata]
+name = "Sparky"

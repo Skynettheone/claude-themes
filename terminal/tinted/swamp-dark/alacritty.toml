@@ -1,0 +1,32 @@
+# Swamp Dark
+[colors.primary]
+background = "#242015"
+foreground = "#d2c3a4"
+
+[colors.cursor]
+cursor = "#d2c3a4"
+text = "#242015"
+
+[colors.selection]
+background = "#4d3f32"
+text = "#d2c3a4"
+
+[colors.normal]
+black = "#3a3124"
+red = "#db930d"
+green = "#7a7653"
+yellow = "#a82d56"
+blue = "#c1666b"
+magenta = "#91506c"
+cyan = "#db930d"
+white = "#d2c3a4"
+
+[colors.bright]
+black = "#5f4e41"
+red = "#db930d"
+green = "#7a7653"
+yellow = "#a82d56"
+blue = "#c1666b"
+magenta = "#91506c"
+cyan = "#db930d"
+white = "#f1e9d0"

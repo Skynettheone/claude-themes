@@ -1,0 +1,32 @@
+# Cerulean Signal Light
+[colors.primary]
+background = "#f7f9fc"
+foreground = "#232b38"
+
+[colors.cursor]
+cursor = "#232b38"
+text = "#f7f9fc"
+
+[colors.selection]
+background = "#dde7f1"
+text = "#232b38"
+
+[colors.normal]
+black = "#eef4fb"
+red = "#b4233d"
+green = "#17795e"
+yellow = "#6f6300"
+blue = "#006fa8"
+magenta = "#a0007d"
+cyan = "#00727e"
+white = "#232b38"
+
+[colors.bright]
+black = "#637287"
+red = "#c7354d"
+green = "#247b4e"
+yellow = "#7b6500"
+blue = "#0078b5"
+magenta = "#b5149e"
+cyan = "#007787"
+white = "#141d2a"

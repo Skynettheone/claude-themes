@@ -1,0 +1,32 @@
+# Lumina Quartz Light
+[colors.primary]
+background = "#f5f7fa"
+foreground = "#30353b"
+
+[colors.cursor]
+cursor = "#30353b"
+text = "#f5f7fa"
+
+[colors.selection]
+background = "#e2e5e9"
+text = "#30353b"
+
+[colors.normal]
+black = "#eef0f5"
+red = "#7d2b28"
+green = "#217550"
+yellow = "#9a642c"
+blue = "#446894"
+magenta = "#7653a5"
+cyan = "#007092"
+white = "#30353b"
+
+[colors.bright]
+black = "#d2d4d9"
+red = "#5a2522"
+green = "#215e41"
+yellow = "#82511c"
+blue = "#31547e"
+magenta = "#6c3f69"
+cyan = "#115a74"
+white = "#30353b"

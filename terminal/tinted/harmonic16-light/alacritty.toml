@@ -1,0 +1,32 @@
+# Harmonic16 Light
+[colors.primary]
+background = "#f7f9fb"
+foreground = "#405c79"
+
+[colors.cursor]
+cursor = "#405c79"
+text = "#f7f9fb"
+
+[colors.selection]
+background = "#cbd6e2"
+text = "#405c79"
+
+[colors.normal]
+black = "#e5ebf1"
+red = "#bf8b56"
+green = "#56bf8b"
+yellow = "#8bbf56"
+blue = "#8b56bf"
+magenta = "#bf568b"
+cyan = "#568bbf"
+white = "#405c79"
+
+[colors.bright]
+black = "#aabcce"
+red = "#bf8b56"
+green = "#56bf8b"
+yellow = "#8bbf56"
+blue = "#8b56bf"
+magenta = "#bf568b"
+cyan = "#568bbf"
+white = "#0b1c2c"

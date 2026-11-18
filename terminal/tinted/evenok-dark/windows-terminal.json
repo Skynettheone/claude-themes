@@ -1,0 +1,23 @@
+{
+  "name": "Evenok Dark",
+  "background": "#000000",
+  "foreground": "#d0d0d0",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#303030",
+  "black": "#202020",
+  "brightBlack": "#505050",
+  "red": "#f5708a",
+  "brightRed": "#f5708a",
+  "green": "#54bc5c",
+  "brightGreen": "#54bc5c",
+  "yellow": "#b8a300",
+  "brightYellow": "#b8a300",
+  "blue": "#00aff2",
+  "brightBlue": "#00aff2",
+  "purple": "#9095ff",
+  "brightPurple": "#9095ff",
+  "cyan": "#00bab3",
+  "brightCyan": "#00bab3",
+  "white": "#d0d0d0",
+  "brightWhite": "#ffffff"
+}

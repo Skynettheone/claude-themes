@@ -1,0 +1,32 @@
+# Flatland
+[colors.primary]
+background = "#1c1e20"
+foreground = "#c5c6c4"
+
+[colors.cursor]
+cursor = "#c5c6c4"
+text = "#1c1e20"
+
+[colors.selection]
+background = "#1c1d19"
+text = "#c5c6c4"
+
+[colors.normal]
+black = "#1c1d19"
+red = "#f18238"
+green = "#9ed264"
+yellow = "#61b8d0"
+blue = "#4f96be"
+magenta = "#695abb"
+cyan = "#d53864"
+white = "#c5c6c4"
+
+[colors.bright]
+black = "#545552"
+red = "#d12a24"
+green = "#a7d32c"
+yellow = "#ff8948"
+blue = "#61b8d0"
+magenta = "#695abb"
+cyan = "#d53864"
+white = "#fefffe"

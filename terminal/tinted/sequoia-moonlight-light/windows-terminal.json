@@ -1,0 +1,23 @@
+{
+  "name": "Sequoia Moonlight Light",
+  "background": "#edeef2",
+  "foreground": "#282930",
+  "cursorColor": "#282930",
+  "selectionBackground": "#e2e3e8",
+  "black": "#e2e3e8",
+  "brightBlack": "#565760",
+  "red": "#c94da8",
+  "brightRed": "#c94da8",
+  "green": "#4a85d4",
+  "brightGreen": "#4a85d4",
+  "yellow": "#6a6a78",
+  "brightYellow": "#6a6a78",
+  "blue": "#9a5fd9",
+  "brightBlue": "#9a5fd9",
+  "purple": "#6a6a78",
+  "brightPurple": "#6a6a78",
+  "cyan": "#d9884a",
+  "brightCyan": "#d9884a",
+  "white": "#282930",
+  "brightWhite": "#0f1014"
+}
