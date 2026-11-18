@@ -1,0 +1,20 @@
+{
+  "name": "atom-one-half-light",
+  "version": "0.7.0",
+  "description": "Atom One Half Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From One Light Italic (laggardkernel.vscode-theme-onelight).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "light"
+  ]
+}

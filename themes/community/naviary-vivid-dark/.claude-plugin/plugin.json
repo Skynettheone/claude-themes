@@ -1,0 +1,20 @@
+{
+  "name": "naviary-vivid-dark",
+  "version": "0.7.0",
+  "description": "Naviary Vivid Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Naviary Sanctuary Theme (naviary-sanctuary.naviary-sanctuary-theme).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "dark"
+  ]
+}

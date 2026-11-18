@@ -1,0 +1,20 @@
+{
+  "name": "light-android-studio",
+  "version": "0.7.0",
+  "description": "Light - Android Studio for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Android Studio Default Themes (ShayanAhmedKhan.android-studio-color-theme).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "light"
+  ]
+}

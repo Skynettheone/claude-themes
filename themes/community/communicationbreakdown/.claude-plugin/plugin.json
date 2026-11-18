@@ -1,0 +1,20 @@
+{
+  "name": "communicationbreakdown",
+  "version": "0.7.0",
+  "description": "CommunicationBreakdown for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Niketa Theme Light (selfrefactor.niketa-theme).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "light"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "90s-anime",
+  "version": "0.7.0",
+  "description": "90s Anime for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From 90s Anime (cspruit.90s-anime).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "dark"
+  ]
+}

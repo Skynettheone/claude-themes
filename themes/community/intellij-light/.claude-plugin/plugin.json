@@ -1,0 +1,20 @@
+{
+  "name": "intellij-light",
+  "version": "0.7.0",
+  "description": "IntelliJ Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Familiar Java Themes (zerodind.familiar-java-themes).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "light"
+  ]
+}

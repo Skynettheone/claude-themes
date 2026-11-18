@@ -1,0 +1,20 @@
+{
+  "name": "xcode-11-default-dark",
+  "version": "0.7.0",
+  "description": "Xcode 11 Default Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Xcode Theme (arzg.xcode-theme).",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "community",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "dark"
+  ]
+}
