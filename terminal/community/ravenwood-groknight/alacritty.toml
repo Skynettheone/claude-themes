@@ -1,0 +1,32 @@
+# Ravenwood GrokNight
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#e1e1e1"
+
+[colors.cursor]
+cursor = "#e1e1e1"
+text = "#0a0a0a"
+
+[colors.selection]
+background = "#282828"
+text = "#e1e1e1"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#b4a7d6"
+cyan = "#34d399"
+white = "#e1e1e1"
+
+[colors.bright]
+black = "#9a9a9a"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#b4a7d6"
+cyan = "#34d399"
+white = "#e1e1e1"

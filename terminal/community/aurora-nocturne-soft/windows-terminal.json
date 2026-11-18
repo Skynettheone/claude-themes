@@ -1,0 +1,23 @@
+{
+  "name": "Aurora Nocturne Soft",
+  "background": "#141829",
+  "foreground": "#d4e4f7",
+  "cursorColor": "#d4e4f7",
+  "selectionBackground": "#11303b",
+  "black": "#0f1421",
+  "brightBlack": "#6b7a9f",
+  "red": "#c45a96",
+  "brightRed": "#e66bb5",
+  "green": "#00d4b8",
+  "brightGreen": "#40e6c7",
+  "yellow": "#e8f0ff",
+  "brightYellow": "#f0f6ff",
+  "blue": "#4a9bd1",
+  "brightBlue": "#6bb8e0",
+  "purple": "#7a25d1",
+  "brightPurple": "#9a4de8",
+  "cyan": "#00d4b8",
+  "brightCyan": "#6bb8e0",
+  "white": "#d4e4f7",
+  "brightWhite": "#f8f8ff"
+}

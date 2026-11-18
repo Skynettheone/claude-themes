@@ -1,0 +1,32 @@
+# Charcoal Mint Soft
+[colors.primary]
+background = "#2a2d2a"
+foreground = "#e8ede8"
+
+[colors.cursor]
+cursor = "#85e885"
+text = "#2a2d2a"
+
+[colors.selection]
+background = "#374837"
+text = "#e8ede8"
+
+[colors.normal]
+black = "#1e201e"
+red = "#e85555"
+green = "#85e885"
+yellow = "#e8c547"
+blue = "#66b3e8"
+magenta = "#c766e8"
+cyan = "#8dd4a8"
+white = "#e8ede8"
+
+[colors.bright]
+black = "#424542"
+red = "#e87575"
+green = "#75e875"
+yellow = "#e8d975"
+blue = "#8599e8"
+magenta = "#d485e8"
+cyan = "#47b366"
+white = "#f5f8f5"

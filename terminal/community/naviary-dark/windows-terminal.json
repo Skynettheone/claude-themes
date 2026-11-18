@@ -1,0 +1,23 @@
+{
+  "name": "Naviary Dark",
+  "background": "#1e1e1e",
+  "foreground": "#cccccc",
+  "cursorColor": "#ff9a4a",
+  "selectionBackground": "#6b3a1d",
+  "black": "#858585",
+  "brightBlack": "#a8a8a8",
+  "red": "#ff4d4d",
+  "brightRed": "#ff7a7a",
+  "green": "#4ec9b0",
+  "brightGreen": "#7dddcb",
+  "yellow": "#ffc247",
+  "brightYellow": "#ffd76a",
+  "blue": "#569cd6",
+  "brightBlue": "#75beff",
+  "purple": "#c586c0",
+  "brightPurple": "#d7a6d2",
+  "cyan": "#4fc1ff",
+  "brightCyan": "#8cdcfe",
+  "white": "#cccccc",
+  "brightWhite": "#ffffff"
+}

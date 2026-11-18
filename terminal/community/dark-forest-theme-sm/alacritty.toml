@@ -1,0 +1,32 @@
+# Dark Forest Theme (SM)
+[colors.primary]
+background = "#0f1410"
+foreground = "#e8f0e8"
+
+[colors.cursor]
+cursor = "#8fcc8f"
+text = "#0f1410"
+
+[colors.selection]
+background = "#2f4230"
+text = "#e8f0e8"
+
+[colors.normal]
+black = "#090c0a"
+red = "#ff8080"
+green = "#73c991"
+yellow = "#e6cc7f"
+blue = "#8fcc8f"
+magenta = "#c586c0"
+cyan = "#81ca90"
+white = "#e8f0e8"
+
+[colors.bright]
+black = "#3a3d3b"
+red = "#ff9999"
+green = "#8fd4a7"
+yellow = "#ebd699"
+blue = "#a5d6a5"
+magenta = "#d19ecd"
+cyan = "#9ad5a6"
+white = "#edf3ed"

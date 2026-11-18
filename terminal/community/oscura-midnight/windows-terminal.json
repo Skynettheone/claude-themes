@@ -1,0 +1,23 @@
+{
+  "name": "Oscura Midnight",
+  "background": "#0b0b0f",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#e6e6e6",
+  "selectionBackground": "#28281f",
+  "black": "#070709",
+  "brightBlack": "#39393a",
+  "red": "#ff5c5c",
+  "brightRed": "#ff7d7d",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffffff",
+  "brightYellow": "#ffffff",
+  "blue": "#479ffa",
+  "brightBlue": "#6cb2fb",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5db4c6",
+  "brightCyan": "#7dc3d1",
+  "white": "#e6e6e6",
+  "brightWhite": "#ebebeb"
+}

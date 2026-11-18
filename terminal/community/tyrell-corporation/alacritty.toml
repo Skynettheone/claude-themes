@@ -1,0 +1,32 @@
+# Tyrell Corporation
+[colors.primary]
+background = "#0b0c0f"
+foreground = "#ffb000"
+
+[colors.cursor]
+cursor = "#ffb000"
+text = "#0b0c0f"
+
+[colors.selection]
+background = "#3c2d0c"
+text = "#ffb000"
+
+[colors.normal]
+black = "#ffb000"
+red = "#c08605"
+green = "#cf9003"
+yellow = "#a07007"
+blue = "#efa501"
+magenta = "#df9b02"
+cyan = "#b07b06"
+white = "#906608"
+
+[colors.bright]
+black = "#ffb000"
+red = "#c08605"
+green = "#cf9003"
+yellow = "#a07007"
+blue = "#efa501"
+magenta = "#df9b02"
+cyan = "#b07b06"
+white = "#906608"

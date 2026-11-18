@@ -1,0 +1,23 @@
+{
+  "name": "VDark",
+  "background": "#2a2a2a",
+  "foreground": "#b3b9c5",
+  "cursorColor": "#b3b9c5",
+  "selectionBackground": "#4b4b4b",
+  "black": "#b3b9c5",
+  "brightBlack": "#b3b9c5",
+  "red": "#f2779c",
+  "brightRed": "#dd5954",
+  "green": "#107833",
+  "brightGreen": "#92d192",
+  "yellow": "#e0af02",
+  "brightYellow": "#d6a955",
+  "blue": "#6ab0f3",
+  "brightBlue": "#6bb0f3",
+  "purple": "#d68dec",
+  "brightPurple": "#ee60a7",
+  "cyan": "#4ec9b0",
+  "brightCyan": "#4ec9b0",
+  "white": "#2a2a2a",
+  "brightWhite": "#2a2a2a"
+}

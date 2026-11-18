@@ -1,0 +1,32 @@
+# Light JetBrains New UI Color Theme
+[colors.primary]
+background = "#ffffff"
+foreground = "#333333"
+
+[colors.cursor]
+cursor = "#202020"
+text = "#ffffff"
+
+[colors.selection]
+background = "#d2e8ff"
+text = "#333333"
+
+[colors.normal]
+black = "#000000"
+red = "#cd3131"
+green = "#00bc00"
+yellow = "#949800"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#555555"
+
+[colors.bright]
+black = "#666666"
+red = "#cd3131"
+green = "#14ce14"
+yellow = "#b5ba00"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#a5a5a5"

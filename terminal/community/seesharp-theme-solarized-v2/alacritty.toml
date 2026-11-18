@@ -1,0 +1,32 @@
+# SeeSharp Theme - Solarized V2
+[colors.primary]
+background = "#05222a"
+foreground = "#cedbdb"
+
+[colors.cursor]
+cursor = "#dfbe5a"
+text = "#05222a"
+
+[colors.selection]
+background = "#0a3438"
+text = "#cedbdb"
+
+[colors.normal]
+black = "#14151a"
+red = "#f22468"
+green = "#49f249"
+yellow = "#ffff00"
+blue = "#0078d4"
+magenta = "#b973ff"
+cyan = "#59d0ff"
+white = "#d7dae0"
+
+[colors.bright]
+black = "#5c6673"
+red = "#f22468"
+green = "#49f249"
+yellow = "#f8ff7b"
+blue = "#2370ff"
+magenta = "#ff66cc"
+cyan = "#5de9ff"
+white = "#f0f1f2"

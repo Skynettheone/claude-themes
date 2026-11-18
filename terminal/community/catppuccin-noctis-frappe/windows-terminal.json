@@ -1,0 +1,23 @@
+{
+  "name": "Catppuccin Noctis Frappé",
+  "background": "#292c3c",
+  "foreground": "#c6d0f5",
+  "cursorColor": "#e5c890",
+  "selectionBackground": "#626880",
+  "black": "#292c3c",
+  "brightBlack": "#626880",
+  "red": "#e78284",
+  "brightRed": "#e78284",
+  "green": "#a6d189",
+  "brightGreen": "#a6d189",
+  "yellow": "#e5c890",
+  "brightYellow": "#e5c890",
+  "blue": "#8caaee",
+  "brightBlue": "#8caaee",
+  "purple": "#ca9ee6",
+  "brightPurple": "#ca9ee6",
+  "cyan": "#99d1db",
+  "brightCyan": "#99d1db",
+  "white": "#c6d0f5",
+  "brightWhite": "#c6d0f5"
+}

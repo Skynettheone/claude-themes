@@ -1,0 +1,23 @@
+{
+  "name": "Dracula Light",
+  "background": "#f4f4f9",
+  "foreground": "#404040",
+  "cursorColor": "#404040",
+  "selectionBackground": "#cfd2e3",
+  "black": "#e6e6eb",
+  "brightBlack": "#8a8f9e",
+  "red": "#e45649",
+  "brightRed": "#d16969",
+  "green": "#008000",
+  "brightGreen": "#6a9955",
+  "yellow": "#a8a800",
+  "brightYellow": "#d7af00",
+  "blue": "#9c66e8",
+  "brightBlue": "#d6acff",
+  "purple": "#ff9ed4",
+  "brightPurple": "#ff92df",
+  "cyan": "#00c1ec",
+  "brightCyan": "#a4ffff",
+  "white": "#404040",
+  "brightWhite": "#282a36"
+}

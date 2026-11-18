@@ -1,0 +1,23 @@
+{
+  "name": "Pastel Pink (Light Status Bar)",
+  "background": "#312b2b",
+  "foreground": "#ffeeee",
+  "cursorColor": "#ffeeee",
+  "selectionBackground": "#554343",
+  "black": "#272222",
+  "brightBlack": "#7a6a6a",
+  "red": "#ff8787",
+  "brightRed": "#ffaeae",
+  "green": "#83ff99",
+  "brightGreen": "#aeffbb",
+  "yellow": "#ffeb86",
+  "brightYellow": "#fff5b0",
+  "blue": "#8bd1ff",
+  "brightBlue": "#abdcff",
+  "purple": "#ff7ca6",
+  "brightPurple": "#ffb9ce",
+  "cyan": "#80ffd2",
+  "brightCyan": "#abffe3",
+  "white": "#cbbebe",
+  "brightWhite": "#ffeeee"
+}

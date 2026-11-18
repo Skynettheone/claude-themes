@@ -1,0 +1,23 @@
+{
+  "name": "Demo Time Light",
+  "background": "#ffffff",
+  "foreground": "#202736",
+  "cursorColor": "#a08000",
+  "selectionBackground": "#fff4cb",
+  "black": "#24292e",
+  "brightBlack": "#505869",
+  "red": "#d73a49",
+  "brightRed": "#b73545",
+  "green": "#00b8a2",
+  "brightGreen": "#00b8a2",
+  "yellow": "#a08000",
+  "brightYellow": "#916c00",
+  "blue": "#005cc5",
+  "brightBlue": "#005cc5",
+  "purple": "#6f42c1",
+  "brightPurple": "#6f42c1",
+  "cyan": "#17a2b8",
+  "brightCyan": "#0891b2",
+  "white": "#6a737d",
+  "brightWhite": "#9ba4b7"
+}

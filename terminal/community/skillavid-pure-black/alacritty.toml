@@ -1,0 +1,32 @@
+# SkillAvid Pure Black
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#000000"
+
+[colors.selection]
+background = "#0e0e0e"
+text = "#ffffff"
+
+[colors.normal]
+black = "#073642"
+red = "#ee3a54"
+green = "#0dbc79"
+yellow = "#ffff54"
+blue = "#54a5ff"
+magenta = "#bc3fbc"
+cyan = "#59deff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#5e5e5e"
+red = "#ff0000"
+green = "#00ff98"
+yellow = "#ffff00"
+blue = "#0079ff"
+magenta = "#ff00ff"
+cyan = "#00cdff"
+white = "#ffffff"

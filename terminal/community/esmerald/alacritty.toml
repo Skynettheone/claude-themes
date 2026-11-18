@@ -1,0 +1,32 @@
+# Esmerald
+[colors.primary]
+background = "#121c2b"
+foreground = "#a4b1cd"
+
+[colors.cursor]
+cursor = "#9fef00"
+text = "#121c2b"
+
+[colors.selection]
+background = "#434e63"
+text = "#a4b1cd"
+
+[colors.normal]
+black = "#090e16"
+red = "#ff8f8f"
+green = "#82a35d"
+yellow = "#cfb272"
+blue = "#004cff"
+magenta = "#794a97"
+cyan = "#9fdada"
+white = "#e4e4e4"
+
+[colors.bright]
+black = "#3a3e45"
+red = "#c99295"
+green = "#a3cb5b"
+yellow = "#edc97a"
+blue = "#4e95d7"
+magenta = "#caacf1"
+cyan = "#4ec5a8"
+white = "#bababa"

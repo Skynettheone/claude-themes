@@ -1,0 +1,22 @@
+# Moonokai
+palette = 0=#0f111b
+palette = 1=#e33400
+palette = 2=#5ccc96
+palette = 3=#e39400
+palette = 4=#3465a4
+palette = 5=#b3a1e6
+palette = 6=#00a3cc
+palette = 7=#ffffff
+palette = 8=#ecf0c1
+palette = 9=#e33400
+palette = 10=#5ccc96
+palette = 11=#e39400
+palette = 12=#3465a4
+palette = 13=#b3a1e6
+palette = 14=#00a3cc
+palette = 15=#ffffff
+background = #0f111b
+foreground = #ecf0c1
+cursor-color = #ffffff
+selection-background = #272c42
+selection-foreground = #ecf0c1

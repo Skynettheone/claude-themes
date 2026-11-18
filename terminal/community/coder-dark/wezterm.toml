@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1a2024"
+cursor_bg = "#cdd7db"
+cursor_border = "#cdd7db"
+cursor_fg = "#1a2024"
+selection_bg = "#314e5c"
+selection_fg = "#cccccc"
+ansi = ["#171d20", "#ff7b72", "#73c991", "#e8c07d", "#5db4d9", "#c586c0", "#68beb5", "#cdd7db"]
+brights = ["#454a4d", "#ff958e", "#8fd4a7", "#edcd97", "#7dc3e1", "#d19ecd", "#86cbc4", "#d7dfe2"]
+
+[metadata]
+name = "Coder Dark"

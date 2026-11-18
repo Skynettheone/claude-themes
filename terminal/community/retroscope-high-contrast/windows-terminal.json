@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope High Contrast",
+  "background": "#12100e",
+  "foreground": "#c8b7a8",
+  "cursorColor": "#ff7445",
+  "selectionBackground": "#433528",
+  "black": "#12100e",
+  "brightBlack": "#8d7a6d",
+  "red": "#ff7445",
+  "brightRed": "#f58288",
+  "green": "#c1c673",
+  "brightGreen": "#cfd779",
+  "yellow": "#d29834",
+  "brightYellow": "#f1c13c",
+  "blue": "#80a3c1",
+  "brightBlue": "#91a1af",
+  "purple": "#bd83ff",
+  "brightPurple": "#c79dd7",
+  "cyan": "#89aea3",
+  "brightCyan": "#a5b6b1",
+  "white": "#c8b7a8",
+  "brightWhite": "#ffcc9e"
+}

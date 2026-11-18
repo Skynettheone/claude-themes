@@ -1,0 +1,23 @@
+{
+  "name": "Simple Dark Soft",
+  "background": "#202124",
+  "foreground": "#bdbdbd",
+  "cursorColor": "#bdbdbd",
+  "selectionBackground": "#444444",
+  "black": "#131416",
+  "brightBlack": "#424345",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#56b97f",
+  "brightGreen": "#78c799",
+  "yellow": "#9ccbd1",
+  "brightYellow": "#b0d5da",
+  "blue": "#00a1f1",
+  "brightBlue": "#33b4f4",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#2badb8",
+  "brightCyan": "#55bdc6",
+  "white": "#bdbdbd",
+  "brightWhite": "#cacaca"
+}

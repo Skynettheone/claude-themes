@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dce0e5"
+background = "#141118"
+cursor_bg = "#7b42ff"
+cursor_border = "#7b42ff"
+cursor_fg = "#141118"
+selection_bg = "#271a43"
+selection_fg = "#dce0e5"
+ansi = ["#141118", "#ff3366", "#00ff99", "#ffcb6b", "#33c7ff", "#7b42ff", "#00eaff", "#dce0e5"]
+brights = ["#606080", "#ff6688", "#66ffaa", "#ffe082", "#80d8ff", "#d0a0ff", "#80f0ff", "#ffffff"]
+
+[metadata]
+name = "Ultra Instinct Mastered"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#a6d2ff"
+selection_fg = "#000000"
+ansi = ["#060606", "#f14c4c", "#0a7700", "#0032a0", "#315fbd", "#c586c0", "#1e6b5e", "#bfbfbf"]
+brights = ["#050505", "#c13d3d", "#085f00", "#002880", "#274c97", "#9e6b9a", "#18564b", "#999999"]
+
+[metadata]
+name = "WebStorm Light"

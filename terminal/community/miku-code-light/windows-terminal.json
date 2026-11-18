@@ -1,0 +1,23 @@
+{
+  "name": "Miku Code - Light",
+  "background": "#ffffff",
+  "foreground": "#24292f",
+  "cursorColor": "#dc2626",
+  "selectionBackground": "#d4e8e9",
+  "black": "#24292f",
+  "brightBlack": "#6e7781",
+  "red": "#dc2626",
+  "brightRed": "#dc2626",
+  "green": "#059669",
+  "brightGreen": "#10b981",
+  "yellow": "#eab308",
+  "brightYellow": "#facc15",
+  "blue": "#3b82f6",
+  "brightBlue": "#2563eb",
+  "purple": "#9333ea",
+  "brightPurple": "#a855f7",
+  "cyan": "#1c868a",
+  "brightCyan": "#06b6d4",
+  "white": "#d1d5db",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# sema
+[colors.primary]
+background = "#0f0f0f"
+foreground = "#d6d6d6"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#0f0f0f"
+
+[colors.selection]
+background = "#424242"
+text = "#d6d6d6"
+
+[colors.normal]
+black = "#222222"
+red = "#f7a597"
+green = "#cfe8b7"
+yellow = "#e1e0c8"
+blue = "#75caf2"
+magenta = "#f1d6dd"
+cyan = "#dbdcf3"
+white = "#d6d6d6"
+
+[colors.bright]
+black = "#949494"
+red = "#f7a597"
+green = "#d7e3cd"
+yellow = "#e1e0c8"
+blue = "#cce1f1"
+magenta = "#f1d6dd"
+cyan = "#dbdcf3"
+white = "#ffffff"

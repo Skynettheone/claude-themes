@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffff00"
+cursor_border = "#ffff00"
+cursor_fg = "#000000"
+selection_bg = "#0060b0"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#c00000", "#00c000", "#c0c000", "#4080ff", "#c000c0", "#00c0c0", "#c0c0c0"]
+brights = ["#808080", "#ff4444", "#00ff00", "#ffff00", "#80c8ff", "#ff00ff", "#00ffff", "#ffffff"]
+
+[metadata]
+name = "No Pixie Dark High Contrast"

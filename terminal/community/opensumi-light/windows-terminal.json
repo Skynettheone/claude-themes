@@ -1,0 +1,23 @@
+{
+  "name": "OpenSumi Light",
+  "background": "#ffffff",
+  "foreground": "#4d4d4d",
+  "cursorColor": "#4d4d4d",
+  "selectionBackground": "#f2f2f2",
+  "black": "#3e3e3e",
+  "brightBlack": "#323232",
+  "red": "#a1260d",
+  "brightRed": "#811e0a",
+  "green": "#52c41a",
+  "brightGreen": "#429d15",
+  "yellow": "#faad14",
+  "brightYellow": "#c88a10",
+  "blue": "#1785eb",
+  "brightBlue": "#126abc",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#34a482",
+  "brightCyan": "#2a8368",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

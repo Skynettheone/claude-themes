@@ -1,0 +1,32 @@
+# Cute
+[colors.primary]
+background = "#ffffff"
+foreground = "#333333"
+
+[colors.cursor]
+cursor = "#333333"
+text = "#ffffff"
+
+[colors.selection]
+background = "#cccccc"
+text = "#333333"
+
+[colors.normal]
+black = "#292929"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#ff4574"
+magenta = "#c586c0"
+cyan = "#b98782"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#212121"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#cc375d"
+magenta = "#9e6b9a"
+cyan = "#946c68"
+white = "#999999"

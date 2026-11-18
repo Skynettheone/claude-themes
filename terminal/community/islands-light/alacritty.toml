@@ -1,0 +1,32 @@
+# Islands Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#080808"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#ffffff"
+
+[colors.selection]
+background = "#a6d2ff"
+text = "#080808"
+
+[colors.normal]
+black = "#000000"
+red = "#de1b2e"
+green = "#067d17"
+yellow = "#9e880d"
+blue = "#0033b3"
+magenta = "#871094"
+cyan = "#007ebd"
+white = "#808080"
+
+[colors.bright]
+black = "#6c707e"
+red = "#f50000"
+green = "#0a8a21"
+yellow = "#b89910"
+blue = "#174be6"
+magenta = "#a01cac"
+cyan = "#0095d4"
+white = "#aeb3c2"

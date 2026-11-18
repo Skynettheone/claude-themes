@@ -1,0 +1,23 @@
+{
+  "name": "Sunset Gradient",
+  "background": "#2d1b3d",
+  "foreground": "#fff3e0",
+  "cursorColor": "#fff3e0",
+  "selectionBackground": "#552a46",
+  "black": "#1a0f1f",
+  "brightBlack": "#4a2c5a",
+  "red": "#ff6b6b",
+  "brightRed": "#ff8a80",
+  "green": "#66bb6a",
+  "brightGreen": "#81c784",
+  "yellow": "#ffa726",
+  "brightYellow": "#ffcc02",
+  "blue": "#42a5f5",
+  "brightBlue": "#64b5f6",
+  "purple": "#ab47bc",
+  "brightPurple": "#ce93d8",
+  "cyan": "#26c6da",
+  "brightCyan": "#4dd0e1",
+  "white": "#fff3e0",
+  "brightWhite": "#ffffff"
+}

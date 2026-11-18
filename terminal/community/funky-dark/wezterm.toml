@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eff0eb"
+background = "#211e2b"
+cursor_bg = "#ffde25"
+cursor_border = "#ffde25"
+cursor_fg = "#211e2b"
+selection_bg = "#403e67"
+selection_fg = "#eff0eb"
+ansi = ["#8e8e8e", "#ff8282", "#b9ffba", "#f7ffa1", "#82aaff", "#ffa8e6", "#96e7ff", "#eff0eb"]
+brights = ["#c2c2c2", "#ff718f", "#8bffa8", "#fff9b7", "#9abfff", "#eaa9fc", "#80ecff", "#ffffff"]
+
+[metadata]
+name = "Funky Dark"

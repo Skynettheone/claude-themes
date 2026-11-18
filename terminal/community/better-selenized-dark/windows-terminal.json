@@ -1,0 +1,23 @@
+{
+  "name": "Better Selenized Dark",
+  "background": "#00212b",
+  "foreground": "#c8d7d8",
+  "cursorColor": "#adbcbc",
+  "selectionBackground": "#2e5c61",
+  "black": "#fdf6e3",
+  "brightBlack": "#fbf3db",
+  "red": "#fd564e",
+  "brightRed": "#ed8649",
+  "green": "#80b83c",
+  "brightGreen": "#80b83c",
+  "yellow": "#e3b230",
+  "brightYellow": "#e3b230",
+  "blue": "#0096f5",
+  "brightBlue": "#adbcbc",
+  "purple": "#f275be",
+  "brightPurple": "#a58cec",
+  "cyan": "#39c7b9",
+  "brightCyan": "#0096f5",
+  "white": "#002b36",
+  "brightWhite": "#00212b"
+}

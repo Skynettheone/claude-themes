@@ -1,0 +1,32 @@
+# Better Selenized Dark
+[colors.primary]
+background = "#00212b"
+foreground = "#c8d7d8"
+
+[colors.cursor]
+cursor = "#adbcbc"
+text = "#00212b"
+
+[colors.selection]
+background = "#2e5c61"
+text = "#c8d7d8"
+
+[colors.normal]
+black = "#fdf6e3"
+red = "#fd564e"
+green = "#80b83c"
+yellow = "#e3b230"
+blue = "#0096f5"
+magenta = "#f275be"
+cyan = "#39c7b9"
+white = "#002b36"
+
+[colors.bright]
+black = "#fbf3db"
+red = "#ed8649"
+green = "#80b83c"
+yellow = "#e3b230"
+blue = "#adbcbc"
+magenta = "#a58cec"
+cyan = "#0096f5"
+white = "#00212b"

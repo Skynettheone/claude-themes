@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcbec3"
+background = "#1e1f22"
+cursor_bg = "#bcbec3"
+cursor_border = "#bcbec3"
+cursor_fg = "#1e1f22"
+selection_bg = "#214283"
+selection_fg = "#bcbec3"
+ansi = ["#121314", "#f14c4c", "#629755", "#6897bb", "#6a9bfa", "#c586c0", "#6699a8", "#bcbec3"]
+brights = ["#414243", "#f47070", "#81ac77", "#86acc9", "#88affb", "#d19ecd", "#85adb9", "#c9cbcf"]
+
+[metadata]
+name = "WebStorm New Dark"

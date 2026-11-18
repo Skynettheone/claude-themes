@@ -1,0 +1,23 @@
+{
+  "name": "Blue Light Theme",
+  "background": "#ffffff",
+  "foreground": "#9b9b9b",
+  "cursorColor": "#3cbaef",
+  "selectionBackground": "#e2e8fb",
+  "black": "#1a1a1a",
+  "brightBlack": "#9b9b9b",
+  "red": "#a56416",
+  "brightRed": "#a56416",
+  "green": "#428226",
+  "brightGreen": "#428226",
+  "yellow": "#a56416",
+  "brightYellow": "#a56416",
+  "blue": "#3778b7",
+  "brightBlue": "#3778b7",
+  "purple": "#b052a1",
+  "brightPurple": "#b052a1",
+  "cyan": "#3778b7",
+  "brightCyan": "#3778b7",
+  "white": "#f7f7f7",
+  "brightWhite": "#f7f7f7"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfcfcf"
+background = "#181818"
+cursor_bg = "#cfcfcf"
+cursor_border = "#cfcfcf"
+cursor_fg = "#181818"
+selection_bg = "#626161"
+selection_fg = "#cfcfcf"
+ansi = ["#cfcfcf", "#c6001a", "#029e6e", "#e0911a", "#0167e6", "#eb4dde", "#03bad7", "#626262"]
+brights = ["#cfcfcf", "#c73648", "#97dc92", "#f9d175", "#1d6bcc", "#eb83e2", "#2dcce5", "#6c6c6c"]
+
+[metadata]
+name = "Fleet Dark"

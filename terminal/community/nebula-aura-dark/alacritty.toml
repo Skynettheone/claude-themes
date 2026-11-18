@@ -1,0 +1,32 @@
+# Nebula Aura Dark
+[colors.primary]
+background = "#1a1b26"
+foreground = "#d5d8e8"
+
+[colors.cursor]
+cursor = "#d5d8e8"
+text = "#1a1b26"
+
+[colors.selection]
+background = "#4b4e64"
+text = "#d5d8e8"
+
+[colors.normal]
+black = "#151621"
+red = "#e06a7a"
+green = "#7fd99a"
+yellow = "#d4c878"
+blue = "#6cb4ee"
+magenta = "#8b9fd4"
+cyan = "#7ec8e8"
+white = "#d5d8e8"
+
+[colors.bright]
+black = "#6b7094"
+red = "#f07888"
+green = "#8fe8aa"
+yellow = "#e4d888"
+blue = "#7cc4f8"
+magenta = "#9bafe4"
+cyan = "#9edcf0"
+white = "#f0f2fa"

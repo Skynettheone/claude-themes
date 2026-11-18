@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8cce0"
+background = "#121430"
+cursor_bg = "#c8cce0"
+cursor_border = "#c8cce0"
+cursor_fg = "#121430"
+selection_bg = "#292b54"
+selection_fg = "#c8cce0"
+ansi = ["#1c1e40", "#b06a8a", "#5a9a6a", "#8a905a", "#5a7aaa", "#8a6aaa", "#5a8a9a", "#c8cce0"]
+brights = ["#7a7ea2", "#b06a8a", "#5a9a6a", "#8a905a", "#5a7aaa", "#8a6aaa", "#5a8a9a", "#c8cce0"]
+
+[metadata]
+name = "Ravenwood Svartalfheim"

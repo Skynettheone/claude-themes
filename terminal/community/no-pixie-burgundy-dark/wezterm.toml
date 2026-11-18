@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f5ece8"
+background = "#3d0e16"
+cursor_bg = "#e8a34a"
+cursor_border = "#e8a34a"
+cursor_fg = "#3d0e16"
+selection_bg = "#662f3a"
+selection_fg = "#f5ece8"
+ansi = ["#3d0e16", "#f65a5a", "#8fbb6b", "#e8a34a", "#7b85c0", "#a8455f", "#5fa89a", "#e5d6d2"]
+brights = ["#7a6870", "#ff7b7b", "#abcf8f", "#f5b860", "#a0acd8", "#d4708a", "#a8d4b8", "#f5dca0"]
+
+[metadata]
+name = "No Pixie Burgundy Dark"

@@ -1,0 +1,32 @@
+# Clay Terminal Light
+[colors.primary]
+background = "#fcfcfb"
+foreground = "#0b0b0b"
+
+[colors.cursor]
+cursor = "#c6613f"
+text = "#fcfcfb"
+
+[colors.selection]
+background = "#f5e1da"
+text = "#0b0b0b"
+
+[colors.normal]
+black = "#0b0b0b"
+red = "#b93535"
+green = "#1a8633"
+yellow = "#92400e"
+blue = "#184f95"
+magenta = "#615ba0"
+cyan = "#3f7562"
+white = "#52514e"
+
+[colors.bright]
+black = "#a5a49a"
+red = "#d03b3b"
+green = "#0ca30c"
+yellow = "#db9300"
+blue = "#2a78d6"
+magenta = "#827dbd"
+cyan = "#629987"
+white = "#0b0b0b"

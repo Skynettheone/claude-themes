@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3b3b3b"
+background = "#f3f1ed"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#f3f1ed"
+selection_bg = "#add6ff"
+selection_fg = "#3b3b3b"
+ansi = ["#3b3b3b", "#cd3131", "#00bc00", "#949800", "#0451a5", "#bc05bc", "#0598bc", "#555555"]
+brights = ["#666666", "#cd3131", "#14ce14", "#b5ba00", "#0451a5", "#bc05bc", "#0598bc", "#a5a5a5"]
+
+[metadata]
+name = "MD Reader Light"

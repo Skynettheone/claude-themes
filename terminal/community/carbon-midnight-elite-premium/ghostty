@@ -1,0 +1,22 @@
+# Carbon Midnight Elite Premium
+palette = 0=#000000
+palette = 1=#8b0000
+palette = 2=#00ff00
+palette = 3=#ff8c00
+palette = 4=#00d9ff
+palette = 5=#ff00ff
+palette = 6=#00ffff
+palette = 7=#c0c0c0
+palette = 8=#555555
+palette = 9=#ff3333
+palette = 10=#00ff88
+palette = 11=#ffaa00
+palette = 12=#66ddff
+palette = 13=#ff66ff
+palette = 14=#66ffff
+palette = 15=#ffffff
+background = #1a1a1a
+foreground = #c0c0c0
+cursor-color = #00d9ff
+selection-background = #533713
+selection-foreground = #c0c0c0

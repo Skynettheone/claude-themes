@@ -1,0 +1,32 @@
+# Rider Dark
+[colors.primary]
+background = "#262626"
+foreground = "#d0d0d0"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#262626"
+
+[colors.selection]
+background = "#505050"
+text = "#d0d0d0"
+
+[colors.normal]
+black = "#171717"
+red = "#ff5647"
+green = "#73c991"
+yellow = "#f5d86a"
+blue = "#6c95eb"
+magenta = "#c586c0"
+cyan = "#70afbe"
+white = "#d0d0d0"
+
+[colors.bright]
+black = "#454545"
+red = "#ff786c"
+green = "#8fd4a7"
+yellow = "#f7e088"
+blue = "#89aaef"
+magenta = "#d19ecd"
+cyan = "#8dbfcb"
+white = "#d9d9d9"

@@ -1,0 +1,23 @@
+{
+  "name": "Aether Coffee",
+  "background": "#181310",
+  "foreground": "#e8dcc6",
+  "cursorColor": "#d4914a",
+  "selectionBackground": "#45321d",
+  "black": "#1e1810",
+  "brightBlack": "#6b573c",
+  "red": "#d68a8a",
+  "brightRed": "#e0a3a3",
+  "green": "#9cb883",
+  "brightGreen": "#b3cc9c",
+  "yellow": "#bfae72",
+  "brightYellow": "#d4c48c",
+  "blue": "#8fadc2",
+  "brightBlue": "#a8c3d6",
+  "purple": "#c39bbb",
+  "brightPurple": "#d6b5cf",
+  "cyan": "#82ada7",
+  "brightCyan": "#9cc3bd",
+  "white": "#a3927a",
+  "brightWhite": "#e8dcc6"
+}

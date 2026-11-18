@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f5ede0"
+background = "#2a1836"
+cursor_bg = "#f5ede0"
+cursor_border = "#f5ede0"
+cursor_fg = "#2a1836"
+selection_bg = "#46223b"
+selection_fg = "#f5ede0"
+ansi = ["#1a0f1f", "#e85a5a", "#5ca85c", "#e89626", "#3a94e5", "#9a42ac", "#24b6ca", "#f5ede0"]
+brights = ["#4a2c5a", "#f07a70", "#71b774", "#f0bb02", "#54a4e6", "#be83c8", "#3dc0d1", "#ffffff"]
+
+[metadata]
+name = "Sunset Gradient Soft"

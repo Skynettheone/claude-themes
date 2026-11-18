@@ -1,0 +1,32 @@
+# Aether Dark Space
+[colors.primary]
+background = "#130e1b"
+foreground = "#ddd4ee"
+
+[colors.cursor]
+cursor = "#9d4dff"
+text = "#130e1b"
+
+[colors.selection]
+background = "#38215a"
+text = "#ddd4ee"
+
+[colors.normal]
+black = "#191322"
+red = "#ff5f5f"
+green = "#4fffd0"
+yellow = "#ffcb6b"
+blue = "#7acfff"
+magenta = "#bd5eff"
+cyan = "#5ee6ff"
+white = "#9d90b3"
+
+[colors.bright]
+black = "#514166"
+red = "#ff8080"
+green = "#8affde"
+yellow = "#ffe0a3"
+blue = "#a3e4ff"
+magenta = "#d699ff"
+cyan = "#99f2ff"
+white = "#e3e1e6"

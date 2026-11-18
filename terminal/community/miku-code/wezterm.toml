@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fbfdff"
+background = "#1a1b26"
+cursor_bg = "#fbfdff"
+cursor_border = "#fbfdff"
+cursor_fg = "#1a1b26"
+selection_bg = "#1b2933"
+selection_fg = "#fbfdff"
+ansi = ["#a9b1d6", "#f2074d", "#00d4aa", "#e5e510", "#8eaef2", "#bc3fbc", "#11a8cd", "#bebebe"]
+brights = ["#d8ddf5", "#ff0f6f", "#00ffcc", "#f5f543", "#6596ff", "#d670d6", "#29b8db", "#fbfdff"]
+
+[metadata]
+name = "Miku Code"

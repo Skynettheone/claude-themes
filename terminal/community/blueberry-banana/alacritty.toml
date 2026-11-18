@@ -1,0 +1,32 @@
+# Blueberry Banana
+[colors.primary]
+background = "#17141f"
+foreground = "#cdcdcd"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#17141f"
+
+[colors.selection]
+background = "#224760"
+text = "#cdcdcd"
+
+[colors.normal]
+black = "#0e0c13"
+red = "#c24038"
+green = "#39dcdc"
+yellow = "#29e7ae"
+blue = "#151920"
+magenta = "#c586c0"
+cyan = "#277a7e"
+white = "#cdcdcd"
+
+[colors.bright]
+black = "#3e3d42"
+red = "#ce6660"
+green = "#61e3e3"
+yellow = "#54ecbe"
+blue = "#44474d"
+magenta = "#d19ecd"
+cyan = "#529598"
+white = "#d7d7d7"

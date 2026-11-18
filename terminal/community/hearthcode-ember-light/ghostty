@@ -1,0 +1,22 @@
+# HearthCode Ember Light
+palette = 0=#3a3020
+palette = 1=#ad3518
+palette = 2=#2e6a2c
+palette = 3=#7f6531
+palette = 4=#2a5070
+palette = 5=#784418
+palette = 6=#2a6050
+palette = 7=#624a2c
+palette = 8=#7f6d53
+palette = 9=#be4a2a
+palette = 10=#3b7f38
+palette = 11=#927a3e
+palette = 12=#3a6080
+palette = 13=#885428
+palette = 14=#3a7060
+palette = 15=#2f210e
+background = #ecdfcd
+foreground = #30261b
+cursor-color = #4c7688
+selection-background = #d8d2c4
+selection-foreground = #30261b

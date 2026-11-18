@@ -1,0 +1,22 @@
+# Starfall
+palette = 0=#4e5c7e
+palette = 1=#fb7185
+palette = 2=#82f1b1
+palette = 3=#ffcb6b
+palette = 4=#54bef2
+palette = 5=#c792ea
+palette = 6=#67e8f9
+palette = 7=#ffffff
+palette = 8=#6d88a7
+palette = 9=#fb7185
+palette = 10=#82f1b1
+palette = 11=#ffcb6b
+palette = 12=#54bef2
+palette = 13=#c792ea
+palette = 14=#67e8f9
+palette = 15=#ffffff
+background = #1b2636
+foreground = #cacde2
+cursor-color = #cacde2
+selection-background = #294c65
+selection-foreground = #cacde2

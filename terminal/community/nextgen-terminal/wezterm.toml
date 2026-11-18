@@ -1,0 +1,13 @@
+[colors]
+foreground = "#00ff41"
+background = "#000000"
+cursor_bg = "#00ff41"
+cursor_border = "#00ff41"
+cursor_fg = "#000000"
+selection_bg = "#1a1a1a"
+selection_fg = "#00ff41"
+ansi = ["#000000", "#ff0055", "#00ff41", "#ffaa00", "#00aaff", "#ff00ff", "#00d9ff", "#ffffff"]
+brights = ["#4a4a4a", "#ff3377", "#39ff14", "#ffc107", "#2196f3", "#ff77ff", "#00ffff", "#ffffff"]
+
+[metadata]
+name = "NextGen Terminal"

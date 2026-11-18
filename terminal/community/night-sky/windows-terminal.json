@@ -1,0 +1,23 @@
+{
+  "name": "Night Sky",
+  "background": "#222830",
+  "foreground": "#c0c5ce",
+  "cursorColor": "#c0c5ce",
+  "selectionBackground": "#4f5b66",
+  "black": "#1d2026",
+  "brightBlack": "#65737e",
+  "red": "#ec5f67",
+  "brightRed": "#ec5f67",
+  "green": "#99c794",
+  "brightGreen": "#99c794",
+  "yellow": "#fac863",
+  "brightYellow": "#fac863",
+  "blue": "#6699cc",
+  "brightBlue": "#6699cc",
+  "purple": "#c594c5",
+  "brightPurple": "#c594c5",
+  "cyan": "#5fb3b3",
+  "brightCyan": "#5fb3b3",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Indigo Carbon HC",
+  "background": "#191b20",
+  "foreground": "#e1e4ed",
+  "cursorColor": "#9ba9ff",
+  "selectionBackground": "#373b44",
+  "black": "#343843",
+  "brightBlack": "#a1a8ba",
+  "red": "#f2919d",
+  "brightRed": "#ffb0b8",
+  "green": "#a5d9a1",
+  "brightGreen": "#c3e8b8",
+  "yellow": "#eac382",
+  "brightYellow": "#f8dba3",
+  "blue": "#8ec7ff",
+  "brightBlue": "#b3daff",
+  "purple": "#c5acf5",
+  "brightPurple": "#dbc7ff",
+  "cyan": "#88d5cf",
+  "brightCyan": "#afe8e1",
+  "white": "#e1e4ed",
+  "brightWhite": "#ffffff"
+}

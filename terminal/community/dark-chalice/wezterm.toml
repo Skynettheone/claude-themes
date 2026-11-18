@@ -1,0 +1,13 @@
+[colors]
+foreground = "#8dafb2"
+background = "#0e1415"
+cursor_bg = "#ffbc5d"
+cursor_border = "#ffbc5d"
+cursor_fg = "#0e1415"
+selection_bg = "#1d2324"
+selection_fg = "#8dafb2"
+ansi = ["#000000", "#c7423b", "#95cb82", "#cd974b", "#0083b2", "#cc8bc9", "#71ade7", "#bbbbbb"]
+brights = ["#777777", "#d46e69", "#c4e2b9", "#d6a96a", "#00a0d9", "#d8a6d6", "#93c0ed", "#ffffff"]
+
+[metadata]
+name = "Dark (Chalice)"

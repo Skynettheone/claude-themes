@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e2e8f0"
+background = "#0f172a"
+cursor_bg = "#8b5cf6"
+cursor_border = "#8b5cf6"
+cursor_fg = "#0f172a"
+selection_bg = "#3e4e6e"
+selection_fg = "#e2e8f0"
+ansi = ["#090e19", "#ef4444", "#73c991", "#f59e0b", "#8b5cf6", "#c586c0", "#7f92c4", "#e2e8f0"]
+brights = ["#3a3e47", "#f26969", "#8fd4a7", "#f7b13c", "#a27df8", "#d19ecd", "#99a8d0", "#e8edf3"]
+
+[metadata]
+name = "Cosmic Nights"

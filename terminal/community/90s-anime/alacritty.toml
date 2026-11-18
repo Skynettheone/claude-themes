@@ -1,0 +1,32 @@
+# 90s Anime
+[colors.primary]
+background = "#13062b"
+foreground = "#e0e1dd"
+
+[colors.cursor]
+cursor = "#e0e1dd"
+text = "#13062b"
+
+[colors.selection]
+background = "#261447"
+text = "#e0e1dd"
+
+[colors.normal]
+black = "#0b041a"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#261447"
+magenta = "#c586c0"
+cyan = "#4c6e6c"
+white = "#e0e1dd"
+
+[colors.bright]
+black = "#3c3648"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#51436c"
+magenta = "#d19ecd"
+cyan = "#708b89"
+white = "#e6e7e4"

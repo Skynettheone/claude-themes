@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#282c34"
+cursor_bg = "#9da5b4"
+cursor_border = "#9da5b4"
+cursor_fg = "#282c34"
+selection_bg = "#41454e"
+selection_fg = "#abb2bf"
+ansi = ["#484f62", "#e76873", "#99cc74", "#d99c63", "#4aa5f0", "#c162de", "#52bdcc", "#e4e7ec"]
+brights = ["#576177", "#ff7a85", "#b2e788", "#f4b172", "#4dc4ff", "#de73ff", "#4cd1e0", "#f2f2f2"]
+
+[metadata]
+name = "One Dark Modern"

@@ -1,0 +1,32 @@
+# Oscura Midnight
+[colors.primary]
+background = "#0b0b0f"
+foreground = "#e6e6e6"
+
+[colors.cursor]
+cursor = "#e6e6e6"
+text = "#0b0b0f"
+
+[colors.selection]
+background = "#28281f"
+text = "#e6e6e6"
+
+[colors.normal]
+black = "#070709"
+red = "#ff5c5c"
+green = "#73c991"
+yellow = "#ffffff"
+blue = "#479ffa"
+magenta = "#c586c0"
+cyan = "#5db4c6"
+white = "#e6e6e6"
+
+[colors.bright]
+black = "#39393a"
+red = "#ff7d7d"
+green = "#8fd4a7"
+yellow = "#ffffff"
+blue = "#6cb2fb"
+magenta = "#d19ecd"
+cyan = "#7dc3d1"
+white = "#ebebeb"

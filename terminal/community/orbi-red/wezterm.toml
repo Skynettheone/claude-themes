@@ -1,0 +1,13 @@
+[colors]
+foreground = "#868690"
+background = "#000000"
+cursor_bg = "#4f505c"
+cursor_border = "#4f505c"
+cursor_fg = "#000000"
+selection_bg = "#131217"
+selection_fg = "#868690"
+ansi = ["#000000", "#ff8888", "#a4ff85", "#ffcb86", "#86d3ff", "#d4a8ff", "#a0ffdf", "#c7c7c7"]
+brights = ["#686868", "#fd7279", "#cdff68", "#ffa939", "#48bcff", "#bc78ff", "#58ffc7", "#ffffff"]
+
+[metadata]
+name = "Orbi Red"

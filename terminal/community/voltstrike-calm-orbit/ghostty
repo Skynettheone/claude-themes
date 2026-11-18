@@ -1,0 +1,22 @@
+# Voltstrike Calm Orbit
+palette = 0=#101622
+palette = 1=#e86868
+palette = 2=#4aba9a
+palette = 3=#d4a84b
+palette = 4=#5ec8d4
+palette = 5=#e09090
+palette = 6=#7ec8d8
+palette = 7=#d5dce8
+palette = 8=#6b7a90
+palette = 9=#e86868
+palette = 10=#4aba9a
+palette = 11=#d4a84b
+palette = 12=#c8e4f0
+palette = 13=#e09090
+palette = 14=#c8e4f0
+palette = 15=#ffffff
+background = #101622
+foreground = #d5dce8
+cursor-color = #7ec8d8
+selection-background = #1a3048
+selection-foreground = #d5dce8

@@ -1,0 +1,23 @@
+{
+  "name": "Night Coder Ash",
+  "background": "#2c2c2c",
+  "foreground": "#cfcfcf",
+  "cursorColor": "#f1f1f1",
+  "selectionBackground": "#565656",
+  "black": "#020203",
+  "brightBlack": "#9d9d9d",
+  "red": "#ff7575",
+  "brightRed": "#ff9e9e",
+  "green": "#42d79e",
+  "brightGreen": "#8fc78a",
+  "yellow": "#e0dc52",
+  "brightYellow": "#e6d299",
+  "blue": "#9db9e7",
+  "brightBlue": "#80caff",
+  "purple": "#eea0e5",
+  "brightPurple": "#fc9cc4",
+  "cyan": "#0fc6d7",
+  "brightCyan": "#04ccd7",
+  "white": "#cfcfcf",
+  "brightWhite": "#f1f1f1"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Voltstrike Ion Peak",
+  "background": "#080c14",
+  "foreground": "#f1f5f9",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#1e4a7a",
+  "black": "#080c14",
+  "brightBlack": "#6b7c94",
+  "red": "#ff3b30",
+  "brightRed": "#ff3b30",
+  "green": "#4ade80",
+  "brightGreen": "#4ade80",
+  "yellow": "#facc15",
+  "brightYellow": "#facc15",
+  "blue": "#22d3ee",
+  "brightBlue": "#ffffff",
+  "purple": "#ff6b6b",
+  "brightPurple": "#ff6b6b",
+  "cyan": "#67e8f9",
+  "brightCyan": "#ffffff",
+  "white": "#f1f5f9",
+  "brightWhite": "#ffffff"
+}

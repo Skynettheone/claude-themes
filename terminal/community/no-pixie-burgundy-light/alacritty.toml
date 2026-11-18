@@ -1,0 +1,32 @@
+# No Pixie Burgundy Light
+[colors.primary]
+background = "#f5e0e5"
+foreground = "#3a2028"
+
+[colors.cursor]
+cursor = "#7a2540"
+text = "#f5e0e5"
+
+[colors.selection]
+background = "#f9e6ea"
+text = "#3a2028"
+
+[colors.normal]
+black = "#3a2028"
+red = "#b42a2a"
+green = "#4a9a6a"
+yellow = "#b8721e"
+blue = "#5560a0"
+magenta = "#7a2540"
+cyan = "#3a8a82"
+white = "#d9b8c0"
+
+[colors.bright]
+black = "#8a6870"
+red = "#d44a4a"
+green = "#6abf8f"
+yellow = "#d89838"
+blue = "#7580c0"
+magenta = "#c15b72"
+cyan = "#5ac0b8"
+white = "#fceaee"

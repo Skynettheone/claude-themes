@@ -1,0 +1,22 @@
+# Dark Midnight Theme (SM)
+palette = 0=#060610
+palette = 1=#ff8080
+palette = 2=#73c991
+palette = 3=#b399ff
+palette = 4=#6b4a9f
+palette = 5=#c586c0
+palette = 6=#6f8a98
+palette = 7=#e8e8f8
+palette = 8=#383840
+palette = 9=#ff9999
+palette = 10=#8fd4a7
+palette = 11=#c2adff
+palette = 12=#896eb2
+palette = 13=#d19ecd
+palette = 14=#8ca1ad
+palette = 15=#ededf9
+background = #0a0a1a
+foreground = #e8e8f8
+cursor-color = #6b4a9f
+selection-background = #221a3b
+selection-foreground = #e8e8f8

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8e8f0"
+background = "#10242c"
+cursor_bg = "#d8e8f0"
+cursor_border = "#d8e8f0"
+cursor_fg = "#10242c"
+selection_bg = "#223b47"
+selection_fg = "#d8e8f0"
+ansi = ["#182e38", "#a06a7a", "#5a9a7a", "#8a9060", "#5a8ac0", "#7a7aaa", "#5a9aaa", "#d8e8f0"]
+brights = ["#608098", "#a06a7a", "#5a9a7a", "#8a9060", "#5a8ac0", "#7a7aaa", "#5a9aaa", "#d8e8f0"]
+
+[metadata]
+name = "Ravenwood Jotunheim"

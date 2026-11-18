@@ -1,0 +1,23 @@
+{
+  "name": "Jungle Pup Field",
+  "background": "#ffd6e0",
+  "foreground": "#2f2b23",
+  "cursorColor": "#2f2b23",
+  "selectionBackground": "#dda9f6",
+  "black": "#26221c",
+  "brightBlack": "#1e1b16",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#5c9963",
+  "brightGreen": "#4a7a4f",
+  "yellow": "#d86c00",
+  "brightYellow": "#ad5600",
+  "blue": "#9c33ff",
+  "brightBlue": "#7d29cc",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#7c66b1",
+  "brightCyan": "#63528e",
+  "white": "#bfa0a8",
+  "brightWhite": "#998086"
+}

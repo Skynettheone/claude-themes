@@ -1,0 +1,22 @@
+# No Pixie Burgundy Light
+palette = 0=#3a2028
+palette = 1=#b42a2a
+palette = 2=#4a9a6a
+palette = 3=#b8721e
+palette = 4=#5560a0
+palette = 5=#7a2540
+palette = 6=#3a8a82
+palette = 7=#d9b8c0
+palette = 8=#8a6870
+palette = 9=#d44a4a
+palette = 10=#6abf8f
+palette = 11=#d89838
+palette = 12=#7580c0
+palette = 13=#c15b72
+palette = 14=#5ac0b8
+palette = 15=#fceaee
+background = #f5e0e5
+foreground = #3a2028
+cursor-color = #7a2540
+selection-background = #f9e6ea
+selection-foreground = #3a2028

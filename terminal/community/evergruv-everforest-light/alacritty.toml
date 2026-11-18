@@ -1,0 +1,32 @@
+# Evergruv (Everforest) Light
+[colors.primary]
+background = "#f5f5f2"
+foreground = "#505d65"
+
+[colors.cursor]
+cursor = "#3a94c5"
+text = "#f5f5f2"
+
+[colors.selection]
+background = "#e0e2e0"
+text = "#505d65"
+
+[colors.normal]
+black = "#363e42"
+red = "#f85552"
+green = "#8da101"
+yellow = "#d69a00"
+blue = "#3a94c5"
+magenta = "#df69ba"
+cyan = "#35a77c"
+white = "#999997"
+
+[colors.bright]
+black = "#7e919c"
+red = "#f85552"
+green = "#8da101"
+yellow = "#d69a00"
+blue = "#3a94c5"
+magenta = "#df69ba"
+cyan = "#35a77c"
+white = "#ebebe4"

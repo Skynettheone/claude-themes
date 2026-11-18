@@ -1,0 +1,32 @@
+# MacOS Modern Dark - Xcode Default
+[colors.primary]
+background = "#242529"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#242529"
+
+[colors.selection]
+background = "#444444"
+text = "#ffffff"
+
+[colors.normal]
+black = "#161619"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#4f4e53"
+magenta = "#c586c0"
+cyan = "#618c72"
+white = "#ffffff"
+
+[colors.bright]
+black = "#454547"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#727175"
+magenta = "#d19ecd"
+cyan = "#81a38e"
+white = "#ffffff"

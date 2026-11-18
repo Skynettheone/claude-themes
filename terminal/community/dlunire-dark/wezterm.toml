@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#010305"
+cursor_bg = "#38a9ff"
+cursor_border = "#38a9ff"
+cursor_fg = "#010305"
+selection_bg = "#061324"
+selection_fg = "#ffffff"
+ansi = ["#010305", "#ff0050", "#00ff00", "#ffc600", "#003855", "#f50057", "#00ffcc", "#e0f8ff"]
+brights = ["#2a4050", "#ff5588", "#00ff00", "#ffe066", "#38a9ff", "#ff2a85", "#70c8ff", "#ffffff"]
+
+[metadata]
+name = "DLUnire Dark"

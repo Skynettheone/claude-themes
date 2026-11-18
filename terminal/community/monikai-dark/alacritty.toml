@@ -1,0 +1,32 @@
+# Monikai Dark
+[colors.primary]
+background = "#221f22"
+foreground = "#fcfcfa"
+
+[colors.cursor]
+cursor = "#ffd866"
+text = "#221f22"
+
+[colors.selection]
+background = "#384e54"
+text = "#fcfcfa"
+
+[colors.normal]
+black = "#221f22"
+red = "#ff6188"
+green = "#a9dc76"
+yellow = "#ffd866"
+blue = "#78dce8"
+magenta = "#ab9df2"
+cyan = "#78dce8"
+white = "#fcfcfa"
+
+[colors.bright]
+black = "#727072"
+red = "#ff6188"
+green = "#a9dc76"
+yellow = "#ffd866"
+blue = "#78dce8"
+magenta = "#ab9df2"
+cyan = "#78dce8"
+white = "#fcfcfa"

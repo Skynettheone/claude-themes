@@ -1,0 +1,23 @@
+{
+  "name": "Clay Terminal High Contrast",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#d97757",
+  "selectionBackground": "#573023",
+  "black": "#000000",
+  "brightBlack": "#c3c2b7",
+  "red": "#ec7e7e",
+  "brightRed": "#ec7e7e",
+  "green": "#5cc95c",
+  "brightGreen": "#5cc95c",
+  "yellow": "#fab219",
+  "brightYellow": "#fab219",
+  "blue": "#6da7ec",
+  "brightBlue": "#6da7ec",
+  "purple": "#a096eb",
+  "brightPurple": "#cbcadb",
+  "cyan": "#bcd1ca",
+  "brightCyan": "#bcd1ca",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

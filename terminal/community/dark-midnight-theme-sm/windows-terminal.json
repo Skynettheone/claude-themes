@@ -1,0 +1,23 @@
+{
+  "name": "Dark Midnight Theme (SM)",
+  "background": "#0a0a1a",
+  "foreground": "#e8e8f8",
+  "cursorColor": "#6b4a9f",
+  "selectionBackground": "#221a3b",
+  "black": "#060610",
+  "brightBlack": "#383840",
+  "red": "#ff8080",
+  "brightRed": "#ff9999",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#b399ff",
+  "brightYellow": "#c2adff",
+  "blue": "#6b4a9f",
+  "brightBlue": "#896eb2",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6f8a98",
+  "brightCyan": "#8ca1ad",
+  "white": "#e8e8f8",
+  "brightWhite": "#ededf9"
+}

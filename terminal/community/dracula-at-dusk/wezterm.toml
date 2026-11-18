@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ebebe6"
+background = "#0e1419"
+cursor_bg = "#2fd651"
+cursor_border = "#2fd651"
+cursor_fg = "#0e1419"
+selection_bg = "#555555"
+selection_fg = "#ebebe6"
+ansi = ["#44475a", "#de312b", "#2fd651", "#d0d662", "#9c6fcf", "#de559c", "#6ac5d3", "#656b84"]
+brights = ["#656b84", "#ff5555", "#50fa7b", "#f1fa8c", "#bd93f9", "#ff79c6", "#8be9fd", "#f8f8f2"]
+
+[metadata]
+name = "Dracula At Dusk"

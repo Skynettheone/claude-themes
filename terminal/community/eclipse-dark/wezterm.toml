@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9e8f7"
+background = "#2f2f2f"
+cursor_bg = "#d9e8f7"
+cursor_border = "#d9e8f7"
+cursor_fg = "#2f2f2f"
+selection_bg = "#5a5d61"
+selection_fg = "#d9e8f7"
+ansi = ["#1c1c1c", "#f74375", "#73c991", "#f4c82d", "#8ac9f2", "#c586c0", "#7ec9c2", "#d9e8f7"]
+brights = ["#494949", "#f96991", "#8fd4a7", "#f6d357", "#a1d4f5", "#d19ecd", "#98d4ce", "#e1edf9"]
+
+[metadata]
+name = "Eclipse Dark"

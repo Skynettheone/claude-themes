@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e2dbc4"
+background = "#23272b"
+cursor_bg = "#fc7261"
+cursor_border = "#fc7261"
+cursor_fg = "#23272b"
+selection_bg = "#404f50"
+selection_fg = "#e2dbc4"
+ansi = ["#23272b", "#fc7261", "#98bc6d", "#e8c547", "#9d80b7", "#e89b7e", "#6fa3d2", "#e2dbc4"]
+brights = ["#6e7f5c", "#fc7261", "#98bc6d", "#e8c547", "#9d80b7", "#e89b7e", "#6fa3d2", "#ffffff"]
+
+[metadata]
+name = "Nur Dark"

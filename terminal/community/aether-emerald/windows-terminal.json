@@ -1,0 +1,23 @@
+{
+  "name": "Aether Emerald",
+  "background": "#06120f",
+  "foreground": "#a7f3d0",
+  "cursorColor": "#34d399",
+  "selectionBackground": "#1a4736",
+  "black": "#081a15",
+  "brightBlack": "#3a5f54",
+  "red": "#f4888c",
+  "brightRed": "#f7a5a8",
+  "green": "#34d399",
+  "brightGreen": "#6ee7b7",
+  "yellow": "#f0c96a",
+  "brightYellow": "#f7d98a",
+  "blue": "#5ac8e6",
+  "brightBlue": "#8dd6ef",
+  "purple": "#c9a9f0",
+  "brightPurple": "#dbc0f7",
+  "cyan": "#7fe0c6",
+  "brightCyan": "#a3ecd8",
+  "white": "#93c6b1",
+  "brightWhite": "#e9f3ed"
+}

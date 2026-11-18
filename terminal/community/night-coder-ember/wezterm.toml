@@ -1,0 +1,13 @@
+[colors]
+foreground = "#acaeb3"
+background = "#030917"
+cursor_bg = "#eeeff0"
+cursor_border = "#eeeff0"
+cursor_fg = "#030917"
+selection_bg = "#353a45"
+selection_fg = "#acaeb3"
+ansi = ["#353a45", "#ff7575", "#85c3ab", "#d9d326", "#829dc9", "#c982c1", "#0fc6d7", "#acaeb3"]
+brights = ["#888b92", "#f18a7e", "#89b971", "#f5d780", "#80bfff", "#f28ca6", "#a0f1f8", "#c5c6c9"]
+
+[metadata]
+name = "Night Coder Ember"

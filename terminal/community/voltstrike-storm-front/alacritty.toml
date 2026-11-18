@@ -1,0 +1,32 @@
+# Voltstrike Storm Front
+[colors.primary]
+background = "#0c1018"
+foreground = "#e2e8f0"
+
+[colors.cursor]
+cursor = "#f0f9ff"
+text = "#0c1018"
+
+[colors.selection]
+background = "#1e3a5f"
+text = "#e2e8f0"
+
+[colors.normal]
+black = "#0c1018"
+red = "#ff4d42"
+green = "#34d399"
+yellow = "#fbbf24"
+blue = "#38bdf8"
+magenta = "#fb7185"
+cyan = "#7dd3fc"
+white = "#e2e8f0"
+
+[colors.bright]
+black = "#64748b"
+red = "#ff4d42"
+green = "#34d399"
+yellow = "#fbbf24"
+blue = "#f0f9ff"
+magenta = "#fb7185"
+cyan = "#f0f9ff"
+white = "#ffffff"

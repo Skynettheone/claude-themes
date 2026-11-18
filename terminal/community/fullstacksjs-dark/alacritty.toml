@@ -1,0 +1,32 @@
+# FullstacksJS (Dark)
+[colors.primary]
+background = "#131313"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffd257"
+text = "#131313"
+
+[colors.selection]
+background = "#080808"
+text = "#ffffff"
+
+[colors.normal]
+black = "#556570"
+red = "#ff7272"
+green = "#a9ff78"
+yellow = "#ffa478"
+blue = "#4fd9ff"
+magenta = "#c5b5ff"
+cyan = "#2dced0"
+white = "#f8f8f8"
+
+[colors.bright]
+black = "#313744"
+red = "#e17e85"
+green = "#c6ff90"
+yellow = "#ffd257"
+blue = "#66deff"
+magenta = "#a7a7ff"
+cyan = "#14ffde"
+white = "#ffffff"

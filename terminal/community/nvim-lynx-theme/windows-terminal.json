@@ -1,0 +1,23 @@
+{
+  "name": "Nvim (Lynx Theme)",
+  "background": "#0a0b0c",
+  "foreground": "#c8ccd2",
+  "cursorColor": "#3b9eff",
+  "selectionBackground": "#0d2437",
+  "black": "#111113",
+  "brightBlack": "#696e77",
+  "red": "#e5484d",
+  "brightRed": "#ff5555",
+  "green": "#3dd68c",
+  "brightGreen": "#28eb65",
+  "yellow": "#f5a623",
+  "brightYellow": "#ffd23f",
+  "blue": "#3b9eff",
+  "brightBlue": "#60aaff",
+  "purple": "#b36fe0",
+  "brightPurple": "#e060b8",
+  "cyan": "#3dd68c",
+  "brightCyan": "#3dd68c",
+  "white": "#c8ccd2",
+  "brightWhite": "#f0f2f5"
+}

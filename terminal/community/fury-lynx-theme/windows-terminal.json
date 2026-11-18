@@ -1,0 +1,23 @@
+{
+  "name": "Fury (Lynx Theme)",
+  "background": "#0a0a0a",
+  "foreground": "#d5d5d5",
+  "cursorColor": "#373737",
+  "selectionBackground": "#212121",
+  "black": "#000000",
+  "brightBlack": "#545454",
+  "red": "#e91e63",
+  "brightRed": "#f8bbd0",
+  "green": "#e8b88a",
+  "brightGreen": "#f5c6a5",
+  "yellow": "#d4a574",
+  "brightYellow": "#d4a574",
+  "blue": "#ec407a",
+  "brightBlue": "#f8bbd0",
+  "purple": "#ec407a",
+  "brightPurple": "#f8bbd0",
+  "cyan": "#d4a574",
+  "brightCyan": "#f8bbd0",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# Nebula Oni (Favorite)
+[colors.primary]
+background = "#0b2134"
+foreground = "#a3bdcc"
+
+[colors.cursor]
+cursor = "#49f249"
+text = "#0b2134"
+
+[colors.selection]
+background = "#5927ae"
+text = "#a3bdcc"
+
+[colors.normal]
+black = "#14151a"
+red = "#f22468"
+green = "#49f249"
+yellow = "#ffff00"
+blue = "#7a36d9"
+magenta = "#b973ff"
+cyan = "#5991ff"
+white = "#d7dae0"
+
+[colors.bright]
+black = "#5c6673"
+red = "#f22468"
+green = "#49f249"
+yellow = "#4db4ff"
+blue = "#ffa740"
+magenta = "#ff66cc"
+cyan = "#ffff4d"
+white = "#f0f1f2"

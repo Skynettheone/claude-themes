@@ -1,0 +1,32 @@
+# Codigrate Tokyo
+[colors.primary]
+background = "#1a1f35"
+foreground = "#aeb2c3"
+
+[colors.cursor]
+cursor = "#939ed3"
+text = "#1a1f35"
+
+[colors.selection]
+background = "#5e3061"
+text = "#aeb2c3"
+
+[colors.normal]
+black = "#101320"
+red = "#cf5a56"
+green = "#73c991"
+yellow = "#d0a24e"
+blue = "#4a93d0"
+magenta = "#c586c0"
+cyan = "#5eaeb0"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#40424d"
+red = "#d97b78"
+green = "#8fd4a7"
+yellow = "#d9b571"
+blue = "#6ea9d9"
+magenta = "#d19ecd"
+cyan = "#7ebec0"
+white = "#e6e6e6"

@@ -1,0 +1,23 @@
+{
+  "name": "Pink Candy Dark",
+  "background": "#22222a",
+  "foreground": "#abb2bf",
+  "cursorColor": "#ff1277",
+  "selectionBackground": "#392635",
+  "black": "#ffffff",
+  "brightBlack": "#666666",
+  "red": "#ff0046",
+  "brightRed": "#ff2e87",
+  "green": "#2dae58",
+  "brightGreen": "#25da6a",
+  "yellow": "#cf9c00",
+  "brightYellow": "#ffc104",
+  "blue": "#09a1ed",
+  "brightBlue": "#41b9ff",
+  "purple": "#c010ef",
+  "brightPurple": "#c75af3",
+  "cyan": "#13bbb7",
+  "brightCyan": "#16dad6",
+  "white": "#22222a",
+  "brightWhite": "#ffffff"
+}

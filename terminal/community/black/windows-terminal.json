@@ -1,0 +1,23 @@
+{
+  "name": "Black",
+  "background": "#000000",
+  "foreground": "#bfd4e1",
+  "cursorColor": "#f0f3bd",
+  "selectionBackground": "#353535",
+  "black": "#000000",
+  "brightBlack": "#333333",
+  "red": "#d97397",
+  "brightRed": "#e18fac",
+  "green": "#caffbf",
+  "brightGreen": "#d5ffcc",
+  "yellow": "#9bf6ff",
+  "brightYellow": "#aff8ff",
+  "blue": "#f0f3bd",
+  "brightBlue": "#f3f5ca",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#ddf9be",
+  "brightCyan": "#e4facb",
+  "white": "#bfd4e1",
+  "brightWhite": "#ccdde7"
+}

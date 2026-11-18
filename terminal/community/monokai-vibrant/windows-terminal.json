@@ -1,0 +1,23 @@
+{
+  "name": "Monokai Vibrant",
+  "background": "#16171d",
+  "foreground": "#f8f8f0",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#3e4451",
+  "black": "#0d0e11",
+  "brightBlack": "#3d3e41",
+  "red": "#c24038",
+  "brightRed": "#ce6660",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#528bff",
+  "brightBlue": "#75a2ff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#62aac8",
+  "brightCyan": "#81bbd3",
+  "white": "#f8f8f0",
+  "brightWhite": "#f9f9f3"
+}

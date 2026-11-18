@@ -1,0 +1,32 @@
+# One Hunter Theme
+[colors.primary]
+background = "#191d21"
+foreground = "#e0e0e0"
+
+[colors.cursor]
+cursor = "#e0e0e0"
+text = "#191d21"
+
+[colors.selection]
+background = "#2c4969"
+text = "#e0e0e0"
+
+[colors.normal]
+black = "#34393e"
+red = "#e61f44"
+green = "#5bd1b9"
+yellow = "#53a1fa"
+blue = "#53a1fa"
+magenta = "#f4457d"
+cyan = "#b267e6"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#45505b"
+red = "#e61f44"
+green = "#b7f0e5"
+yellow = "#a7c7ed"
+blue = "#a7c7ed"
+magenta = "#ee808b"
+cyan = "#d7c9f0"
+white = "#e0e0e0"

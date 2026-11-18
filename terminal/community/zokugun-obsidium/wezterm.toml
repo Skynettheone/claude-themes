@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c7c7c7"
+background = "#000000"
+cursor_bg = "#eeee00"
+cursor_border = "#eeee00"
+cursor_fg = "#000000"
+selection_bg = "#373b41"
+selection_fg = "#c7c7c7"
+ansi = ["#000000", "#b33320", "#44ac2d", "#999900", "#4c41db", "#cf48cf", "#00a6b2", "#bfbfbf"]
+brights = ["#828282", "#e50000", "#00d900", "#e5e500", "#0000ff", "#e500e5", "#00e5e5", "#e5e5e5"]
+
+[metadata]
+name = "Zokugun Obsidium"

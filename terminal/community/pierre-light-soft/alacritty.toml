@@ -1,0 +1,32 @@
+# Pierre Light Soft
+[colors.primary]
+background = "#f7f7f7"
+foreground = "#737373"
+
+[colors.cursor]
+cursor = "#009fff"
+text = "#f7f7f7"
+
+[colors.selection]
+background = "#d1eeff"
+text = "#737373"
+
+[colors.normal]
+black = "#1d1d1d"
+red = "#ff2e3f"
+green = "#0dbe4e"
+yellow = "#ffca00"
+blue = "#009fff"
+magenta = "#e130ac"
+cyan = "#08c0ef"
+white = "#bcbcbc"
+
+[colors.bright]
+black = "#1d1d1d"
+red = "#ff2e3f"
+green = "#86c427"
+yellow = "#ffca00"
+blue = "#009fff"
+magenta = "#e130ac"
+cyan = "#08c0ef"
+white = "#bcbcbc"

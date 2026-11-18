@@ -1,0 +1,22 @@
+# BluePaint
+palette = 0=#263238
+palette = 1=#d32f2f
+palette = 2=#43a047
+palette = 3=#f57c00
+palette = 4=#1565c0
+palette = 5=#6a1b9a
+palette = 6=#0097a7
+palette = 7=#f5f5f5
+palette = 8=#37474f
+palette = 9=#f44336
+palette = 10=#66bb6a
+palette = 11=#ffa726
+palette = 12=#4472c4
+palette = 13=#9c27b0
+palette = 14=#26c6da
+palette = 15=#ffffff
+background = #fafafa
+foreground = #000000
+cursor-color = #1565c0
+selection-background = #607d8b
+selection-foreground = #000000

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#191b20"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#191b20"
+selection_bg = "#46474b"
+selection_fg = "#cccccc"
+ansi = ["#717171", "#c6001a", "#029e6e", "#e0911a", "#0167e6", "#eb4dde", "#03bad7", "#626262"]
+brights = ["#d1d1d1", "#c73648", "#97dc92", "#f9d175", "#1d6bcc", "#eb83e2", "#2dcce5", "#6c6c6c"]
+
+[metadata]
+name = "Fleet Ocean"

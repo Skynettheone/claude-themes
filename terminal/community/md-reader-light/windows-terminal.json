@@ -1,0 +1,23 @@
+{
+  "name": "MD Reader Light",
+  "background": "#f3f1ed",
+  "foreground": "#3b3b3b",
+  "cursorColor": "#000000",
+  "selectionBackground": "#add6ff",
+  "black": "#3b3b3b",
+  "brightBlack": "#666666",
+  "red": "#cd3131",
+  "brightRed": "#cd3131",
+  "green": "#00bc00",
+  "brightGreen": "#14ce14",
+  "yellow": "#949800",
+  "brightYellow": "#b5ba00",
+  "blue": "#0451a5",
+  "brightBlue": "#0451a5",
+  "purple": "#bc05bc",
+  "brightPurple": "#bc05bc",
+  "cyan": "#0598bc",
+  "brightCyan": "#0598bc",
+  "white": "#555555",
+  "brightWhite": "#a5a5a5"
+}

@@ -1,0 +1,32 @@
+# Synthwave Fluoromachine (Cursor/VS Code)
+[colors.primary]
+background = "#262335"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#03edf9"
+text = "#262335"
+
+[colors.selection]
+background = "#2a253d"
+text = "#ffffff"
+
+[colors.normal]
+black = "#171520"
+red = "#fc28a8"
+green = "#61e2ff"
+yellow = "#ffcc00"
+blue = "#61e2ff"
+magenta = "#9963ff"
+cyan = "#61e2ff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#45444d"
+red = "#fc28a8"
+green = "#61e2ff"
+yellow = "#ffcc00"
+blue = "#61e2ff"
+magenta = "#9963ff"
+cyan = "#61e2ff"
+white = "#ffffff"

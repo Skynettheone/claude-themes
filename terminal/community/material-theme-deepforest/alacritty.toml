@@ -1,0 +1,32 @@
+# Material Theme Deepforest
+[colors.primary]
+background = "#141f1d"
+foreground = "#c2edd3"
+
+[colors.cursor]
+cursor = "#ffcb6b"
+text = "#141f1d"
+
+[colors.selection]
+background = "#314e3c"
+text = "#c2edd3"
+
+[colors.normal]
+black = "#000000"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#6fa0de"
+magenta = "#a68dcd"
+cyan = "#74c9de"
+white = "#ffffff"
+
+[colors.bright]
+black = "#476352"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#6fa0de"
+magenta = "#a68dcd"
+cyan = "#74c9de"
+white = "#ffffff"

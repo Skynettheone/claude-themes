@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0d0d0"
+background = "#262626"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#262626"
+selection_bg = "#505050"
+selection_fg = "#d0d0d0"
+ansi = ["#171717", "#ff5647", "#73c991", "#f5d86a", "#6c95eb", "#c586c0", "#70afbe", "#d0d0d0"]
+brights = ["#454545", "#ff786c", "#8fd4a7", "#f7e088", "#89aaef", "#d19ecd", "#8dbfcb", "#d9d9d9"]
+
+[metadata]
+name = "Rider Dark"

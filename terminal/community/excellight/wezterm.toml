@@ -1,0 +1,13 @@
+[colors]
+foreground = "#454545"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#add6ff"
+selection_fg = "#454545"
+ansi = ["#000000", "#ff0000", "#73c991", "#cca700", "#197b43", "#c586c0", "#46a26a", "#bfbfbf"]
+brights = ["#000000", "#cc0000", "#5ca174", "#a38600", "#146236", "#9e6b9a", "#388255", "#999999"]
+
+[metadata]
+name = "ExcelLight"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#1d252c"
+cursor_bg = "#008b94"
+cursor_border = "#008b94"
+cursor_fg = "#1d252c"
+selection_bg = "#272f3b"
+selection_fg = "#ffffff"
+ansi = ["#41505e", "#d95468", "#8bd49c", "#ebbf83", "#539afc", "#b62d65", "#70e1e8", "#ffffff"]
+brights = ["#41505e", "#d95468", "#8bd49c", "#ebbf83", "#539afc", "#b62d65", "#70e1e8", "#ffffff"]
+
+[metadata]
+name = "Tokyo City"

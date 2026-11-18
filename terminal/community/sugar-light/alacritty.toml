@@ -1,0 +1,32 @@
+# Sugar Light
+[colors.primary]
+background = "#fafafa"
+foreground = "#24292e"
+
+[colors.cursor]
+cursor = "#1e754f"
+text = "#fafafa"
+
+[colors.selection]
+background = "#b6d1c5"
+text = "#24292e"
+
+[colors.normal]
+black = "#777777"
+red = "#e5484d"
+green = "#46a758"
+yellow = "#e5c07b"
+blue = "#0070f3"
+magenta = "#e93d82"
+cyan = "#14b8a6"
+white = "#cccccc"
+
+[colors.bright]
+black = "#393a34"
+red = "#da3036"
+green = "#63c174"
+yellow = "#e5c07b"
+blue = "#0060d1"
+magenta = "#de2670"
+cyan = "#0d8c7d"
+white = "#cccccc"

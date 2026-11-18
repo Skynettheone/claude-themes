@@ -1,0 +1,32 @@
+# Forest Mist
+[colors.primary]
+background = "#2d3142"
+foreground = "#eef0f2"
+
+[colors.cursor]
+cursor = "#eef0f2"
+text = "#2d3142"
+
+[colors.selection]
+background = "#364247"
+text = "#eef0f2"
+
+[colors.normal]
+black = "#1a1f2a"
+red = "#cd853f"
+green = "#5f8a5f"
+yellow = "#8fbc8f"
+blue = "#87ceeb"
+magenta = "#b0c4de"
+cyan = "#8fbc8f"
+white = "#eef0f2"
+
+[colors.bright]
+black = "#8b9199"
+red = "#d2691e"
+green = "#7ba05b"
+yellow = "#a0d468"
+blue = "#5dade2"
+magenta = "#c5d9ed"
+cyan = "#a0d468"
+white = "#ffffff"

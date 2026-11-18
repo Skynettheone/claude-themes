@@ -1,0 +1,13 @@
+[colors]
+foreground = "#434a51"
+background = "#ffffff"
+cursor_bg = "#71787f"
+cursor_border = "#71787f"
+cursor_fg = "#ffffff"
+selection_bg = "#bbd7ec"
+selection_fg = "#434a51"
+ansi = ["#363b41", "#b35900", "#434a51", "#434a51", "#3882c2", "#c586c0", "#3e668a", "#bfbfbf"]
+brights = ["#2b2f34", "#8f4700", "#363b41", "#363b41", "#2d689b", "#9e6b9a", "#32526e", "#999999"]
+
+[metadata]
+name = "Moondust: Near Side of the Moon"

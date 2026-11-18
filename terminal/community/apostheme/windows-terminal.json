@@ -1,0 +1,23 @@
+{
+  "name": "AposTheme",
+  "background": "#080d14",
+  "foreground": "#d2d6db",
+  "cursorColor": "#efefef",
+  "selectionBackground": "#2d3137",
+  "black": "#666666",
+  "brightBlack": "#666666",
+  "red": "#da6771",
+  "brightRed": "#da6771",
+  "green": "#4eb071",
+  "brightGreen": "#4eb071",
+  "yellow": "#fff099",
+  "brightYellow": "#fff099",
+  "blue": "#399ef4",
+  "brightBlue": "#399ef4",
+  "purple": "#b168df",
+  "brightPurple": "#b168df",
+  "cyan": "#21c5c7",
+  "brightCyan": "#21c5c7",
+  "white": "#efefef",
+  "brightWhite": "#efefef"
+}

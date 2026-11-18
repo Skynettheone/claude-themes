@@ -1,0 +1,23 @@
+{
+  "name": "One Hunter Theme Material",
+  "background": "#1d2126",
+  "foreground": "#e3e1e1",
+  "cursorColor": "#e3e1e1",
+  "selectionBackground": "#35526b",
+  "black": "#3b4145",
+  "brightBlack": "#454d54",
+  "red": "#ef5350",
+  "brightRed": "#ef5350",
+  "green": "#66dfc4",
+  "brightGreen": "#b2ebf2",
+  "yellow": "#64b5f6",
+  "brightYellow": "#90caf9",
+  "blue": "#64b5f6",
+  "brightBlue": "#90caf9",
+  "purple": "#f06292",
+  "brightPurple": "#ec407a",
+  "cyan": "#c972d8",
+  "brightCyan": "#e1bee7",
+  "white": "#e3e1e1",
+  "brightWhite": "#e3e1e1"
+}

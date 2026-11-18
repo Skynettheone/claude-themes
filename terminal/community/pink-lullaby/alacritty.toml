@@ -1,0 +1,32 @@
+# Pink Lullaby
+[colors.primary]
+background = "#fff6f4"
+foreground = "#5d2a42"
+
+[colors.cursor]
+cursor = "#fb6376"
+text = "#fff6f4"
+
+[colors.selection]
+background = "#fbd0c7"
+text = "#5d2a42"
+
+[colors.normal]
+black = "#5d2a42"
+red = "#d5467a"
+green = "#3a9b6e"
+yellow = "#b38b00"
+blue = "#2d8ab5"
+magenta = "#9b5bd2"
+cyan = "#3a9b8e"
+white = "#5d2a42"
+
+[colors.bright]
+black = "#b88ca5"
+red = "#fb6376"
+green = "#5fc48e"
+yellow = "#d4b300"
+blue = "#70d6ff"
+magenta = "#c49be5"
+cyan = "#7adbc8"
+white = "#5d2a42"

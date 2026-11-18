@@ -1,0 +1,23 @@
+{
+  "name": "Monospace Dark",
+  "background": "#171f2b",
+  "foreground": "#a4afbd",
+  "cursorColor": "#c8aaff",
+  "selectionBackground": "#1f367b",
+  "black": "#738295",
+  "brightBlack": "#8b98a9",
+  "red": "#f76769",
+  "brightRed": "#fc8f8e",
+  "green": "#17b877",
+  "brightGreen": "#66ce98",
+  "yellow": "#ffa23e",
+  "brightYellow": "#ffc26e",
+  "blue": "#708fff",
+  "brightBlue": "#a2b6ff",
+  "purple": "#a87ffb",
+  "brightPurple": "#c8aaff",
+  "cyan": "#25a6e9",
+  "brightCyan": "#71c2ee",
+  "white": "#a4afbd",
+  "brightWhite": "#fafbfe"
+}

@@ -1,0 +1,22 @@
+# Nebula Aura Violet
+palette = 0=#12101c
+palette = 1=#e06baa
+palette = 2=#6ee7a8
+palette = 3=#e8dc78
+palette = 4=#67cfe9
+palette = 5=#a78bfa
+palette = 6=#8ae8dc
+palette = 7=#e8e4f0
+palette = 8=#7a6e98
+palette = 9=#f07898
+palette = 10=#7ef8b8
+palette = 11=#f0e888
+palette = 12=#78d8f8
+palette = 13=#b89bfa
+palette = 14=#a8ffff
+palette = 15=#f8f6fc
+background = #171320
+foreground = #e8e4f0
+cursor-color = #e8e4f0
+selection-background = #4e4563
+selection-foreground = #e8e4f0

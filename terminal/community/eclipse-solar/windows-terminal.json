@@ -1,0 +1,23 @@
+{
+  "name": "Eclipse: Solar",
+  "background": "#080706",
+  "foreground": "#e1ddd8",
+  "cursorColor": "#d47a45",
+  "selectionBackground": "#2b170c",
+  "black": "#17100c",
+  "brightBlack": "#58504a",
+  "red": "#a4514a",
+  "brightRed": "#be6a5e",
+  "green": "#5c8579",
+  "brightGreen": "#7fae99",
+  "yellow": "#c5a34a",
+  "brightYellow": "#d5b355",
+  "blue": "#8a93a3",
+  "brightBlue": "#a6b0c0",
+  "purple": "#a0775e",
+  "brightPurple": "#c09a85",
+  "cyan": "#4f857c",
+  "brightCyan": "#77a89f",
+  "white": "#d3cec7",
+  "brightWhite": "#efeae2"
+}

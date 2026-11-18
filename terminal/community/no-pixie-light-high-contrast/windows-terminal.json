@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Light High Contrast",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#80c0ff",
+  "black": "#000000",
+  "brightBlack": "#808080",
+  "red": "#c00000",
+  "brightRed": "#ff0000",
+  "green": "#008000",
+  "brightGreen": "#00c000",
+  "yellow": "#808000",
+  "brightYellow": "#c0c000",
+  "blue": "#0000c0",
+  "brightBlue": "#0060ff",
+  "purple": "#800080",
+  "brightPurple": "#c000c0",
+  "cyan": "#008080",
+  "brightCyan": "#00c0c0",
+  "white": "#c0c0c0",
+  "brightWhite": "#ffffff"
+}

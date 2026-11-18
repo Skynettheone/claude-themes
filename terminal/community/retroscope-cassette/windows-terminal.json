@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope Cassette",
+  "background": "#241720",
+  "foreground": "#c9aaa5",
+  "cursorColor": "#fa4e26",
+  "selectionBackground": "#553939",
+  "black": "#241720",
+  "brightBlack": "#7d6070",
+  "red": "#fa4e26",
+  "brightRed": "#ef7a85",
+  "green": "#9ec17d",
+  "brightGreen": "#b4e08b",
+  "yellow": "#d19b39",
+  "brightYellow": "#f3c03a",
+  "blue": "#799fc5",
+  "brightBlue": "#8fa1b5",
+  "purple": "#b772ea",
+  "brightPurple": "#d899e0",
+  "cyan": "#6db8b5",
+  "brightCyan": "#9bc0be",
+  "white": "#c9aaa5",
+  "brightWhite": "#ffd3bd"
+}

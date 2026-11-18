@@ -1,0 +1,13 @@
+[colors]
+foreground = "#505357"
+background = "#eff2f7"
+cursor_bg = "#6c5400"
+cursor_border = "#6c5400"
+cursor_fg = "#eff2f7"
+selection_bg = "#e7eaef"
+selection_fg = "#505357"
+ansi = ["#10141b", "#8c1824", "#00531c", "#594500", "#03478c", "#5c3483", "#00514b", "#36383c"]
+brights = ["#626569", "#a02e34", "#006624", "#6c5400", "#1b589f", "#6d4596", "#00635d", "#16181c"]
+
+[metadata]
+name = "Aion Light"

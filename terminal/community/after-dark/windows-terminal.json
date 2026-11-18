@@ -1,0 +1,23 @@
+{
+  "name": "After Dark",
+  "background": "#0e131b",
+  "foreground": "#ba7bcc",
+  "cursorColor": "#88abf9",
+  "selectionBackground": "#2a3b5a",
+  "black": "#0e131b",
+  "brightBlack": "#3e4249",
+  "red": "#e16ba0",
+  "brightRed": "#e789b3",
+  "green": "#98c379",
+  "brightGreen": "#adcf94",
+  "yellow": "#e8c37d",
+  "brightYellow": "#edcf97",
+  "blue": "#7ecec6",
+  "brightBlue": "#98d8d1",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7089b4",
+  "brightCyan": "#8da1c3",
+  "white": "#c8d1df",
+  "brightWhite": "#d3dae5"
+}

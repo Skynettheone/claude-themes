@@ -1,0 +1,13 @@
+[colors]
+foreground = "#101828"
+background = "#f3f4f6"
+cursor_bg = "#52525c"
+cursor_border = "#52525c"
+cursor_fg = "#f3f4f6"
+selection_bg = "#b9bec8"
+selection_fg = "#101828"
+ansi = ["#99a1af", "#ff6467", "#00a63e", "#fe9a00", "#2b7fff", "#0084d1", "#00a63e", "#101828"]
+brights = ["#99a1af", "#ff6467", "#00a63e", "#fe9a00", "#2b7fff", "#0084d1", "#00a63e", "#101828"]
+
+[metadata]
+name = "Morrocoy Light"

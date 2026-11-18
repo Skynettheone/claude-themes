@@ -1,0 +1,32 @@
+# Love Light
+[colors.primary]
+background = "#f2efff"
+foreground = "#1f1731"
+
+[colors.cursor]
+cursor = "#144d5a"
+text = "#f2efff"
+
+[colors.selection]
+background = "#d6d2e4"
+text = "#1f1731"
+
+[colors.normal]
+black = "#191227"
+red = "#8b123c"
+green = "#115133"
+yellow = "#514610"
+blue = "#144d5a"
+magenta = "#c586c0"
+cyan = "#124f46"
+white = "#b6b3bf"
+
+[colors.bright]
+black = "#140e1f"
+red = "#6f0e30"
+green = "#0e4129"
+yellow = "#41380d"
+blue = "#103e48"
+magenta = "#9e6b9a"
+cyan = "#0e3f38"
+white = "#928f99"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c9b19f"
+background = "#1d1b19"
+cursor_bg = "#f75123"
+cursor_border = "#f75123"
+cursor_fg = "#1d1b19"
+selection_bg = "#4b3e30"
+selection_fg = "#c9b19f"
+ansi = ["#1d1b19", "#f75123", "#adb26b", "#d29834", "#789bb9", "#ad74ee", "#89aea3", "#c9b19f"]
+brights = ["#756356", "#e87c7d", "#cfd779", "#f5bd3a", "#8c9caa", "#c79dd7", "#a5b6b1", "#ffcb93"]
+
+[metadata]
+name = "Retroscope"

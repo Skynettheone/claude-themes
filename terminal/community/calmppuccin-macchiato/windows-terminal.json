@@ -1,0 +1,23 @@
+{
+  "name": "Calmppuccin Macchiato",
+  "background": "#24273a",
+  "foreground": "#c2cae9",
+  "cursorColor": "#a5acbd",
+  "selectionBackground": "#3f4358",
+  "black": "#494d64",
+  "brightBlack": "#5b6078",
+  "red": "#d87c97",
+  "brightRed": "#ec7486",
+  "green": "#a6da95",
+  "brightGreen": "#8ccf7f",
+  "yellow": "#eed49f",
+  "brightYellow": "#e1c682",
+  "blue": "#799fdb",
+  "brightBlue": "#78a1f6",
+  "purple": "#f5bde6",
+  "brightPurple": "#f2a9dd",
+  "cyan": "#85cac2",
+  "brightCyan": "#63cbc0",
+  "white": "#a5adcb",
+  "brightWhite": "#b8c0e0"
+}

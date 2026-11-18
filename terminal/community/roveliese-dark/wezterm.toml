@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdd6f4"
+background = "#14141c"
+cursor_bg = "#89dceb"
+cursor_border = "#89dceb"
+cursor_fg = "#14141c"
+selection_bg = "#585b70"
+selection_fg = "#cdd6f4"
+ansi = ["#656b83", "#cc7c8a", "#8fb368", "#e4b75f", "#79b3ef", "#cd82c9", "#89dceb", "#cdd6f4"]
+brights = ["#7f849c", "#f37799", "#89d88b", "#ebd391", "#74a8fc", "#f2aede", "#6bd7ca", "#bac2de"]
+
+[metadata]
+name = "Roveliese Dark"

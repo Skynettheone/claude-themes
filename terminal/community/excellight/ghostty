@@ -1,0 +1,22 @@
+# ExcelLight
+palette = 0=#000000
+palette = 1=#ff0000
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#197b43
+palette = 5=#c586c0
+palette = 6=#46a26a
+palette = 7=#bfbfbf
+palette = 8=#000000
+palette = 9=#cc0000
+palette = 10=#5ca174
+palette = 11=#a38600
+palette = 12=#146236
+palette = 13=#9e6b9a
+palette = 14=#388255
+palette = 15=#999999
+background = #ffffff
+foreground = #454545
+cursor-color = #000000
+selection-background = #add6ff
+selection-foreground = #454545

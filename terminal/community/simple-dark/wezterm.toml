@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdbdbd"
+background = "#202124"
+cursor_bg = "#bdbdbd"
+cursor_border = "#bdbdbd"
+cursor_fg = "#202124"
+selection_bg = "#444444"
+selection_fg = "#bdbdbd"
+ansi = ["#131416", "#f14c4c", "#00e673", "#8be9fd", "#00a1f1", "#c586c0", "#00c4b2", "#bdbdbd"]
+brights = ["#424345", "#f47070", "#33eb8f", "#a2edfd", "#33b4f4", "#d19ecd", "#33d0c1", "#cacaca"]
+
+[metadata]
+name = "Simple Dark"

@@ -1,0 +1,23 @@
+{
+  "name": "SeeSharp Theme - Oceanic Dark",
+  "background": "#142028",
+  "foreground": "#d3dfdb",
+  "cursorColor": "#f6cc73",
+  "selectionBackground": "#455b4c",
+  "black": "#111c23",
+  "brightBlack": "#5fb2df",
+  "red": "#ee5d75",
+  "brightRed": "#ee5d75",
+  "green": "#97c892",
+  "brightGreen": "#97c892",
+  "yellow": "#f6cc73",
+  "brightYellow": "#f6cc73",
+  "blue": "#5fb2df",
+  "brightBlue": "#5fb2df",
+  "purple": "#d194cd",
+  "brightPurple": "#d194cd",
+  "cyan": "#59c6c8",
+  "brightCyan": "#59c6c8",
+  "white": "#d3dfdb",
+  "brightWhite": "#d3dfdb"
+}

@@ -1,0 +1,22 @@
+# sema soft chroma
+palette = 0=#333333
+palette = 1=#fda293
+palette = 2=#bedd9f
+palette = 3=#d6d4a6
+palette = 4=#6bcbf7
+palette = 5=#f4c1cf
+palette = 6=#ccccf8
+palette = 7=#cccccc
+palette = 8=#959595
+palette = 9=#fda293
+palette = 10=#c4d9b0
+palette = 11=#d6d4a6
+palette = 12=#aed7f5
+palette = 13=#f4c1cf
+palette = 14=#ccccf8
+palette = 15=#eeeeee
+background = #222222
+foreground = #cccccc
+cursor-color = #eeeeee
+selection-background = #4e4e4e
+selection-foreground = #cccccc

@@ -1,0 +1,23 @@
+{
+  "name": "Office Theme (PowerPoint)",
+  "background": "#fafafa",
+  "foreground": "#000000",
+  "cursorColor": "#f0623e",
+  "selectionBackground": "#c6c6c6",
+  "black": "#000000",
+  "brightBlack": "#808080",
+  "red": "#f4b183",
+  "brightRed": "#c0504d",
+  "green": "#a8d08d",
+  "brightGreen": "#70ad47",
+  "yellow": "#ffc000",
+  "brightYellow": "#e0a903",
+  "blue": "#8eaadb",
+  "brightBlue": "#4472c4",
+  "purple": "#b2a1c7",
+  "brightPurple": "#8064a2",
+  "cyan": "#9cc3e5",
+  "brightCyan": "#5b9bd5",
+  "white": "#a5a5a5",
+  "brightWhite": "#c9c9c9"
+}

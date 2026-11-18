@@ -1,0 +1,32 @@
+# Ravenwood Vanaheim
+[colors.primary]
+background = "#1a2e2e"
+foreground = "#e8dcc4"
+
+[colors.cursor]
+cursor = "#e8dcc4"
+text = "#1a2e2e"
+
+[colors.selection]
+background = "#34574e"
+text = "#e8dcc4"
+
+[colors.normal]
+black = "#244038"
+red = "#d47a7a"
+green = "#5cc06a"
+yellow = "#c8b040"
+blue = "#5aa0c0"
+magenta = "#b07ac0"
+cyan = "#4ab89a"
+white = "#e8dcc4"
+
+[colors.bright]
+black = "#7a9a92"
+red = "#d47a7a"
+green = "#5cc06a"
+yellow = "#c8b040"
+blue = "#5aa0c0"
+magenta = "#b07ac0"
+cyan = "#4ab89a"
+white = "#e8dcc4"

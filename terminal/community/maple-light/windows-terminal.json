@@ -1,0 +1,23 @@
+{
+  "name": "Maple Light",
+  "background": "#fffffe",
+  "foreground": "#475569",
+  "cursorColor": "#475569",
+  "selectionBackground": "#e1e7dc",
+  "black": "#333333",
+  "brightBlack": "#666666",
+  "red": "#bd5151",
+  "brightRed": "#bd5151",
+  "green": "#547000",
+  "brightGreen": "#547000",
+  "yellow": "#b26b1f",
+  "brightYellow": "#b26b1f",
+  "blue": "#057d9e",
+  "brightBlue": "#057d9e",
+  "purple": "#726293",
+  "brightPurple": "#726293",
+  "cyan": "#127d52",
+  "brightCyan": "#127d52",
+  "white": "#f3f2f2",
+  "brightWhite": "#ffffff"
+}

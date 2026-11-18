@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e9f0"
+background = "#10131a"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#10131a"
+selection_bg = "#1b2334"
+selection_fg = "#e8e9f0"
+ansi = ["#0a0b10", "#f25a5a", "#73c991", "#f5c443", "#7aa9ff", "#c586c0", "#76b9c8", "#e8e9f0"]
+brights = ["#3b3c40", "#f57b7b", "#8fd4a7", "#f7d069", "#95baff", "#d19ecd", "#91c7d3", "#ededf3"]
+
+[metadata]
+name = "Xcode Midnight (Dark)"

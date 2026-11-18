@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#1f1f1f"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#ff7878", "#7dff9c", "#f8ffb0", "#d4a8ff", "#ff9ad6", "#a8f2ff", "#ffffff"]
+brights = ["#a0b0cc", "#ff6e6e", "#69ff94", "#ffffa5", "#d6acff", "#ff92df", "#a4ffff", "#ffffff"]
+
+[metadata]
+name = "Neomono HC"

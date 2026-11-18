@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f4f9"
+background = "#0a1a1f"
+cursor_bg = "#f47c20"
+cursor_border = "#f47c20"
+cursor_fg = "#0a1a1f"
+selection_bg = "#31150f"
+selection_fg = "#f8f4f9"
+ansi = ["#051014", "#7c3626", "#2a7f7f", "#f47c20", "#2a7f7f", "#7c3626", "#2a7f7f", "#f8f4f9"]
+brights = ["#7c3626", "#f47c20", "#2a7f7f", "#f8f4f9", "#7c3626", "#f47c20", "#2a7f7f", "#f8f4f9"]
+
+[metadata]
+name = "Orange Flavor"

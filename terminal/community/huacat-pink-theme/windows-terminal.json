@@ -1,0 +1,23 @@
+{
+  "name": "Huacat Pink Theme",
+  "background": "#f5eaf5",
+  "foreground": "#72696f",
+  "cursorColor": "#e599cd",
+  "selectionBackground": "#f0d3e9",
+  "black": "#38313b",
+  "brightBlack": "#6b5d72",
+  "red": "#d14040",
+  "brightRed": "#db6363",
+  "green": "#3d8b1c",
+  "brightGreen": "#62ad44",
+  "yellow": "#c4990d",
+  "brightYellow": "#e2b213",
+  "blue": "#5782df",
+  "brightBlue": "#88a4e2",
+  "purple": "#9045d6",
+  "brightPurple": "#a770db",
+  "cyan": "#3ca89a",
+  "brightCyan": "#6ac0b9",
+  "white": "#72696f",
+  "brightWhite": "#978c94"
+}

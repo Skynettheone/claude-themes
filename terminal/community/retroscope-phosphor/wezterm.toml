@@ -1,0 +1,13 @@
+[colors]
+foreground = "#beb59d"
+background = "#141e17"
+cursor_bg = "#f95023"
+cursor_border = "#f95023"
+cursor_fg = "#141e17"
+selection_bg = "#41422f"
+selection_fg = "#beb59d"
+ansi = ["#141e17", "#f95023", "#82ce86", "#ce9c38", "#74a0c2", "#a67bea", "#65babe", "#beb59d"]
+brights = ["#596d5e", "#e77b7f", "#91ea96", "#f4bd30", "#8da2b3", "#c7a0da", "#98c0c2", "#eedea1"]
+
+[metadata]
+name = "Retroscope Phosphor"

@@ -1,0 +1,23 @@
+{
+  "name": "Ghibli (Lynx Theme)",
+  "background": "#f8f0e5",
+  "foreground": "#6b5d4f",
+  "cursorColor": "#b19b7d",
+  "selectionBackground": "#9db1c6",
+  "black": "#4a3f35",
+  "brightBlack": "#8a7b6d",
+  "red": "#b5836a",
+  "brightRed": "#d4bfa0",
+  "green": "#b19b7d",
+  "brightGreen": "#d49d3a",
+  "yellow": "#c4a373",
+  "brightYellow": "#dcc189",
+  "blue": "#7faacc",
+  "brightBlue": "#b5c8d8",
+  "purple": "#c4a894",
+  "brightPurple": "#d4bfa0",
+  "cyan": "#d47f3a",
+  "brightCyan": "#a8beb5",
+  "white": "#f2e6d3",
+  "brightWhite": "#faf5ea"
+}

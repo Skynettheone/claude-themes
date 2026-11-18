@@ -1,0 +1,32 @@
+# Cursor Dark Midnight High Contrast
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#0a0a0a"
+
+[colors.selection]
+background = "#1c1c1c"
+text = "#ffffff"
+
+[colors.normal]
+black = "#2a2a2a"
+red = "#bf616a"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#88c0d0"
+white = "#ffffff"
+
+[colors.bright]
+black = "#505050"
+red = "#bf616a"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#88c0d0"
+white = "#ffffff"

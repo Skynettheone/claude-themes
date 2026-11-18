@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#fafafa"
+cursor_bg = "#f0623e"
+cursor_border = "#f0623e"
+cursor_fg = "#fafafa"
+selection_bg = "#c6c6c6"
+selection_fg = "#000000"
+ansi = ["#000000", "#f4b183", "#a8d08d", "#ffc000", "#8eaadb", "#b2a1c7", "#9cc3e5", "#a5a5a5"]
+brights = ["#808080", "#c0504d", "#70ad47", "#e0a903", "#4472c4", "#8064a2", "#5b9bd5", "#c9c9c9"]
+
+[metadata]
+name = "Office Theme (PowerPoint)"

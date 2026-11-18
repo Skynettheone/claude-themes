@@ -1,0 +1,22 @@
+# One Dark Pro Monokai Darker
+palette = 0=#0b0b0b
+palette = 1=#704040
+palette = 2=#73c991
+palette = 3=#407040
+palette = 4=#181a1f
+palette = 5=#c586c0
+palette = 6=#467258
+palette = 7=#bbbbbb
+palette = 8=#3c3c3c
+palette = 9=#8d6666
+palette = 10=#8fd4a7
+palette = 11=#668d66
+palette = 12=#46484c
+palette = 13=#d19ecd
+palette = 14=#6b8e79
+palette = 15=#c9c9c9
+background = #121212
+foreground = #bbbbbb
+cursor-color = #f8f8f0
+selection-background = #3e4451
+selection-foreground = #bbbbbb

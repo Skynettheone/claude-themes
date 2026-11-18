@@ -1,0 +1,23 @@
+{
+  "name": "Moonokai",
+  "background": "#0f111b",
+  "foreground": "#ecf0c1",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#272c42",
+  "black": "#0f111b",
+  "brightBlack": "#ecf0c1",
+  "red": "#e33400",
+  "brightRed": "#e33400",
+  "green": "#5ccc96",
+  "brightGreen": "#5ccc96",
+  "yellow": "#e39400",
+  "brightYellow": "#e39400",
+  "blue": "#3465a4",
+  "brightBlue": "#3465a4",
+  "purple": "#b3a1e6",
+  "brightPurple": "#b3a1e6",
+  "cyan": "#00a3cc",
+  "brightCyan": "#00a3cc",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

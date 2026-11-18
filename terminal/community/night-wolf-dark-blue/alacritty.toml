@@ -1,0 +1,32 @@
+# Night Wolf (dark blue)
+[colors.primary]
+background = "#101e2c"
+foreground = "#bdd2e7"
+
+[colors.cursor]
+cursor = "#ff50ff"
+text = "#101e2c"
+
+[colors.selection]
+background = "#18364f"
+text = "#bdd2e7"
+
+[colors.normal]
+black = "#000000"
+red = "#ff7878"
+green = "#aae682"
+yellow = "#ffdc96"
+blue = "#00b1ff"
+magenta = "#ff50ff"
+cyan = "#00dcdc"
+white = "#bdd2e7"
+
+[colors.bright]
+black = "#5f82a5"
+red = "#ff7878"
+green = "#aae682"
+yellow = "#ffdc96"
+blue = "#00b1ff"
+magenta = "#ff50ff"
+cyan = "#00dcdc"
+white = "#ffffff"

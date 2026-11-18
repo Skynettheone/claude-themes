@@ -1,0 +1,32 @@
+# The Best Theme
+[colors.primary]
+background = "#141a1f"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#5599dd"
+text = "#141a1f"
+
+[colors.selection]
+background = "#2e4d6b"
+text = "#cccccc"
+
+[colors.normal]
+black = "#0c1013"
+red = "#ff4433"
+green = "#73c991"
+yellow = "#ff9955"
+blue = "#5599dd"
+magenta = "#c586c0"
+cyan = "#64b1b7"
+white = "#cccccc"
+
+[colors.bright]
+black = "#3d4042"
+red = "#ff695c"
+green = "#8fd4a7"
+yellow = "#ffad77"
+blue = "#77ade4"
+magenta = "#d19ecd"
+cyan = "#83c1c5"
+white = "#d6d6d6"

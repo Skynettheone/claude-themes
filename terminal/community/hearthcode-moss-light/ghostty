@@ -1,0 +1,22 @@
+# HearthCode Moss Light
+palette = 0=#3a342e
+palette = 1=#ba5146
+palette = 2=#718246
+palette = 3=#9d7124
+palette = 4=#517d76
+palette = 5=#a26179
+palette = 6=#608763
+palette = 7=#43382e
+palette = 8=#8c7c69
+palette = 9=#c9675c
+palette = 10=#79914c
+palette = 11=#ab8034
+palette = 12=#658d85
+palette = 13=#b9758b
+palette = 14=#70946f
+palette = 15=#2d241e
+background = #e7e5d8
+foreground = #342d28
+cursor-color = #486a59
+selection-background = #e0d5ba
+selection-foreground = #342d28

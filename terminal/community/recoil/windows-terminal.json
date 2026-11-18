@@ -1,0 +1,23 @@
+{
+  "name": "Recoil",
+  "background": "#050d14",
+  "foreground": "#e4e2c8",
+  "cursorColor": "#f2f1ee",
+  "selectionBackground": "#319a88",
+  "black": "#8f99a3",
+  "brightBlack": "#b3bdc7",
+  "red": "#fd7c68",
+  "brightRed": "#fe9a8b",
+  "green": "#3bf7b8",
+  "brightGreen": "#a3f5d4",
+  "yellow": "#f3d87f",
+  "brightYellow": "#fde8aa",
+  "blue": "#8bcefd",
+  "brightBlue": "#c2e5fa",
+  "purple": "#c69efa",
+  "brightPurple": "#e0b4fe",
+  "cyan": "#6bfaf0",
+  "brightCyan": "#a2f3f6",
+  "white": "#d8d2c0",
+  "brightWhite": "#f2f1ee"
+}

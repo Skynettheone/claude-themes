@@ -1,0 +1,23 @@
+{
+  "name": "Hack The Box",
+  "background": "#111927",
+  "foreground": "#a4b1cd",
+  "cursorColor": "#a4b1cd",
+  "selectionBackground": "#455166",
+  "black": "#0c111a",
+  "brightBlack": "#3d4148",
+  "red": "#ff3e3e",
+  "brightRed": "#ff8484",
+  "green": "#9fef00",
+  "brightGreen": "#c5f467",
+  "yellow": "#ffaf00",
+  "brightYellow": "#ffcc5c",
+  "blue": "#004cff",
+  "brightBlue": "#5cb2ff",
+  "purple": "#9f00ff",
+  "brightPurple": "#c16cfa",
+  "cyan": "#2ee7b6",
+  "brightCyan": "#5cecc6",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

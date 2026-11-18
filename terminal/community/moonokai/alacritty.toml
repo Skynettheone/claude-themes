@@ -1,0 +1,32 @@
+# Moonokai
+[colors.primary]
+background = "#0f111b"
+foreground = "#ecf0c1"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#0f111b"
+
+[colors.selection]
+background = "#272c42"
+text = "#ecf0c1"
+
+[colors.normal]
+black = "#0f111b"
+red = "#e33400"
+green = "#5ccc96"
+yellow = "#e39400"
+blue = "#3465a4"
+magenta = "#b3a1e6"
+cyan = "#00a3cc"
+white = "#ffffff"
+
+[colors.bright]
+black = "#ecf0c1"
+red = "#e33400"
+green = "#5ccc96"
+yellow = "#e39400"
+blue = "#3465a4"
+magenta = "#b3a1e6"
+cyan = "#00a3cc"
+white = "#ffffff"

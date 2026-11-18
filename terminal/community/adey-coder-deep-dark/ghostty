@@ -1,0 +1,22 @@
+# Adey Coder - Deep Dark
+palette = 0=#363636
+palette = 1=#ff7776
+palette = 2=#9bff9b
+palette = 3=#f0ff77
+palette = 4=#5060ff
+palette = 5=#ff81f7
+palette = 6=#89ffff
+palette = 7=#ededed
+palette = 8=#a3a3a3
+palette = 9=#ffa8a8
+palette = 10=#9eff9e
+palette = 11=#f5ff8a
+palette = 12=#94a9ff
+palette = 13=#ffb1fa
+palette = 14=#bdffff
+palette = 15=#ffffff
+background = #0a170a
+foreground = #81a281
+cursor-color = #7ed77e
+selection-background = #0e150e
+selection-foreground = #81a281

@@ -1,0 +1,32 @@
+# Norrsken Aurora
+[colors.primary]
+background = "#101117"
+foreground = "#f7f7fd"
+
+[colors.cursor]
+cursor = "#f7f7fd"
+text = "#101117"
+
+[colors.selection]
+background = "#303040"
+text = "#f7f7fd"
+
+[colors.normal]
+black = "#101117"
+red = "#ff2e18"
+green = "#f5f394"
+yellow = "#98ffc7"
+blue = "#b5b5fe"
+magenta = "#bbc4d8"
+cyan = "#98ffc7"
+white = "#f7f7fd"
+
+[colors.bright]
+black = "#101117"
+red = "#ff2e18"
+green = "#f5f394"
+yellow = "#98ffc7"
+blue = "#b5b5fe"
+magenta = "#bbc4d8"
+cyan = "#98ffc7"
+white = "#f7f7fd"

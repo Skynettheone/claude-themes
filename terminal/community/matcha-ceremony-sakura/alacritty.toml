@@ -1,0 +1,32 @@
+# Matcha Ceremony Sakura
+[colors.primary]
+background = "#1d1f1b"
+foreground = "#ede8dc"
+
+[colors.cursor]
+cursor = "#c9a0a0"
+text = "#1d1f1b"
+
+[colors.selection]
+background = "#483f3c"
+text = "#ede8dc"
+
+[colors.normal]
+black = "#282b25"
+red = "#c9a0a0"
+green = "#a4c49b"
+yellow = "#d4a574"
+blue = "#7ba3a3"
+magenta = "#c9a0b8"
+cyan = "#8fa8a0"
+white = "#ede8dc"
+
+[colors.bright]
+black = "#6b6357"
+red = "#d9b0b0"
+green = "#b4d4ab"
+yellow = "#e4b584"
+blue = "#8bb3b3"
+magenta = "#d9b0c8"
+cyan = "#9fb8b0"
+white = "#ffffff"

@@ -1,0 +1,22 @@
+# NoctaliaTheme
+palette = 0=#a79ead
+palette = 1=#fd4663
+palette = 2=#a9aefe
+palette = 3=#000999
+palette = 4=#fff59b
+palette = 5=#9bfece
+palette = 6=#00994f
+palette = 7=#ffffff
+palette = 8=#ffffff
+palette = 9=#990018
+palette = 10=#000999
+palette = 11=#a9aefe
+palette = 12=#998a00
+palette = 13=#00994f
+palette = 14=#9bfece
+palette = 15=#ffffff
+background = #070722
+foreground = #ffffff
+cursor-color = #fff59b
+selection-background = #454340
+selection-foreground = #ffffff

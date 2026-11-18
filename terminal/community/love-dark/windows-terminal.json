@@ -1,0 +1,23 @@
+{
+  "name": "Love Dark",
+  "background": "#1f1731",
+  "foreground": "#f2efff",
+  "cursorColor": "#41c8e5",
+  "selectionBackground": "#3b344c",
+  "black": "#130e1d",
+  "brightBlack": "#423e4a",
+  "red": "#f99fb1",
+  "brightRed": "#fab2c1",
+  "green": "#3bd18a",
+  "brightGreen": "#62daa1",
+  "yellow": "#d2b83a",
+  "brightYellow": "#dbc661",
+  "blue": "#41c8e5",
+  "brightBlue": "#67d3ea",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3eccb8",
+  "brightCyan": "#65d6c6",
+  "white": "#f2efff",
+  "brightWhite": "#f5f2ff"
+}

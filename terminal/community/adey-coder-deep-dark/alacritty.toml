@@ -1,0 +1,32 @@
+# Adey Coder - Deep Dark
+[colors.primary]
+background = "#0a170a"
+foreground = "#81a281"
+
+[colors.cursor]
+cursor = "#7ed77e"
+text = "#0a170a"
+
+[colors.selection]
+background = "#0e150e"
+text = "#81a281"
+
+[colors.normal]
+black = "#363636"
+red = "#ff7776"
+green = "#9bff9b"
+yellow = "#f0ff77"
+blue = "#5060ff"
+magenta = "#ff81f7"
+cyan = "#89ffff"
+white = "#ededed"
+
+[colors.bright]
+black = "#a3a3a3"
+red = "#ffa8a8"
+green = "#9eff9e"
+yellow = "#f5ff8a"
+blue = "#94a9ff"
+magenta = "#ffb1fa"
+cyan = "#bdffff"
+white = "#ffffff"

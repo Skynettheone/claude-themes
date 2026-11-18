@@ -1,0 +1,22 @@
+# MacOS Modern Dark - Xcode Civic
+palette = 0=#161619
+palette = 1=#ece1e0
+palette = 2=#73c991
+palette = 3=#ffc501
+palette = 4=#6699fe
+palette = 5=#c586c0
+palette = 6=#6cb1c8
+palette = 7=#dedede
+palette = 8=#454547
+palette = 9=#f0e7e6
+palette = 10=#8fd4a7
+palette = 11=#ffd134
+palette = 12=#85adfe
+palette = 13=#d19ecd
+palette = 14=#89c1d3
+palette = 15=#e5e5e5
+background = #242529
+foreground = #dedede
+cursor-color = #dedede
+selection-background = #636f83
+selection-foreground = #dedede

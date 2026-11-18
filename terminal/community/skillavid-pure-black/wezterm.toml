@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#0e0e0e"
+selection_fg = "#ffffff"
+ansi = ["#073642", "#ee3a54", "#0dbc79", "#ffff54", "#54a5ff", "#bc3fbc", "#59deff", "#ffffff"]
+brights = ["#5e5e5e", "#ff0000", "#00ff98", "#ffff00", "#0079ff", "#ff00ff", "#00cdff", "#ffffff"]
+
+[metadata]
+name = "SkillAvid Pure Black"

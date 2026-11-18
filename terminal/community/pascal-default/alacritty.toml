@@ -1,0 +1,32 @@
+# Pascal (Default)
+[colors.primary]
+background = "#121212"
+foreground = "#d1d5da"
+
+[colors.cursor]
+cursor = "#79b8ff"
+text = "#121212"
+
+[colors.selection]
+background = "#1b3451"
+text = "#d1d5da"
+
+[colors.normal]
+black = "#586069"
+red = "#ea4a5a"
+green = "#34d058"
+yellow = "#ffea7f"
+blue = "#3c96ff"
+magenta = "#b392f0"
+cyan = "#39c5cf"
+white = "#d1d5da"
+
+[colors.bright]
+black = "#c4c4c4"
+red = "#f97583"
+green = "#85e89d"
+yellow = "#ffea7f"
+blue = "#79b8ff"
+magenta = "#b392f0"
+cyan = "#56d4dd"
+white = "#fafbfc"

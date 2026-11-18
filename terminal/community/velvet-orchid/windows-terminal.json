@@ -1,0 +1,23 @@
+{
+  "name": "Velvet Orchid",
+  "background": "#1a1518",
+  "foreground": "#e8e0d8",
+  "cursorColor": "#c4728a",
+  "selectionBackground": "#3c252e",
+  "black": "#1a1518",
+  "brightBlack": "#6d6259",
+  "red": "#c46b6b",
+  "brightRed": "#d88888",
+  "green": "#7bab7b",
+  "brightGreen": "#8fc08f",
+  "yellow": "#d4a86c",
+  "brightYellow": "#e0bc82",
+  "blue": "#7b9bb0",
+  "brightBlue": "#8fafc4",
+  "purple": "#a2546e",
+  "brightPurple": "#c4728a",
+  "cyan": "#6b9b9b",
+  "brightCyan": "#7fb0b0",
+  "white": "#e8e0d8",
+  "brightWhite": "#f5ede5"
+}

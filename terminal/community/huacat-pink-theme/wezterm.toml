@@ -1,0 +1,13 @@
+[colors]
+foreground = "#72696f"
+background = "#f5eaf5"
+cursor_bg = "#e599cd"
+cursor_border = "#e599cd"
+cursor_fg = "#f5eaf5"
+selection_bg = "#f0d3e9"
+selection_fg = "#72696f"
+ansi = ["#38313b", "#d14040", "#3d8b1c", "#c4990d", "#5782df", "#9045d6", "#3ca89a", "#72696f"]
+brights = ["#6b5d72", "#db6363", "#62ad44", "#e2b213", "#88a4e2", "#a770db", "#6ac0b9", "#978c94"]
+
+[metadata]
+name = "Huacat Pink Theme"

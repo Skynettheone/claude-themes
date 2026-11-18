@@ -1,0 +1,32 @@
+# Pittaya Dark
+[colors.primary]
+background = "#1a1a1a"
+foreground = "#e8e8e8"
+
+[colors.cursor]
+cursor = "#ff637e"
+text = "#1a1a1a"
+
+[colors.selection]
+background = "#4a292f"
+text = "#e8e8e8"
+
+[colors.normal]
+black = "#1a1a1a"
+red = "#ff637e"
+green = "#8fd460"
+yellow = "#ffcc66"
+blue = "#4d9fff"
+magenta = "#ff79c6"
+cyan = "#8be9fd"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#606060"
+red = "#ff637e"
+green = "#8fd460"
+yellow = "#ffcc66"
+blue = "#4d9fff"
+magenta = "#ff79c6"
+cyan = "#8be9fd"
+white = "#ffffff"

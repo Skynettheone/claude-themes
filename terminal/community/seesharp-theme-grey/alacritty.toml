@@ -1,0 +1,32 @@
+# SeeSharp Theme - Grey
+[colors.primary]
+background = "#232323"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#c07020"
+text = "#232323"
+
+[colors.selection]
+background = "#45474a"
+text = "#ffffff"
+
+[colors.normal]
+black = "#14151a"
+red = "#f22468"
+green = "#49f249"
+yellow = "#ffff00"
+blue = "#0078d4"
+magenta = "#b973ff"
+cyan = "#59d0ff"
+white = "#d7dae0"
+
+[colors.bright]
+black = "#5c6673"
+red = "#f22468"
+green = "#49f249"
+yellow = "#f8ff7b"
+blue = "#2370ff"
+magenta = "#ff66cc"
+cyan = "#5de9ff"
+white = "#f0f1f2"

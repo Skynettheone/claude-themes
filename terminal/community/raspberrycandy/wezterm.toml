@@ -1,0 +1,13 @@
+[colors]
+foreground = "#00feff"
+background = "#160021"
+cursor_bg = "#dcbaf9"
+cursor_border = "#dcbaf9"
+cursor_fg = "#160021"
+selection_bg = "#104058"
+selection_fg = "#00feff"
+ansi = ["#0d0014", "#f14c4c", "#73c991", "#cca700", "#dcbaf9", "#c586c0", "#a8c2c5", "#00feff"]
+brights = ["#3d3343", "#f47070", "#8fd4a7", "#d6b933", "#e3c8fa", "#d19ecd", "#b9ced1", "#33feff"]
+
+[metadata]
+name = "raspberryCandy"

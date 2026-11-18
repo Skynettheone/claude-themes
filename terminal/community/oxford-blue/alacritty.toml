@@ -1,0 +1,32 @@
+# oxford-blue
+[colors.primary]
+background = "#001a39"
+foreground = "#72abd6"
+
+[colors.cursor]
+cursor = "#efff73"
+text = "#001a39"
+
+[colors.selection]
+background = "#002e64"
+text = "#72abd6"
+
+[colors.normal]
+black = "#001022"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#efff73"
+magenta = "#c586c0"
+cyan = "#b1e482"
+white = "#72abd6"
+
+[colors.bright]
+black = "#33404e"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#f2ff8f"
+magenta = "#d19ecd"
+cyan = "#c1e99b"
+white = "#8ebcde"

@@ -1,0 +1,32 @@
+# Jungle Pup Field
+[colors.primary]
+background = "#ffd6e0"
+foreground = "#2f2b23"
+
+[colors.cursor]
+cursor = "#2f2b23"
+text = "#ffd6e0"
+
+[colors.selection]
+background = "#dda9f6"
+text = "#2f2b23"
+
+[colors.normal]
+black = "#26221c"
+red = "#f14c4c"
+green = "#5c9963"
+yellow = "#d86c00"
+blue = "#9c33ff"
+magenta = "#c586c0"
+cyan = "#7c66b1"
+white = "#bfa0a8"
+
+[colors.bright]
+black = "#1e1b16"
+red = "#c13d3d"
+green = "#4a7a4f"
+yellow = "#ad5600"
+blue = "#7d29cc"
+magenta = "#9e6b9a"
+cyan = "#63528e"
+white = "#998086"

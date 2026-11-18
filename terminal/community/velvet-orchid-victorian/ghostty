@@ -1,0 +1,22 @@
+# Velvet Orchid Victorian
+palette = 0=#1c1419
+palette = 1=#c46b6b
+palette = 2=#7bab7b
+palette = 3=#d4a86c
+palette = 4=#7b9bb0
+palette = 5=#a2546e
+palette = 6=#6b9b9b
+palette = 7=#e8e0d8
+palette = 8=#6d6259
+palette = 9=#d88888
+palette = 10=#8fc08f
+palette = 11=#e0bc82
+palette = 12=#8fafc4
+palette = 13=#c4728a
+palette = 14=#7fb0b0
+palette = 15=#f5ede5
+background = #1c1419
+foreground = #e8e0d8
+cursor-color = #d4b483
+selection-background = #3a232c
+selection-foreground = #e8e0d8

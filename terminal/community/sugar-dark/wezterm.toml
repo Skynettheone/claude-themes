@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4e4e4"
+background = "#1b1f22"
+cursor_bg = "#059669"
+cursor_border = "#059669"
+cursor_fg = "#1b1f22"
+selection_bg = "#144438"
+selection_fg = "#e4e4e4"
+ansi = ["#393a34", "#da3036", "#63c174", "#e5c07b", "#0060d1", "#de2670", "#0d8c7d", "#cccccc"]
+brights = ["#777777", "#e5484d", "#46a758", "#e5c07b", "#0070f3", "#e93d82", "#14b8a6", "#cccccc"]
+
+[metadata]
+name = "Sugar Dark"

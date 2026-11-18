@@ -1,0 +1,32 @@
+# Deepdark Material Theme Default Version
+[colors.primary]
+background = "#080808"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#080808"
+
+[colors.selection]
+background = "#50504f"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#050505"
+red = "#f3002b"
+green = "#73c991"
+yellow = "#f3c900"
+blue = "#080808"
+magenta = "#c586c0"
+cyan = "#3e684c"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#373737"
+red = "#f53355"
+green = "#8fd4a7"
+yellow = "#f5d433"
+blue = "#393939"
+magenta = "#d19ecd"
+cyan = "#658670"
+white = "#f9f9f5"

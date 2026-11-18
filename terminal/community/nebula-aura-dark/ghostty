@@ -1,0 +1,22 @@
+# Nebula Aura Dark
+palette = 0=#151621
+palette = 1=#e06a7a
+palette = 2=#7fd99a
+palette = 3=#d4c878
+palette = 4=#6cb4ee
+palette = 5=#8b9fd4
+palette = 6=#7ec8e8
+palette = 7=#d5d8e8
+palette = 8=#6b7094
+palette = 9=#f07888
+palette = 10=#8fe8aa
+palette = 11=#e4d888
+palette = 12=#7cc4f8
+palette = 13=#9bafe4
+palette = 14=#9edcf0
+palette = 15=#f0f2fa
+background = #1a1b26
+foreground = #d5d8e8
+cursor-color = #d5d8e8
+selection-background = #4b4e64
+selection-foreground = #d5d8e8

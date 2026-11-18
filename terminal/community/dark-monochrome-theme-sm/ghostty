@@ -1,0 +1,22 @@
+# Dark Monochrome Theme (SM)
+palette = 0=#080808
+palette = 1=#aaaaaa
+palette = 2=#73c991
+palette = 3=#cccccc
+palette = 4=#aaaaaa
+palette = 5=#c586c0
+palette = 6=#8eba9e
+palette = 7=#e8e8e8
+palette = 8=#393939
+palette = 9=#bbbbbb
+palette = 10=#8fd4a7
+palette = 11=#d6d6d6
+palette = 12=#bbbbbb
+palette = 13=#d19ecd
+palette = 14=#a5c8b1
+palette = 15=#ededed
+background = #0d0d0d
+foreground = #e8e8e8
+cursor-color = #ffffff
+selection-background = #3b3b3b
+selection-foreground = #e8e8e8

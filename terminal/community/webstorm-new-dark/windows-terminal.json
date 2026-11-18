@@ -1,0 +1,23 @@
+{
+  "name": "WebStorm New Dark",
+  "background": "#1e1f22",
+  "foreground": "#bcbec3",
+  "cursorColor": "#bcbec3",
+  "selectionBackground": "#214283",
+  "black": "#121314",
+  "brightBlack": "#414243",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#629755",
+  "brightGreen": "#81ac77",
+  "yellow": "#6897bb",
+  "brightYellow": "#86acc9",
+  "blue": "#6a9bfa",
+  "brightBlue": "#88affb",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6699a8",
+  "brightCyan": "#85adb9",
+  "white": "#bcbec3",
+  "brightWhite": "#c9cbcf"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dfdfdf"
+background = "#21252b"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#21252b"
+selection_bg = "#3e4451"
+selection_fg = "#dfdfdf"
+ansi = ["#14161a", "#c24038", "#73c991", "#cca700", "#404754", "#c586c0", "#5a8872", "#dfdfdf"]
+brights = ["#434548", "#ce6660", "#8fd4a7", "#d6b933", "#666c76", "#d19ecd", "#7ba08e", "#e5e5e5"]
+
+[metadata]
+name = "Arc+"

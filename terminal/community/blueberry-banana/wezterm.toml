@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdcdcd"
+background = "#17141f"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#17141f"
+selection_bg = "#224760"
+selection_fg = "#cdcdcd"
+ansi = ["#0e0c13", "#c24038", "#39dcdc", "#29e7ae", "#151920", "#c586c0", "#277a7e", "#cdcdcd"]
+brights = ["#3e3d42", "#ce6660", "#61e3e3", "#54ecbe", "#44474d", "#d19ecd", "#529598", "#d7d7d7"]
+
+[metadata]
+name = "Blueberry Banana"

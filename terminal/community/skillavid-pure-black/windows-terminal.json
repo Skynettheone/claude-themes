@@ -1,0 +1,23 @@
+{
+  "name": "SkillAvid Pure Black",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#0e0e0e",
+  "black": "#073642",
+  "brightBlack": "#5e5e5e",
+  "red": "#ee3a54",
+  "brightRed": "#ff0000",
+  "green": "#0dbc79",
+  "brightGreen": "#00ff98",
+  "yellow": "#ffff54",
+  "brightYellow": "#ffff00",
+  "blue": "#54a5ff",
+  "brightBlue": "#0079ff",
+  "purple": "#bc3fbc",
+  "brightPurple": "#ff00ff",
+  "cyan": "#59deff",
+  "brightCyan": "#00cdff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

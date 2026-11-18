@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Burgundy Dark",
+  "background": "#3d0e16",
+  "foreground": "#f5ece8",
+  "cursorColor": "#e8a34a",
+  "selectionBackground": "#662f3a",
+  "black": "#3d0e16",
+  "brightBlack": "#7a6870",
+  "red": "#f65a5a",
+  "brightRed": "#ff7b7b",
+  "green": "#8fbb6b",
+  "brightGreen": "#abcf8f",
+  "yellow": "#e8a34a",
+  "brightYellow": "#f5b860",
+  "blue": "#7b85c0",
+  "brightBlue": "#a0acd8",
+  "purple": "#a8455f",
+  "brightPurple": "#d4708a",
+  "cyan": "#5fa89a",
+  "brightCyan": "#a8d4b8",
+  "white": "#e5d6d2",
+  "brightWhite": "#f5dca0"
+}

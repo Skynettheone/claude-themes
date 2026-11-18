@@ -1,0 +1,23 @@
+{
+  "name": "Cursor Dark Midnight High Contrast",
+  "background": "#0a0a0a",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#1c1c1c",
+  "black": "#2a2a2a",
+  "brightBlack": "#505050",
+  "red": "#bf616a",
+  "brightRed": "#bf616a",
+  "green": "#a3be8c",
+  "brightGreen": "#a3be8c",
+  "yellow": "#ebcb8b",
+  "brightYellow": "#ebcb8b",
+  "blue": "#81a1c1",
+  "brightBlue": "#81a1c1",
+  "purple": "#b48ead",
+  "brightPurple": "#b48ead",
+  "cyan": "#88c0d0",
+  "brightCyan": "#88c0d0",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

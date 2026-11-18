@@ -1,0 +1,23 @@
+{
+  "name": "Dark Ocean Theme (SM)",
+  "background": "#0a1419",
+  "foreground": "#e8f4f8",
+  "cursorColor": "#4a9bcf",
+  "selectionBackground": "#1a3647",
+  "black": "#060c0f",
+  "brightBlack": "#383d3f",
+  "red": "#ff8080",
+  "brightRed": "#ff9999",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffb366",
+  "brightYellow": "#ffc285",
+  "blue": "#4a9bcf",
+  "brightBlue": "#6eafd9",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5eb2b0",
+  "brightCyan": "#7ec1c0",
+  "white": "#e8f4f8",
+  "brightWhite": "#edf6f9"
+}

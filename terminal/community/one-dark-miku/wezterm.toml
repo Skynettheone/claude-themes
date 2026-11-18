@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ccd0d7"
+background = "#090c11"
+cursor_bg = "#48fff4"
+cursor_border = "#48fff4"
+cursor_fg = "#090c11"
+selection_bg = "#272b32"
+selection_fg = "#ccd0d7"
+ansi = ["#2d3140", "#e05561", "#8cc265", "#f5c876", "#d55fde", "#ef596f", "#52adf2", "#e6e6e6"]
+brights = ["#4f5666", "#ff7b7b", "#a0e07a", "#f0a45d", "#6bb3ff", "#de73ff", "#4cd1e0", "#ffffff"]
+
+[metadata]
+name = "One dark Miku"

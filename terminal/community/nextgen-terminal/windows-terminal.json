@@ -1,0 +1,23 @@
+{
+  "name": "NextGen Terminal",
+  "background": "#000000",
+  "foreground": "#00ff41",
+  "cursorColor": "#00ff41",
+  "selectionBackground": "#1a1a1a",
+  "black": "#000000",
+  "brightBlack": "#4a4a4a",
+  "red": "#ff0055",
+  "brightRed": "#ff3377",
+  "green": "#00ff41",
+  "brightGreen": "#39ff14",
+  "yellow": "#ffaa00",
+  "brightYellow": "#ffc107",
+  "blue": "#00aaff",
+  "brightBlue": "#2196f3",
+  "purple": "#ff00ff",
+  "brightPurple": "#ff77ff",
+  "cyan": "#00d9ff",
+  "brightCyan": "#00ffff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,22 @@
+# Abelfubu Catppuccin Contrast
+palette = 0=#16101e
+palette = 1=#f38ba8
+palette = 2=#abe9b3
+palette = 3=#f9e2af
+palette = 4=#89b4fa
+palette = 5=#d699b6
+palette = 6=#89dceb
+palette = 7=#dcdfe4
+palette = 8=#5a6374
+palette = 9=#f38ba8
+palette = 10=#abe9b3
+palette = 11=#f9e2af
+palette = 12=#89b4fa
+palette = 13=#d699b6
+palette = 14=#89dceb
+palette = 15=#dcdfe4
+background = #16101e
+foreground = #d1d1d1
+cursor-color = #abe9b3
+selection-background = #51494a
+selection-foreground = #d1d1d1

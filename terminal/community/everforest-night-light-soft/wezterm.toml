@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4f5b62"
+background = "#fff9e8"
+cursor_bg = "#4f5b62"
+cursor_border = "#4f5b62"
+cursor_fg = "#fff9e8"
+selection_bg = "#e2dbc4"
+selection_fg = "#4f5b62"
+ansi = ["#ece7d2", "#ad3b4a", "#47661b", "#8c5a00", "#2e7099", "#8f537f", "#2c7459", "#4f5b62"]
+brights = ["#566054", "#ad3b4a", "#47661b", "#8c5a00", "#2e7099", "#8f537f", "#2c7459", "#4f5b62"]
+
+[metadata]
+name = "Everforest Night Light Soft"

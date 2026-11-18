@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9d9d9"
+background = "#0c0c0c"
+cursor_bg = "#19aad8"
+cursor_border = "#19aad8"
+cursor_fg = "#0c0c0c"
+selection_bg = "#2f4364"
+selection_fg = "#d9d9d9"
+ansi = ["#0d0d0d", "#d66d5f", "#90c85b", "#dedda9", "#8eb7db", "#d66d5f", "#8eb7db", "#d9d9d9"]
+brights = ["#0d0d0d", "#d66d5f", "#90c85b", "#dedda9", "#8eb7db", "#d66d5f", "#8eb7db", "#d9d9d9"]
+
+[metadata]
+name = "Nexus Dark (Beta)"

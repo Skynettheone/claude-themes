@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403c3a"
+background = "#ffffff"
+cursor_bg = "#2b2928"
+cursor_border = "#2b2928"
+cursor_fg = "#ffffff"
+selection_bg = "#ceecf0"
+selection_fg = "#403c3a"
+ansi = ["#111111", "#f15d22", "#73c48f", "#faa41a", "#3f51b5", "#9c27b0", "#48b9c7", "#dedede"]
+brights = ["#574f4a", "#cb4b16", "#574e4a", "#657b83", "#839496", "#6c71c4", "#93a1a1", "#d3d0d0"]
+
+[metadata]
+name = "Pop Light"

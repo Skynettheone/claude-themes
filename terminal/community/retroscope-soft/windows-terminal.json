@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope Soft",
+  "background": "#2a2622",
+  "foreground": "#cfbdb0",
+  "cursorColor": "#fa601e",
+  "selectionBackground": "#524437",
+  "black": "#2a2622",
+  "brightBlack": "#7f6e60",
+  "red": "#fa601e",
+  "brightRed": "#fc858a",
+  "green": "#b2b16a",
+  "brightGreen": "#d5d577",
+  "yellow": "#d89537",
+  "brightYellow": "#ecbd23",
+  "blue": "#7b9aba",
+  "brightBlue": "#8d9caa",
+  "purple": "#cb75ec",
+  "brightPurple": "#cc9cd4",
+  "cyan": "#8aaea1",
+  "brightCyan": "#a6b6b0",
+  "white": "#cfbdb0",
+  "brightWhite": "#ffcb97"
+}

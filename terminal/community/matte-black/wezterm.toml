@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eaeaea"
+background = "#121212"
+cursor_bg = "#f59e0b"
+cursor_border = "#f59e0b"
+cursor_fg = "#121212"
+selection_bg = "#333333"
+selection_fg = "#eaeaea"
+ansi = ["#333333", "#b91c1c", "#129b70", "#f59e0b", "#325dca", "#8d20b2", "#1ea7a0", "#bebebe"]
+brights = ["#8a8a8d", "#e62222", "#22c55e", "#f1cb42", "#3c71f6", "#b027de", "#24d0c7", "#ffffff"]
+
+[metadata]
+name = "Matte Black"

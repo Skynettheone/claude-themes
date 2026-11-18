@@ -1,0 +1,23 @@
+{
+  "name": "Arc+",
+  "background": "#21252b",
+  "foreground": "#dfdfdf",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#3e4451",
+  "black": "#14161a",
+  "brightBlack": "#434548",
+  "red": "#c24038",
+  "brightRed": "#ce6660",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#404754",
+  "brightBlue": "#666c76",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5a8872",
+  "brightCyan": "#7ba08e",
+  "white": "#dfdfdf",
+  "brightWhite": "#e5e5e5"
+}

@@ -1,0 +1,32 @@
+# Eclipse Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#ffffff"
+
+[colors.selection]
+background = "#bfbfbf"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#ff0080"
+green = "#73c991"
+yellow = "#f4c82d"
+blue = "#134a8e"
+magenta = "#c586c0"
+cyan = "#438a90"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#000000"
+red = "#cc0066"
+green = "#5ca174"
+yellow = "#c3a024"
+blue = "#0f3b72"
+magenta = "#9e6b9a"
+cyan = "#366e73"
+white = "#999999"

@@ -1,0 +1,32 @@
+# Office Black Theme (Word) (Experimental)
+[colors.primary]
+background = "#323130"
+foreground = "#f6f6f6"
+
+[colors.cursor]
+cursor = "#3e6db5"
+text = "#323130"
+
+[colors.selection]
+background = "#575757"
+text = "#f6f6f6"
+
+[colors.normal]
+black = "#000000"
+red = "#ed7d31"
+green = "#70ad47"
+yellow = "#ffc000"
+blue = "#7fa5f9"
+magenta = "#c19dec"
+cyan = "#5b9bd5"
+white = "#f6f6f6"
+
+[colors.bright]
+black = "#a5a5a5"
+red = "#f38784"
+green = "#b0e18d"
+yellow = "#ffd965"
+blue = "#8eaadb"
+magenta = "#ceb0f4"
+cyan = "#a7c6f1"
+white = "#ffffff"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#222235"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#222235"
+selection_bg = "#40404d"
+selection_fg = "#ffffff"
+ansi = ["#222235", "#f60055", "#06c993", "#9700be", "#f69154", "#ec89cb", "#00dded", "#ffffff"]
+brights = ["#3f3f54", "#f60055", "#06c993", "#9700be", "#f69154", "#ec89cb", "#00dded", "#ffffff"]
+
+[metadata]
+name = "Sweet vscode"

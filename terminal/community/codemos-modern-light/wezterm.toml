@@ -1,0 +1,13 @@
+[colors]
+foreground = "#181818"
+background = "#f3f3f3"
+cursor_bg = "#784f3f"
+cursor_border = "#784f3f"
+cursor_fg = "#f3f3f3"
+selection_bg = "#e5e5e5"
+selection_fg = "#181818"
+ansi = ["#a5a5a5", "#b70004", "#006904", "#7d7000", "#0052c6", "#ac0074", "#006560", "#444444"]
+brights = ["#7a7a7a", "#c35354", "#528256", "#7d7852", "#5b79a2", "#af5a92", "#567e7c", "#000000"]
+
+[metadata]
+name = "Codemos Modern (Light)"

@@ -1,0 +1,22 @@
+# Naviary Vivid Light
+palette = 0=#1f2933
+palette = 1=#b12c52
+palette = 2=#008248
+palette = 3=#a35b00
+palette = 4=#005fb8
+palette = 5=#8a3ffc
+palette = 6=#007c89
+palette = 7=#52606d
+palette = 8=#667085
+palette = 9=#b8325a
+palette = 10=#007a3d
+palette = 11=#b15c00
+palette = 12=#0066cc
+palette = 13=#8038c2
+palette = 14=#007a99
+palette = 15=#1f2933
+background = #fbfcfe
+foreground = #1f2933
+cursor-color = #ff781d
+selection-background = #cfe6ff
+selection-foreground = #1f2933

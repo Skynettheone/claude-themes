@@ -1,0 +1,23 @@
+{
+  "name": "Supabase Theme Soft",
+  "background": "#0d1f17",
+  "foreground": "#f2f2f2",
+  "cursorColor": "#f2f2f2",
+  "selectionBackground": "#1c3a2d",
+  "black": "#0d1511",
+  "brightBlack": "#717874",
+  "red": "#cc6f6b",
+  "brightRed": "#d88782",
+  "green": "#4a9973",
+  "brightGreen": "#56b78b",
+  "yellow": "#cbc661",
+  "brightYellow": "#d6d178",
+  "blue": "#a499d1",
+  "brightBlue": "#b7abe5",
+  "purple": "#bb7f94",
+  "brightPurple": "#c791a5",
+  "cyan": "#56b78b",
+  "brightCyan": "#72c6bf",
+  "white": "#f2f2f2",
+  "brightWhite": "#ffffff"
+}

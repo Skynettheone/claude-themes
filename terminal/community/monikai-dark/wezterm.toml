@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fcfcfa"
+background = "#221f22"
+cursor_bg = "#ffd866"
+cursor_border = "#ffd866"
+cursor_fg = "#221f22"
+selection_bg = "#384e54"
+selection_fg = "#fcfcfa"
+ansi = ["#221f22", "#ff6188", "#a9dc76", "#ffd866", "#78dce8", "#ab9df2", "#78dce8", "#fcfcfa"]
+brights = ["#727072", "#ff6188", "#a9dc76", "#ffd866", "#78dce8", "#ab9df2", "#78dce8", "#fcfcfa"]
+
+[metadata]
+name = "Monikai Dark"

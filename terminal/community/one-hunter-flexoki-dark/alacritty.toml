@@ -1,0 +1,32 @@
+# One Hunter Flexoki Dark
+[colors.primary]
+background = "#1c1b1a"
+foreground = "#cecdc3"
+
+[colors.cursor]
+cursor = "#cecdc3"
+text = "#1c1b1a"
+
+[colors.selection]
+background = "#403e3c"
+text = "#cecdc3"
+
+[colors.normal]
+black = "#100f0f"
+red = "#af3029"
+green = "#66800b"
+yellow = "#ad8301"
+blue = "#4385be"
+magenta = "#a02f6f"
+cyan = "#24837b"
+white = "#cecdc3"
+
+[colors.bright]
+black = "#343331"
+red = "#d14d41"
+green = "#879a39"
+yellow = "#d0a215"
+blue = "#4385be"
+magenta = "#ce5d97"
+cyan = "#3aa99f"
+white = "#cecdc3"

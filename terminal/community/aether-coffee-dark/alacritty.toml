@@ -1,0 +1,32 @@
+# Aether Coffee Dark
+[colors.primary]
+background = "#0a0705"
+foreground = "#ddd0ba"
+
+[colors.cursor]
+cursor = "#c89050"
+text = "#0a0705"
+
+[colors.selection]
+background = "#3a2b18"
+text = "#ddd0ba"
+
+[colors.normal]
+black = "#120d09"
+red = "#c88080"
+green = "#96ac7d"
+yellow = "#b3a46e"
+blue = "#84a2b5"
+magenta = "#b493c0"
+cyan = "#7ba39d"
+white = "#9a8873"
+
+[colors.bright]
+black = "#5f4f39"
+red = "#d29898"
+green = "#adc196"
+yellow = "#c9bb88"
+blue = "#9db9c9"
+magenta = "#c9acd3"
+cyan = "#95b8b3"
+white = "#ddd0ba"

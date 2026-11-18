@@ -1,0 +1,23 @@
+{
+  "name": "Zokugun Obsidium",
+  "background": "#000000",
+  "foreground": "#c7c7c7",
+  "cursorColor": "#eeee00",
+  "selectionBackground": "#373b41",
+  "black": "#000000",
+  "brightBlack": "#828282",
+  "red": "#b33320",
+  "brightRed": "#e50000",
+  "green": "#44ac2d",
+  "brightGreen": "#00d900",
+  "yellow": "#999900",
+  "brightYellow": "#e5e500",
+  "blue": "#4c41db",
+  "brightBlue": "#0000ff",
+  "purple": "#cf48cf",
+  "brightPurple": "#e500e5",
+  "cyan": "#00a6b2",
+  "brightCyan": "#00e5e5",
+  "white": "#bfbfbf",
+  "brightWhite": "#e5e5e5"
+}

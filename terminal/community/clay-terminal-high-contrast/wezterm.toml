@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#d97757"
+cursor_border = "#d97757"
+cursor_fg = "#000000"
+selection_bg = "#573023"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#ec7e7e", "#5cc95c", "#fab219", "#6da7ec", "#a096eb", "#bcd1ca", "#ffffff"]
+brights = ["#c3c2b7", "#ec7e7e", "#5cc95c", "#fab219", "#6da7ec", "#cbcadb", "#bcd1ca", "#ffffff"]
+
+[metadata]
+name = "Clay Terminal High Contrast"

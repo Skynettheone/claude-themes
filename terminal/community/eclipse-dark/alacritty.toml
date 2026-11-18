@@ -1,0 +1,32 @@
+# Eclipse Dark
+[colors.primary]
+background = "#2f2f2f"
+foreground = "#d9e8f7"
+
+[colors.cursor]
+cursor = "#d9e8f7"
+text = "#2f2f2f"
+
+[colors.selection]
+background = "#5a5d61"
+text = "#d9e8f7"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#f74375"
+green = "#73c991"
+yellow = "#f4c82d"
+blue = "#8ac9f2"
+magenta = "#c586c0"
+cyan = "#7ec9c2"
+white = "#d9e8f7"
+
+[colors.bright]
+black = "#494949"
+red = "#f96991"
+green = "#8fd4a7"
+yellow = "#f6d357"
+blue = "#a1d4f5"
+magenta = "#d19ecd"
+cyan = "#98d4ce"
+white = "#e1edf9"

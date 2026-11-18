@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5ced9"
+background = "#0f111a"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0f111a"
+selection_bg = "#454b5e"
+selection_fg = "#d5ced9"
+ansi = ["#090a10", "#fc644d", "#73c991", "#ff9f2e", "#0b0d14", "#c586c0", "#3f6b52", "#d5ced9"]
+brights = ["#3a3b40", "#fd8371", "#8fd4a7", "#ffb258", "#3c3d43", "#d19ecd", "#658975", "#ddd8e1"]
+
+[metadata]
+name = "Ocean Space Refined"

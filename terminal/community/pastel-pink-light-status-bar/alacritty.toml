@@ -1,0 +1,32 @@
+# Pastel Pink (Light Status Bar)
+[colors.primary]
+background = "#312b2b"
+foreground = "#ffeeee"
+
+[colors.cursor]
+cursor = "#ffeeee"
+text = "#312b2b"
+
+[colors.selection]
+background = "#554343"
+text = "#ffeeee"
+
+[colors.normal]
+black = "#272222"
+red = "#ff8787"
+green = "#83ff99"
+yellow = "#ffeb86"
+blue = "#8bd1ff"
+magenta = "#ff7ca6"
+cyan = "#80ffd2"
+white = "#cbbebe"
+
+[colors.bright]
+black = "#7a6a6a"
+red = "#ffaeae"
+green = "#aeffbb"
+yellow = "#fff5b0"
+blue = "#abdcff"
+magenta = "#ffb9ce"
+cyan = "#abffe3"
+white = "#ffeeee"

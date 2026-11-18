@@ -1,0 +1,22 @@
+# sema
+palette = 0=#222222
+palette = 1=#f7a597
+palette = 2=#cfe8b7
+palette = 3=#e1e0c8
+palette = 4=#75caf2
+palette = 5=#f1d6dd
+palette = 6=#dbdcf3
+palette = 7=#d6d6d6
+palette = 8=#949494
+palette = 9=#f7a597
+palette = 10=#d7e3cd
+palette = 11=#e1e0c8
+palette = 12=#cce1f1
+palette = 13=#f1d6dd
+palette = 14=#dbdcf3
+palette = 15=#ffffff
+background = #0f0f0f
+foreground = #d6d6d6
+cursor-color = #ffffff
+selection-background = #424242
+selection-foreground = #d6d6d6

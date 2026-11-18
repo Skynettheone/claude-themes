@@ -1,0 +1,23 @@
+{
+  "name": "Blueberry Banana",
+  "background": "#17141f",
+  "foreground": "#cdcdcd",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#224760",
+  "black": "#0e0c13",
+  "brightBlack": "#3e3d42",
+  "red": "#c24038",
+  "brightRed": "#ce6660",
+  "green": "#39dcdc",
+  "brightGreen": "#61e3e3",
+  "yellow": "#29e7ae",
+  "brightYellow": "#54ecbe",
+  "blue": "#151920",
+  "brightBlue": "#44474d",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#277a7e",
+  "brightCyan": "#529598",
+  "white": "#cdcdcd",
+  "brightWhite": "#d7d7d7"
+}

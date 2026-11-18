@@ -1,0 +1,32 @@
+# Abelfubu Catppuccin Contrast
+[colors.primary]
+background = "#16101e"
+foreground = "#d1d1d1"
+
+[colors.cursor]
+cursor = "#abe9b3"
+text = "#16101e"
+
+[colors.selection]
+background = "#51494a"
+text = "#d1d1d1"
+
+[colors.normal]
+black = "#16101e"
+red = "#f38ba8"
+green = "#abe9b3"
+yellow = "#f9e2af"
+blue = "#89b4fa"
+magenta = "#d699b6"
+cyan = "#89dceb"
+white = "#dcdfe4"
+
+[colors.bright]
+black = "#5a6374"
+red = "#f38ba8"
+green = "#abe9b3"
+yellow = "#f9e2af"
+blue = "#89b4fa"
+magenta = "#d699b6"
+cyan = "#89dceb"
+white = "#dcdfe4"

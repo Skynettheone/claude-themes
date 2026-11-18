@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#282c34"
+cursor_bg = "#a78bfa"
+cursor_border = "#a78bfa"
+cursor_fg = "#282c34"
+selection_bg = "#413865"
+selection_fg = "#abb2bf"
+ansi = ["#282c34", "#ff6b8a", "#22c55e", "#ffb347", "#7dd3fc", "#c4b5fd", "#06b6d4", "#abb2bf"]
+brights = ["#6b5b73", "#ff8fa3", "#4ade80", "#fcd34d", "#93c5fd", "#ddd6fe", "#67e8f9", "#f8fafc"]
+
+[metadata]
+name = "Purply (Dark)"

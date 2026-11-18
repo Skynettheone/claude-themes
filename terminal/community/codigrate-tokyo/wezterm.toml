@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aeb2c3"
+background = "#1a1f35"
+cursor_bg = "#939ed3"
+cursor_border = "#939ed3"
+cursor_fg = "#1a1f35"
+selection_bg = "#5e3061"
+selection_fg = "#aeb2c3"
+ansi = ["#101320", "#cf5a56", "#73c991", "#d0a24e", "#4a93d0", "#c586c0", "#5eaeb0", "#e0e0e0"]
+brights = ["#40424d", "#d97b78", "#8fd4a7", "#d9b571", "#6ea9d9", "#d19ecd", "#7ebec0", "#e6e6e6"]
+
+[metadata]
+name = "Codigrate Tokyo"

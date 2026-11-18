@@ -1,0 +1,22 @@
+# No Pixie Yellow Dark
+palette = 0=#2a2018
+palette = 1=#f65a5a
+palette = 2=#a8b878
+palette = 3=#ffe680
+palette = 4=#8b8ec8
+palette = 5=#735e7a
+palette = 6=#7ab8b0
+palette = 7=#e8dcce
+palette = 8=#7a6850
+palette = 9=#ff7b7b
+palette = 10=#c8d898
+palette = 11=#ffe8a0
+palette = 12=#a8b0e8
+palette = 13=#a88ec8
+palette = 14=#a8d8d0
+palette = 15=#ffe680
+background = #2a2018
+foreground = #f8f4e8
+cursor-color = #ffe680
+selection-background = #554531
+selection-foreground = #f8f4e8

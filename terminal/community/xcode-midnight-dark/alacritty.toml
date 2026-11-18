@@ -1,0 +1,32 @@
+# Xcode Midnight (Dark)
+[colors.primary]
+background = "#10131a"
+foreground = "#e8e9f0"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#10131a"
+
+[colors.selection]
+background = "#1b2334"
+text = "#e8e9f0"
+
+[colors.normal]
+black = "#0a0b10"
+red = "#f25a5a"
+green = "#73c991"
+yellow = "#f5c443"
+blue = "#7aa9ff"
+magenta = "#c586c0"
+cyan = "#76b9c8"
+white = "#e8e9f0"
+
+[colors.bright]
+black = "#3b3c40"
+red = "#f57b7b"
+green = "#8fd4a7"
+yellow = "#f7d069"
+blue = "#95baff"
+magenta = "#d19ecd"
+cyan = "#91c7d3"
+white = "#ededf3"

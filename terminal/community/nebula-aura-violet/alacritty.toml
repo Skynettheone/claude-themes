@@ -1,0 +1,32 @@
+# Nebula Aura Violet
+[colors.primary]
+background = "#171320"
+foreground = "#e8e4f0"
+
+[colors.cursor]
+cursor = "#e8e4f0"
+text = "#171320"
+
+[colors.selection]
+background = "#4e4563"
+text = "#e8e4f0"
+
+[colors.normal]
+black = "#12101c"
+red = "#e06baa"
+green = "#6ee7a8"
+yellow = "#e8dc78"
+blue = "#67cfe9"
+magenta = "#a78bfa"
+cyan = "#8ae8dc"
+white = "#e8e4f0"
+
+[colors.bright]
+black = "#7a6e98"
+red = "#f07898"
+green = "#7ef8b8"
+yellow = "#f0e888"
+blue = "#78d8f8"
+magenta = "#b89bfa"
+cyan = "#a8ffff"
+white = "#f8f6fc"

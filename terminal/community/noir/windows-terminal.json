@@ -1,0 +1,23 @@
+{
+  "name": "Noir",
+  "background": "#000000",
+  "foreground": "#ebdbb2",
+  "cursorColor": "#14af36",
+  "selectionBackground": "#55553f",
+  "black": "#1d2021",
+  "brightBlack": "#928374",
+  "red": "#cc241d",
+  "brightRed": "#f42c3e",
+  "green": "#98971a",
+  "brightGreen": "#b8bb26",
+  "yellow": "#13772c",
+  "brightYellow": "#fabd2f",
+  "blue": "#458588",
+  "brightBlue": "#99c6ca",
+  "purple": "#b16286",
+  "brightPurple": "#d3869b",
+  "cyan": "#689d6a",
+  "brightCyan": "#7ec16e",
+  "white": "#a89984",
+  "brightWhite": "#ebdbb2"
+}

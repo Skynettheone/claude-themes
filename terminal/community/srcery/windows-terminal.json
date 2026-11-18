@@ -1,0 +1,23 @@
+{
+  "name": "Srcery",
+  "background": "#121110",
+  "foreground": "#fce8c3",
+  "cursorColor": "#294229",
+  "selectionBackground": "#244023",
+  "black": "#1c1b19",
+  "brightBlack": "#917e6b",
+  "red": "#ef2f27",
+  "brightRed": "#f75341",
+  "green": "#519f50",
+  "brightGreen": "#98bc37",
+  "yellow": "#fbb829",
+  "brightYellow": "#fed06e",
+  "blue": "#2c78bf",
+  "brightBlue": "#68a8e4",
+  "purple": "#e02c6d",
+  "brightPurple": "#ff5c8f",
+  "cyan": "#0aaeb3",
+  "brightCyan": "#2be4d0",
+  "white": "#c5b088",
+  "brightWhite": "#fce8c3"
+}

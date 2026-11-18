@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#528bff"
+cursor_border = "#528bff"
+cursor_fg = "#000000"
+selection_bg = "#ffd700"
+selection_fg = "#ffffff"
+ansi = ["#181a1f", "#c24038", "#73c991", "#cca700", "#266f6f", "#c586c0", "#4c9c80", "#abb2bf"]
+brights = ["#46484c", "#ce6660", "#8fd4a7", "#d6b933", "#518c8c", "#d19ecd", "#70b099", "#bcc1cc"]
+
+[metadata]
+name = "Arduino Dark"

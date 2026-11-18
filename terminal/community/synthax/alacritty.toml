@@ -1,0 +1,32 @@
+# Synthax
+[colors.primary]
+background = "#11002e"
+foreground = "#d0b7ff"
+
+[colors.cursor]
+cursor = "#d65cd3"
+text = "#11002e"
+
+[colors.selection]
+background = "#4b0958"
+text = "#d0b7ff"
+
+[colors.normal]
+black = "#0a001c"
+red = "#d40078"
+green = "#21ce97"
+yellow = "#e08c26"
+blue = "#2de2e6"
+magenta = "#c586c0"
+cyan = "#7c95b5"
+white = "#ffffff"
+
+[colors.bright]
+black = "#3b3349"
+red = "#d40078"
+green = "#21ce97"
+yellow = "#e6a351"
+blue = "#2de2e6"
+magenta = "#d19ecd"
+cyan = "#96aac4"
+white = "#ffffff"

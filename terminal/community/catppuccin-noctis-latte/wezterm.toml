@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4c4f69"
+background = "#e6e9ef"
+cursor_bg = "#df8e1d"
+cursor_border = "#df8e1d"
+cursor_fg = "#e6e9ef"
+selection_bg = "#acb0be"
+selection_fg = "#4c4f69"
+ansi = ["#e6e9ef", "#d20f39", "#40a02b", "#df8e1d", "#1e66f5", "#8839ef", "#04a5e5", "#4c4f69"]
+brights = ["#acb0be", "#d20f39", "#40a02b", "#df8e1d", "#1e66f5", "#8839ef", "#04a5e5", "#4c4f69"]
+
+[metadata]
+name = "Catppuccin Noctis Latte"

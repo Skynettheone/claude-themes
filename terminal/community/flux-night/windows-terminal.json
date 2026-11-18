@@ -1,0 +1,23 @@
+{
+  "name": "Flux Night",
+  "background": "#1f242e",
+  "foreground": "#b0b5bf",
+  "cursorColor": "#f99b6c",
+  "selectionBackground": "#363e4e",
+  "black": "#363e4e",
+  "brightBlack": "#4d576a",
+  "red": "#f96c96",
+  "brightRed": "#f98bac",
+  "green": "#5af6b3",
+  "brightGreen": "#77f8c0",
+  "yellow": "#f9c16c",
+  "brightYellow": "#f9cd8b",
+  "blue": "#6cb2f9",
+  "brightBlue": "#8bc2f9",
+  "purple": "#f96cef",
+  "brightPurple": "#f98bf2",
+  "cyan": "#5ae7f6",
+  "brightCyan": "#76ecf9",
+  "white": "#b0b5bf",
+  "brightWhite": "#d3d5d9"
+}

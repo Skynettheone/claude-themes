@@ -1,0 +1,32 @@
+# Morrocoy Light
+[colors.primary]
+background = "#f3f4f6"
+foreground = "#101828"
+
+[colors.cursor]
+cursor = "#52525c"
+text = "#f3f4f6"
+
+[colors.selection]
+background = "#b9bec8"
+text = "#101828"
+
+[colors.normal]
+black = "#99a1af"
+red = "#ff6467"
+green = "#00a63e"
+yellow = "#fe9a00"
+blue = "#2b7fff"
+magenta = "#0084d1"
+cyan = "#00a63e"
+white = "#101828"
+
+[colors.bright]
+black = "#99a1af"
+red = "#ff6467"
+green = "#00a63e"
+yellow = "#fe9a00"
+blue = "#2b7fff"
+magenta = "#0084d1"
+cyan = "#00a63e"
+white = "#101828"

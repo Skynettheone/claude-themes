@@ -1,0 +1,32 @@
+# Miku Code
+[colors.primary]
+background = "#1a1b26"
+foreground = "#fbfdff"
+
+[colors.cursor]
+cursor = "#fbfdff"
+text = "#1a1b26"
+
+[colors.selection]
+background = "#1b2933"
+text = "#fbfdff"
+
+[colors.normal]
+black = "#a9b1d6"
+red = "#f2074d"
+green = "#00d4aa"
+yellow = "#e5e510"
+blue = "#8eaef2"
+magenta = "#bc3fbc"
+cyan = "#11a8cd"
+white = "#bebebe"
+
+[colors.bright]
+black = "#d8ddf5"
+red = "#ff0f6f"
+green = "#00ffcc"
+yellow = "#f5f543"
+blue = "#6596ff"
+magenta = "#d670d6"
+cyan = "#29b8db"
+white = "#fbfdff"

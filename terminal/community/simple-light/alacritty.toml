@@ -1,0 +1,32 @@
+# Simple Light
+[colors.primary]
+background = "#fafafa"
+foreground = "#3c4043"
+
+[colors.cursor]
+cursor = "#3c4043"
+text = "#fafafa"
+
+[colors.selection]
+background = "#e0e0e0"
+text = "#3c4043"
+
+[colors.normal]
+black = "#303336"
+red = "#f14c4c"
+green = "#048043"
+yellow = "#007b83"
+blue = "#1a73e8"
+magenta = "#c586c0"
+cyan = "#0f7a96"
+white = "#bcbcbc"
+
+[colors.bright]
+black = "#26292b"
+red = "#c13d3d"
+green = "#036636"
+yellow = "#006269"
+blue = "#155cba"
+magenta = "#9e6b9a"
+cyan = "#0c6278"
+white = "#969696"

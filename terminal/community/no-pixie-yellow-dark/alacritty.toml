@@ -1,0 +1,32 @@
+# No Pixie Yellow Dark
+[colors.primary]
+background = "#2a2018"
+foreground = "#f8f4e8"
+
+[colors.cursor]
+cursor = "#ffe680"
+text = "#2a2018"
+
+[colors.selection]
+background = "#554531"
+text = "#f8f4e8"
+
+[colors.normal]
+black = "#2a2018"
+red = "#f65a5a"
+green = "#a8b878"
+yellow = "#ffe680"
+blue = "#8b8ec8"
+magenta = "#735e7a"
+cyan = "#7ab8b0"
+white = "#e8dcce"
+
+[colors.bright]
+black = "#7a6850"
+red = "#ff7b7b"
+green = "#c8d898"
+yellow = "#ffe8a0"
+blue = "#a8b0e8"
+magenta = "#a88ec8"
+cyan = "#a8d8d0"
+white = "#ffe680"

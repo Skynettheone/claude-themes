@@ -1,0 +1,32 @@
+# Just Black
+[colors.primary]
+background = "#000000"
+foreground = "#8f93a2"
+
+[colors.cursor]
+cursor = "#ffcb6b"
+text = "#000000"
+
+[colors.selection]
+background = "#232738"
+text = "#8f93a2"
+
+[colors.normal]
+black = "#000000"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#bb77ff"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#464b5d"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#bb77ff"
+cyan = "#89ddff"
+white = "#ffffff"

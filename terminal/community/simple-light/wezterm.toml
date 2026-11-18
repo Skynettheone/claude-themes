@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3c4043"
+background = "#fafafa"
+cursor_bg = "#3c4043"
+cursor_border = "#3c4043"
+cursor_fg = "#fafafa"
+selection_bg = "#e0e0e0"
+selection_fg = "#3c4043"
+ansi = ["#303336", "#f14c4c", "#048043", "#007b83", "#1a73e8", "#c586c0", "#0f7a96", "#bcbcbc"]
+brights = ["#26292b", "#c13d3d", "#036636", "#006269", "#155cba", "#9e6b9a", "#0c6278", "#969696"]
+
+[metadata]
+name = "Simple Light"

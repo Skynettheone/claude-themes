@@ -1,0 +1,32 @@
+# Celadon Theme
+[colors.primary]
+background = "#1b2222"
+foreground = "#cedddd"
+
+[colors.cursor]
+cursor = "#75c2b3"
+text = "#1b2222"
+
+[colors.selection]
+background = "#38615b"
+text = "#cedddd"
+
+[colors.normal]
+black = "#1b2222"
+red = "#e66e6e"
+green = "#b4e380"
+yellow = "#c1b374"
+blue = "#62abe3"
+magenta = "#8c74a8"
+cyan = "#509fb3"
+white = "#cedddd"
+
+[colors.bright]
+black = "#494e4e"
+red = "#eb8b8b"
+green = "#c3e999"
+yellow = "#c1b374"
+blue = "#81bce9"
+magenta = "#a390b9"
+cyan = "#73b2c2"
+white = "#d8e4e4"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2a2f38"
+background = "#eceef1"
+cursor_bg = "#7b4968"
+cursor_border = "#7b4968"
+cursor_fg = "#eceef1"
+selection_bg = "#eaedf3"
+selection_fg = "#2a2f38"
+ansi = ["#2a2f38", "#b42a2a", "#3a8a3a", "#7b4a2c", "#3a4f6f", "#7b4968", "#1a6f6d", "#b8bdc5"]
+brights = ["#6a6f78", "#d44a4a", "#5aaf5a", "#d4a03f", "#5a7ca8", "#a066ad", "#3a9f9d", "#f8e5a0"]
+
+[metadata]
+name = "No Pixie Light"

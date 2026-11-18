@@ -1,0 +1,23 @@
+{
+  "name": "Light (Chalice)",
+  "background": "#f7f7f7",
+  "foreground": "#000000",
+  "cursorColor": "#007acc",
+  "selectionBackground": "#bfdbfe",
+  "black": "#000000",
+  "brightBlack": "#777777",
+  "red": "#aa3731",
+  "brightRed": "#f05050",
+  "green": "#448c27",
+  "brightGreen": "#60cb00",
+  "yellow": "#cd974b",
+  "brightYellow": "#d6a96a",
+  "blue": "#325cc0",
+  "brightBlue": "#007acc",
+  "purple": "#7a3e9d",
+  "brightPurple": "#e64ce6",
+  "cyan": "#0083b2",
+  "brightCyan": "#00aacb",
+  "white": "#bbbbbb",
+  "brightWhite": "#ffffff"
+}

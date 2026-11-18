@@ -1,0 +1,13 @@
+[colors]
+foreground = "#534758"
+background = "#efeaf5"
+cursor_bg = "#e38181"
+cursor_border = "#e38181"
+cursor_fg = "#efeaf5"
+selection_bg = "#b5d5cd"
+selection_fg = "#534758"
+ansi = ["#635768", "#e47474", "#66b395", "#e2c97e", "#7098d4", "#b290ba", "#6ab8c0", "#e8dfd7"]
+brights = ["#938798", "#f48484", "#76c3a5", "#f2d98e", "#80a8e4", "#c2a0ca", "#7ac8d0", "#efeaf5"]
+
+[metadata]
+name = "Moegi Iris"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e5e5e5"
+background = "#171717"
+cursor_bg = "#fafafa"
+cursor_border = "#fafafa"
+cursor_fg = "#171717"
+selection_bg = "#383838"
+selection_fg = "#e5e5e5"
+ansi = ["#262626", "#f87171", "#34d399", "#fbbf24", "#fafafa", "#262626", "#38bdf8", "#e5e5e5"]
+brights = ["#525252", "#f87171", "#34d399", "#fbbf24", "#fafafa", "#262626", "#38bdf8", "#e5e5e5"]
+
+[metadata]
+name = "ini Dark"

@@ -1,0 +1,32 @@
+# Dark JetBrains New UI Color Theme
+[colors.primary]
+background = "#1e1f22"
+foreground = "#bcbec4"
+
+[colors.cursor]
+cursor = "#bcbec4"
+text = "#1e1f22"
+
+[colors.selection]
+background = "#214283"
+text = "#bcbec4"
+
+[colors.normal]
+black = "#000000"
+red = "#f0524f"
+green = "#5c962c"
+yellow = "#a68a0d"
+blue = "#3993d4"
+magenta = "#a771bf"
+cyan = "#00a3a3"
+white = "#808080"
+
+[colors.bright]
+black = "#595959"
+red = "#ff4050"
+green = "#4fc414"
+yellow = "#e5bf00"
+blue = "#1fb0ff"
+magenta = "#ed7eed"
+cyan = "#00e5e5"
+white = "#ffffff"

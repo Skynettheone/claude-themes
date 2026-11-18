@@ -1,0 +1,13 @@
+[colors]
+foreground = "#181b1f"
+background = "#fafafa"
+cursor_bg = "#ab8600"
+cursor_border = "#ab8600"
+cursor_fg = "#fafafa"
+selection_bg = "#c8e0f4"
+selection_fg = "#181b1f"
+ansi = ["#000000", "#ea6c6d", "#99bf4d", "#eca944", "#3199e1", "#9e75c7", "#46ba94", "#c7c7c7"]
+brights = ["#686868", "#f07171", "#86b300", "#f2ae49", "#399ee6", "#a37acc", "#4cbf99", "#d1d1d1"]
+
+[metadata]
+name = "pustota light"

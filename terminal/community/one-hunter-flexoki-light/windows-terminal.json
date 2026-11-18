@@ -1,0 +1,23 @@
+{
+  "name": "One Hunter Flexoki Light",
+  "background": "#f2f0e5",
+  "foreground": "#100f0f",
+  "cursorColor": "#100f0f",
+  "selectionBackground": "#cecdc3",
+  "black": "#fffcf0",
+  "brightBlack": "#dad8ce",
+  "red": "#d14d41",
+  "brightRed": "#af3029",
+  "green": "#879a39",
+  "brightGreen": "#66800b",
+  "yellow": "#d0a215",
+  "brightYellow": "#ad8301",
+  "blue": "#205ea6",
+  "brightBlue": "#205ea6",
+  "purple": "#ce5d97",
+  "brightPurple": "#a02f6f",
+  "cyan": "#3aa99f",
+  "brightCyan": "#24837b",
+  "white": "#100f0f",
+  "brightWhite": "#100f0f"
+}

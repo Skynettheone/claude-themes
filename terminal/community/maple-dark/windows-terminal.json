@@ -1,0 +1,23 @@
+{
+  "name": "Maple Dark",
+  "background": "#1e1e1f",
+  "foreground": "#cbd5e1",
+  "cursorColor": "#cbd5e1",
+  "selectionBackground": "#475569",
+  "black": "#333333",
+  "brightBlack": "#666666",
+  "red": "#edabab",
+  "brightRed": "#ffc4c4",
+  "green": "#a4dfae",
+  "brightGreen": "#bdf8c7",
+  "yellow": "#eecfa0",
+  "brightYellow": "#ffe8b9",
+  "blue": "#8fc7ff",
+  "brightBlue": "#a8e0ff",
+  "purple": "#d2ccff",
+  "brightPurple": "#ebe5ff",
+  "cyan": "#a1e8e5",
+  "brightCyan": "#bafffe",
+  "white": "#f3f2f2",
+  "brightWhite": "#ffffff"
+}

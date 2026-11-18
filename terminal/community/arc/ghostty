@@ -1,0 +1,22 @@
+# Arc+
+palette = 0=#14161a
+palette = 1=#c24038
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#404754
+palette = 5=#c586c0
+palette = 6=#5a8872
+palette = 7=#dfdfdf
+palette = 8=#434548
+palette = 9=#ce6660
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#666c76
+palette = 13=#d19ecd
+palette = 14=#7ba08e
+palette = 15=#e5e5e5
+background = #21252b
+foreground = #dfdfdf
+cursor-color = #f8f8f0
+selection-background = #3e4451
+selection-foreground = #dfdfdf

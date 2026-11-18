@@ -1,0 +1,23 @@
+{
+  "name": "Neomono Deep",
+  "background": "#1a1c29",
+  "foreground": "#e8e8e0",
+  "cursorColor": "#e8e8e0",
+  "selectionBackground": "#2d3044",
+  "black": "#151620",
+  "brightBlack": "#4a5678",
+  "red": "#e04040",
+  "brightRed": "#d05050",
+  "green": "#3dd660",
+  "brightGreen": "#50d878",
+  "yellow": "#d8e070",
+  "brightYellow": "#d8d880",
+  "blue": "#a576e0",
+  "brightBlue": "#b890e0",
+  "purple": "#e85aa8",
+  "brightPurple": "#d870b0",
+  "cyan": "#6dd0e8",
+  "brightCyan": "#85d8e8",
+  "white": "#e8e8e0",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# Pink Candy Light
+[colors.primary]
+background = "#fafbfc"
+foreground = "#565869"
+
+[colors.cursor]
+cursor = "#ff1277"
+text = "#fafbfc"
+
+[colors.selection]
+background = "#fbe3ee"
+text = "#565869"
+
+[colors.normal]
+black = "#fafbfc"
+red = "#ff5c57"
+green = "#2dae58"
+yellow = "#c69613"
+blue = "#09a1ed"
+magenta = "#c75af3"
+cyan = "#27b0ac"
+white = "#565869"
+
+[colors.bright]
+black = "#8b8fa0"
+red = "#db3839"
+green = "#1e9347"
+yellow = "#a1790c"
+blue = "#1684c2"
+magenta = "#a853cb"
+cyan = "#288d8a"
+white = "#343545"

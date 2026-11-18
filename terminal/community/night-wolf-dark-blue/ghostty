@@ -1,0 +1,22 @@
+# Night Wolf (dark blue)
+palette = 0=#000000
+palette = 1=#ff7878
+palette = 2=#aae682
+palette = 3=#ffdc96
+palette = 4=#00b1ff
+palette = 5=#ff50ff
+palette = 6=#00dcdc
+palette = 7=#bdd2e7
+palette = 8=#5f82a5
+palette = 9=#ff7878
+palette = 10=#aae682
+palette = 11=#ffdc96
+palette = 12=#00b1ff
+palette = 13=#ff50ff
+palette = 14=#00dcdc
+palette = 15=#ffffff
+background = #101e2c
+foreground = #bdd2e7
+cursor-color = #ff50ff
+selection-background = #18364f
+selection-foreground = #bdd2e7

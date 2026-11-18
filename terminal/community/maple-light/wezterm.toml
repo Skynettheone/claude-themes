@@ -1,0 +1,13 @@
+[colors]
+foreground = "#475569"
+background = "#fffffe"
+cursor_bg = "#475569"
+cursor_border = "#475569"
+cursor_fg = "#fffffe"
+selection_bg = "#e1e7dc"
+selection_fg = "#475569"
+ansi = ["#333333", "#bd5151", "#547000", "#b26b1f", "#057d9e", "#726293", "#127d52", "#f3f2f2"]
+brights = ["#666666", "#bd5151", "#547000", "#b26b1f", "#057d9e", "#726293", "#127d52", "#ffffff"]
+
+[metadata]
+name = "Maple Light"

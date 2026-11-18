@@ -1,0 +1,22 @@
+# One Dark Modern
+palette = 0=#484f62
+palette = 1=#e76873
+palette = 2=#99cc74
+palette = 3=#d99c63
+palette = 4=#4aa5f0
+palette = 5=#c162de
+palette = 6=#52bdcc
+palette = 7=#e4e7ec
+palette = 8=#576177
+palette = 9=#ff7a85
+palette = 10=#b2e788
+palette = 11=#f4b172
+palette = 12=#4dc4ff
+palette = 13=#de73ff
+palette = 14=#4cd1e0
+palette = 15=#f2f2f2
+background = #282c34
+foreground = #abb2bf
+cursor-color = #9da5b4
+selection-background = #41454e
+selection-foreground = #abb2bf

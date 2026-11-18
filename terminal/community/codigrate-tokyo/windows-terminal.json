@@ -1,0 +1,23 @@
+{
+  "name": "Codigrate Tokyo",
+  "background": "#1a1f35",
+  "foreground": "#aeb2c3",
+  "cursorColor": "#939ed3",
+  "selectionBackground": "#5e3061",
+  "black": "#101320",
+  "brightBlack": "#40424d",
+  "red": "#cf5a56",
+  "brightRed": "#d97b78",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#d0a24e",
+  "brightYellow": "#d9b571",
+  "blue": "#4a93d0",
+  "brightBlue": "#6ea9d9",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5eaeb0",
+  "brightCyan": "#7ebec0",
+  "white": "#e0e0e0",
+  "brightWhite": "#e6e6e6"
+}

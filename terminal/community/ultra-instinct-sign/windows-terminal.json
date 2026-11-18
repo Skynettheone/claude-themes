@@ -1,0 +1,23 @@
+{
+  "name": "Ultra Instinct Sign",
+  "background": "#0d1017",
+  "foreground": "#dce0e5",
+  "cursorColor": "#00e5ff",
+  "selectionBackground": "#161e42",
+  "black": "#0d1017",
+  "brightBlack": "#606080",
+  "red": "#ff3366",
+  "brightRed": "#ff6688",
+  "green": "#00ff99",
+  "brightGreen": "#66ffaa",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffe082",
+  "blue": "#3d5afe",
+  "brightBlue": "#82b1ff",
+  "purple": "#aa00ff",
+  "brightPurple": "#ea80fc",
+  "cyan": "#00e5ff",
+  "brightCyan": "#80f0ff",
+  "white": "#dce0e5",
+  "brightWhite": "#ffffff"
+}

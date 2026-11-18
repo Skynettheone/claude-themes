@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Dark",
+  "background": "#1a1f28",
+  "foreground": "#f0f3f8",
+  "cursorColor": "#ffe050",
+  "selectionBackground": "#394456",
+  "black": "#1a1f28",
+  "brightBlack": "#6a7080",
+  "red": "#f65a5a",
+  "brightRed": "#ff7b7b",
+  "green": "#7bcf7b",
+  "brightGreen": "#a0d080",
+  "yellow": "#ffe050",
+  "brightYellow": "#ffd84d",
+  "blue": "#7b9cc8",
+  "brightBlue": "#a0b8d8",
+  "purple": "#7b5a78",
+  "brightPurple": "#a06ba0",
+  "cyan": "#5aafad",
+  "brightCyan": "#7bd1cf",
+  "white": "#d8dde5",
+  "brightWhite": "#f8e5a0"
+}

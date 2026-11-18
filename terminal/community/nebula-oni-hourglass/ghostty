@@ -1,0 +1,22 @@
+# Nebula Oni (Hourglass)
+palette = 0=#14151a
+palette = 1=#f22468
+palette = 2=#49f249
+palette = 3=#ffff00
+palette = 4=#7a36d9
+palette = 5=#b973ff
+palette = 6=#5991ff
+palette = 7=#d7dae0
+palette = 8=#5c6673
+palette = 9=#f22468
+palette = 10=#49f249
+palette = 11=#4db4ff
+palette = 12=#ffa740
+palette = 13=#ff66cc
+palette = 14=#ffff4d
+palette = 15=#f0f1f2
+background = #262a30
+foreground = #b4bbc8
+cursor-color = #49f249
+selection-background = #5f29ad
+selection-foreground = #b4bbc8

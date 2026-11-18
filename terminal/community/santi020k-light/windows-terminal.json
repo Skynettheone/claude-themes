@@ -1,0 +1,23 @@
+{
+  "name": "santi020k light",
+  "background": "#f0edf9",
+  "foreground": "#302e36",
+  "cursorColor": "#6319be",
+  "selectionBackground": "#c0a3e5",
+  "black": "#302e36",
+  "brightBlack": "#8c82a5",
+  "red": "#c0392b",
+  "brightRed": "#e05050",
+  "green": "#20823a",
+  "brightGreen": "#3cb858",
+  "yellow": "#c07a10",
+  "brightYellow": "#e09030",
+  "blue": "#2060c8",
+  "brightBlue": "#3878d8",
+  "purple": "#6319be",
+  "brightPurple": "#7730b8",
+  "cyan": "#1080a0",
+  "brightCyan": "#2098c0",
+  "white": "#403850",
+  "brightWhite": "#302e36"
+}

@@ -1,0 +1,22 @@
+# Vibrant Ink Positron
+palette = 0=#000000
+palette = 1=#ff73fd
+palette = 2=#a8ff60
+palette = 3=#66d9ef
+palette = 4=#aa4400
+palette = 5=#c586c0
+palette = 6=#a9a230
+palette = 7=#ffffff
+palette = 8=#333333
+palette = 9=#ff8ffd
+palette = 10=#b9ff80
+palette = 11=#85e1f2
+palette = 12=#bb6933
+palette = 13=#d19ecd
+palette = 14=#bab559
+palette = 15=#ffffff
+background = #000000
+foreground = #ffffff
+cursor-color = #ffff00
+selection-background = #403300
+selection-foreground = #ffffff

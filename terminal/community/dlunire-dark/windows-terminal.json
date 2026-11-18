@@ -1,0 +1,23 @@
+{
+  "name": "DLUnire Dark",
+  "background": "#010305",
+  "foreground": "#ffffff",
+  "cursorColor": "#38a9ff",
+  "selectionBackground": "#061324",
+  "black": "#010305",
+  "brightBlack": "#2a4050",
+  "red": "#ff0050",
+  "brightRed": "#ff5588",
+  "green": "#00ff00",
+  "brightGreen": "#00ff00",
+  "yellow": "#ffc600",
+  "brightYellow": "#ffe066",
+  "blue": "#003855",
+  "brightBlue": "#38a9ff",
+  "purple": "#f50057",
+  "brightPurple": "#ff2a85",
+  "cyan": "#00ffcc",
+  "brightCyan": "#70c8ff",
+  "white": "#e0f8ff",
+  "brightWhite": "#ffffff"
+}

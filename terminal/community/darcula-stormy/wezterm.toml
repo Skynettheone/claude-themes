@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a9b7c6"
+background = "#232525"
+cursor_bg = "#a9b7c6"
+cursor_border = "#a9b7c6"
+cursor_fg = "#232525"
+selection_bg = "#444a4d"
+selection_fg = "#a9b7c6"
+ansi = ["#151616", "#f14c4c", "#cc666e", "#719dbe", "#555555", "#c586c0", "#905e62", "#a9b7c6"]
+brights = ["#444545", "#f47070", "#d6858b", "#8db1cb", "#777777", "#d19ecd", "#a67e81", "#bac5d1"]
+
+[metadata]
+name = "Darcula Stormy"

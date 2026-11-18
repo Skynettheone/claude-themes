@@ -1,0 +1,23 @@
+{
+  "name": "Sweet Dracula Monokai",
+  "background": "#161925",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#66d9ef",
+  "selectionBackground": "#44475a",
+  "black": "#666666",
+  "brightBlack": "#6272a4",
+  "red": "#fd971f",
+  "brightRed": "#ff5555",
+  "green": "#a6e22e",
+  "brightGreen": "#50fa7b",
+  "yellow": "#e6db74",
+  "brightYellow": "#f1fa8c",
+  "blue": "#ae81ff",
+  "brightBlue": "#bd93f9",
+  "purple": "#f92672",
+  "brightPurple": "#ff79c6",
+  "cyan": "#66d9ef",
+  "brightCyan": "#8be9fd",
+  "white": "#e3e3dd",
+  "brightWhite": "#f8f8f2"
+}

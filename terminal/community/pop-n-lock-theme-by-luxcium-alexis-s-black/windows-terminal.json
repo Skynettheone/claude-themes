@@ -1,0 +1,23 @@
+{
+  "name": "Pop N' Lock Theme by Luxcium Alexis's Black",
+  "background": "#1e1e1e",
+  "foreground": "#c4bdb5",
+  "cursorColor": "#c02030",
+  "selectionBackground": "#261e45",
+  "black": "#201020",
+  "brightBlack": "#928374",
+  "red": "#cc241d",
+  "brightRed": "#f42c3e",
+  "green": "#98971a",
+  "brightGreen": "#b5c033",
+  "yellow": "#e7a931",
+  "brightYellow": "#fabe2f",
+  "blue": "#458588",
+  "brightBlue": "#99c6ca",
+  "purple": "#b16286",
+  "brightPurple": "#d66282",
+  "cyan": "#689e6a",
+  "brightCyan": "#8ae180",
+  "white": "#c0b0a0",
+  "brightWhite": "#ddccaa"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Nebula Oni (Hourglass)",
+  "background": "#262a30",
+  "foreground": "#b4bbc8",
+  "cursorColor": "#49f249",
+  "selectionBackground": "#5f29ad",
+  "black": "#14151a",
+  "brightBlack": "#5c6673",
+  "red": "#f22468",
+  "brightRed": "#f22468",
+  "green": "#49f249",
+  "brightGreen": "#49f249",
+  "yellow": "#ffff00",
+  "brightYellow": "#4db4ff",
+  "blue": "#7a36d9",
+  "brightBlue": "#ffa740",
+  "purple": "#b973ff",
+  "brightPurple": "#ff66cc",
+  "cyan": "#5991ff",
+  "brightCyan": "#ffff4d",
+  "white": "#d7dae0",
+  "brightWhite": "#f0f1f2"
+}

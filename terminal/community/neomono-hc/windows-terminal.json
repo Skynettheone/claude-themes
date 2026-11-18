@@ -1,0 +1,23 @@
+{
+  "name": "Neomono HC",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#1f1f1f",
+  "black": "#000000",
+  "brightBlack": "#a0b0cc",
+  "red": "#ff7878",
+  "brightRed": "#ff6e6e",
+  "green": "#7dff9c",
+  "brightGreen": "#69ff94",
+  "yellow": "#f8ffb0",
+  "brightYellow": "#ffffa5",
+  "blue": "#d4a8ff",
+  "brightBlue": "#d6acff",
+  "purple": "#ff9ad6",
+  "brightPurple": "#ff92df",
+  "cyan": "#a8f2ff",
+  "brightCyan": "#a4ffff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

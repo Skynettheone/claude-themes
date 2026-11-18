@@ -1,0 +1,13 @@
+[colors]
+foreground = "#595959"
+background = "#e3e2ec"
+cursor_bg = "#595959"
+cursor_border = "#595959"
+cursor_fg = "#e3e2ec"
+selection_bg = "#d8d8db"
+selection_fg = "#595959"
+ansi = ["#474747", "#f14c4c", "#73c991", "#cca700", "#acabb3", "#c586c0", "#90baa2", "#aaaab1"]
+brights = ["#393939", "#c13d3d", "#5ca174", "#a38600", "#8a898f", "#9e6b9a", "#739582", "#88888e"]
+
+[metadata]
+name = "Spinel Light"

@@ -1,0 +1,32 @@
+# Dracula Light
+[colors.primary]
+background = "#f4f4f9"
+foreground = "#404040"
+
+[colors.cursor]
+cursor = "#404040"
+text = "#f4f4f9"
+
+[colors.selection]
+background = "#cfd2e3"
+text = "#404040"
+
+[colors.normal]
+black = "#e6e6eb"
+red = "#e45649"
+green = "#008000"
+yellow = "#a8a800"
+blue = "#9c66e8"
+magenta = "#ff9ed4"
+cyan = "#00c1ec"
+white = "#404040"
+
+[colors.bright]
+black = "#8a8f9e"
+red = "#d16969"
+green = "#6a9955"
+yellow = "#d7af00"
+blue = "#d6acff"
+magenta = "#ff92df"
+cyan = "#a4ffff"
+white = "#282a36"

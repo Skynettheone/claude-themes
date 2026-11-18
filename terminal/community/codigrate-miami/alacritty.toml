@@ -1,0 +1,32 @@
+# Codigrate Miami
+[colors.primary]
+background = "#33121d"
+foreground = "#d5c6ce"
+
+[colors.cursor]
+cursor = "#e17cbf"
+text = "#33121d"
+
+[colors.selection]
+background = "#5d224d"
+text = "#d5c6ce"
+
+[colors.normal]
+black = "#1f0b11"
+red = "#ec5b54"
+green = "#73c991"
+yellow = "#e6b250"
+blue = "#53a5dc"
+magenta = "#c586c0"
+cyan = "#63b7b6"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#4c3c41"
+red = "#f07c76"
+green = "#8fd4a7"
+yellow = "#ebc173"
+blue = "#75b7e3"
+magenta = "#d19ecd"
+cyan = "#82c5c5"
+white = "#e6e6e6"

@@ -1,0 +1,23 @@
+{
+  "name": "YaMa theme dark",
+  "background": "#0a0f14",
+  "foreground": "#e2e8f0",
+  "cursorColor": "#60a5fa",
+  "selectionBackground": "#162c4d",
+  "black": "#1e293b",
+  "brightBlack": "#475569",
+  "red": "#f87171",
+  "brightRed": "#f87171",
+  "green": "#34d399",
+  "brightGreen": "#34d399",
+  "yellow": "#fbbf24",
+  "brightYellow": "#fbbf24",
+  "blue": "#60a5fa",
+  "brightBlue": "#60a5fa",
+  "purple": "#a78bfa",
+  "brightPurple": "#c084fc",
+  "cyan": "#2dd4bf",
+  "brightCyan": "#2dd4bf",
+  "white": "#94a3b8",
+  "brightWhite": "#e2e8f0"
+}

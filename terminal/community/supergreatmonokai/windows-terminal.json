@@ -1,0 +1,23 @@
+{
+  "name": "SuperGreatMonokai",
+  "background": "#121212",
+  "foreground": "#ececec",
+  "cursorColor": "#ececec",
+  "selectionBackground": "#571552",
+  "black": "#000000",
+  "brightBlack": "#666666",
+  "red": "#ac1400",
+  "brightRed": "#ff0000",
+  "green": "#00a500",
+  "brightGreen": "#07d800",
+  "yellow": "#ffd700",
+  "brightYellow": "#ffff00",
+  "blue": "#0050b2",
+  "brightBlue": "#005aff",
+  "purple": "#b300b3",
+  "brightPurple": "#ff00ff",
+  "cyan": "#03a5b2",
+  "brightCyan": "#03e5e6",
+  "white": "#d3d3d3",
+  "brightWhite": "#ffffff"
+}

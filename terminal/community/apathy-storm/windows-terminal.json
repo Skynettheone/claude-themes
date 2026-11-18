@@ -1,0 +1,23 @@
+{
+  "name": "apathy /// storm",
+  "background": "#020304",
+  "foreground": "#626274",
+  "cursorColor": "#d0d1d5",
+  "selectionBackground": "#191e2e",
+  "black": "#2a3248",
+  "brightBlack": "#394258",
+  "red": "#ff00af",
+  "brightRed": "#ff7f87",
+  "green": "#d6eb7a",
+  "brightGreen": "#d7f2a6",
+  "yellow": "#ffdb67",
+  "brightYellow": "#ffe082",
+  "blue": "#ac82ff",
+  "brightBlue": "#9ec3ff",
+  "purple": "#a696e9",
+  "brightPurple": "#dda4ff",
+  "cyan": "#80d3c4",
+  "brightCyan": "#a3eeff",
+  "white": "#d5d7de",
+  "brightWhite": "#ffffff"
+}

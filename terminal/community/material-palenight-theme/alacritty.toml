@@ -1,0 +1,32 @@
+# Material Palenight Theme
+[colors.primary]
+background = "#292d3e"
+foreground = "#babed8"
+
+[colors.cursor]
+cursor = "#ffcb6b"
+text = "#292d3e"
+
+[colors.selection]
+background = "#404663"
+text = "#babed8"
+
+[colors.normal]
+black = "#000000"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#676e95"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"

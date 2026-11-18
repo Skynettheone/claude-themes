@@ -1,0 +1,32 @@
+# Retroscope
+[colors.primary]
+background = "#1d1b19"
+foreground = "#c9b19f"
+
+[colors.cursor]
+cursor = "#f75123"
+text = "#1d1b19"
+
+[colors.selection]
+background = "#4b3e30"
+text = "#c9b19f"
+
+[colors.normal]
+black = "#1d1b19"
+red = "#f75123"
+green = "#adb26b"
+yellow = "#d29834"
+blue = "#789bb9"
+magenta = "#ad74ee"
+cyan = "#89aea3"
+white = "#c9b19f"
+
+[colors.bright]
+black = "#756356"
+red = "#e87c7d"
+green = "#cfd779"
+yellow = "#f5bd3a"
+blue = "#8c9caa"
+magenta = "#c79dd7"
+cyan = "#a5b6b1"
+white = "#ffcb93"

@@ -1,0 +1,23 @@
+{
+  "name": "Fluent Oled",
+  "background": "#000000",
+  "foreground": "#c9d1d9",
+  "cursorColor": "#c9d1d9",
+  "selectionBackground": "#191a1b",
+  "black": "#0d1117",
+  "brightBlack": "#6e7681",
+  "red": "#ff7b72",
+  "brightRed": "#ffa198",
+  "green": "#3fb950",
+  "brightGreen": "#56d364",
+  "yellow": "#d29922",
+  "brightYellow": "#e3b341",
+  "blue": "#58a6ff",
+  "brightBlue": "#79c0ff",
+  "purple": "#bc8cff",
+  "brightPurple": "#d2a8ff",
+  "cyan": "#39d2c0",
+  "brightCyan": "#56d4dd",
+  "white": "#c9d1d9",
+  "brightWhite": "#f0f6fc"
+}

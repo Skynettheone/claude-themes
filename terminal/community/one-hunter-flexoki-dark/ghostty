@@ -1,0 +1,22 @@
+# One Hunter Flexoki Dark
+palette = 0=#100f0f
+palette = 1=#af3029
+palette = 2=#66800b
+palette = 3=#ad8301
+palette = 4=#4385be
+palette = 5=#a02f6f
+palette = 6=#24837b
+palette = 7=#cecdc3
+palette = 8=#343331
+palette = 9=#d14d41
+palette = 10=#879a39
+palette = 11=#d0a215
+palette = 12=#4385be
+palette = 13=#ce5d97
+palette = 14=#3aa99f
+palette = 15=#cecdc3
+background = #1c1b1a
+foreground = #cecdc3
+cursor-color = #cecdc3
+selection-background = #403e3c
+selection-foreground = #cecdc3

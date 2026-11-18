@@ -1,0 +1,23 @@
+{
+  "name": "Aether Light",
+  "background": "#ebe2d4",
+  "foreground": "#413a33",
+  "cursorColor": "#4c5670",
+  "selectionBackground": "#dcd0b8",
+  "black": "#413a33",
+  "brightBlack": "#7a6f62",
+  "red": "#a84a49",
+  "brightRed": "#c96b6a",
+  "green": "#457156",
+  "brightGreen": "#639176",
+  "yellow": "#8e5c39",
+  "brightYellow": "#bd8352",
+  "blue": "#4a6a8a",
+  "brightBlue": "#6484a4",
+  "purple": "#855a7e",
+  "brightPurple": "#a5789d",
+  "cyan": "#387070",
+  "brightCyan": "#569494",
+  "white": "#ebe2d4",
+  "brightWhite": "#f4ede3"
+}

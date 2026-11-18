@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aeb6cf"
+background = "#1d1d2c"
+cursor_bg = "#a5acbd"
+cursor_border = "#a5acbd"
+cursor_fg = "#1d1d2c"
+selection_bg = "#3b3c4e"
+selection_fg = "#aeb6cf"
+ansi = ["#45475a", "#d47b95", "#95ce8f", "#d6c08f", "#789cd6", "#cfa0c2", "#81c4bc", "#a6adc8"]
+brights = ["#585b70", "#e27894", "#89d88b", "#e4cc8c", "#6796e2", "#e6a3d1", "#6bd7ca", "#bac2de"]
+
+[metadata]
+name = "Calmppuccin Mocha"

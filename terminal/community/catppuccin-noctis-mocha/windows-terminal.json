@@ -1,0 +1,23 @@
+{
+  "name": "Catppuccin Noctis Mocha",
+  "background": "#181825",
+  "foreground": "#cdd6f4",
+  "cursorColor": "#f9e2af",
+  "selectionBackground": "#585b70",
+  "black": "#181825",
+  "brightBlack": "#585b70",
+  "red": "#f38ba8",
+  "brightRed": "#f38ba8",
+  "green": "#a6e3a1",
+  "brightGreen": "#a6e3a1",
+  "yellow": "#f9e2af",
+  "brightYellow": "#f9e2af",
+  "blue": "#89b4fa",
+  "brightBlue": "#89b4fa",
+  "purple": "#cba6f7",
+  "brightPurple": "#cba6f7",
+  "cyan": "#89dceb",
+  "brightCyan": "#89dceb",
+  "white": "#cdd6f4",
+  "brightWhite": "#cdd6f4"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2e2d3a"
+background = "#f2f1f8"
+cursor_bg = "#2e2d3a"
+cursor_border = "#2e2d3a"
+cursor_fg = "#f2f1f8"
+selection_bg = "#b4b1c2"
+selection_fg = "#2e2d3a"
+ansi = ["#e2e0ed", "#c04a5a", "#3d9a6e", "#9a8a2e", "#4a6fa5", "#6b5bd4", "#2d9cdb", "#2e2d3a"]
+brights = ["#9a96b0", "#d04a62", "#4aaf78", "#b09a38", "#5a82b8", "#7b6be0", "#38a8d8", "#f7f6fb"]
+
+[metadata]
+name = "Nebula Aura Light"

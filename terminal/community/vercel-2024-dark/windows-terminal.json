@@ -1,0 +1,23 @@
+{
+  "name": "Vercel 2024 Dark",
+  "background": "#000000",
+  "foreground": "#ededed",
+  "cursorColor": "#ededed",
+  "selectionBackground": "#2f2f2f",
+  "black": "#000000",
+  "brightBlack": "#333333",
+  "red": "#d14d41",
+  "brightRed": "#da7167",
+  "green": "#00ca51",
+  "brightGreen": "#33d574",
+  "yellow": "#e5b800",
+  "brightYellow": "#eac633",
+  "blue": "#47a8ff",
+  "brightBlue": "#6cb9ff",
+  "purple": "#4cc0ba",
+  "brightPurple": "#70cdc8",
+  "cyan": "#4cc0ba",
+  "brightCyan": "#70cdc8",
+  "white": "#ededed",
+  "brightWhite": "#f1f1f1"
+}

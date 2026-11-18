@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#bfbfbf"
+selection_fg = "#000000"
+ansi = ["#000000", "#ff0080", "#73c991", "#f4c82d", "#134a8e", "#c586c0", "#438a90", "#bfbfbf"]
+brights = ["#000000", "#cc0066", "#5ca174", "#c3a024", "#0f3b72", "#9e6b9a", "#366e73", "#999999"]
+
+[metadata]
+name = "Eclipse Light"

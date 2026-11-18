@@ -1,0 +1,32 @@
+# Pop Dark
+[colors.primary]
+background = "#3f3b39"
+foreground = "#dedede"
+
+[colors.cursor]
+cursor = "#dedede"
+text = "#3f3b39"
+
+[colors.selection]
+background = "#00616f"
+text = "#dedede"
+
+[colors.normal]
+black = "#111111"
+red = "#f15d22"
+green = "#73c48f"
+yellow = "#faa41a"
+blue = "#3f51b5"
+magenta = "#9c27b0"
+cyan = "#48b9c7"
+white = "#dedede"
+
+[colors.bright]
+black = "#574f4a"
+red = "#cb4b16"
+green = "#574e4a"
+yellow = "#657b83"
+blue = "#839496"
+magenta = "#6c71c4"
+cyan = "#93a1a1"
+white = "#d3d0d0"

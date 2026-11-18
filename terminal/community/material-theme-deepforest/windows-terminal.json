@@ -1,0 +1,23 @@
+{
+  "name": "Material Theme Deepforest",
+  "background": "#141f1d",
+  "foreground": "#c2edd3",
+  "cursorColor": "#ffcb6b",
+  "selectionBackground": "#314e3c",
+  "black": "#000000",
+  "brightBlack": "#476352",
+  "red": "#f07178",
+  "brightRed": "#f07178",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#6fa0de",
+  "brightBlue": "#6fa0de",
+  "purple": "#a68dcd",
+  "brightPurple": "#a68dcd",
+  "cyan": "#74c9de",
+  "brightCyan": "#74c9de",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

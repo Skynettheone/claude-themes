@@ -1,0 +1,22 @@
+# No Pixie Burgundy Dark
+palette = 0=#3d0e16
+palette = 1=#f65a5a
+palette = 2=#8fbb6b
+palette = 3=#e8a34a
+palette = 4=#7b85c0
+palette = 5=#a8455f
+palette = 6=#5fa89a
+palette = 7=#e5d6d2
+palette = 8=#7a6870
+palette = 9=#ff7b7b
+palette = 10=#abcf8f
+palette = 11=#f5b860
+palette = 12=#a0acd8
+palette = 13=#d4708a
+palette = 14=#a8d4b8
+palette = 15=#f5dca0
+background = #3d0e16
+foreground = #f5ece8
+cursor-color = #e8a34a
+selection-background = #662f3a
+selection-foreground = #f5ece8

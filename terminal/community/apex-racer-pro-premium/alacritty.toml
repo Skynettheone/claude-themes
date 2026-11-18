@@ -1,0 +1,32 @@
+# Apex Racer Pro Premium
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffd700"
+text = "#0a0a0a"
+
+[colors.selection]
+background = "#3f0707"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#dc0000"
+green = "#00ff00"
+yellow = "#ffd700"
+blue = "#0080ff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#666666"
+red = "#ff3333"
+green = "#00ff88"
+yellow = "#ffee00"
+blue = "#66a3ff"
+magenta = "#ff66ff"
+cyan = "#66ffff"
+white = "#ffffff"

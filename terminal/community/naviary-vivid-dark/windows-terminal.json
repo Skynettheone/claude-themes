@@ -1,0 +1,23 @@
+{
+  "name": "Naviary Vivid Dark",
+  "background": "#20242d",
+  "foreground": "#e6f0ff",
+  "cursorColor": "#ffd133",
+  "selectionBackground": "#7a431f",
+  "black": "#7b8494",
+  "brightBlack": "#a6b2c8",
+  "red": "#ff4d6d",
+  "brightRed": "#ff7a93",
+  "green": "#5eead4",
+  "brightGreen": "#8ef6e4",
+  "yellow": "#ffd133",
+  "brightYellow": "#ffd75a",
+  "blue": "#4fc1ff",
+  "brightBlue": "#9dcdff",
+  "purple": "#ff6fcf",
+  "brightPurple": "#ff9ddf",
+  "cyan": "#80d8ff",
+  "brightCyan": "#b4eaff",
+  "white": "#e6f0ff",
+  "brightWhite": "#ffffff"
+}

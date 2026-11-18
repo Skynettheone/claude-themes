@@ -1,0 +1,32 @@
+# Esmerald Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#3d4249"
+text = "#ffffff"
+
+[colors.selection]
+background = "#dde5ff"
+text = "#000000"
+
+[colors.normal]
+black = "#333e4f"
+red = "#d03941"
+green = "#1cb978"
+yellow = "#ffb005"
+blue = "#15518a"
+magenta = "#6f4cde"
+cyan = "#0075a2"
+white = "#000000"
+
+[colors.bright]
+black = "#315ea1"
+red = "#a52430"
+green = "#00522f"
+yellow = "#ff5405"
+blue = "#2870b3"
+magenta = "#4d21bb"
+cyan = "#00607e"
+white = "#29303b"

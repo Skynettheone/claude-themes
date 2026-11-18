@@ -1,0 +1,23 @@
+{
+  "name": "Celadon Theme",
+  "background": "#1b2222",
+  "foreground": "#cedddd",
+  "cursorColor": "#75c2b3",
+  "selectionBackground": "#38615b",
+  "black": "#1b2222",
+  "brightBlack": "#494e4e",
+  "red": "#e66e6e",
+  "brightRed": "#eb8b8b",
+  "green": "#b4e380",
+  "brightGreen": "#c3e999",
+  "yellow": "#c1b374",
+  "brightYellow": "#c1b374",
+  "blue": "#62abe3",
+  "brightBlue": "#81bce9",
+  "purple": "#8c74a8",
+  "brightPurple": "#a390b9",
+  "cyan": "#509fb3",
+  "brightCyan": "#73b2c2",
+  "white": "#cedddd",
+  "brightWhite": "#d8e4e4"
+}

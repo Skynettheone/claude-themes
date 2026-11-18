@@ -1,0 +1,22 @@
+# MacOS Modern Dark - Xcode Default
+palette = 0=#161619
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#4f4e53
+palette = 5=#c586c0
+palette = 6=#618c72
+palette = 7=#ffffff
+palette = 8=#454547
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#727175
+palette = 13=#d19ecd
+palette = 14=#81a38e
+palette = 15=#ffffff
+background = #242529
+foreground = #ffffff
+cursor-color = #ffffff
+selection-background = #444444
+selection-foreground = #ffffff

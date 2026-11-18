@@ -1,0 +1,22 @@
+# WebStorm New Dark
+palette = 0=#121314
+palette = 1=#f14c4c
+palette = 2=#629755
+palette = 3=#6897bb
+palette = 4=#6a9bfa
+palette = 5=#c586c0
+palette = 6=#6699a8
+palette = 7=#bcbec3
+palette = 8=#414243
+palette = 9=#f47070
+palette = 10=#81ac77
+palette = 11=#86acc9
+palette = 12=#88affb
+palette = 13=#d19ecd
+palette = 14=#85adb9
+palette = 15=#c9cbcf
+background = #1e1f22
+foreground = #bcbec3
+cursor-color = #bcbec3
+selection-background = #214283
+selection-foreground = #bcbec3

@@ -1,0 +1,32 @@
+# VLight
+[colors.primary]
+background = "#f0f0f0"
+foreground = "#403f53"
+
+[colors.cursor]
+cursor = "#90a7b2"
+text = "#f0f0f0"
+
+[colors.selection]
+background = "#e0e0e0"
+text = "#403f53"
+
+[colors.normal]
+black = "#403f53"
+red = "#ca1243"
+green = "#107833"
+yellow = "#e0af02"
+blue = "#0950de"
+magenta = "#9f00bd"
+cyan = "#107874"
+white = "#f0f0f0"
+
+[colors.bright]
+black = "#403f53"
+red = "#de3d3b"
+green = "#188d3f"
+yellow = "#f2a60d"
+blue = "#5871ef"
+magenta = "#d6438a"
+cyan = "#107874"
+white = "#f0f0f0"

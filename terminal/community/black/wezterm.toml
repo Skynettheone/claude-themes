@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfd4e1"
+background = "#000000"
+cursor_bg = "#f0f3bd"
+cursor_border = "#f0f3bd"
+cursor_fg = "#000000"
+selection_bg = "#353535"
+selection_fg = "#bfd4e1"
+ansi = ["#000000", "#d97397", "#caffbf", "#9bf6ff", "#f0f3bd", "#c586c0", "#ddf9be", "#bfd4e1"]
+brights = ["#333333", "#e18fac", "#d5ffcc", "#aff8ff", "#f3f5ca", "#d19ecd", "#e4facb", "#ccdde7"]
+
+[metadata]
+name = "Black"

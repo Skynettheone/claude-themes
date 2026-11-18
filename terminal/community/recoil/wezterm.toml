@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4e2c8"
+background = "#050d14"
+cursor_bg = "#f2f1ee"
+cursor_border = "#f2f1ee"
+cursor_fg = "#050d14"
+selection_bg = "#319a88"
+selection_fg = "#e4e2c8"
+ansi = ["#8f99a3", "#fd7c68", "#3bf7b8", "#f3d87f", "#8bcefd", "#c69efa", "#6bfaf0", "#d8d2c0"]
+brights = ["#b3bdc7", "#fe9a8b", "#a3f5d4", "#fde8aa", "#c2e5fa", "#e0b4fe", "#a2f3f6", "#f2f1ee"]
+
+[metadata]
+name = "Recoil"

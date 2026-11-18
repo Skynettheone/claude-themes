@@ -1,0 +1,23 @@
+{
+  "name": "Ember High Contrast (orange)",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#3924be",
+  "black": "#8f8f8f",
+  "brightBlack": "#8f8f8f",
+  "red": "#f43f1a",
+  "brightRed": "#f43f1a",
+  "green": "#98d800",
+  "brightGreen": "#98d800",
+  "yellow": "#f9b031",
+  "brightYellow": "#f9b031",
+  "blue": "#5ccaef",
+  "brightBlue": "#5ccaef",
+  "purple": "#f57f00",
+  "brightPurple": "#f57f00",
+  "cyan": "#a57fff",
+  "brightCyan": "#a57fff",
+  "white": "#f1f1f1",
+  "brightWhite": "#f1f1f1"
+}

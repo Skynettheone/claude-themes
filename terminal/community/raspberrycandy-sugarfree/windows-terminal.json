@@ -1,0 +1,23 @@
+{
+  "name": "raspberryCandy - sugarFree",
+  "background": "#f6f6f6",
+  "foreground": "#5d08e5",
+  "cursorColor": "#5d08e5",
+  "selectionBackground": "#d0baf2",
+  "black": "#4a06b7",
+  "brightBlack": "#3b0592",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#f6f6f6",
+  "brightBlue": "#c5c5c5",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#b4e0c4",
+  "brightCyan": "#90b39d",
+  "white": "#b8b8b8",
+  "brightWhite": "#939393"
+}

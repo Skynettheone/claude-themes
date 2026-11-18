@@ -1,0 +1,23 @@
+{
+  "name": "Lilac",
+  "background": "#000000",
+  "foreground": "#e0ceed",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#42225b",
+  "black": "#151217",
+  "brightBlack": "#3b3442",
+  "red": "#ba0e2e",
+  "brightRed": "#f03e5f",
+  "green": "#a29dfa",
+  "brightGreen": "#fefeff",
+  "yellow": "#b657ff",
+  "brightYellow": "#e2bdff",
+  "blue": "#f5b0ef",
+  "brightBlue": "#ffffff",
+  "purple": "#8e6da6",
+  "brightPurple": "#bfaccd",
+  "cyan": "#8e69c9",
+  "brightCyan": "#c7b4e4",
+  "white": "#ece1f4",
+  "brightWhite": "#ffffff"
+}

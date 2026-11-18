@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4e4e7"
+background = "#131315"
+cursor_bg = "#f79b2d"
+cursor_border = "#f79b2d"
+cursor_fg = "#131315"
+selection_bg = "#272729"
+selection_fg = "#e4e4e7"
+ansi = ["#18181b", "#e5615e", "#5bbe71", "#e39e5a", "#e0bc61", "#5bb4e5", "#e37bb2", "#d4d4d8"]
+brights = ["#52525c", "#eb7671", "#72c682", "#e7aa70", "#e4c477", "#72bde9", "#e88bbb", "#ffffff"]
+
+[metadata]
+name = "Umbre"

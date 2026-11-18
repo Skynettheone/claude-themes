@@ -1,0 +1,23 @@
+{
+  "name": "Esmerald Light",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#3d4249",
+  "selectionBackground": "#dde5ff",
+  "black": "#333e4f",
+  "brightBlack": "#315ea1",
+  "red": "#d03941",
+  "brightRed": "#a52430",
+  "green": "#1cb978",
+  "brightGreen": "#00522f",
+  "yellow": "#ffb005",
+  "brightYellow": "#ff5405",
+  "blue": "#15518a",
+  "brightBlue": "#2870b3",
+  "purple": "#6f4cde",
+  "brightPurple": "#4d21bb",
+  "cyan": "#0075a2",
+  "brightCyan": "#00607e",
+  "white": "#000000",
+  "brightWhite": "#29303b"
+}

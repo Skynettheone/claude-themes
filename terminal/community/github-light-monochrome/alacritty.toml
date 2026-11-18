@@ -1,0 +1,32 @@
+# GitHub Light Monochrome
+[colors.primary]
+background = "#ffffff"
+foreground = "#586069"
+
+[colors.cursor]
+cursor = "#044289"
+text = "#ffffff"
+
+[colors.selection]
+background = "#dae9f9"
+text = "#586069"
+
+[colors.normal]
+black = "#1d2125"
+red = "#cb2431"
+green = "#28a745"
+yellow = "#005cc5"
+blue = "#0366d6"
+magenta = "#c586c0"
+cyan = "#16868e"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#171a1e"
+red = "#a21d27"
+green = "#208637"
+yellow = "#004a9e"
+blue = "#0252ab"
+magenta = "#9e6b9a"
+cyan = "#126b72"
+white = "#999999"

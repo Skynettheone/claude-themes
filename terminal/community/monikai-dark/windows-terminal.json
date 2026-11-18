@@ -1,0 +1,23 @@
+{
+  "name": "Monikai Dark",
+  "background": "#221f22",
+  "foreground": "#fcfcfa",
+  "cursorColor": "#ffd866",
+  "selectionBackground": "#384e54",
+  "black": "#221f22",
+  "brightBlack": "#727072",
+  "red": "#ff6188",
+  "brightRed": "#ff6188",
+  "green": "#a9dc76",
+  "brightGreen": "#a9dc76",
+  "yellow": "#ffd866",
+  "brightYellow": "#ffd866",
+  "blue": "#78dce8",
+  "brightBlue": "#78dce8",
+  "purple": "#ab9df2",
+  "brightPurple": "#ab9df2",
+  "cyan": "#78dce8",
+  "brightCyan": "#78dce8",
+  "white": "#fcfcfa",
+  "brightWhite": "#fcfcfa"
+}

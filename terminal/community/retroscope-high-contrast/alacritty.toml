@@ -1,0 +1,32 @@
+# Retroscope High Contrast
+[colors.primary]
+background = "#12100e"
+foreground = "#c8b7a8"
+
+[colors.cursor]
+cursor = "#ff7445"
+text = "#12100e"
+
+[colors.selection]
+background = "#433528"
+text = "#c8b7a8"
+
+[colors.normal]
+black = "#12100e"
+red = "#ff7445"
+green = "#c1c673"
+yellow = "#d29834"
+blue = "#80a3c1"
+magenta = "#bd83ff"
+cyan = "#89aea3"
+white = "#c8b7a8"
+
+[colors.bright]
+black = "#8d7a6d"
+red = "#f58288"
+green = "#cfd779"
+yellow = "#f1c13c"
+blue = "#91a1af"
+magenta = "#c79dd7"
+cyan = "#a5b6b1"
+white = "#ffcc9e"

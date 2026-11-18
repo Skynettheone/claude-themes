@@ -1,0 +1,22 @@
+# Retroscope High Contrast
+palette = 0=#12100e
+palette = 1=#ff7445
+palette = 2=#c1c673
+palette = 3=#d29834
+palette = 4=#80a3c1
+palette = 5=#bd83ff
+palette = 6=#89aea3
+palette = 7=#c8b7a8
+palette = 8=#8d7a6d
+palette = 9=#f58288
+palette = 10=#cfd779
+palette = 11=#f1c13c
+palette = 12=#91a1af
+palette = 13=#c79dd7
+palette = 14=#a5b6b1
+palette = 15=#ffcc9e
+background = #12100e
+foreground = #c8b7a8
+cursor-color = #ff7445
+selection-background = #433528
+selection-foreground = #c8b7a8

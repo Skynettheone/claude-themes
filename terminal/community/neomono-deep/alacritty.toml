@@ -1,0 +1,32 @@
+# Neomono Deep
+[colors.primary]
+background = "#1a1c29"
+foreground = "#e8e8e0"
+
+[colors.cursor]
+cursor = "#e8e8e0"
+text = "#1a1c29"
+
+[colors.selection]
+background = "#2d3044"
+text = "#e8e8e0"
+
+[colors.normal]
+black = "#151620"
+red = "#e04040"
+green = "#3dd660"
+yellow = "#d8e070"
+blue = "#a576e0"
+magenta = "#e85aa8"
+cyan = "#6dd0e8"
+white = "#e8e8e0"
+
+[colors.bright]
+black = "#4a5678"
+red = "#d05050"
+green = "#50d878"
+yellow = "#d8d880"
+blue = "#b890e0"
+magenta = "#d870b0"
+cyan = "#85d8e8"
+white = "#ffffff"

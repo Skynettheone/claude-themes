@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a4afbd"
+background = "#171f2b"
+cursor_bg = "#c8aaff"
+cursor_border = "#c8aaff"
+cursor_fg = "#171f2b"
+selection_bg = "#1f367b"
+selection_fg = "#a4afbd"
+ansi = ["#738295", "#f76769", "#17b877", "#ffa23e", "#708fff", "#a87ffb", "#25a6e9", "#a4afbd"]
+brights = ["#8b98a9", "#fc8f8e", "#66ce98", "#ffc26e", "#a2b6ff", "#c8aaff", "#71c2ee", "#fafbfe"]
+
+[metadata]
+name = "Monospace Dark"

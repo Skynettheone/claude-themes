@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6d9de"
+background = "#111316"
+cursor_bg = "#4d9cf0"
+cursor_border = "#4d9cf0"
+cursor_fg = "#111316"
+selection_bg = "#2c3f56"
+selection_fg = "#d6d9de"
+ansi = ["#16181c", "#e5636e", "#98c379", "#e5c07b", "#5eb0ef", "#d18fc0", "#56b6c2", "#a0a6ae"]
+brights = ["#4c525b", "#f0938c", "#b5d99c", "#f0d49a", "#8ac9f7", "#e3adcf", "#7fd0d9", "#e4e7eb"]
+
+[metadata]
+name = "Aether Dark"

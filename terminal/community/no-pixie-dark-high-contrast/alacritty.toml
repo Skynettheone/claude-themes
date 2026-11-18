@@ -1,0 +1,32 @@
+# No Pixie Dark High Contrast
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffff00"
+text = "#000000"
+
+[colors.selection]
+background = "#0060b0"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#c00000"
+green = "#00c000"
+yellow = "#c0c000"
+blue = "#4080ff"
+magenta = "#c000c0"
+cyan = "#00c0c0"
+white = "#c0c0c0"
+
+[colors.bright]
+black = "#808080"
+red = "#ff4444"
+green = "#00ff00"
+yellow = "#ffff00"
+blue = "#80c8ff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#ffffff"

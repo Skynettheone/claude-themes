@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4a2c21"
+background = "#fff7f2"
+cursor_bg = "#ad5e2c"
+cursor_border = "#ad5e2c"
+cursor_fg = "#fff7f2"
+selection_bg = "#c2d8d3"
+selection_fg = "#4a2c21"
+ansi = ["#4a2c21", "#b54545", "#3f8a55", "#a77000", "#0d7c77", "#0d7c77", "#ad5e2c", "#fff7f2"]
+brights = ["#8d6c5e", "#b54545", "#3f8a55", "#a77000", "#0d7c77", "#0d7c77", "#c76b31", "#4a2c21"]
+
+[metadata]
+name = "Vesper Light"

@@ -1,0 +1,23 @@
+{
+  "name": "Dark (Lynx Theme)",
+  "background": "#060806",
+  "foreground": "#c8dcd0",
+  "cursorColor": "#10b981",
+  "selectionBackground": "#0a3b29",
+  "black": "#0a0c0a",
+  "brightBlack": "#3d5c48",
+  "red": "#ff5c6a",
+  "brightRed": "#ff7888",
+  "green": "#10b981",
+  "brightGreen": "#34d399",
+  "yellow": "#f5c842",
+  "brightYellow": "#f5c842",
+  "blue": "#4db8ff",
+  "brightBlue": "#7de4ff",
+  "purple": "#c870ff",
+  "brightPurple": "#d4a5ff",
+  "cyan": "#00e8c8",
+  "brightCyan": "#4de5f0",
+  "white": "#c8dcd0",
+  "brightWhite": "#e8f0ec"
+}

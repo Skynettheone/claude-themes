@@ -1,0 +1,23 @@
+{
+  "name": "Eclipse Dark",
+  "background": "#2f2f2f",
+  "foreground": "#d9e8f7",
+  "cursorColor": "#d9e8f7",
+  "selectionBackground": "#5a5d61",
+  "black": "#1c1c1c",
+  "brightBlack": "#494949",
+  "red": "#f74375",
+  "brightRed": "#f96991",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#f4c82d",
+  "brightYellow": "#f6d357",
+  "blue": "#8ac9f2",
+  "brightBlue": "#a1d4f5",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7ec9c2",
+  "brightCyan": "#98d4ce",
+  "white": "#d9e8f7",
+  "brightWhite": "#e1edf9"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AmericanDad",
+  "background": "#171717",
+  "foreground": "#fdfdfd",
+  "cursorColor": "#12a8c2",
+  "selectionBackground": "#555555",
+  "black": "#0e0e0e",
+  "brightBlack": "#3e3e3e",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#ffff11",
+  "brightGreen": "#ffff41",
+  "yellow": "#f6cbc1",
+  "brightYellow": "#f8d5cd",
+  "blue": "#d8dc88",
+  "brightBlue": "#e0e3a0",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#ecee4c",
+  "brightCyan": "#f0f170",
+  "white": "#fdfdfd",
+  "brightWhite": "#fdfdfd"
+}

@@ -1,0 +1,22 @@
+# Better Selenized Dark
+palette = 0=#fdf6e3
+palette = 1=#fd564e
+palette = 2=#80b83c
+palette = 3=#e3b230
+palette = 4=#0096f5
+palette = 5=#f275be
+palette = 6=#39c7b9
+palette = 7=#002b36
+palette = 8=#fbf3db
+palette = 9=#ed8649
+palette = 10=#80b83c
+palette = 11=#e3b230
+palette = 12=#adbcbc
+palette = 13=#a58cec
+palette = 14=#0096f5
+palette = 15=#00212b
+background = #00212b
+foreground = #c8d7d8
+cursor-color = #adbcbc
+selection-background = #2e5c61
+selection-foreground = #c8d7d8

@@ -1,0 +1,23 @@
+{
+  "name": "Pink Lullaby",
+  "background": "#fff6f4",
+  "foreground": "#5d2a42",
+  "cursorColor": "#fb6376",
+  "selectionBackground": "#fbd0c7",
+  "black": "#5d2a42",
+  "brightBlack": "#b88ca5",
+  "red": "#d5467a",
+  "brightRed": "#fb6376",
+  "green": "#3a9b6e",
+  "brightGreen": "#5fc48e",
+  "yellow": "#b38b00",
+  "brightYellow": "#d4b300",
+  "blue": "#2d8ab5",
+  "brightBlue": "#70d6ff",
+  "purple": "#9b5bd2",
+  "brightPurple": "#c49be5",
+  "cyan": "#3a9b8e",
+  "brightCyan": "#7adbc8",
+  "white": "#5d2a42",
+  "brightWhite": "#5d2a42"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Edge Dark (Aura)",
+  "background": "#2b2d37",
+  "foreground": "#c5cdd9",
+  "cursorColor": "#c5cdd9",
+  "selectionBackground": "#3b3e4f",
+  "black": "#363a49",
+  "brightBlack": "#363a49",
+  "red": "#ec7279",
+  "brightRed": "#ec7279",
+  "green": "#a0c980",
+  "brightGreen": "#a0c980",
+  "yellow": "#deb974",
+  "brightYellow": "#deb974",
+  "blue": "#6cb6eb",
+  "brightBlue": "#6cb6eb",
+  "purple": "#d38aea",
+  "brightPurple": "#d38aea",
+  "cyan": "#5dbbc1",
+  "brightCyan": "#5dbbc1",
+  "white": "#c5cdd9",
+  "brightWhite": "#c5cdd9"
+}

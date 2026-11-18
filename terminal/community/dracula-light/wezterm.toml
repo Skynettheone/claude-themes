@@ -1,0 +1,13 @@
+[colors]
+foreground = "#404040"
+background = "#f4f4f9"
+cursor_bg = "#404040"
+cursor_border = "#404040"
+cursor_fg = "#f4f4f9"
+selection_bg = "#cfd2e3"
+selection_fg = "#404040"
+ansi = ["#e6e6eb", "#e45649", "#008000", "#a8a800", "#9c66e8", "#ff9ed4", "#00c1ec", "#404040"]
+brights = ["#8a8f9e", "#d16969", "#6a9955", "#d7af00", "#d6acff", "#ff92df", "#a4ffff", "#282a36"]
+
+[metadata]
+name = "Dracula Light"

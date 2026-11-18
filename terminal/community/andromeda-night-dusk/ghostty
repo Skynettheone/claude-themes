@@ -1,0 +1,22 @@
+# Andromeda Night Dusk
+palette = 0=#151518
+palette = 1=#7e9cd8
+palette = 2=#70d0b3
+palette = 3=#e8d06a
+palette = 4=#3a9aa8
+palette = 5=#d2529f
+palette = 6=#70d0b3
+palette = 7=#f5f5f5
+palette = 8=#d2529f
+palette = 9=#7e9cd8
+palette = 10=#70d0b3
+palette = 11=#e8d06a
+palette = 12=#3a9aa8
+palette = 13=#d2529f
+palette = 14=#70d0b3
+palette = 15=#f5f5f5
+background = #1d1d21
+foreground = #e0e0e0
+cursor-color = #3a9aa8
+selection-background = #26434a
+selection-foreground = #e0e0e0

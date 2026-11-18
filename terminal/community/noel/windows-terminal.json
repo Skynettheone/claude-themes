@@ -1,0 +1,23 @@
+{
+  "name": "Noel",
+  "background": "#2a3235",
+  "foreground": "#deeef3",
+  "cursorColor": "#deeef3",
+  "selectionBackground": "#3c494c",
+  "black": "#2a3235",
+  "brightBlack": "#526b6f",
+  "red": "#dc9e8f",
+  "brightRed": "#dc9e8f",
+  "green": "#8bb993",
+  "brightGreen": "#8bb993",
+  "yellow": "#e7bea6",
+  "brightYellow": "#e7bea6",
+  "blue": "#66b9d2",
+  "brightBlue": "#66b9d2",
+  "purple": "#eeb9c1",
+  "brightPurple": "#eeb9c1",
+  "cyan": "#b3dce2",
+  "brightCyan": "#b3dce2",
+  "white": "#deeef3",
+  "brightWhite": "#deeef3"
+}

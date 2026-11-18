@@ -1,0 +1,32 @@
+# Kiro (Lynx Theme)
+[colors.primary]
+background = "#0e0c14"
+foreground = "#e8e3f0"
+
+[colors.cursor]
+cursor = "#a78bfa"
+text = "#0e0c14"
+
+[colors.selection]
+background = "#55477e"
+text = "#e8e3f0"
+
+[colors.normal]
+black = "#1a1625"
+red = "#e05868"
+green = "#5dba78"
+yellow = "#d8b040"
+blue = "#c4a8ff"
+magenta = "#b888f0"
+cyan = "#2ab8c8"
+white = "#c8c0d8"
+
+[colors.bright]
+black = "#564d66"
+red = "#f08090"
+green = "#7dd895"
+yellow = "#f0d060"
+blue = "#6ec8f5"
+magenta = "#d4a0ff"
+cyan = "#40d4e0"
+white = "#f0ecff"

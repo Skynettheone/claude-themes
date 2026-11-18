@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1a510a"
+background = "#f7faf6"
+cursor_bg = "#4a873f"
+cursor_border = "#4a873f"
+cursor_fg = "#f7faf6"
+selection_bg = "#cadfc2"
+selection_fg = "#1a510a"
+ansi = ["#0f161e", "#d15647", "#73c991", "#e6c41a", "#2287d5", "#c586c0", "#4aa8b3", "#b9bcb8"]
+brights = ["#0c1218", "#a74539", "#5ca174", "#b89d15", "#1b6caa", "#9e6b9a", "#3b868f", "#949693"]
+
+[metadata]
+name = "Codigrate Rio de Janeiro"

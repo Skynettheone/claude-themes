@@ -1,0 +1,22 @@
+# Matcha Ceremony Zen
+palette = 0=#222420
+palette = 1=#a8736f
+palette = 2=#8ba382
+palette = 3=#b5917a
+palette = 4=#6a8a8a
+palette = 5=#9a8ca8
+palette = 6=#7a9189
+palette = 7=#d5d0c5
+palette = 8=#5a544d
+palette = 9=#b8837f
+palette = 10=#9bb392
+palette = 11=#c5a18a
+palette = 12=#7a9a9a
+palette = 13=#aa9cb8
+palette = 14=#8aa199
+palette = 15=#e5e0d5
+background = #181a17
+foreground = #d5d0c5
+cursor-color = #6d8a66
+selection-background = #2a3127
+selection-foreground = #d5d0c5

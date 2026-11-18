@@ -1,0 +1,23 @@
+{
+  "name": "Codigrate Rio de Janeiro",
+  "background": "#f7faf6",
+  "foreground": "#1a510a",
+  "cursorColor": "#4a873f",
+  "selectionBackground": "#cadfc2",
+  "black": "#0f161e",
+  "brightBlack": "#0c1218",
+  "red": "#d15647",
+  "brightRed": "#a74539",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#e6c41a",
+  "brightYellow": "#b89d15",
+  "blue": "#2287d5",
+  "brightBlue": "#1b6caa",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#4aa8b3",
+  "brightCyan": "#3b868f",
+  "white": "#b9bcb8",
+  "brightWhite": "#949693"
+}

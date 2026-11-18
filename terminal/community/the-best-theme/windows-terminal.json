@@ -1,0 +1,23 @@
+{
+  "name": "The Best Theme",
+  "background": "#141a1f",
+  "foreground": "#cccccc",
+  "cursorColor": "#5599dd",
+  "selectionBackground": "#2e4d6b",
+  "black": "#0c1013",
+  "brightBlack": "#3d4042",
+  "red": "#ff4433",
+  "brightRed": "#ff695c",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ff9955",
+  "brightYellow": "#ffad77",
+  "blue": "#5599dd",
+  "brightBlue": "#77ade4",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#64b1b7",
+  "brightCyan": "#83c1c5",
+  "white": "#cccccc",
+  "brightWhite": "#d6d6d6"
+}

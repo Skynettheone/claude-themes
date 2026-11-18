@@ -1,0 +1,32 @@
+# Oro Theme
+[colors.primary]
+background = "#161616"
+foreground = "#dddddd"
+
+[colors.cursor]
+cursor = "#dddddd"
+text = "#161616"
+
+[colors.selection]
+background = "#283840"
+text = "#dddddd"
+
+[colors.normal]
+black = "#0d0d0d"
+red = "#e04444"
+green = "#63dbc1"
+yellow = "#e0cd78"
+blue = "#70c2e7"
+magenta = "#c586c0"
+cyan = "#6aced4"
+white = "#dddddd"
+
+[colors.bright]
+black = "#3d3d3d"
+red = "#e66969"
+green = "#82e2cd"
+yellow = "#e6d793"
+blue = "#8dceec"
+magenta = "#d19ecd"
+cyan = "#88d8dd"
+white = "#e4e4e4"

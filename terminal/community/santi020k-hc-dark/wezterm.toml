@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f0ebfa"
+background = "#090410"
+cursor_bg = "#a570ff"
+cursor_border = "#a570ff"
+cursor_fg = "#090410"
+selection_bg = "#2b0868"
+selection_fg = "#f0ebfa"
+ansi = ["#8e70c2", "#ff7070", "#60e098", "#ffc060", "#6090e0", "#a570ff", "#60c8e0", "#ddd4ed"]
+brights = ["#957cc0", "#ff9090", "#80e0a0", "#ffe070", "#90a8f0", "#c5a3ff", "#80d8f0", "#f0ebfa"]
+
+[metadata]
+name = "santi020k hc dark"

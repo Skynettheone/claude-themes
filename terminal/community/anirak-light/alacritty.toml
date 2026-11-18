@@ -1,0 +1,32 @@
+# Anirak (Light)
+[colors.primary]
+background = "#ffffff"
+foreground = "#181a2a"
+
+[colors.cursor]
+cursor = "#2b2e4b"
+text = "#ffffff"
+
+[colors.selection]
+background = "#e4e5e8"
+text = "#181a2a"
+
+[colors.normal]
+black = "#dee1e8"
+red = "#ff3557"
+green = "#00d368"
+yellow = "#bbac00"
+blue = "#4c6aff"
+magenta = "#3d91ff"
+cyan = "#2eafff"
+white = "#2b2e4b"
+
+[colors.bright]
+black = "#c0c6d3"
+red = "#ff6680"
+green = "#00eb74"
+yellow = "#f0dc00"
+blue = "#8a9fff"
+magenta = "#8abdff"
+cyan = "#85d6ff"
+white = "#181a2a"

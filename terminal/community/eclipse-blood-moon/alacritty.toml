@@ -1,0 +1,32 @@
+# Eclipse: Blood Moon
+[colors.primary]
+background = "#1a0d11"
+foreground = "#ede3dc"
+
+[colors.cursor]
+cursor = "#d58a4a"
+text = "#1a0d11"
+
+[colors.selection]
+background = "#6e2421"
+text = "#ede3dc"
+
+[colors.normal]
+black = "#341519"
+red = "#a4504a"
+green = "#5e7a6c"
+yellow = "#b08a45"
+blue = "#7c8595"
+magenta = "#96655a"
+cyan = "#5a807a"
+white = "#d5c7bf"
+
+[colors.bright]
+black = "#5e4c49"
+red = "#c46a5c"
+green = "#7c9c8c"
+yellow = "#d58a4a"
+blue = "#9ba4b2"
+magenta = "#bc8a76"
+cyan = "#7ca6a0"
+white = "#ede3dc"

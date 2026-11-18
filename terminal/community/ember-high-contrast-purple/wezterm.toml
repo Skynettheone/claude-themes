@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#3924be"
+selection_fg = "#ffffff"
+ansi = ["#8f8f8f", "#f43f1a", "#98d800", "#f9b031", "#5ccaef", "#f57f00", "#a57fff", "#f1f1f1"]
+brights = ["#8f8f8f", "#f43f1a", "#98d800", "#f9b031", "#5ccaef", "#f57f00", "#a57fff", "#f1f1f1"]
+
+[metadata]
+name = "Ember High Contrast (purple)"

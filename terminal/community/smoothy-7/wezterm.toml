@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#d1ecff"
+selection_fg = "#000000"
+ansi = ["#000000", "#777777", "#73c991", "#777777", "#3399ff", "#c586c0", "#53b1c8", "#bfbfbf"]
+brights = ["#000000", "#5f5f5f", "#5ca174", "#5f5f5f", "#297acc", "#9e6b9a", "#428ea0", "#999999"]
+
+[metadata]
+name = "Smoothy 7"

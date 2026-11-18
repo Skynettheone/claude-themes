@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4c505e"
+background = "#f6f6f8"
+cursor_bg = "#828594"
+cursor_border = "#828594"
+cursor_fg = "#f6f6f8"
+selection_bg = "#f6f6f9"
+selection_fg = "#4c505e"
+ansi = ["#0f0f14", "#8c4351", "#33635c", "#8f5e15", "#34548a", "#5a4a78", "#0f4b6e", "#828594"]
+brights = ["#0f0f14", "#8c4351", "#33635c", "#8f5e15", "#34548a", "#5a4a78", "#0f4b6e", "#828594"]
+
+[metadata]
+name = "Tokyo City Lighter"

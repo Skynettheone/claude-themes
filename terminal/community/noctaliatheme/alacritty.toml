@@ -1,0 +1,32 @@
+# NoctaliaTheme
+[colors.primary]
+background = "#070722"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#fff59b"
+text = "#070722"
+
+[colors.selection]
+background = "#454340"
+text = "#ffffff"
+
+[colors.normal]
+black = "#a79ead"
+red = "#fd4663"
+green = "#a9aefe"
+yellow = "#000999"
+blue = "#fff59b"
+magenta = "#9bfece"
+cyan = "#00994f"
+white = "#ffffff"
+
+[colors.bright]
+black = "#ffffff"
+red = "#990018"
+green = "#000999"
+yellow = "#a9aefe"
+blue = "#998a00"
+magenta = "#00994f"
+cyan = "#9bfece"
+white = "#ffffff"

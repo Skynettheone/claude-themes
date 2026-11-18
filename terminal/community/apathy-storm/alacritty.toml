@@ -1,0 +1,32 @@
+# apathy /// storm
+[colors.primary]
+background = "#020304"
+foreground = "#626274"
+
+[colors.cursor]
+cursor = "#d0d1d5"
+text = "#020304"
+
+[colors.selection]
+background = "#191e2e"
+text = "#626274"
+
+[colors.normal]
+black = "#2a3248"
+red = "#ff00af"
+green = "#d6eb7a"
+yellow = "#ffdb67"
+blue = "#ac82ff"
+magenta = "#a696e9"
+cyan = "#80d3c4"
+white = "#d5d7de"
+
+[colors.bright]
+black = "#394258"
+red = "#ff7f87"
+green = "#d7f2a6"
+yellow = "#ffe082"
+blue = "#9ec3ff"
+magenta = "#dda4ff"
+cyan = "#a3eeff"
+white = "#ffffff"

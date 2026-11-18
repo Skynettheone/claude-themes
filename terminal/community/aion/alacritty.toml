@@ -1,0 +1,32 @@
+# Aion
+[colors.primary]
+background = "#14181f"
+foreground = "#a7acb7"
+
+[colors.cursor]
+cursor = "#e4c058"
+text = "#14181f"
+
+[colors.selection]
+background = "#122339"
+text = "#a7acb7"
+
+[colors.normal]
+black = "#22262e"
+red = "#d86e6c"
+green = "#67ba75"
+yellow = "#d1ad43"
+blue = "#6b9fe2"
+magenta = "#aa84d5"
+cyan = "#43b9b5"
+white = "#a7acb7"
+
+[colors.bright]
+black = "#8b909a"
+red = "#ed807e"
+green = "#7bce88"
+yellow = "#e4c058"
+blue = "#7db2f7"
+magenta = "#bd96e9"
+cyan = "#59cdc8"
+white = "#e2e8f3"

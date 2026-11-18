@@ -1,0 +1,32 @@
+# Adey Coder
+[colors.primary]
+background = "#1a291a"
+foreground = "#83a683"
+
+[colors.cursor]
+cursor = "#7ed77e"
+text = "#1a291a"
+
+[colors.selection]
+background = "#121f12"
+text = "#83a683"
+
+[colors.normal]
+black = "#363636"
+red = "#ff7776"
+green = "#6bff6b"
+yellow = "#f0ff57"
+blue = "#5060ff"
+magenta = "#ff81f7"
+cyan = "#59ffff"
+white = "#ededed"
+
+[colors.bright]
+black = "#a3a3a3"
+red = "#ffa8a8"
+green = "#9eff9e"
+yellow = "#f5ff8a"
+blue = "#94a9ff"
+magenta = "#ffb1fa"
+cyan = "#bdffff"
+white = "#ffffff"

@@ -1,0 +1,23 @@
+{
+  "name": "SeeSharp Theme-Material High Contrast",
+  "background": "#263238",
+  "foreground": "#eeffff",
+  "cursorColor": "#ffcb6b",
+  "selectionBackground": "#31454a",
+  "black": "#000000",
+  "brightBlack": "#546e7a",
+  "red": "#ff5370",
+  "brightRed": "#ff5370",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

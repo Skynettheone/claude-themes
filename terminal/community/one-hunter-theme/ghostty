@@ -1,0 +1,22 @@
+# One Hunter Theme
+palette = 0=#34393e
+palette = 1=#e61f44
+palette = 2=#5bd1b9
+palette = 3=#53a1fa
+palette = 4=#53a1fa
+palette = 5=#f4457d
+palette = 6=#b267e6
+palette = 7=#e0e0e0
+palette = 8=#45505b
+palette = 9=#e61f44
+palette = 10=#b7f0e5
+palette = 11=#a7c7ed
+palette = 12=#a7c7ed
+palette = 13=#ee808b
+palette = 14=#d7c9f0
+palette = 15=#e0e0e0
+background = #191d21
+foreground = #e0e0e0
+cursor-color = #e0e0e0
+selection-background = #2c4969
+selection-foreground = #e0e0e0

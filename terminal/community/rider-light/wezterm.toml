@@ -1,0 +1,13 @@
+[colors]
+foreground = "#202020"
+background = "#ffffff"
+cursor_bg = "#202020"
+cursor_border = "#202020"
+cursor_fg = "#ffffff"
+selection_bg = "#c7c7c7"
+selection_fg = "#202020"
+ansi = ["#1a1a1a", "#d91400", "#73c991", "#826a00", "#0f54d6", "#c586c0", "#418eb4", "#bfbfbf"]
+brights = ["#151515", "#ae1000", "#5ca174", "#685500", "#0c43ab", "#9e6b9a", "#347290", "#999999"]
+
+[metadata]
+name = "Rider Light"

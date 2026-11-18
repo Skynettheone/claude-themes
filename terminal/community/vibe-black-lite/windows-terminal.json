@@ -1,0 +1,23 @@
+{
+  "name": "Vibe Black Lite",
+  "background": "#141414",
+  "foreground": "#cecece",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#1b6ea8",
+  "black": "#1e1e1e",
+  "brightBlack": "#606060",
+  "red": "#c42e2e",
+  "brightRed": "#ee4848",
+  "green": "#0cb870",
+  "brightGreen": "#20c880",
+  "yellow": "#dada0e",
+  "brightYellow": "#eded44",
+  "blue": "#2272c8",
+  "brightBlue": "#3888e8",
+  "purple": "#b03cb0",
+  "brightPurple": "#cc6cd0",
+  "cyan": "#10a4c8",
+  "brightCyan": "#26b4d8",
+  "white": "#dcdcdc",
+  "brightWhite": "#dcdcdc"
+}

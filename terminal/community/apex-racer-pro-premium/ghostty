@@ -1,0 +1,22 @@
+# Apex Racer Pro Premium
+palette = 0=#000000
+palette = 1=#dc0000
+palette = 2=#00ff00
+palette = 3=#ffd700
+palette = 4=#0080ff
+palette = 5=#ff00ff
+palette = 6=#00ffff
+palette = 7=#ffffff
+palette = 8=#666666
+palette = 9=#ff3333
+palette = 10=#00ff88
+palette = 11=#ffee00
+palette = 12=#66a3ff
+palette = 13=#ff66ff
+palette = 14=#66ffff
+palette = 15=#ffffff
+background = #0a0a0a
+foreground = #ffffff
+cursor-color = #ffd700
+selection-background = #3f0707
+selection-foreground = #ffffff

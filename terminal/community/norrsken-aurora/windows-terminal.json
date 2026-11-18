@@ -1,0 +1,23 @@
+{
+  "name": "Norrsken Aurora",
+  "background": "#101117",
+  "foreground": "#f7f7fd",
+  "cursorColor": "#f7f7fd",
+  "selectionBackground": "#303040",
+  "black": "#101117",
+  "brightBlack": "#101117",
+  "red": "#ff2e18",
+  "brightRed": "#ff2e18",
+  "green": "#f5f394",
+  "brightGreen": "#f5f394",
+  "yellow": "#98ffc7",
+  "brightYellow": "#98ffc7",
+  "blue": "#b5b5fe",
+  "brightBlue": "#b5b5fe",
+  "purple": "#bbc4d8",
+  "brightPurple": "#bbc4d8",
+  "cyan": "#98ffc7",
+  "brightCyan": "#98ffc7",
+  "white": "#f7f7fd",
+  "brightWhite": "#f7f7fd"
+}

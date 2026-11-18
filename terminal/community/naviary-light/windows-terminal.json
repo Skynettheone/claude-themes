@@ -1,0 +1,23 @@
+{
+  "name": "Naviary Light",
+  "background": "#ffffff",
+  "foreground": "#24292f",
+  "cursorColor": "#247b80",
+  "selectionBackground": "#f4cfb4",
+  "black": "#24292f",
+  "brightBlack": "#6e7781",
+  "red": "#c83232",
+  "brightRed": "#c83737",
+  "green": "#337b5d",
+  "brightGreen": "#2f7658",
+  "yellow": "#806600",
+  "brightYellow": "#9a6400",
+  "blue": "#2f6fad",
+  "brightBlue": "#2f6fd4",
+  "purple": "#8b5aa5",
+  "brightPurple": "#7d4fa3",
+  "cyan": "#247b80",
+  "brightCyan": "#23737a",
+  "white": "#57606a",
+  "brightWhite": "#24292f"
+}

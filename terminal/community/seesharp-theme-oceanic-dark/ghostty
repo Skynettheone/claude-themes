@@ -1,0 +1,22 @@
+# SeeSharp Theme - Oceanic Dark
+palette = 0=#111c23
+palette = 1=#ee5d75
+palette = 2=#97c892
+palette = 3=#f6cc73
+palette = 4=#5fb2df
+palette = 5=#d194cd
+palette = 6=#59c6c8
+palette = 7=#d3dfdb
+palette = 8=#5fb2df
+palette = 9=#ee5d75
+palette = 10=#97c892
+palette = 11=#f6cc73
+palette = 12=#5fb2df
+palette = 13=#d194cd
+palette = 14=#59c6c8
+palette = 15=#d3dfdb
+background = #142028
+foreground = #d3dfdb
+cursor-color = #f6cc73
+selection-background = #455b4c
+selection-foreground = #d3dfdb

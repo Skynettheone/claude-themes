@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ececec"
+background = "#121212"
+cursor_bg = "#ececec"
+cursor_border = "#ececec"
+cursor_fg = "#121212"
+selection_bg = "#571552"
+selection_fg = "#ececec"
+ansi = ["#000000", "#ac1400", "#00a500", "#ffd700", "#0050b2", "#b300b3", "#03a5b2", "#d3d3d3"]
+brights = ["#666666", "#ff0000", "#07d800", "#ffff00", "#005aff", "#ff00ff", "#03e5e6", "#ffffff"]
+
+[metadata]
+name = "SuperGreatMonokai"

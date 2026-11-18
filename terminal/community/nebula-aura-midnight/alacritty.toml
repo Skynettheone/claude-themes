@@ -1,0 +1,32 @@
+# Nebula Aura Midnight
+[colors.primary]
+background = "#0b1020"
+foreground = "#dde7f3"
+
+[colors.cursor]
+cursor = "#dde7f3"
+text = "#0b1020"
+
+[colors.selection]
+background = "#3a4458"
+text = "#dde7f3"
+
+[colors.normal]
+black = "#050810"
+red = "#f87171"
+green = "#6ee7b7"
+yellow = "#a7f3d0"
+blue = "#7c8cff"
+magenta = "#c084fc"
+cyan = "#22d3ee"
+white = "#dde7f3"
+
+[colors.bright]
+black = "#64748b"
+red = "#fb7185"
+green = "#86efac"
+yellow = "#fde68a"
+blue = "#93a8ff"
+magenta = "#d8b4fe"
+cyan = "#67e8f9"
+white = "#f0f6fc"

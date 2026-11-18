@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Vanaheim",
+  "background": "#1a2e2e",
+  "foreground": "#e8dcc4",
+  "cursorColor": "#e8dcc4",
+  "selectionBackground": "#34574e",
+  "black": "#244038",
+  "brightBlack": "#7a9a92",
+  "red": "#d47a7a",
+  "brightRed": "#d47a7a",
+  "green": "#5cc06a",
+  "brightGreen": "#5cc06a",
+  "yellow": "#c8b040",
+  "brightYellow": "#c8b040",
+  "blue": "#5aa0c0",
+  "brightBlue": "#5aa0c0",
+  "purple": "#b07ac0",
+  "brightPurple": "#b07ac0",
+  "cyan": "#4ab89a",
+  "brightCyan": "#4ab89a",
+  "white": "#e8dcc4",
+  "brightWhite": "#e8dcc4"
+}

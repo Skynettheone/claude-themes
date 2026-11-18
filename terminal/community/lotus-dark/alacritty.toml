@@ -1,0 +1,32 @@
+# Lotus Dark
+[colors.primary]
+background = "#222222"
+foreground = "#cdcdcd"
+
+[colors.cursor]
+cursor = "#fcfcfa"
+text = "#222222"
+
+[colors.selection]
+background = "#393939"
+text = "#cdcdcd"
+
+[colors.normal]
+black = "#222222"
+red = "#d33c62"
+green = "#81b84a"
+yellow = "#c09c31"
+blue = "#d97645"
+magenta = "#7b6cc9"
+cyan = "#4eadb8"
+white = "#939293"
+
+[colors.bright]
+black = "#595959"
+red = "#ff6188"
+green = "#a9dc76"
+yellow = "#fff48a"
+blue = "#fc9867"
+magenta = "#ab9df2"
+cyan = "#78dce8"
+white = "#fcfcfa"

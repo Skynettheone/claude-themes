@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9d9d9"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#281212"
+selection_fg = "#d9d9d9"
+ansi = ["#2c2c2c", "#cd3131", "#0dbc79", "#e5e510", "#2472c8", "#bc3fbc", "#11a8cd", "#e5e5e5"]
+brights = ["#555555", "#f14c4c", "#23d18b", "#f5f543", "#3b8eea", "#d670d6", "#29b8db", "#ffffff"]
+
+[metadata]
+name = "Scoria"

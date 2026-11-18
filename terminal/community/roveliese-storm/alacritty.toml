@@ -1,0 +1,32 @@
+# Roveliese Storm
+[colors.primary]
+background = "#161b28"
+foreground = "#c6d2f0"
+
+[colors.cursor]
+cursor = "#7ed8f0"
+text = "#161b28"
+
+[colors.selection]
+background = "#40508c"
+text = "#c6d2f0"
+
+[colors.normal]
+black = "#5d6f8d"
+red = "#c07888"
+green = "#a0c878"
+yellow = "#e4c860"
+blue = "#7cc8ff"
+magenta = "#d888e0"
+cyan = "#7ed8f0"
+white = "#c6d2f0"
+
+[colors.bright]
+black = "#7a88a8"
+red = "#f07888"
+green = "#82d888"
+yellow = "#dcd090"
+blue = "#66a8f8"
+magenta = "#e0a8f0"
+cyan = "#62d0c8"
+white = "#b0c0de"

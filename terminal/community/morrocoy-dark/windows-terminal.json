@@ -1,0 +1,23 @@
+{
+  "name": "Morrocoy Dark",
+  "background": "#052f4a",
+  "foreground": "#cad5e2",
+  "cursorColor": "#cad5e2",
+  "selectionBackground": "#2e4860",
+  "black": "#45556c",
+  "brightBlack": "#45556c",
+  "red": "#ff6467",
+  "brightRed": "#ff6467",
+  "green": "#00a63e",
+  "brightGreen": "#00a63e",
+  "yellow": "#fe9a00",
+  "brightYellow": "#fe9a00",
+  "blue": "#2b7fff",
+  "brightBlue": "#2b7fff",
+  "purple": "#74d4ff",
+  "brightPurple": "#74d4ff",
+  "cyan": "#00a63e",
+  "brightCyan": "#00a63e",
+  "white": "#cad5e2",
+  "brightWhite": "#cad5e2"
+}

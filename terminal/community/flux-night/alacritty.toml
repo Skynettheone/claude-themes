@@ -1,0 +1,32 @@
+# Flux Night
+[colors.primary]
+background = "#1f242e"
+foreground = "#b0b5bf"
+
+[colors.cursor]
+cursor = "#f99b6c"
+text = "#1f242e"
+
+[colors.selection]
+background = "#363e4e"
+text = "#b0b5bf"
+
+[colors.normal]
+black = "#363e4e"
+red = "#f96c96"
+green = "#5af6b3"
+yellow = "#f9c16c"
+blue = "#6cb2f9"
+magenta = "#f96cef"
+cyan = "#5ae7f6"
+white = "#b0b5bf"
+
+[colors.bright]
+black = "#4d576a"
+red = "#f98bac"
+green = "#77f8c0"
+yellow = "#f9cd8b"
+blue = "#8bc2f9"
+magenta = "#f98bf2"
+cyan = "#76ecf9"
+white = "#d3d5d9"

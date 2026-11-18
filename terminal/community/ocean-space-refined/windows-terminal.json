@@ -1,0 +1,23 @@
+{
+  "name": "Ocean Space Refined",
+  "background": "#0f111a",
+  "foreground": "#d5ced9",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#454b5e",
+  "black": "#090a10",
+  "brightBlack": "#3a3b40",
+  "red": "#fc644d",
+  "brightRed": "#fd8371",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ff9f2e",
+  "brightYellow": "#ffb258",
+  "blue": "#0b0d14",
+  "brightBlue": "#3c3d43",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3f6b52",
+  "brightCyan": "#658975",
+  "white": "#d5ced9",
+  "brightWhite": "#ddd8e1"
+}

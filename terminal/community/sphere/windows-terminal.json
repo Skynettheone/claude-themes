@@ -1,0 +1,23 @@
+{
+  "name": "Sphere",
+  "background": "#141414",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#d4d4d4",
+  "selectionBackground": "#303030",
+  "black": "#242424",
+  "brightBlack": "#4d4d4d",
+  "red": "#fc6b83",
+  "brightRed": "#fc6b83",
+  "green": "#3fa266",
+  "brightGreen": "#97dc92",
+  "yellow": "#d2943e",
+  "brightYellow": "#f1b467",
+  "blue": "#81a1c1",
+  "brightBlue": "#87a6c4",
+  "purple": "#b48ead",
+  "brightPurple": "#b48ead",
+  "cyan": "#88c0d0",
+  "brightCyan": "#88c0d0",
+  "white": "#e4e4e4",
+  "brightWhite": "#e4e4e4"
+}

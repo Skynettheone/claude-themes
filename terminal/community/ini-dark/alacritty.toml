@@ -1,0 +1,32 @@
+# ini Dark
+[colors.primary]
+background = "#171717"
+foreground = "#e5e5e5"
+
+[colors.cursor]
+cursor = "#fafafa"
+text = "#171717"
+
+[colors.selection]
+background = "#383838"
+text = "#e5e5e5"
+
+[colors.normal]
+black = "#262626"
+red = "#f87171"
+green = "#34d399"
+yellow = "#fbbf24"
+blue = "#fafafa"
+magenta = "#262626"
+cyan = "#38bdf8"
+white = "#e5e5e5"
+
+[colors.bright]
+black = "#525252"
+red = "#f87171"
+green = "#34d399"
+yellow = "#fbbf24"
+blue = "#fafafa"
+magenta = "#262626"
+cyan = "#38bdf8"
+white = "#e5e5e5"

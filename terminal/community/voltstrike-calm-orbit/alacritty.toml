@@ -1,0 +1,32 @@
+# Voltstrike Calm Orbit
+[colors.primary]
+background = "#101622"
+foreground = "#d5dce8"
+
+[colors.cursor]
+cursor = "#7ec8d8"
+text = "#101622"
+
+[colors.selection]
+background = "#1a3048"
+text = "#d5dce8"
+
+[colors.normal]
+black = "#101622"
+red = "#e86868"
+green = "#4aba9a"
+yellow = "#d4a84b"
+blue = "#5ec8d4"
+magenta = "#e09090"
+cyan = "#7ec8d8"
+white = "#d5dce8"
+
+[colors.bright]
+black = "#6b7a90"
+red = "#e86868"
+green = "#4aba9a"
+yellow = "#d4a84b"
+blue = "#c8e4f0"
+magenta = "#e09090"
+cyan = "#c8e4f0"
+white = "#ffffff"

@@ -1,0 +1,22 @@
+# santi020k hc dark
+palette = 0=#8e70c2
+palette = 1=#ff7070
+palette = 2=#60e098
+palette = 3=#ffc060
+palette = 4=#6090e0
+palette = 5=#a570ff
+palette = 6=#60c8e0
+palette = 7=#ddd4ed
+palette = 8=#957cc0
+palette = 9=#ff9090
+palette = 10=#80e0a0
+palette = 11=#ffe070
+palette = 12=#90a8f0
+palette = 13=#c5a3ff
+palette = 14=#80d8f0
+palette = 15=#f0ebfa
+background = #090410
+foreground = #f0ebfa
+cursor-color = #a570ff
+selection-background = #2b0868
+selection-foreground = #f0ebfa

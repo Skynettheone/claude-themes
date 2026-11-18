@@ -1,0 +1,23 @@
+{
+  "name": "Islands Dark",
+  "background": "#191a1c",
+  "foreground": "#bcbec4",
+  "cursorColor": "#ced0d6",
+  "selectionBackground": "#373b39",
+  "black": "#191a1c",
+  "brightBlack": "#6f737a",
+  "red": "#f75464",
+  "brightRed": "#fa6675",
+  "green": "#6aab73",
+  "brightGreen": "#73bd79",
+  "yellow": "#e0bb65",
+  "brightYellow": "#f2c55c",
+  "blue": "#56a8f5",
+  "brightBlue": "#70aeff",
+  "purple": "#c77dbb",
+  "brightPurple": "#cf84cf",
+  "cyan": "#2aacb8",
+  "brightCyan": "#42c3d4",
+  "white": "#bcbec4",
+  "brightWhite": "#ced0d6"
+}

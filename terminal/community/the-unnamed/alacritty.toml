@@ -1,0 +1,32 @@
+# The unnamed
+[colors.primary]
+background = "#0e131f"
+foreground = "#f3eff5"
+
+[colors.cursor]
+cursor = "#44ffd2"
+text = "#0e131f"
+
+[colors.selection]
+background = "#3c3f4a"
+text = "#f3eff5"
+
+[colors.normal]
+black = "#141c2d"
+red = "#fe4a49"
+green = "#11ffc6"
+yellow = "#f5cc00"
+blue = "#46a1f0"
+magenta = "#ed1292"
+cyan = "#0accd6"
+white = "#dad6dc"
+
+[colors.bright]
+black = "#676965"
+red = "#fe6362"
+green = "#44ffd2"
+yellow = "#ffe45e"
+blue = "#5eadf2"
+magenta = "#f141a8"
+cyan = "#15c2cb"
+white = "#f3eff5"

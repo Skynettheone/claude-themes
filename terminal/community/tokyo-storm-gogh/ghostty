@@ -1,0 +1,22 @@
+# Tokyo Storm Gogh
+palette = 0=#000000
+palette = 1=#cd3131
+palette = 2=#54b02a
+palette = 3=#fdb347
+palette = 4=#2472c8
+palette = 5=#bc3fbc
+palette = 6=#11a8cd
+palette = 7=#e5e5e5
+palette = 8=#727779
+palette = 9=#f14c4c
+palette = 10=#9cce6a
+palette = 11=#e4b571
+palette = 12=#3b8eea
+palette = 13=#d670d6
+palette = 14=#29b8db
+palette = 15=#e5e5e5
+background = #24283b
+foreground = #cccccc
+cursor-color = #ffffff
+selection-background = #383e5c
+selection-foreground = #cccccc

@@ -1,0 +1,22 @@
+# Fleet
+palette = 0=#cfcfcf
+palette = 1=#e10013
+palette = 2=#469c72
+palette = 3=#d5943a
+palette = 4=#2a66de
+palette = 5=#ce55cd
+palette = 6=#53b7d3
+palette = 7=#ffffff
+palette = 8=#dfe0e3
+palette = 9=#e90215
+palette = 10=#97dc92
+palette = 11=#f3d282
+palette = 12=#5b8ce5
+palette = 13=#dd88dd
+palette = 14=#64c9e2
+palette = 15=#c3c5c9
+background = #18191b
+foreground = #dddddd
+cursor-color = #dddddd
+selection-background = #494a4c
+selection-foreground = #dddddd

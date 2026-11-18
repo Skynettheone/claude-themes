@@ -1,0 +1,23 @@
+{
+  "name": "Coldark - Cold",
+  "background": "#e3eaf2",
+  "foreground": "#111b27",
+  "cursorColor": "#111b27",
+  "selectionBackground": "#8da1b9",
+  "black": "#e3eaf2",
+  "brightBlack": "#3c526d",
+  "red": "#c22f2e",
+  "brightRed": "#c22f2e",
+  "green": "#116b00",
+  "brightGreen": "#116b00",
+  "yellow": "#755f00",
+  "brightYellow": "#755f00",
+  "blue": "#005a8e",
+  "brightBlue": "#005a8e",
+  "purple": "#af00af",
+  "brightPurple": "#af00af",
+  "cyan": "#006d6d",
+  "brightCyan": "#006d6d",
+  "white": "#111b27",
+  "brightWhite": "#0b121b"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#191a1b"
+cursor_bg = "#dc8add"
+cursor_border = "#dc8add"
+cursor_fg = "#191a1b"
+selection_bg = "#172a32"
+selection_fg = "#cccccc"
+ansi = ["#08090a", "#ff5555", "#2fd651", "#e5ba7d", "#48a0c7", "#c586c0", "#5eb4ac", "#bbbebf"]
+brights = ["#393a3b", "#ff7777", "#59de74", "#eac897", "#6db3d2", "#d19ecd", "#7ec3bd", "#c9cbcc"]
+
+[metadata]
+name = "R3BL 2026 Theme"

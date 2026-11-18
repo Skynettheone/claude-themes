@@ -1,0 +1,22 @@
+# Kiro (Lynx Theme)
+palette = 0=#1a1625
+palette = 1=#e05868
+palette = 2=#5dba78
+palette = 3=#d8b040
+palette = 4=#c4a8ff
+palette = 5=#b888f0
+palette = 6=#2ab8c8
+palette = 7=#c8c0d8
+palette = 8=#564d66
+palette = 9=#f08090
+palette = 10=#7dd895
+palette = 11=#f0d060
+palette = 12=#6ec8f5
+palette = 13=#d4a0ff
+palette = 14=#40d4e0
+palette = 15=#f0ecff
+background = #0e0c14
+foreground = #e8e3f0
+cursor-color = #a78bfa
+selection-background = #55477e
+selection-foreground = #e8e3f0

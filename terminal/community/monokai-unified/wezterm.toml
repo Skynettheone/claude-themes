@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1c1c1c"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#1c1c1c"
+selection_bg = "#757575"
+selection_fg = "#cccccc"
+ansi = ["#1c1c1c", "#e62a19", "#2be98a", "#e6db74", "#328eff", "#f92672", "#49e0fd", "#cccccc"]
+brights = ["#696d70", "#e62a19", "#2be98a", "#e6db74", "#328eff", "#f92672", "#49e0fd", "#f1f1f1"]
+
+[metadata]
+name = "Monokai++ Unified"

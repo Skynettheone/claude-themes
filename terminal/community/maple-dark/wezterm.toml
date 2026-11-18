@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cbd5e1"
+background = "#1e1e1f"
+cursor_bg = "#cbd5e1"
+cursor_border = "#cbd5e1"
+cursor_fg = "#1e1e1f"
+selection_bg = "#475569"
+selection_fg = "#cbd5e1"
+ansi = ["#333333", "#edabab", "#a4dfae", "#eecfa0", "#8fc7ff", "#d2ccff", "#a1e8e5", "#f3f2f2"]
+brights = ["#666666", "#ffc4c4", "#bdf8c7", "#ffe8b9", "#a8e0ff", "#ebe5ff", "#bafffe", "#ffffff"]
+
+[metadata]
+name = "Maple Dark"

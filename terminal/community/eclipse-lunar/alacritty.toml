@@ -1,0 +1,32 @@
+# Eclipse: Lunar
+[colors.primary]
+background = "#1a1028"
+foreground = "#c0c8d8"
+
+[colors.cursor]
+cursor = "#d0d8e8"
+text = "#1a1028"
+
+[colors.selection]
+background = "#2a1a38"
+text = "#c0c8d8"
+
+[colors.normal]
+black = "#241634"
+red = "#b87878"
+green = "#5f6a7a"
+yellow = "#b8a078"
+blue = "#7a8fb8"
+magenta = "#a08fc0"
+cyan = "#6e7a9c"
+white = "#b8c0d4"
+
+[colors.bright]
+black = "#4a3a5c"
+red = "#d88888"
+green = "#8a94a8"
+yellow = "#d8b878"
+blue = "#9aabd4"
+magenta = "#b8a8d8"
+cyan = "#8e9cbc"
+white = "#d0d8e8"

@@ -1,0 +1,23 @@
+{
+  "name": "Coder Light Sakura",
+  "background": "#f0f1ee",
+  "foreground": "#3b3b3b",
+  "cursorColor": "#2d2d2d",
+  "selectionBackground": "#f6dee4",
+  "black": "#2d2d2d",
+  "brightBlack": "#242424",
+  "red": "#c62828",
+  "brightRed": "#e53935",
+  "green": "#2e7d32",
+  "brightGreen": "#43a047",
+  "yellow": "#f9a825",
+  "brightYellow": "#ffb300",
+  "blue": "#e91e63",
+  "brightBlue": "#f06292",
+  "purple": "#c2185b",
+  "brightPurple": "#f06292",
+  "cyan": "#f48fb1",
+  "brightCyan": "#f78fc0",
+  "white": "#f5f5f5",
+  "brightWhite": "#ffffff"
+}

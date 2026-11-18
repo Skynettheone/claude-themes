@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcbec4"
+background = "#1e1f22"
+cursor_bg = "#bcbec4"
+cursor_border = "#bcbec4"
+cursor_fg = "#1e1f22"
+selection_bg = "#214283"
+selection_fg = "#bcbec4"
+ansi = ["#000000", "#f0524f", "#5c962c", "#a68a0d", "#3993d4", "#a771bf", "#00a3a3", "#808080"]
+brights = ["#595959", "#ff4050", "#4fc414", "#e5bf00", "#1fb0ff", "#ed7eed", "#00e5e5", "#ffffff"]
+
+[metadata]
+name = "Dark JetBrains New UI Color Theme"

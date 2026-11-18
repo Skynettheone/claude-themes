@@ -1,0 +1,32 @@
+# Darcula Stormy
+[colors.primary]
+background = "#232525"
+foreground = "#a9b7c6"
+
+[colors.cursor]
+cursor = "#a9b7c6"
+text = "#232525"
+
+[colors.selection]
+background = "#444a4d"
+text = "#a9b7c6"
+
+[colors.normal]
+black = "#151616"
+red = "#f14c4c"
+green = "#cc666e"
+yellow = "#719dbe"
+blue = "#555555"
+magenta = "#c586c0"
+cyan = "#905e62"
+white = "#a9b7c6"
+
+[colors.bright]
+black = "#444545"
+red = "#f47070"
+green = "#d6858b"
+yellow = "#8db1cb"
+blue = "#777777"
+magenta = "#d19ecd"
+cyan = "#a67e81"
+white = "#bac5d1"

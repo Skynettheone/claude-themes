@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo Storm Gogh",
+  "background": "#24283b",
+  "foreground": "#cccccc",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#383e5c",
+  "black": "#000000",
+  "brightBlack": "#727779",
+  "red": "#cd3131",
+  "brightRed": "#f14c4c",
+  "green": "#54b02a",
+  "brightGreen": "#9cce6a",
+  "yellow": "#fdb347",
+  "brightYellow": "#e4b571",
+  "blue": "#2472c8",
+  "brightBlue": "#3b8eea",
+  "purple": "#bc3fbc",
+  "brightPurple": "#d670d6",
+  "cyan": "#11a8cd",
+  "brightCyan": "#29b8db",
+  "white": "#e5e5e5",
+  "brightWhite": "#e5e5e5"
+}

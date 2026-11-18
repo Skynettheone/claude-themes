@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8e8e8"
+background = "#0c1519"
+cursor_bg = "#2db8b0"
+cursor_border = "#2db8b0"
+cursor_fg = "#0c1519"
+selection_bg = "#1d5f5f"
+selection_fg = "#c8e8e8"
+ansi = ["#111c21", "#e05858", "#1fa870", "#c8a030", "#6aaedd", "#a870d8", "#2db8b0", "#b0ccd0"]
+brights = ["#3d5560", "#f09090", "#3de070", "#e8cc60", "#60c8f0", "#c898f0", "#3dd8ce", "#eef8f8"]
+
+[metadata]
+name = "Night (Lynx Theme)"

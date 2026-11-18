@@ -1,0 +1,22 @@
+# SkillAvid Pure Black
+palette = 0=#073642
+palette = 1=#ee3a54
+palette = 2=#0dbc79
+palette = 3=#ffff54
+palette = 4=#54a5ff
+palette = 5=#bc3fbc
+palette = 6=#59deff
+palette = 7=#ffffff
+palette = 8=#5e5e5e
+palette = 9=#ff0000
+palette = 10=#00ff98
+palette = 11=#ffff00
+palette = 12=#0079ff
+palette = 13=#ff00ff
+palette = 14=#00cdff
+palette = 15=#ffffff
+background = #000000
+foreground = #ffffff
+cursor-color = #ffffff
+selection-background = #0e0e0e
+selection-foreground = #ffffff

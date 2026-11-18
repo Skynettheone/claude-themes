@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ecf0c1"
+background = "#0f111b"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0f111b"
+selection_bg = "#272c42"
+selection_fg = "#ecf0c1"
+ansi = ["#0f111b", "#e33400", "#5ccc96", "#e39400", "#3465a4", "#b3a1e6", "#00a3cc", "#ffffff"]
+brights = ["#ecf0c1", "#e33400", "#5ccc96", "#e39400", "#3465a4", "#b3a1e6", "#00a3cc", "#ffffff"]
+
+[metadata]
+name = "Moonokai"

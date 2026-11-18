@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#3d4249"
+cursor_border = "#3d4249"
+cursor_fg = "#ffffff"
+selection_bg = "#dde5ff"
+selection_fg = "#000000"
+ansi = ["#333e4f", "#d03941", "#1cb978", "#ffb005", "#15518a", "#6f4cde", "#0075a2", "#000000"]
+brights = ["#315ea1", "#a52430", "#00522f", "#ff5405", "#2870b3", "#4d21bb", "#00607e", "#29303b"]
+
+[metadata]
+name = "Esmerald Light"

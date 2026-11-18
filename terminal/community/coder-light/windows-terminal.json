@@ -1,0 +1,23 @@
+{
+  "name": "Coder Light",
+  "background": "#f0f1ee",
+  "foreground": "#3b3b3b",
+  "cursorColor": "#2a2a2a",
+  "selectionBackground": "#dfeaf2",
+  "black": "#222222",
+  "brightBlack": "#1b1b1b",
+  "red": "#c42b1c",
+  "brightRed": "#9d2216",
+  "green": "#4a8f2e",
+  "brightGreen": "#3b7225",
+  "yellow": "#7d8a0a",
+  "brightYellow": "#646e08",
+  "blue": "#0066cc",
+  "brightBlue": "#0052a3",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#257a7d",
+  "brightCyan": "#1e6264",
+  "white": "#babbb8",
+  "brightWhite": "#959693"
+}

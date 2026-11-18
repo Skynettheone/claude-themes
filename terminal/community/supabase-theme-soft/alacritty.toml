@@ -1,0 +1,32 @@
+# Supabase Theme Soft
+[colors.primary]
+background = "#0d1f17"
+foreground = "#f2f2f2"
+
+[colors.cursor]
+cursor = "#f2f2f2"
+text = "#0d1f17"
+
+[colors.selection]
+background = "#1c3a2d"
+text = "#f2f2f2"
+
+[colors.normal]
+black = "#0d1511"
+red = "#cc6f6b"
+green = "#4a9973"
+yellow = "#cbc661"
+blue = "#a499d1"
+magenta = "#bb7f94"
+cyan = "#56b78b"
+white = "#f2f2f2"
+
+[colors.bright]
+black = "#717874"
+red = "#d88782"
+green = "#56b78b"
+yellow = "#d6d178"
+blue = "#b7abe5"
+magenta = "#c791a5"
+cyan = "#72c6bf"
+white = "#ffffff"

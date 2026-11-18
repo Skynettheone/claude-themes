@@ -1,0 +1,32 @@
+# Night Coder Ash
+[colors.primary]
+background = "#2c2c2c"
+foreground = "#cfcfcf"
+
+[colors.cursor]
+cursor = "#f1f1f1"
+text = "#2c2c2c"
+
+[colors.selection]
+background = "#565656"
+text = "#cfcfcf"
+
+[colors.normal]
+black = "#020203"
+red = "#ff7575"
+green = "#42d79e"
+yellow = "#e0dc52"
+blue = "#9db9e7"
+magenta = "#eea0e5"
+cyan = "#0fc6d7"
+white = "#cfcfcf"
+
+[colors.bright]
+black = "#9d9d9d"
+red = "#ff9e9e"
+green = "#8fc78a"
+yellow = "#e6d299"
+blue = "#80caff"
+magenta = "#fc9cc4"
+cyan = "#04ccd7"
+white = "#f1f1f1"

@@ -1,0 +1,23 @@
+{
+  "name": "Material Theme Revived (Atom Fork)",
+  "background": "#273237",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#009688",
+  "selectionBackground": "#3b4d56",
+  "black": "#313131",
+  "brightBlack": "#708284",
+  "red": "#ff5d4e",
+  "brightRed": "#fa8e83",
+  "green": "#cddc39",
+  "brightGreen": "#d7e674",
+  "yellow": "#ffcb43",
+  "brightYellow": "#fadb7b",
+  "blue": "#4fb6f7",
+  "brightBlue": "#7fccf9",
+  "purple": "#e23673",
+  "brightPurple": "#e6729d",
+  "cyan": "#00b9cc",
+  "brightCyan": "#47cedb",
+  "white": "#e6e5e5",
+  "brightWhite": "#e8eded"
+}

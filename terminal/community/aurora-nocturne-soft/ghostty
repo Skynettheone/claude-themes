@@ -1,0 +1,22 @@
+# Aurora Nocturne Soft
+palette = 0=#0f1421
+palette = 1=#c45a96
+palette = 2=#00d4b8
+palette = 3=#e8f0ff
+palette = 4=#4a9bd1
+palette = 5=#7a25d1
+palette = 6=#00d4b8
+palette = 7=#d4e4f7
+palette = 8=#6b7a9f
+palette = 9=#e66bb5
+palette = 10=#40e6c7
+palette = 11=#f0f6ff
+palette = 12=#6bb8e0
+palette = 13=#9a4de8
+palette = 14=#6bb8e0
+palette = 15=#f8f8ff
+background = #141829
+foreground = #d4e4f7
+cursor-color = #d4e4f7
+selection-background = #11303b
+selection-foreground = #d4e4f7

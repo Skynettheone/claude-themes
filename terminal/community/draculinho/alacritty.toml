@@ -1,0 +1,32 @@
+# Draculinho
+[colors.primary]
+background = "#1e1f29"
+foreground = "#cdd0dd"
+
+[colors.cursor]
+cursor = "#cdd0dd"
+text = "#1e1f29"
+
+[colors.selection]
+background = "#44475a"
+text = "#cdd0dd"
+
+[colors.normal]
+black = "#21222c"
+red = "#ff5555"
+green = "#3dcf62"
+yellow = "#e2dd61"
+blue = "#bd93f9"
+magenta = "#ff79c6"
+cyan = "#00b5dc"
+white = "#cdd0dd"
+
+[colors.bright]
+black = "#7a86ad"
+red = "#ff5555"
+green = "#69ff94"
+yellow = "#ffffa5"
+blue = "#d6acff"
+magenta = "#ff92df"
+cyan = "#a4ffff"
+white = "#ffffff"

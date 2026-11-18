@@ -1,0 +1,23 @@
+{
+  "name": "Evro Dark",
+  "background": "#191d22",
+  "foreground": "#abb2bf",
+  "cursorColor": "#67ca9e",
+  "selectionBackground": "#3e4451",
+  "black": "#151720",
+  "brightBlack": "#1c1e27",
+  "red": "#e06c75",
+  "brightRed": "#dd6777",
+  "green": "#67ca9e",
+  "brightGreen": "#67ca9e",
+  "yellow": "#f5b187",
+  "brightYellow": "#dbd594",
+  "blue": "#86aaec",
+  "brightBlue": "#86aaec",
+  "purple": "#9d88d0",
+  "brightPurple": "#9d88d0",
+  "cyan": "#93cee9",
+  "brightCyan": "#93cee9",
+  "white": "#cbced3",
+  "brightWhite": "#a5b6cf"
+}

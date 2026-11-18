@@ -1,0 +1,23 @@
+{
+  "name": "R3BL 2026 Theme",
+  "background": "#191a1b",
+  "foreground": "#cccccc",
+  "cursorColor": "#dc8add",
+  "selectionBackground": "#172a32",
+  "black": "#08090a",
+  "brightBlack": "#393a3b",
+  "red": "#ff5555",
+  "brightRed": "#ff7777",
+  "green": "#2fd651",
+  "brightGreen": "#59de74",
+  "yellow": "#e5ba7d",
+  "brightYellow": "#eac897",
+  "blue": "#48a0c7",
+  "brightBlue": "#6db3d2",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5eb4ac",
+  "brightCyan": "#7ec3bd",
+  "white": "#bbbebf",
+  "brightWhite": "#c9cbcc"
+}

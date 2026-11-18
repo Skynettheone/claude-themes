@@ -1,0 +1,32 @@
+# dark-blue
+[colors.primary]
+background = "#0d1117"
+foreground = "#b3b3b3"
+
+[colors.cursor]
+cursor = "#b3b3b3"
+text = "#0d1117"
+
+[colors.selection]
+background = "#b3b3b3"
+text = "#b3b3b3"
+
+[colors.normal]
+black = "#080a0e"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#236ebf"
+magenta = "#c586c0"
+cyan = "#4b9ca8"
+white = "#b6f486"
+
+[colors.bright]
+black = "#393b3e"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#4f8bcc"
+magenta = "#d19ecd"
+cyan = "#6fb0b9"
+white = "#c5f69e"

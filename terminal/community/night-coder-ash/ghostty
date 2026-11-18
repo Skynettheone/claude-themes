@@ -1,0 +1,22 @@
+# Night Coder Ash
+palette = 0=#020203
+palette = 1=#ff7575
+palette = 2=#42d79e
+palette = 3=#e0dc52
+palette = 4=#9db9e7
+palette = 5=#eea0e5
+palette = 6=#0fc6d7
+palette = 7=#cfcfcf
+palette = 8=#9d9d9d
+palette = 9=#ff9e9e
+palette = 10=#8fc78a
+palette = 11=#e6d299
+palette = 12=#80caff
+palette = 13=#fc9cc4
+palette = 14=#04ccd7
+palette = 15=#f1f1f1
+background = #2c2c2c
+foreground = #cfcfcf
+cursor-color = #f1f1f1
+selection-background = #565656
+selection-foreground = #cfcfcf

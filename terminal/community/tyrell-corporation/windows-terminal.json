@@ -1,0 +1,23 @@
+{
+  "name": "Tyrell Corporation",
+  "background": "#0b0c0f",
+  "foreground": "#ffb000",
+  "cursorColor": "#ffb000",
+  "selectionBackground": "#3c2d0c",
+  "black": "#ffb000",
+  "brightBlack": "#ffb000",
+  "red": "#c08605",
+  "brightRed": "#c08605",
+  "green": "#cf9003",
+  "brightGreen": "#cf9003",
+  "yellow": "#a07007",
+  "brightYellow": "#a07007",
+  "blue": "#efa501",
+  "brightBlue": "#efa501",
+  "purple": "#df9b02",
+  "brightPurple": "#df9b02",
+  "cyan": "#b07b06",
+  "brightCyan": "#b07b06",
+  "white": "#906608",
+  "brightWhite": "#906608"
+}

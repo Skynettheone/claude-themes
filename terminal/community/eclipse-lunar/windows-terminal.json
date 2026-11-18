@@ -1,0 +1,23 @@
+{
+  "name": "Eclipse: Lunar",
+  "background": "#1a1028",
+  "foreground": "#c0c8d8",
+  "cursorColor": "#d0d8e8",
+  "selectionBackground": "#2a1a38",
+  "black": "#241634",
+  "brightBlack": "#4a3a5c",
+  "red": "#b87878",
+  "brightRed": "#d88888",
+  "green": "#5f6a7a",
+  "brightGreen": "#8a94a8",
+  "yellow": "#b8a078",
+  "brightYellow": "#d8b878",
+  "blue": "#7a8fb8",
+  "brightBlue": "#9aabd4",
+  "purple": "#a08fc0",
+  "brightPurple": "#b8a8d8",
+  "cyan": "#6e7a9c",
+  "brightCyan": "#8e9cbc",
+  "white": "#b8c0d4",
+  "brightWhite": "#d0d8e8"
+}

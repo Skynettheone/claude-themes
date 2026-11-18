@@ -1,0 +1,23 @@
+{
+  "name": "Hyper.is Theme",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#c839c5",
+  "selectionBackground": "#c839c5",
+  "black": "#000000",
+  "brightBlack": "#686868",
+  "red": "#c51e14",
+  "brightRed": "#fd6f6b",
+  "green": "#1dc121",
+  "brightGreen": "#67f86f",
+  "yellow": "#c7c329",
+  "brightYellow": "#fffa72",
+  "blue": "#0a2fc4",
+  "brightBlue": "#6a76fb",
+  "purple": "#c839c5",
+  "brightPurple": "#fd7cfc",
+  "cyan": "#20c5c6",
+  "brightCyan": "#68fdfe",
+  "white": "#c7c7c7",
+  "brightWhite": "#ffffff"
+}

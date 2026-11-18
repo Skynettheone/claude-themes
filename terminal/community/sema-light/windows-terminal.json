@@ -1,0 +1,23 @@
+{
+  "name": "sema light",
+  "background": "#ffffff",
+  "foreground": "#333333",
+  "cursorColor": "#161616",
+  "selectionBackground": "#bebebd",
+  "black": "#e4e4e4",
+  "brightBlack": "#696969",
+  "red": "#bb7d72",
+  "brightRed": "#bb7d72",
+  "green": "#667953",
+  "brightGreen": "#6a775e",
+  "yellow": "#757358",
+  "brightYellow": "#757358",
+  "blue": "#5898b7",
+  "brightBlue": "#5d7587",
+  "purple": "#866870",
+  "brightPurple": "#866870",
+  "cyan": "#6f6f89",
+  "brightCyan": "#6f6f89",
+  "white": "#333333",
+  "brightWhite": "#161616"
+}

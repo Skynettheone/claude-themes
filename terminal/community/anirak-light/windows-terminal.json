@@ -1,0 +1,23 @@
+{
+  "name": "Anirak (Light)",
+  "background": "#ffffff",
+  "foreground": "#181a2a",
+  "cursorColor": "#2b2e4b",
+  "selectionBackground": "#e4e5e8",
+  "black": "#dee1e8",
+  "brightBlack": "#c0c6d3",
+  "red": "#ff3557",
+  "brightRed": "#ff6680",
+  "green": "#00d368",
+  "brightGreen": "#00eb74",
+  "yellow": "#bbac00",
+  "brightYellow": "#f0dc00",
+  "blue": "#4c6aff",
+  "brightBlue": "#8a9fff",
+  "purple": "#3d91ff",
+  "brightPurple": "#8abdff",
+  "cyan": "#2eafff",
+  "brightCyan": "#85d6ff",
+  "white": "#2b2e4b",
+  "brightWhite": "#181a2a"
+}

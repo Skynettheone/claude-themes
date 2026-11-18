@@ -1,0 +1,22 @@
+# SeeSharp Theme - Solarized
+palette = 0=#14151a
+palette = 1=#f22468
+palette = 2=#49f249
+palette = 3=#ffff00
+palette = 4=#0078d4
+palette = 5=#b973ff
+palette = 6=#59d0ff
+palette = 7=#d7dae0
+palette = 8=#5c6673
+palette = 9=#f22468
+palette = 10=#49f249
+palette = 11=#f8ff7b
+palette = 12=#2370ff
+palette = 13=#ff66cc
+palette = 14=#5de9ff
+palette = 15=#f0f1f2
+background = #05222a
+foreground = #ffffff
+cursor-color = #2fde73
+selection-background = #44595f
+selection-foreground = #ffffff

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#333333"
+background = "#ffffff"
+cursor_bg = "#333333"
+cursor_border = "#333333"
+cursor_fg = "#ffffff"
+selection_bg = "#cccccc"
+selection_fg = "#333333"
+ansi = ["#292929", "#f14c4c", "#73c991", "#cca700", "#ff4574", "#c586c0", "#b98782", "#bfbfbf"]
+brights = ["#212121", "#c13d3d", "#5ca174", "#a38600", "#cc375d", "#9e6b9a", "#946c68", "#999999"]
+
+[metadata]
+name = "Cute"

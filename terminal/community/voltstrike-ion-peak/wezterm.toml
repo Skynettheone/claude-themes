@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f1f5f9"
+background = "#080c14"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#080c14"
+selection_bg = "#1e4a7a"
+selection_fg = "#f1f5f9"
+ansi = ["#080c14", "#ff3b30", "#4ade80", "#facc15", "#22d3ee", "#ff6b6b", "#67e8f9", "#f1f5f9"]
+brights = ["#6b7c94", "#ff3b30", "#4ade80", "#facc15", "#ffffff", "#ff6b6b", "#ffffff", "#ffffff"]
+
+[metadata]
+name = "Voltstrike Ion Peak"

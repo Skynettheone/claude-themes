@@ -1,0 +1,23 @@
+{
+  "name": "Light - Android Studio",
+  "background": "#ffffff",
+  "foreground": "#080808",
+  "cursorColor": "#080808",
+  "selectionBackground": "#a6d2ff",
+  "black": "#060606",
+  "brightBlack": "#050505",
+  "red": "#ce0505",
+  "brightRed": "#ff1616",
+  "green": "#067d17",
+  "brightGreen": "#16b42c",
+  "yellow": "#b28c00",
+  "brightYellow": "#ecc32c",
+  "blue": "#063fdb",
+  "brightBlue": "#2d61f0",
+  "purple": "#b309b3",
+  "brightPurple": "#e617e6",
+  "cyan": "#028e8e",
+  "brightCyan": "#15c1c1",
+  "white": "#929292",
+  "brightWhite": "#c9c9c9"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#0a0a0a"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0a0a0a"
+selection_bg = "#1c1c1c"
+selection_fg = "#ffffff"
+ansi = ["#2a2a2a", "#bf616a", "#a3be8c", "#ebcb8b", "#81a1c1", "#b48ead", "#88c0d0", "#ffffff"]
+brights = ["#505050", "#bf616a", "#a3be8c", "#ebcb8b", "#81a1c1", "#b48ead", "#88c0d0", "#ffffff"]
+
+[metadata]
+name = "Cursor Dark Midnight High Contrast"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e0e0"
+background = "#191d21"
+cursor_bg = "#e0e0e0"
+cursor_border = "#e0e0e0"
+cursor_fg = "#191d21"
+selection_bg = "#2c4969"
+selection_fg = "#e0e0e0"
+ansi = ["#34393e", "#e61f44", "#5bd1b9", "#53a1fa", "#53a1fa", "#f4457d", "#b267e6", "#e0e0e0"]
+brights = ["#45505b", "#e61f44", "#b7f0e5", "#a7c7ed", "#a7c7ed", "#ee808b", "#d7c9f0", "#e0e0e0"]
+
+[metadata]
+name = "One Hunter Theme"

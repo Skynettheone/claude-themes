@@ -1,0 +1,32 @@
+# Sugar Dark
+[colors.primary]
+background = "#1b1f22"
+foreground = "#e4e4e4"
+
+[colors.cursor]
+cursor = "#059669"
+text = "#1b1f22"
+
+[colors.selection]
+background = "#144438"
+text = "#e4e4e4"
+
+[colors.normal]
+black = "#393a34"
+red = "#da3036"
+green = "#63c174"
+yellow = "#e5c07b"
+blue = "#0060d1"
+magenta = "#de2670"
+cyan = "#0d8c7d"
+white = "#cccccc"
+
+[colors.bright]
+black = "#777777"
+red = "#e5484d"
+green = "#46a758"
+yellow = "#e5c07b"
+blue = "#0070f3"
+magenta = "#e93d82"
+cyan = "#14b8a6"
+white = "#cccccc"

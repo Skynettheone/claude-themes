@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f6f6f6"
+background = "#323130"
+cursor_bg = "#3e6db5"
+cursor_border = "#3e6db5"
+cursor_fg = "#323130"
+selection_bg = "#575757"
+selection_fg = "#f6f6f6"
+ansi = ["#000000", "#ed7d31", "#70ad47", "#ffc000", "#7fa5f9", "#c19dec", "#5b9bd5", "#f6f6f6"]
+brights = ["#a5a5a5", "#f38784", "#b0e18d", "#ffd965", "#8eaadb", "#ceb0f4", "#a7c6f1", "#ffffff"]
+
+[metadata]
+name = "Office Black Theme (Word) (Experimental)"

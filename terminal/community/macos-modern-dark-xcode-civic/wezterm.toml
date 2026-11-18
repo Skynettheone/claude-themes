@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dedede"
+background = "#242529"
+cursor_bg = "#dedede"
+cursor_border = "#dedede"
+cursor_fg = "#242529"
+selection_bg = "#636f83"
+selection_fg = "#dedede"
+ansi = ["#161619", "#ece1e0", "#73c991", "#ffc501", "#6699fe", "#c586c0", "#6cb1c8", "#dedede"]
+brights = ["#454547", "#f0e7e6", "#8fd4a7", "#ffd134", "#85adfe", "#d19ecd", "#89c1d3", "#e5e5e5"]
+
+[metadata]
+name = "MacOS Modern Dark - Xcode Civic"

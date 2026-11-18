@@ -1,0 +1,22 @@
+# Dark Forest Theme (SM)
+palette = 0=#090c0a
+palette = 1=#ff8080
+palette = 2=#73c991
+palette = 3=#e6cc7f
+palette = 4=#8fcc8f
+palette = 5=#c586c0
+palette = 6=#81ca90
+palette = 7=#e8f0e8
+palette = 8=#3a3d3b
+palette = 9=#ff9999
+palette = 10=#8fd4a7
+palette = 11=#ebd699
+palette = 12=#a5d6a5
+palette = 13=#d19ecd
+palette = 14=#9ad5a6
+palette = 15=#edf3ed
+background = #0f1410
+foreground = #e8f0e8
+cursor-color = #8fcc8f
+selection-background = #2f4230
+selection-foreground = #e8f0e8

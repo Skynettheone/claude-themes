@@ -1,0 +1,22 @@
+# No Pixie Blue Dark
+palette = 0=#1a2028
+palette = 1=#f65a5a
+palette = 2=#5ac8c8
+palette = 3=#50d8ff
+palette = 4=#5aa8e8
+palette = 5=#4a7fb8
+palette = 6=#4ac8c5
+palette = 7=#d8e2ea
+palette = 8=#6a7888
+palette = 9=#ff7b7b
+palette = 10=#80d8d0
+palette = 11=#4dd8ff
+palette = 12=#78b8f8
+palette = 13=#7ab8e8
+palette = 14=#5ae8e5
+palette = 15=#a0e5f8
+background = #1a2028
+foreground = #f0f5fa
+cursor-color = #50d8ff
+selection-background = #384e62
+selection-foreground = #f0f5fa

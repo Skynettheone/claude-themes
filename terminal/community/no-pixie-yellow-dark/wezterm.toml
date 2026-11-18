@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f4e8"
+background = "#2a2018"
+cursor_bg = "#ffe680"
+cursor_border = "#ffe680"
+cursor_fg = "#2a2018"
+selection_bg = "#554531"
+selection_fg = "#f8f4e8"
+ansi = ["#2a2018", "#f65a5a", "#a8b878", "#ffe680", "#8b8ec8", "#735e7a", "#7ab8b0", "#e8dcce"]
+brights = ["#7a6850", "#ff7b7b", "#c8d898", "#ffe8a0", "#a8b0e8", "#a88ec8", "#a8d8d0", "#ffe680"]
+
+[metadata]
+name = "No Pixie Yellow Dark"

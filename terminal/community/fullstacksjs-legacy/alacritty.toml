@@ -1,0 +1,32 @@
+# FullstacksJS (Legacy)
+[colors.primary]
+background = "#23252e"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffd86e"
+text = "#23252e"
+
+[colors.selection]
+background = "#32343c"
+text = "#ffffff"
+
+[colors.normal]
+black = "#313744"
+red = "#e17e85"
+green = "#5ecb8c"
+yellow = "#f6ca52"
+blue = "#4cb2ff"
+magenta = "#9292ff"
+cyan = "#2dced0"
+white = "#f8f8f8"
+
+[colors.bright]
+black = "#556570"
+red = "#ff7272"
+green = "#5bf29a"
+yellow = "#ffd04f"
+blue = "#4cb2ff"
+magenta = "#a7a7ff"
+cyan = "#24e8ea"
+white = "#ffffff"

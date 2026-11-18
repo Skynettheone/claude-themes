@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b1b6b9"
+background = "#161a1d"
+cursor_bg = "#637179"
+cursor_border = "#637179"
+cursor_fg = "#161a1d"
+selection_bg = "#1c4c82"
+selection_fg = "#b1b6b9"
+ansi = ["#0d1011", "#f14c4c", "#b1b6b9", "#b1b6b9", "#4d8fdb", "#c586c0", "#7fa2ca", "#b1b6b9"]
+brights = ["#3d4041", "#f47070", "#c1c5c7", "#c1c5c7", "#71a5e2", "#d19ecd", "#99b5d5", "#c1c5c7"]
+
+[metadata]
+name = "Moondust: Far Side of the Moon"

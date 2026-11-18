@@ -1,0 +1,23 @@
+{
+  "name": "ExcelDark",
+  "background": "#1f1f1f",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#1c4d31",
+  "black": "#131313",
+  "brightBlack": "#424242",
+  "red": "#ff0000",
+  "brightRed": "#ff3333",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#ffffff",
+  "brightBlue": "#ffffff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b9e4c8",
+  "brightCyan": "#c7e9d3",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

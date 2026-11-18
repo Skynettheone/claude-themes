@@ -1,0 +1,32 @@
+# One Hunter Theme Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#313131"
+
+[colors.cursor]
+cursor = "#313131"
+text = "#ffffff"
+
+[colors.selection]
+background = "#abd7f3"
+text = "#313131"
+
+[colors.normal]
+black = "#f4f4f4"
+red = "#e61f44"
+green = "#0ba463"
+yellow = "#0488db"
+blue = "#0488db"
+magenta = "#e1239a"
+cyan = "#b267e6"
+white = "#313131"
+
+[colors.bright]
+black = "#adadad"
+red = "#e61f44"
+green = "#5bd1b9"
+yellow = "#0488db"
+blue = "#0488db"
+magenta = "#e1239a"
+cyan = "#d7c9f0"
+white = "#313131"

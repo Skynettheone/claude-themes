@@ -1,0 +1,32 @@
+# Retroscope Amber
+[colors.primary]
+background = "#221507"
+foreground = "#cab294"
+
+[colors.cursor]
+cursor = "#f64d20"
+text = "#221507"
+
+[colors.selection]
+background = "#51391e"
+text = "#cab294"
+
+[colors.normal]
+black = "#221507"
+red = "#f64d20"
+green = "#b6bb6b"
+yellow = "#d39a2f"
+blue = "#6ca1bc"
+magenta = "#c36fd3"
+cyan = "#7eb3a0"
+white = "#cab294"
+
+[colors.bright]
+black = "#7a614b"
+red = "#e7777b"
+green = "#d2d977"
+yellow = "#f2bc23"
+blue = "#88a2b0"
+magenta = "#d898cc"
+cyan = "#a0bcb1"
+white = "#ffdca5"

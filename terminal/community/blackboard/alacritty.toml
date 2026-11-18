@@ -1,0 +1,32 @@
+# Blackboard
+[colors.primary]
+background = "#0f0f0f"
+foreground = "#bebebe"
+
+[colors.cursor]
+cursor = "#315b80"
+text = "#0f0f0f"
+
+[colors.selection]
+background = "#3e586f"
+text = "#bebebe"
+
+[colors.normal]
+black = "#555555"
+red = "#6e0008"
+green = "#005500"
+yellow = "#ff9900"
+blue = "#1e4798"
+magenta = "#9900cc"
+cyan = "#336699"
+white = "#969696"
+
+[colors.bright]
+black = "#1e1e1e"
+red = "#aa0000"
+green = "#009600"
+yellow = "#ffcc00"
+blue = "#0066cc"
+magenta = "#ff00cc"
+cyan = "#3399ff"
+white = "#e1e1e1"

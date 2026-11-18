@@ -1,0 +1,32 @@
+# SpaceBox
+[colors.primary]
+background = "#0d1116"
+foreground = "#c9cce6"
+
+[colors.cursor]
+cursor = "#c9cce6"
+text = "#0d1116"
+
+[colors.selection]
+background = "#0c4269"
+text = "#c9cce6"
+
+[colors.normal]
+black = "#000d1c"
+red = "#ef56ff"
+green = "#8e76ff"
+yellow = "#735aff"
+blue = "#2b4fff"
+magenta = "#2883ff"
+cyan = "#28b9ff"
+white = "#f1f1f1"
+
+[colors.bright]
+black = "#666666"
+red = "#de72ff"
+green = "#9891ff"
+yellow = "#a3a0ff"
+blue = "#5c78ff"
+magenta = "#5ea2ff"
+cyan = "#5ac8ff"
+white = "#ffffff"

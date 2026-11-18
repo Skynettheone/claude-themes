@@ -1,0 +1,23 @@
+{
+  "name": "Coldark - Dark",
+  "background": "#111b27",
+  "foreground": "#e3eaf2",
+  "cursorColor": "#e3eaf2",
+  "selectionBackground": "#3c526d",
+  "black": "#111b27",
+  "brightBlack": "#8da1b9",
+  "red": "#cd6660",
+  "brightRed": "#cd6660",
+  "green": "#91d076",
+  "brightGreen": "#91d076",
+  "yellow": "#e6d37a",
+  "brightYellow": "#e6d37a",
+  "blue": "#6cb8e6",
+  "brightBlue": "#6cb8e6",
+  "purple": "#f4adf4",
+  "brightPurple": "#f4adf4",
+  "cyan": "#66cccc",
+  "brightCyan": "#66cccc",
+  "white": "#e3eaf2",
+  "brightWhite": "#f0f4f8"
+}

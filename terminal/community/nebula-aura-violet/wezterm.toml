@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e4f0"
+background = "#171320"
+cursor_bg = "#e8e4f0"
+cursor_border = "#e8e4f0"
+cursor_fg = "#171320"
+selection_bg = "#4e4563"
+selection_fg = "#e8e4f0"
+ansi = ["#12101c", "#e06baa", "#6ee7a8", "#e8dc78", "#67cfe9", "#a78bfa", "#8ae8dc", "#e8e4f0"]
+brights = ["#7a6e98", "#f07898", "#7ef8b8", "#f0e888", "#78d8f8", "#b89bfa", "#a8ffff", "#f8f6fc"]
+
+[metadata]
+name = "Nebula Aura Violet"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cad2c5"
+background = "#1e222a"
+cursor_bg = "#7fbbb3"
+cursor_border = "#7fbbb3"
+cursor_fg = "#1e222a"
+selection_bg = "#575552"
+selection_fg = "#cad2c5"
+ansi = ["#1e222a", "#e06c75", "#98c379", "#e5c07b", "#7fbbb3", "#1e222a", "#56b6c2", "#dcdfe4"]
+brights = ["#5a6374", "#e06c75", "#98c379", "#e5c07b", "#7fbbb3", "#1e222a", "#56b6c2", "#dcdfe4"]
+
+[metadata]
+name = "Abelfubu Everforest"

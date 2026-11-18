@@ -1,0 +1,23 @@
+{
+  "name": "Codigrate Everest",
+  "background": "#fdfeff",
+  "foreground": "#0e3448",
+  "cursorColor": "#467196",
+  "selectionBackground": "#d5ece2",
+  "black": "#0f161e",
+  "brightBlack": "#0c1218",
+  "red": "#c8534e",
+  "brightRed": "#a0423e",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#c8963e",
+  "brightYellow": "#a07832",
+  "blue": "#397fb7",
+  "brightBlue": "#2e6692",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#56a4a4",
+  "brightCyan": "#458383",
+  "white": "#bebebf",
+  "brightWhite": "#989899"
+}

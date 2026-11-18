@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6e6e6"
+background = "#0b0b0f"
+cursor_bg = "#e6e6e6"
+cursor_border = "#e6e6e6"
+cursor_fg = "#0b0b0f"
+selection_bg = "#28281f"
+selection_fg = "#e6e6e6"
+ansi = ["#070709", "#ff5c5c", "#73c991", "#ffffff", "#479ffa", "#c586c0", "#5db4c6", "#e6e6e6"]
+brights = ["#39393a", "#ff7d7d", "#8fd4a7", "#ffffff", "#6cb2fb", "#d19ecd", "#7dc3d1", "#ebebeb"]
+
+[metadata]
+name = "Oscura Midnight"

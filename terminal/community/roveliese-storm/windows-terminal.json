@@ -1,0 +1,23 @@
+{
+  "name": "Roveliese Storm",
+  "background": "#161b28",
+  "foreground": "#c6d2f0",
+  "cursorColor": "#7ed8f0",
+  "selectionBackground": "#40508c",
+  "black": "#5d6f8d",
+  "brightBlack": "#7a88a8",
+  "red": "#c07888",
+  "brightRed": "#f07888",
+  "green": "#a0c878",
+  "brightGreen": "#82d888",
+  "yellow": "#e4c860",
+  "brightYellow": "#dcd090",
+  "blue": "#7cc8ff",
+  "brightBlue": "#66a8f8",
+  "purple": "#d888e0",
+  "brightPurple": "#e0a8f0",
+  "cyan": "#7ed8f0",
+  "brightCyan": "#62d0c8",
+  "white": "#c6d2f0",
+  "brightWhite": "#b0c0de"
+}

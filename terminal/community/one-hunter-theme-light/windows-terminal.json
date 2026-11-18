@@ -1,0 +1,23 @@
+{
+  "name": "One Hunter Theme Light",
+  "background": "#ffffff",
+  "foreground": "#313131",
+  "cursorColor": "#313131",
+  "selectionBackground": "#abd7f3",
+  "black": "#f4f4f4",
+  "brightBlack": "#adadad",
+  "red": "#e61f44",
+  "brightRed": "#e61f44",
+  "green": "#0ba463",
+  "brightGreen": "#5bd1b9",
+  "yellow": "#0488db",
+  "brightYellow": "#0488db",
+  "blue": "#0488db",
+  "brightBlue": "#0488db",
+  "purple": "#e1239a",
+  "brightPurple": "#e1239a",
+  "cyan": "#b267e6",
+  "brightCyan": "#d7c9f0",
+  "white": "#313131",
+  "brightWhite": "#313131"
+}

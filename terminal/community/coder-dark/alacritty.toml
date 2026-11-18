@@ -1,0 +1,32 @@
+# Coder Dark
+[colors.primary]
+background = "#1a2024"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cdd7db"
+text = "#1a2024"
+
+[colors.selection]
+background = "#314e5c"
+text = "#cccccc"
+
+[colors.normal]
+black = "#171d20"
+red = "#ff7b72"
+green = "#73c991"
+yellow = "#e8c07d"
+blue = "#5db4d9"
+magenta = "#c586c0"
+cyan = "#68beb5"
+white = "#cdd7db"
+
+[colors.bright]
+black = "#454a4d"
+red = "#ff958e"
+green = "#8fd4a7"
+yellow = "#edcd97"
+blue = "#7dc3e1"
+magenta = "#d19ecd"
+cyan = "#86cbc4"
+white = "#d7dfe2"

@@ -1,0 +1,23 @@
+{
+  "name": "Moegi Iris",
+  "background": "#efeaf5",
+  "foreground": "#534758",
+  "cursorColor": "#e38181",
+  "selectionBackground": "#b5d5cd",
+  "black": "#635768",
+  "brightBlack": "#938798",
+  "red": "#e47474",
+  "brightRed": "#f48484",
+  "green": "#66b395",
+  "brightGreen": "#76c3a5",
+  "yellow": "#e2c97e",
+  "brightYellow": "#f2d98e",
+  "blue": "#7098d4",
+  "brightBlue": "#80a8e4",
+  "purple": "#b290ba",
+  "brightPurple": "#c2a0ca",
+  "cyan": "#6ab8c0",
+  "brightCyan": "#7ac8d0",
+  "white": "#e8dfd7",
+  "brightWhite": "#efeaf5"
+}

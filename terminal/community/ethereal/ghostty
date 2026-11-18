@@ -1,0 +1,22 @@
+# ethereal
+palette = 0=#0a0612
+palette = 1=#f48771
+palette = 2=#88e0b3
+palette = 3=#e8b27e
+palette = 4=#9dbaff
+palette = 5=#cf88ff
+palette = 6=#7dc8d4
+palette = 7=#c5bdd6
+palette = 8=#5d4d75
+palette = 9=#ff9d8a
+palette = 10=#8edcb0
+palette = 11=#e0b27e
+palette = 12=#b5cdff
+palette = 13=#e0a3ff
+palette = 14=#7ac5cf
+palette = 15=#d8d2e8
+background = #100a1c
+foreground = #c5bdd6
+cursor-color = #cf88ff
+selection-background = #362153
+selection-foreground = #c5bdd6

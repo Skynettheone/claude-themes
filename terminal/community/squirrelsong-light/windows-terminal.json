@@ -1,0 +1,23 @@
+{
+  "name": "Squirrelsong Light",
+  "background": "#fdfdfe",
+  "foreground": "#4c4b4e",
+  "cursorColor": "#4c4b4e",
+  "selectionBackground": "#f9eab2",
+  "black": "#4c4b4e",
+  "brightBlack": "#78737d",
+  "red": "#c06159",
+  "brightRed": "#d67e76",
+  "green": "#667e44",
+  "brightGreen": "#9bae7e",
+  "yellow": "#b39119",
+  "brightYellow": "#e4c158",
+  "blue": "#527b98",
+  "brightBlue": "#80a4be",
+  "purple": "#806f9b",
+  "brightPurple": "#ac9bc5",
+  "cyan": "#468173",
+  "brightCyan": "#5f9b8d",
+  "white": "#9c96a2",
+  "brightWhite": "#b8b1be"
+}

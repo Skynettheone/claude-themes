@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#212525"
+cursor_bg = "#dddddd"
+cursor_border = "#dddddd"
+cursor_fg = "#212525"
+selection_bg = "#393c22"
+selection_fg = "#dddddd"
+ansi = ["#141616", "#f14c4c", "#b0ff91", "#e7ff91", "#506865", "#ff5fb7", "#8dfef0", "#eeeeee"]
+brights = ["#434545", "#f47070", "#c0ffa7", "#ecffa7", "#738684", "#ff7fc5", "#a4fef3", "#f1f1f1"]
+
+[metadata]
+name = "Le Grand Nord"

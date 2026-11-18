@@ -1,0 +1,32 @@
+# Coder Light
+[colors.primary]
+background = "#f0f1ee"
+foreground = "#3b3b3b"
+
+[colors.cursor]
+cursor = "#2a2a2a"
+text = "#f0f1ee"
+
+[colors.selection]
+background = "#dfeaf2"
+text = "#3b3b3b"
+
+[colors.normal]
+black = "#222222"
+red = "#c42b1c"
+green = "#4a8f2e"
+yellow = "#7d8a0a"
+blue = "#0066cc"
+magenta = "#c586c0"
+cyan = "#257a7d"
+white = "#babbb8"
+
+[colors.bright]
+black = "#1b1b1b"
+red = "#9d2216"
+green = "#3b7225"
+yellow = "#646e08"
+blue = "#0052a3"
+magenta = "#9e6b9a"
+cyan = "#1e6264"
+white = "#959693"

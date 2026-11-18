@@ -1,0 +1,23 @@
+{
+  "name": "Monikai Light",
+  "background": "#fff9f1",
+  "foreground": "#2c2730",
+  "cursorColor": "#a35a00",
+  "selectionBackground": "#dbd0e8",
+  "black": "#2c2730",
+  "brightBlack": "#7b7282",
+  "red": "#c2385c",
+  "brightRed": "#c2385c",
+  "green": "#4e7b20",
+  "brightGreen": "#4e7b20",
+  "yellow": "#a35a00",
+  "brightYellow": "#b86100",
+  "blue": "#007c8a",
+  "brightBlue": "#007c8a",
+  "purple": "#6e56cf",
+  "brightPurple": "#6e56cf",
+  "cyan": "#007c8a",
+  "brightCyan": "#007c8a",
+  "white": "#fff9f1",
+  "brightWhite": "#2c2730"
+}

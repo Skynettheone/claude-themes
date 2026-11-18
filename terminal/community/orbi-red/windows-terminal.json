@@ -1,0 +1,23 @@
+{
+  "name": "Orbi Red",
+  "background": "#000000",
+  "foreground": "#868690",
+  "cursorColor": "#4f505c",
+  "selectionBackground": "#131217",
+  "black": "#000000",
+  "brightBlack": "#686868",
+  "red": "#ff8888",
+  "brightRed": "#fd7279",
+  "green": "#a4ff85",
+  "brightGreen": "#cdff68",
+  "yellow": "#ffcb86",
+  "brightYellow": "#ffa939",
+  "blue": "#86d3ff",
+  "brightBlue": "#48bcff",
+  "purple": "#d4a8ff",
+  "brightPurple": "#bc78ff",
+  "cyan": "#a0ffdf",
+  "brightCyan": "#58ffc7",
+  "white": "#c7c7c7",
+  "brightWhite": "#ffffff"
+}

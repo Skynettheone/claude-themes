@@ -1,0 +1,32 @@
+# Calmppuccin Mocha
+[colors.primary]
+background = "#1d1d2c"
+foreground = "#aeb6cf"
+
+[colors.cursor]
+cursor = "#a5acbd"
+text = "#1d1d2c"
+
+[colors.selection]
+background = "#3b3c4e"
+text = "#aeb6cf"
+
+[colors.normal]
+black = "#45475a"
+red = "#d47b95"
+green = "#95ce8f"
+yellow = "#d6c08f"
+blue = "#789cd6"
+magenta = "#cfa0c2"
+cyan = "#81c4bc"
+white = "#a6adc8"
+
+[colors.bright]
+black = "#585b70"
+red = "#e27894"
+green = "#89d88b"
+yellow = "#e4cc8c"
+blue = "#6796e2"
+magenta = "#e6a3d1"
+cyan = "#6bd7ca"
+white = "#bac2de"

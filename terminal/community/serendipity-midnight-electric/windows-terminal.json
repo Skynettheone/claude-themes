@@ -1,0 +1,23 @@
+{
+  "name": "Serendipity Midnight Electric",
+  "background": "#0a0e15",
+  "foreground": "#acb9d9",
+  "cursorColor": "#f29e74",
+  "selectionBackground": "#33415e",
+  "black": "#1c1c1c",
+  "brightBlack": "#6b7280",
+  "red": "#9e81c9",
+  "brightRed": "#d4bfff",
+  "green": "#748e4e",
+  "brightGreen": "#a6cc70",
+  "yellow": "#c8a662",
+  "brightYellow": "#fad07b",
+  "blue": "#78a9ff",
+  "brightBlue": "#415c8a",
+  "purple": "#e879f9",
+  "brightPurple": "#f0abfc",
+  "cyan": "#73d0ff",
+  "brightCyan": "#67e8f9",
+  "white": "#9ca3af",
+  "brightWhite": "#ffffff"
+}

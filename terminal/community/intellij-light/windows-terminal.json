@@ -1,0 +1,23 @@
+{
+  "name": "IntelliJ Light",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#bfbfbf",
+  "black": "#000000",
+  "brightBlack": "#555555",
+  "red": "#cd0000",
+  "brightRed": "#ff0000",
+  "green": "#00cd00",
+  "brightGreen": "#00ff00",
+  "yellow": "#c4a000",
+  "brightYellow": "#eaea00",
+  "blue": "#0000ee",
+  "brightBlue": "#5c5cff",
+  "purple": "#cd00cd",
+  "brightPurple": "#ff00ff",
+  "cyan": "#00cccc",
+  "brightCyan": "#00ffff",
+  "white": "#aaaaaa",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c2cae9"
+background = "#24273a"
+cursor_bg = "#a5acbd"
+cursor_border = "#a5acbd"
+cursor_fg = "#24273a"
+selection_bg = "#3f4358"
+selection_fg = "#c2cae9"
+ansi = ["#494d64", "#d87c97", "#a6da95", "#eed49f", "#799fdb", "#f5bde6", "#85cac2", "#a5adcb"]
+brights = ["#5b6078", "#ec7486", "#8ccf7f", "#e1c682", "#78a1f6", "#f2a9dd", "#63cbc0", "#b8c0e0"]
+
+[metadata]
+name = "Calmppuccin Macchiato"

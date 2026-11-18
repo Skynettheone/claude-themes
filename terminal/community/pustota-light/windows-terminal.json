@@ -1,0 +1,23 @@
+{
+  "name": "pustota light",
+  "background": "#fafafa",
+  "foreground": "#181b1f",
+  "cursorColor": "#ab8600",
+  "selectionBackground": "#c8e0f4",
+  "black": "#000000",
+  "brightBlack": "#686868",
+  "red": "#ea6c6d",
+  "brightRed": "#f07171",
+  "green": "#99bf4d",
+  "brightGreen": "#86b300",
+  "yellow": "#eca944",
+  "brightYellow": "#f2ae49",
+  "blue": "#3199e1",
+  "brightBlue": "#399ee6",
+  "purple": "#9e75c7",
+  "brightPurple": "#a37acc",
+  "cyan": "#46ba94",
+  "brightCyan": "#4cbf99",
+  "white": "#c7c7c7",
+  "brightWhite": "#d1d1d1"
+}

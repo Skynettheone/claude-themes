@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dde7f3"
+background = "#0b1020"
+cursor_bg = "#dde7f3"
+cursor_border = "#dde7f3"
+cursor_fg = "#0b1020"
+selection_bg = "#3a4458"
+selection_fg = "#dde7f3"
+ansi = ["#050810", "#f87171", "#6ee7b7", "#a7f3d0", "#7c8cff", "#c084fc", "#22d3ee", "#dde7f3"]
+brights = ["#64748b", "#fb7185", "#86efac", "#fde68a", "#93a8ff", "#d8b4fe", "#67e8f9", "#f0f6fc"]
+
+[metadata]
+name = "Nebula Aura Midnight"

@@ -1,0 +1,23 @@
+{
+  "name": "Night (Lynx Theme)",
+  "background": "#0c1519",
+  "foreground": "#c8e8e8",
+  "cursorColor": "#2db8b0",
+  "selectionBackground": "#1d5f5f",
+  "black": "#111c21",
+  "brightBlack": "#3d5560",
+  "red": "#e05858",
+  "brightRed": "#f09090",
+  "green": "#1fa870",
+  "brightGreen": "#3de070",
+  "yellow": "#c8a030",
+  "brightYellow": "#e8cc60",
+  "blue": "#6aaedd",
+  "brightBlue": "#60c8f0",
+  "purple": "#a870d8",
+  "brightPurple": "#c898f0",
+  "cyan": "#2db8b0",
+  "brightCyan": "#3dd8ce",
+  "white": "#b0ccd0",
+  "brightWhite": "#eef8f8"
+}

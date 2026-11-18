@@ -1,0 +1,13 @@
+[colors]
+foreground = "#586069"
+background = "#ffffff"
+cursor_bg = "#044289"
+cursor_border = "#044289"
+cursor_fg = "#ffffff"
+selection_bg = "#dae9f9"
+selection_fg = "#586069"
+ansi = ["#1d2125", "#cb2431", "#28a745", "#005cc5", "#0366d6", "#c586c0", "#16868e", "#bfbfbf"]
+brights = ["#171a1e", "#a21d27", "#208637", "#004a9e", "#0252ab", "#9e6b9a", "#126b72", "#999999"]
+
+[metadata]
+name = "GitHub Light Monochrome"

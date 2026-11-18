@@ -1,0 +1,22 @@
+# Indigo Carbon HC
+palette = 0=#343843
+palette = 1=#f2919d
+palette = 2=#a5d9a1
+palette = 3=#eac382
+palette = 4=#8ec7ff
+palette = 5=#c5acf5
+palette = 6=#88d5cf
+palette = 7=#e1e4ed
+palette = 8=#a1a8ba
+palette = 9=#ffb0b8
+palette = 10=#c3e8b8
+palette = 11=#f8dba3
+palette = 12=#b3daff
+palette = 13=#dbc7ff
+palette = 14=#afe8e1
+palette = 15=#ffffff
+background = #191b20
+foreground = #e1e4ed
+cursor-color = #9ba9ff
+selection-background = #373b44
+selection-foreground = #e1e4ed

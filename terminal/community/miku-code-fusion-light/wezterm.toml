@@ -1,0 +1,13 @@
+[colors]
+foreground = "#24292f"
+background = "#ffffff"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#ffffff"
+selection_bg = "#d1eaf1"
+selection_fg = "#24292f"
+ansi = ["#24292f", "#dc2626", "#059669", "#eab308", "#3b82f6", "#9333ea", "#0891b2", "#d1d5db"]
+brights = ["#6e7781", "#dc2626", "#10b981", "#facc15", "#2563eb", "#a855f7", "#06b6d4", "#ffffff"]
+
+[metadata]
+name = "Miku Code Fusion - Light"

@@ -1,0 +1,23 @@
+{
+  "name": "Miku Code",
+  "background": "#1a1b26",
+  "foreground": "#fbfdff",
+  "cursorColor": "#fbfdff",
+  "selectionBackground": "#1b2933",
+  "black": "#a9b1d6",
+  "brightBlack": "#d8ddf5",
+  "red": "#f2074d",
+  "brightRed": "#ff0f6f",
+  "green": "#00d4aa",
+  "brightGreen": "#00ffcc",
+  "yellow": "#e5e510",
+  "brightYellow": "#f5f543",
+  "blue": "#8eaef2",
+  "brightBlue": "#6596ff",
+  "purple": "#bc3fbc",
+  "brightPurple": "#d670d6",
+  "cyan": "#11a8cd",
+  "brightCyan": "#29b8db",
+  "white": "#bebebe",
+  "brightWhite": "#fbfdff"
+}

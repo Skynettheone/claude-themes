@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fff3e0"
+background = "#2d1b3d"
+cursor_bg = "#fff3e0"
+cursor_border = "#fff3e0"
+cursor_fg = "#2d1b3d"
+selection_bg = "#552a46"
+selection_fg = "#fff3e0"
+ansi = ["#1a0f1f", "#ff6b6b", "#66bb6a", "#ffa726", "#42a5f5", "#ab47bc", "#26c6da", "#fff3e0"]
+brights = ["#4a2c5a", "#ff8a80", "#81c784", "#ffcc02", "#64b5f6", "#ce93d8", "#4dd0e1", "#ffffff"]
+
+[metadata]
+name = "Sunset Gradient"

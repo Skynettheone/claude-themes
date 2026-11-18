@@ -1,0 +1,13 @@
+[colors]
+foreground = "#262626"
+background = "#f5f5f5"
+cursor_bg = "#262626"
+cursor_border = "#262626"
+cursor_fg = "#f5f5f5"
+selection_bg = "#dedede"
+selection_fg = "#262626"
+ansi = ["#262626", "#cd3048", "#378e23", "#a27612", "#2f64d2", "#6a619c", "#047857", "#5c5c5c"]
+brights = ["#262626", "#cd3048", "#378e23", "#a27612", "#2f64d2", "#6a619c", "#047857", "#e4e4e4"]
+
+[metadata]
+name = "Ravenwood GrokDay"

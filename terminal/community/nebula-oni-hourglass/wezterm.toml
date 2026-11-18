@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b4bbc8"
+background = "#262a30"
+cursor_bg = "#49f249"
+cursor_border = "#49f249"
+cursor_fg = "#262a30"
+selection_bg = "#5f29ad"
+selection_fg = "#b4bbc8"
+ansi = ["#14151a", "#f22468", "#49f249", "#ffff00", "#7a36d9", "#b973ff", "#5991ff", "#d7dae0"]
+brights = ["#5c6673", "#f22468", "#49f249", "#4db4ff", "#ffa740", "#ff66cc", "#ffff4d", "#f0f1f2"]
+
+[metadata]
+name = "Nebula Oni (Hourglass)"

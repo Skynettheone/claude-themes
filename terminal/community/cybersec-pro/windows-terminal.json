@@ -1,0 +1,23 @@
+{
+  "name": "CyberSec Pro",
+  "background": "#0d1117",
+  "foreground": "#c9d1d9",
+  "cursorColor": "#4caf50",
+  "selectionBackground": "#151920",
+  "black": "#484f58",
+  "brightBlack": "#6a737d",
+  "red": "#f44336",
+  "brightRed": "#ff5252",
+  "green": "#4caf50",
+  "brightGreen": "#66bb6a",
+  "yellow": "#ffc107",
+  "brightYellow": "#ffca28",
+  "blue": "#2196f3",
+  "brightBlue": "#42a5f5",
+  "purple": "#9c27b0",
+  "brightPurple": "#ab47bc",
+  "cyan": "#00bcd4",
+  "brightCyan": "#26c6da",
+  "white": "#b1bac4",
+  "brightWhite": "#f0f6fc"
+}

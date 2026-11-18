@@ -1,0 +1,32 @@
+# Aether Light
+[colors.primary]
+background = "#ebe2d4"
+foreground = "#413a33"
+
+[colors.cursor]
+cursor = "#4c5670"
+text = "#ebe2d4"
+
+[colors.selection]
+background = "#dcd0b8"
+text = "#413a33"
+
+[colors.normal]
+black = "#413a33"
+red = "#a84a49"
+green = "#457156"
+yellow = "#8e5c39"
+blue = "#4a6a8a"
+magenta = "#855a7e"
+cyan = "#387070"
+white = "#ebe2d4"
+
+[colors.bright]
+black = "#7a6f62"
+red = "#c96b6a"
+green = "#639176"
+yellow = "#bd8352"
+blue = "#6484a4"
+magenta = "#a5789d"
+cyan = "#569494"
+white = "#f4ede3"

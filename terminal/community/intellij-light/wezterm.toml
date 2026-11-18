@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#bfbfbf"
+selection_fg = "#000000"
+ansi = ["#000000", "#cd0000", "#00cd00", "#c4a000", "#0000ee", "#cd00cd", "#00cccc", "#aaaaaa"]
+brights = ["#555555", "#ff0000", "#00ff00", "#eaea00", "#5c5cff", "#ff00ff", "#00ffff", "#ffffff"]
+
+[metadata]
+name = "IntelliJ Light"

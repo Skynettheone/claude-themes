@@ -1,0 +1,32 @@
+# Funky Dark
+[colors.primary]
+background = "#211e2b"
+foreground = "#eff0eb"
+
+[colors.cursor]
+cursor = "#ffde25"
+text = "#211e2b"
+
+[colors.selection]
+background = "#403e67"
+text = "#eff0eb"
+
+[colors.normal]
+black = "#8e8e8e"
+red = "#ff8282"
+green = "#b9ffba"
+yellow = "#f7ffa1"
+blue = "#82aaff"
+magenta = "#ffa8e6"
+cyan = "#96e7ff"
+white = "#eff0eb"
+
+[colors.bright]
+black = "#c2c2c2"
+red = "#ff718f"
+green = "#8bffa8"
+yellow = "#fff9b7"
+blue = "#9abfff"
+magenta = "#eaa9fc"
+cyan = "#80ecff"
+white = "#ffffff"

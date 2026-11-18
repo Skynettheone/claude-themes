@@ -1,0 +1,23 @@
+{
+  "name": "One Hunter Theme Vercel",
+  "background": "#000000",
+  "foreground": "#dce3ea",
+  "cursorColor": "#dce3ea",
+  "selectionBackground": "#163953",
+  "black": "#34393e",
+  "brightBlack": "#454d54",
+  "red": "#e61f44",
+  "brightRed": "#e61f44",
+  "green": "#5bd1b9",
+  "brightGreen": "#b7f0e5",
+  "yellow": "#43aaf9",
+  "brightYellow": "#a7d1f5",
+  "blue": "#43aaf9",
+  "brightBlue": "#a7d1f5",
+  "purple": "#dd4f7d",
+  "brightPurple": "#dd4f7d",
+  "cyan": "#b267e6",
+  "brightCyan": "#d7c9f0",
+  "white": "#dce3ea",
+  "brightWhite": "#dce3ea"
+}

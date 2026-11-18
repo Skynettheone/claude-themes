@@ -1,0 +1,22 @@
+# No Pixie Blue Light
+palette = 0=#2a3340
+palette = 1=#b42a2a
+palette = 2=#2a8a6a
+palette = 3=#1a5f8f
+palette = 4=#2a5078
+palette = 5=#2a5078
+palette = 6=#1a7f7d
+palette = 7=#b8cdd5
+palette = 8=#6a7580
+palette = 9=#d44a4a
+palette = 10=#3aaf8a
+palette = 11=#1aa8cf
+palette = 12=#4a7fb8
+palette = 13=#5aa8e8
+palette = 14=#2ac8c5
+palette = 15=#e0f0ff
+background = #e8f2f8
+foreground = #2a3340
+cursor-color = #2a5078
+selection-background = #e6f0f9
+selection-foreground = #2a3340

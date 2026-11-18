@@ -1,0 +1,32 @@
+# IntelliJ Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#ffffff"
+
+[colors.selection]
+background = "#bfbfbf"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#cd0000"
+green = "#00cd00"
+yellow = "#c4a000"
+blue = "#0000ee"
+magenta = "#cd00cd"
+cyan = "#00cccc"
+white = "#aaaaaa"
+
+[colors.bright]
+black = "#555555"
+red = "#ff0000"
+green = "#00ff00"
+yellow = "#eaea00"
+blue = "#5c5cff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#ffffff"

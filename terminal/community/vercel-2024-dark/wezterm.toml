@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ededed"
+background = "#000000"
+cursor_bg = "#ededed"
+cursor_border = "#ededed"
+cursor_fg = "#000000"
+selection_bg = "#2f2f2f"
+selection_fg = "#ededed"
+ansi = ["#000000", "#d14d41", "#00ca51", "#e5b800", "#47a8ff", "#4cc0ba", "#4cc0ba", "#ededed"]
+brights = ["#333333", "#da7167", "#33d574", "#eac633", "#6cb9ff", "#70cdc8", "#70cdc8", "#f1f1f1"]
+
+[metadata]
+name = "Vercel 2024 Dark"

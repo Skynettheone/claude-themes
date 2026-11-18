@@ -1,0 +1,22 @@
+# SuperGreatMonokai
+palette = 0=#000000
+palette = 1=#ac1400
+palette = 2=#00a500
+palette = 3=#ffd700
+palette = 4=#0050b2
+palette = 5=#b300b3
+palette = 6=#03a5b2
+palette = 7=#d3d3d3
+palette = 8=#666666
+palette = 9=#ff0000
+palette = 10=#07d800
+palette = 11=#ffff00
+palette = 12=#005aff
+palette = 13=#ff00ff
+palette = 14=#03e5e6
+palette = 15=#ffffff
+background = #121212
+foreground = #ececec
+cursor-color = #ececec
+selection-background = #571552
+selection-foreground = #ececec

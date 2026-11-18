@@ -1,0 +1,13 @@
+[colors]
+foreground = "#83a683"
+background = "#1a291a"
+cursor_bg = "#7ed77e"
+cursor_border = "#7ed77e"
+cursor_fg = "#1a291a"
+selection_bg = "#121f12"
+selection_fg = "#83a683"
+ansi = ["#363636", "#ff7776", "#6bff6b", "#f0ff57", "#5060ff", "#ff81f7", "#59ffff", "#ededed"]
+brights = ["#a3a3a3", "#ffa8a8", "#9eff9e", "#f5ff8a", "#94a9ff", "#ffb1fa", "#bdffff", "#ffffff"]
+
+[metadata]
+name = "Adey Coder"

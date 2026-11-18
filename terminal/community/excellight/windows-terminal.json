@@ -1,0 +1,23 @@
+{
+  "name": "ExcelLight",
+  "background": "#ffffff",
+  "foreground": "#454545",
+  "cursorColor": "#000000",
+  "selectionBackground": "#add6ff",
+  "black": "#000000",
+  "brightBlack": "#000000",
+  "red": "#ff0000",
+  "brightRed": "#cc0000",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#197b43",
+  "brightBlue": "#146236",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#46a26a",
+  "brightCyan": "#388255",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

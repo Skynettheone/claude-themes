@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fefeff"
+background = "#181036"
+cursor_bg = "#f85e9f"
+cursor_border = "#f85e9f"
+cursor_fg = "#181036"
+selection_bg = "#211353"
+selection_fg = "#fefeff"
+ansi = ["#000000", "#fd1d53", "#45f5cf", "#f5d131", "#7998f2", "#a56cf5", "#80fcff", "#ffffff"]
+brights = ["#5c5c61", "#f74b73", "#6df7d9", "#fce687", "#95acf1", "#b991f1", "#a1f7f8", "#2d2b55"]
+
+[metadata]
+name = "Pitaya smoothie"

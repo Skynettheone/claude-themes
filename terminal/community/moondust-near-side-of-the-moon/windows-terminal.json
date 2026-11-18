@@ -1,0 +1,23 @@
+{
+  "name": "Moondust: Near Side of the Moon",
+  "background": "#ffffff",
+  "foreground": "#434a51",
+  "cursorColor": "#71787f",
+  "selectionBackground": "#bbd7ec",
+  "black": "#363b41",
+  "brightBlack": "#2b2f34",
+  "red": "#b35900",
+  "brightRed": "#8f4700",
+  "green": "#434a51",
+  "brightGreen": "#363b41",
+  "yellow": "#434a51",
+  "brightYellow": "#363b41",
+  "blue": "#3882c2",
+  "brightBlue": "#2d689b",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#3e668a",
+  "brightCyan": "#32526e",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

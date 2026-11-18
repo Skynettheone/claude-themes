@@ -1,0 +1,32 @@
+# Clay Terminal Light High Contrast
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#a94f31"
+text = "#ffffff"
+
+[colors.selection]
+background = "#f0c9bc"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#b93535"
+green = "#1a8633"
+yellow = "#8a5a00"
+blue = "#184f95"
+magenta = "#4a4593"
+cyan = "#0b6b46"
+white = "#20201f"
+
+[colors.bright]
+black = "#52514e"
+red = "#b93535"
+green = "#1a8633"
+yellow = "#8a5a00"
+blue = "#184f95"
+magenta = "#4a4593"
+cyan = "#0b6b46"
+white = "#000000"

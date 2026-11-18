@@ -1,0 +1,23 @@
+{
+  "name": "Moegi Dark",
+  "background": "#181818",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#ff8787",
+  "selectionBackground": "#444444",
+  "black": "#333333",
+  "brightBlack": "#666666",
+  "red": "#e47474",
+  "brightRed": "#f48484",
+  "green": "#66b395",
+  "brightGreen": "#76c3a5",
+  "yellow": "#e2c97e",
+  "brightYellow": "#f2d98e",
+  "blue": "#7098d4",
+  "brightBlue": "#80a8e4",
+  "purple": "#b290ba",
+  "brightPurple": "#c2a0ca",
+  "cyan": "#6ab8c0",
+  "brightCyan": "#7ac8d0",
+  "white": "#dddddd",
+  "brightWhite": "#f6f6f6"
+}

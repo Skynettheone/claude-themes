@@ -1,0 +1,23 @@
+{
+  "name": "MacOS Modern Dark - Xcode Civic",
+  "background": "#242529",
+  "foreground": "#dedede",
+  "cursorColor": "#dedede",
+  "selectionBackground": "#636f83",
+  "black": "#161619",
+  "brightBlack": "#454547",
+  "red": "#ece1e0",
+  "brightRed": "#f0e7e6",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffc501",
+  "brightYellow": "#ffd134",
+  "blue": "#6699fe",
+  "brightBlue": "#85adfe",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6cb1c8",
+  "brightCyan": "#89c1d3",
+  "white": "#dedede",
+  "brightWhite": "#e5e5e5"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e8e8"
+background = "#0d0d0d"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0d0d0d"
+selection_bg = "#3b3b3b"
+selection_fg = "#e8e8e8"
+ansi = ["#080808", "#aaaaaa", "#73c991", "#cccccc", "#aaaaaa", "#c586c0", "#8eba9e", "#e8e8e8"]
+brights = ["#393939", "#bbbbbb", "#8fd4a7", "#d6d6d6", "#bbbbbb", "#d19ecd", "#a5c8b1", "#ededed"]
+
+[metadata]
+name = "Dark Monochrome Theme (SM)"

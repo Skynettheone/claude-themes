@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e0d8"
+background = "#1a1518"
+cursor_bg = "#c4728a"
+cursor_border = "#c4728a"
+cursor_fg = "#1a1518"
+selection_bg = "#3c252e"
+selection_fg = "#e8e0d8"
+ansi = ["#1a1518", "#c46b6b", "#7bab7b", "#d4a86c", "#7b9bb0", "#a2546e", "#6b9b9b", "#e8e0d8"]
+brights = ["#6d6259", "#d88888", "#8fc08f", "#e0bc82", "#8fafc4", "#c4728a", "#7fb0b0", "#f5ede5"]
+
+[metadata]
+name = "Velvet Orchid"

@@ -1,0 +1,22 @@
+# Sakura Night Saturated Theme
+palette = 0=#1c2021
+palette = 1=#f27979
+palette = 2=#a4d964
+palette = 3=#f2d466
+palette = 4=#6ccaf0
+palette = 5=#ff7aad
+palette = 6=#6ff2da
+palette = 7=#d9d9d9
+palette = 8=#494d4d
+palette = 9=#ff8686
+palette = 10=#b2ef68
+palette = 11=#ffe173
+palette = 12=#77d7ff
+palette = 13=#ff94bd
+palette = 14=#7cffe7
+palette = 15=#fcfcfc
+background = #1c2021
+foreground = #d9d9d9
+cursor-color = #ff7aad
+selection-background = #543644
+selection-foreground = #d9d9d9

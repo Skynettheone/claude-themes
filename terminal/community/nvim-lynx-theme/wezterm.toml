@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8ccd2"
+background = "#0a0b0c"
+cursor_bg = "#3b9eff"
+cursor_border = "#3b9eff"
+cursor_fg = "#0a0b0c"
+selection_bg = "#0d2437"
+selection_fg = "#c8ccd2"
+ansi = ["#111113", "#e5484d", "#3dd68c", "#f5a623", "#3b9eff", "#b36fe0", "#3dd68c", "#c8ccd2"]
+brights = ["#696e77", "#ff5555", "#28eb65", "#ffd23f", "#60aaff", "#e060b8", "#3dd68c", "#f0f2f5"]
+
+[metadata]
+name = "Nvim (Lynx Theme)"

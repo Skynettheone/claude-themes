@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5d8e8"
+background = "#1a1b26"
+cursor_bg = "#d5d8e8"
+cursor_border = "#d5d8e8"
+cursor_fg = "#1a1b26"
+selection_bg = "#4b4e64"
+selection_fg = "#d5d8e8"
+ansi = ["#151621", "#e06a7a", "#7fd99a", "#d4c878", "#6cb4ee", "#8b9fd4", "#7ec8e8", "#d5d8e8"]
+brights = ["#6b7094", "#f07888", "#8fe8aa", "#e4d888", "#7cc4f8", "#9bafe4", "#9edcf0", "#f0f2fa"]
+
+[metadata]
+name = "Nebula Aura Dark"

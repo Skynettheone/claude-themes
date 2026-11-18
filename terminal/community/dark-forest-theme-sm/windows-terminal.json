@@ -1,0 +1,23 @@
+{
+  "name": "Dark Forest Theme (SM)",
+  "background": "#0f1410",
+  "foreground": "#e8f0e8",
+  "cursorColor": "#8fcc8f",
+  "selectionBackground": "#2f4230",
+  "black": "#090c0a",
+  "brightBlack": "#3a3d3b",
+  "red": "#ff8080",
+  "brightRed": "#ff9999",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#e6cc7f",
+  "brightYellow": "#ebd699",
+  "blue": "#8fcc8f",
+  "brightBlue": "#a5d6a5",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#81ca90",
+  "brightCyan": "#9ad5a6",
+  "white": "#e8f0e8",
+  "brightWhite": "#edf3ed"
+}

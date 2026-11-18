@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0c0"
+background = "#000000"
+cursor_bg = "#c8c8c8"
+cursor_border = "#c8c8c8"
+cursor_fg = "#000000"
+selection_bg = "#1e5899"
+selection_fg = "#c0c0c0"
+ansi = ["#1e1e1e", "#cd3131", "#0dbc79", "#e5e510", "#2472c8", "#bc3fbc", "#11a8cd", "#e5e5e5"]
+brights = ["#666666", "#f14c4c", "#23d18b", "#f5f543", "#3b8eea", "#d670d6", "#29b8db", "#e5e5e5"]
+
+[metadata]
+name = "Vibe Black"

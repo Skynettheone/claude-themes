@@ -1,0 +1,23 @@
+{
+  "name": "Dark Sunset Theme (SM)",
+  "background": "#1a0f0a",
+  "foreground": "#f8e8e0",
+  "cursorColor": "#ff6b35",
+  "selectionBackground": "#532615",
+  "black": "#100906",
+  "brightBlack": "#403a38",
+  "red": "#ff8080",
+  "brightRed": "#ff9999",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffb366",
+  "brightYellow": "#ffc285",
+  "blue": "#ff6b35",
+  "brightBlue": "#ff895d",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b99a63",
+  "brightCyan": "#c7ae82",
+  "white": "#f8e8e0",
+  "brightWhite": "#f9ede6"
+}

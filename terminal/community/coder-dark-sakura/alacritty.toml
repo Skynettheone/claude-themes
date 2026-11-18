@@ -1,0 +1,32 @@
+# Coder Dark Sakura
+[colors.primary]
+background = "#1a2024"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#d9d9d9"
+text = "#1a2024"
+
+[colors.selection]
+background = "#503f4c"
+text = "#cccccc"
+
+[colors.normal]
+black = "#1a2024"
+red = "#f27979"
+green = "#a4d964"
+yellow = "#f2d466"
+blue = "#ff7aad"
+magenta = "#ff7aad"
+cyan = "#ff8cc0"
+white = "#d9d9d9"
+
+[colors.bright]
+black = "#484d50"
+red = "#ff8686"
+green = "#b2ef68"
+yellow = "#ffe173"
+blue = "#ff94bd"
+magenta = "#ff94bd"
+cyan = "#ffa0d0"
+white = "#fcfcfc"

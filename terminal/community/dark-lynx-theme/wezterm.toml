@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8dcd0"
+background = "#060806"
+cursor_bg = "#10b981"
+cursor_border = "#10b981"
+cursor_fg = "#060806"
+selection_bg = "#0a3b29"
+selection_fg = "#c8dcd0"
+ansi = ["#0a0c0a", "#ff5c6a", "#10b981", "#f5c842", "#4db8ff", "#c870ff", "#00e8c8", "#c8dcd0"]
+brights = ["#3d5c48", "#ff7888", "#34d399", "#f5c842", "#7de4ff", "#d4a5ff", "#4de5f0", "#e8f0ec"]
+
+[metadata]
+name = "Dark (Lynx Theme)"

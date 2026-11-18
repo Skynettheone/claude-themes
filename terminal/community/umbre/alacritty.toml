@@ -1,0 +1,32 @@
+# Umbre
+[colors.primary]
+background = "#131315"
+foreground = "#e4e4e7"
+
+[colors.cursor]
+cursor = "#f79b2d"
+text = "#131315"
+
+[colors.selection]
+background = "#272729"
+text = "#e4e4e7"
+
+[colors.normal]
+black = "#18181b"
+red = "#e5615e"
+green = "#5bbe71"
+yellow = "#e39e5a"
+blue = "#e0bc61"
+magenta = "#5bb4e5"
+cyan = "#e37bb2"
+white = "#d4d4d8"
+
+[colors.bright]
+black = "#52525c"
+red = "#eb7671"
+green = "#72c682"
+yellow = "#e7aa70"
+blue = "#e4c477"
+magenta = "#72bde9"
+cyan = "#e88bbb"
+white = "#ffffff"

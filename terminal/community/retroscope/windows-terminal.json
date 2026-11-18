@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope",
+  "background": "#1d1b19",
+  "foreground": "#c9b19f",
+  "cursorColor": "#f75123",
+  "selectionBackground": "#4b3e30",
+  "black": "#1d1b19",
+  "brightBlack": "#756356",
+  "red": "#f75123",
+  "brightRed": "#e87c7d",
+  "green": "#adb26b",
+  "brightGreen": "#cfd779",
+  "yellow": "#d29834",
+  "brightYellow": "#f5bd3a",
+  "blue": "#789bb9",
+  "brightBlue": "#8c9caa",
+  "purple": "#ad74ee",
+  "brightPurple": "#c79dd7",
+  "cyan": "#89aea3",
+  "brightCyan": "#a5b6b1",
+  "white": "#c9b19f",
+  "brightWhite": "#ffcb93"
+}

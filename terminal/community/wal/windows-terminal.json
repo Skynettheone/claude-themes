@@ -1,0 +1,23 @@
+{
+  "name": "Wal",
+  "background": "#222222",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#9a3057",
+  "selectionBackground": "#3e565a",
+  "black": "#222222",
+  "brightBlack": "#5f919b",
+  "red": "#9a3057",
+  "brightRed": "#9a3057",
+  "green": "#c83752",
+  "brightGreen": "#c83752",
+  "yellow": "#06608f",
+  "brightYellow": "#06608f",
+  "blue": "#026b95",
+  "brightBlue": "#026b95",
+  "purple": "#4a5f94",
+  "brightPurple": "#4a5f94",
+  "cyan": "#05a9cd",
+  "brightCyan": "#05a9cd",
+  "white": "#d4d4d4",
+  "brightWhite": "#89d0de"
+}

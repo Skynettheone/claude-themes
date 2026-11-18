@@ -1,0 +1,23 @@
+{
+  "name": "GitHub Light Monochrome",
+  "background": "#ffffff",
+  "foreground": "#586069",
+  "cursorColor": "#044289",
+  "selectionBackground": "#dae9f9",
+  "black": "#1d2125",
+  "brightBlack": "#171a1e",
+  "red": "#cb2431",
+  "brightRed": "#a21d27",
+  "green": "#28a745",
+  "brightGreen": "#208637",
+  "yellow": "#005cc5",
+  "brightYellow": "#004a9e",
+  "blue": "#0366d6",
+  "brightBlue": "#0252ab",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#16868e",
+  "brightCyan": "#126b72",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

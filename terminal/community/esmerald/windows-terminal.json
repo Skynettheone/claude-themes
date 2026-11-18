@@ -1,0 +1,23 @@
+{
+  "name": "Esmerald",
+  "background": "#121c2b",
+  "foreground": "#a4b1cd",
+  "cursorColor": "#9fef00",
+  "selectionBackground": "#434e63",
+  "black": "#090e16",
+  "brightBlack": "#3a3e45",
+  "red": "#ff8f8f",
+  "brightRed": "#c99295",
+  "green": "#82a35d",
+  "brightGreen": "#a3cb5b",
+  "yellow": "#cfb272",
+  "brightYellow": "#edc97a",
+  "blue": "#004cff",
+  "brightBlue": "#4e95d7",
+  "purple": "#794a97",
+  "brightPurple": "#caacf1",
+  "cyan": "#9fdada",
+  "brightCyan": "#4ec5a8",
+  "white": "#e4e4e4",
+  "brightWhite": "#bababa"
+}

@@ -1,0 +1,22 @@
+# Simple Dark Soft
+palette = 0=#131416
+palette = 1=#f14c4c
+palette = 2=#56b97f
+palette = 3=#9ccbd1
+palette = 4=#00a1f1
+palette = 5=#c586c0
+palette = 6=#2badb8
+palette = 7=#bdbdbd
+palette = 8=#424345
+palette = 9=#f47070
+palette = 10=#78c799
+palette = 11=#b0d5da
+palette = 12=#33b4f4
+palette = 13=#d19ecd
+palette = 14=#55bdc6
+palette = 15=#cacaca
+background = #202124
+foreground = #bdbdbd
+cursor-color = #bdbdbd
+selection-background = #444444
+selection-foreground = #bdbdbd

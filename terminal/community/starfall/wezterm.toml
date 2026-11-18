@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cacde2"
+background = "#1b2636"
+cursor_bg = "#cacde2"
+cursor_border = "#cacde2"
+cursor_fg = "#1b2636"
+selection_bg = "#294c65"
+selection_fg = "#cacde2"
+ansi = ["#4e5c7e", "#fb7185", "#82f1b1", "#ffcb6b", "#54bef2", "#c792ea", "#67e8f9", "#ffffff"]
+brights = ["#6d88a7", "#fb7185", "#82f1b1", "#ffcb6b", "#54bef2", "#c792ea", "#67e8f9", "#ffffff"]
+
+[metadata]
+name = "Starfall"

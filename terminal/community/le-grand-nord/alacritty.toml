@@ -1,0 +1,32 @@
+# Le Grand Nord
+[colors.primary]
+background = "#212525"
+foreground = "#dddddd"
+
+[colors.cursor]
+cursor = "#dddddd"
+text = "#212525"
+
+[colors.selection]
+background = "#393c22"
+text = "#dddddd"
+
+[colors.normal]
+black = "#141616"
+red = "#f14c4c"
+green = "#b0ff91"
+yellow = "#e7ff91"
+blue = "#506865"
+magenta = "#ff5fb7"
+cyan = "#8dfef0"
+white = "#eeeeee"
+
+[colors.bright]
+black = "#434545"
+red = "#f47070"
+green = "#c0ffa7"
+yellow = "#ecffa7"
+blue = "#738684"
+magenta = "#ff7fc5"
+cyan = "#a4fef3"
+white = "#f1f1f1"

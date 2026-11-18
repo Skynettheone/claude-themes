@@ -1,0 +1,32 @@
+# Aurora Nocturne
+[colors.primary]
+background = "#0b0f1c"
+foreground = "#e8f4ff"
+
+[colors.cursor]
+cursor = "#e8f4ff"
+text = "#0b0f1c"
+
+[colors.selection]
+background = "#093a3f"
+text = "#e8f4ff"
+
+[colors.normal]
+black = "#070a14"
+red = "#d16ba5"
+green = "#00f5d4"
+yellow = "#f0f8ff"
+blue = "#5dade2"
+magenta = "#8a2be2"
+cyan = "#00f5d4"
+white = "#e8f4ff"
+
+[colors.bright]
+black = "#7a8cb0"
+red = "#ff79c6"
+green = "#50fa7b"
+yellow = "#f8f8f2"
+blue = "#8be9fd"
+magenta = "#bd93f9"
+cyan = "#8be9fd"
+white = "#ffffff"

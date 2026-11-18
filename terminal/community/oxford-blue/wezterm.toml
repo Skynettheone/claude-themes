@@ -1,0 +1,13 @@
+[colors]
+foreground = "#72abd6"
+background = "#001a39"
+cursor_bg = "#efff73"
+cursor_border = "#efff73"
+cursor_fg = "#001a39"
+selection_bg = "#002e64"
+selection_fg = "#72abd6"
+ansi = ["#001022", "#f14c4c", "#73c991", "#cca700", "#efff73", "#c586c0", "#b1e482", "#72abd6"]
+brights = ["#33404e", "#f47070", "#8fd4a7", "#d6b933", "#f2ff8f", "#d19ecd", "#c1e99b", "#8ebcde"]
+
+[metadata]
+name = "oxford-blue"

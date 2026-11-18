@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#191d22"
+cursor_bg = "#67ca9e"
+cursor_border = "#67ca9e"
+cursor_fg = "#191d22"
+selection_bg = "#3e4451"
+selection_fg = "#abb2bf"
+ansi = ["#151720", "#e06c75", "#67ca9e", "#f5b187", "#86aaec", "#9d88d0", "#93cee9", "#cbced3"]
+brights = ["#1c1e27", "#dd6777", "#67ca9e", "#dbd594", "#86aaec", "#9d88d0", "#93cee9", "#a5b6cf"]
+
+[metadata]
+name = "Evro Dark"

@@ -1,0 +1,32 @@
+# Mayukai Dark
+[colors.primary]
+background = "#060b0f"
+foreground = "#b3b1ad"
+
+[colors.cursor]
+cursor = "#ff4057"
+text = "#060b0f"
+
+[colors.selection]
+background = "#3d424d"
+text = "#b3b1ad"
+
+[colors.normal]
+black = "#01060e"
+red = "#ea6c73"
+green = "#91b362"
+yellow = "#f9af4f"
+blue = "#95e6cb"
+magenta = "#fae994"
+cyan = "#90e1c6"
+white = "#c7c7c7"
+
+[colors.bright]
+black = "#686868"
+red = "#f07178"
+green = "#c2d94c"
+yellow = "#ffb454"
+blue = "#95e6cb"
+magenta = "#ffee99"
+cyan = "#95e6cb"
+white = "#ffffff"

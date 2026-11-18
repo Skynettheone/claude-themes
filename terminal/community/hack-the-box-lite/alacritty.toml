@@ -1,0 +1,32 @@
+# Hack The Box-Lite
+[colors.primary]
+background = "#1a2332"
+foreground = "#a4b1cd"
+
+[colors.cursor]
+cursor = "#a4b1cd"
+text = "#1a2332"
+
+[colors.selection]
+background = "#313f55"
+text = "#a4b1cd"
+
+[colors.normal]
+black = "#10151e"
+red = "#ff3e3e"
+green = "#9fef00"
+yellow = "#ffaf00"
+blue = "#004cff"
+magenta = "#9f00ff"
+cyan = "#2ee7b6"
+white = "#ffffff"
+
+[colors.bright]
+black = "#40444b"
+red = "#ff8484"
+green = "#c5f467"
+yellow = "#ffcc5c"
+blue = "#5cb2ff"
+magenta = "#c16cfa"
+cyan = "#5cecc6"
+white = "#ffffff"

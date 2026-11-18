@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#0a0a0a"
+cursor_bg = "#ffd700"
+cursor_border = "#ffd700"
+cursor_fg = "#0a0a0a"
+selection_bg = "#3f0707"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#dc0000", "#00ff00", "#ffd700", "#0080ff", "#ff00ff", "#00ffff", "#ffffff"]
+brights = ["#666666", "#ff3333", "#00ff88", "#ffee00", "#66a3ff", "#ff66ff", "#66ffff", "#ffffff"]
+
+[metadata]
+name = "Apex Racer Pro Premium"

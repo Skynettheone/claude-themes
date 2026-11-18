@@ -1,0 +1,23 @@
+{
+  "name": "ayu MiDas",
+  "background": "#0d1017",
+  "foreground": "#bfbdb6",
+  "cursorColor": "#e6b450",
+  "selectionBackground": "#1a3451",
+  "black": "#11151c",
+  "brightBlack": "#707a8c",
+  "red": "#ea6c73",
+  "brightRed": "#f07178",
+  "green": "#87d96c",
+  "brightGreen": "#aad94c",
+  "yellow": "#f9af4f",
+  "brightYellow": "#ffb454",
+  "blue": "#53bdfa",
+  "brightBlue": "#59c2ff",
+  "purple": "#cda1fa",
+  "brightPurple": "#d2a6ff",
+  "cyan": "#90e1c6",
+  "brightCyan": "#95e6cb",
+  "white": "#cccac2",
+  "brightWhite": "#ffffff"
+}

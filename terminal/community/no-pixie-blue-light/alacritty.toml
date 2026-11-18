@@ -1,0 +1,32 @@
+# No Pixie Blue Light
+[colors.primary]
+background = "#e8f2f8"
+foreground = "#2a3340"
+
+[colors.cursor]
+cursor = "#2a5078"
+text = "#e8f2f8"
+
+[colors.selection]
+background = "#e6f0f9"
+text = "#2a3340"
+
+[colors.normal]
+black = "#2a3340"
+red = "#b42a2a"
+green = "#2a8a6a"
+yellow = "#1a5f8f"
+blue = "#2a5078"
+magenta = "#2a5078"
+cyan = "#1a7f7d"
+white = "#b8cdd5"
+
+[colors.bright]
+black = "#6a7580"
+red = "#d44a4a"
+green = "#3aaf8a"
+yellow = "#1aa8cf"
+blue = "#4a7fb8"
+magenta = "#5aa8e8"
+cyan = "#2ac8c5"
+white = "#e0f0ff"

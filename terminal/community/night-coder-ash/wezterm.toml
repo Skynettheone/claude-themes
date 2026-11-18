@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfcfcf"
+background = "#2c2c2c"
+cursor_bg = "#f1f1f1"
+cursor_border = "#f1f1f1"
+cursor_fg = "#2c2c2c"
+selection_bg = "#565656"
+selection_fg = "#cfcfcf"
+ansi = ["#020203", "#ff7575", "#42d79e", "#e0dc52", "#9db9e7", "#eea0e5", "#0fc6d7", "#cfcfcf"]
+brights = ["#9d9d9d", "#ff9e9e", "#8fc78a", "#e6d299", "#80caff", "#fc9cc4", "#04ccd7", "#f1f1f1"]
+
+[metadata]
+name = "Night Coder Ash"

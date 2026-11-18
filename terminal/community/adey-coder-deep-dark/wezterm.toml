@@ -1,0 +1,13 @@
+[colors]
+foreground = "#81a281"
+background = "#0a170a"
+cursor_bg = "#7ed77e"
+cursor_border = "#7ed77e"
+cursor_fg = "#0a170a"
+selection_bg = "#0e150e"
+selection_fg = "#81a281"
+ansi = ["#363636", "#ff7776", "#9bff9b", "#f0ff77", "#5060ff", "#ff81f7", "#89ffff", "#ededed"]
+brights = ["#a3a3a3", "#ffa8a8", "#9eff9e", "#f5ff8a", "#94a9ff", "#ffb1fa", "#bdffff", "#ffffff"]
+
+[metadata]
+name = "Adey Coder - Deep Dark"

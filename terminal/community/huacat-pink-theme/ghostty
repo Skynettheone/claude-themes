@@ -1,0 +1,22 @@
+# Huacat Pink Theme
+palette = 0=#38313b
+palette = 1=#d14040
+palette = 2=#3d8b1c
+palette = 3=#c4990d
+palette = 4=#5782df
+palette = 5=#9045d6
+palette = 6=#3ca89a
+palette = 7=#72696f
+palette = 8=#6b5d72
+palette = 9=#db6363
+palette = 10=#62ad44
+palette = 11=#e2b213
+palette = 12=#88a4e2
+palette = 13=#a770db
+palette = 14=#6ac0b9
+palette = 15=#978c94
+background = #f5eaf5
+foreground = #72696f
+cursor-color = #e599cd
+selection-background = #f0d3e9
+selection-foreground = #72696f

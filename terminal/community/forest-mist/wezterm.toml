@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eef0f2"
+background = "#2d3142"
+cursor_bg = "#eef0f2"
+cursor_border = "#eef0f2"
+cursor_fg = "#2d3142"
+selection_bg = "#364247"
+selection_fg = "#eef0f2"
+ansi = ["#1a1f2a", "#cd853f", "#5f8a5f", "#8fbc8f", "#87ceeb", "#b0c4de", "#8fbc8f", "#eef0f2"]
+brights = ["#8b9199", "#d2691e", "#7ba05b", "#a0d468", "#5dade2", "#c5d9ed", "#a0d468", "#ffffff"]
+
+[metadata]
+name = "Forest Mist"

@@ -1,0 +1,23 @@
+{
+  "name": "Dynamic Base16 DankShell",
+  "background": "#1a1a2e",
+  "foreground": "#e4e4e7",
+  "cursorColor": "#a78bfa",
+  "selectionBackground": "#4c1d95",
+  "black": "#10101c",
+  "brightBlack": "#404049",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#a78bfa",
+  "brightBlue": "#b9a2fb",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#8daac6",
+  "brightCyan": "#a4bbd1",
+  "white": "#e4e4e7",
+  "brightWhite": "#e9e9ec"
+}

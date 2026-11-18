@@ -1,0 +1,22 @@
+# Night Coder Ember
+palette = 0=#353a45
+palette = 1=#ff7575
+palette = 2=#85c3ab
+palette = 3=#d9d326
+palette = 4=#829dc9
+palette = 5=#c982c1
+palette = 6=#0fc6d7
+palette = 7=#acaeb3
+palette = 8=#888b92
+palette = 9=#f18a7e
+palette = 10=#89b971
+palette = 11=#f5d780
+palette = 12=#80bfff
+palette = 13=#f28ca6
+palette = 14=#a0f1f8
+palette = 15=#c5c6c9
+background = #030917
+foreground = #acaeb3
+cursor-color = #eeeff0
+selection-background = #353a45
+selection-foreground = #acaeb3

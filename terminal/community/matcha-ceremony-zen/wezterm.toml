@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5d0c5"
+background = "#181a17"
+cursor_bg = "#6d8a66"
+cursor_border = "#6d8a66"
+cursor_fg = "#181a17"
+selection_bg = "#2a3127"
+selection_fg = "#d5d0c5"
+ansi = ["#222420", "#a8736f", "#8ba382", "#b5917a", "#6a8a8a", "#9a8ca8", "#7a9189", "#d5d0c5"]
+brights = ["#5a544d", "#b8837f", "#9bb392", "#c5a18a", "#7a9a9a", "#aa9cb8", "#8aa199", "#e5e0d5"]
+
+[metadata]
+name = "Matcha Ceremony Zen"

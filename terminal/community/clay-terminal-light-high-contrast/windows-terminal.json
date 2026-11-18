@@ -1,0 +1,23 @@
+{
+  "name": "Clay Terminal Light High Contrast",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#a94f31",
+  "selectionBackground": "#f0c9bc",
+  "black": "#000000",
+  "brightBlack": "#52514e",
+  "red": "#b93535",
+  "brightRed": "#b93535",
+  "green": "#1a8633",
+  "brightGreen": "#1a8633",
+  "yellow": "#8a5a00",
+  "brightYellow": "#8a5a00",
+  "blue": "#184f95",
+  "brightBlue": "#184f95",
+  "purple": "#4a4593",
+  "brightPurple": "#4a4593",
+  "cyan": "#0b6b46",
+  "brightCyan": "#0b6b46",
+  "white": "#20201f",
+  "brightWhite": "#000000"
+}

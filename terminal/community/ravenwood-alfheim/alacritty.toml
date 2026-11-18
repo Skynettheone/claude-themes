@@ -1,0 +1,32 @@
+# Ravenwood Alfheim
+[colors.primary]
+background = "#e2e6ec"
+foreground = "#2c3640"
+
+[colors.cursor]
+cursor = "#2c3640"
+text = "#e2e6ec"
+
+[colors.selection]
+background = "#cfd3da"
+text = "#2c3640"
+
+[colors.normal]
+black = "#2c3640"
+red = "#c04040"
+green = "#40a060"
+yellow = "#a09030"
+blue = "#4070b0"
+magenta = "#9060b0"
+cyan = "#4090a0"
+white = "#5a6470"
+
+[colors.bright]
+black = "#2c3640"
+red = "#c04040"
+green = "#40a060"
+yellow = "#a09030"
+blue = "#4070b0"
+magenta = "#9060b0"
+cyan = "#4090a0"
+white = "#d8dce4"

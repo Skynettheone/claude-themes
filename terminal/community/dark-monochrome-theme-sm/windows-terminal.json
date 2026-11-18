@@ -1,0 +1,23 @@
+{
+  "name": "Dark Monochrome Theme (SM)",
+  "background": "#0d0d0d",
+  "foreground": "#e8e8e8",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#3b3b3b",
+  "black": "#080808",
+  "brightBlack": "#393939",
+  "red": "#aaaaaa",
+  "brightRed": "#bbbbbb",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cccccc",
+  "brightYellow": "#d6d6d6",
+  "blue": "#aaaaaa",
+  "brightBlue": "#bbbbbb",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#8eba9e",
+  "brightCyan": "#a5c8b1",
+  "white": "#e8e8e8",
+  "brightWhite": "#ededed"
+}

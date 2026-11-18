@@ -1,0 +1,22 @@
+# ExcelDark
+palette = 0=#131313
+palette = 1=#ff0000
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#ffffff
+palette = 5=#c586c0
+palette = 6=#b9e4c8
+palette = 7=#ffffff
+palette = 8=#424242
+palette = 9=#ff3333
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#ffffff
+palette = 13=#d19ecd
+palette = 14=#c7e9d3
+palette = 15=#ffffff
+background = #1f1f1f
+foreground = #ffffff
+cursor-color = #ffffff
+selection-background = #1c4d31
+selection-foreground = #ffffff

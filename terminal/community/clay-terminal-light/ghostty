@@ -1,0 +1,22 @@
+# Clay Terminal Light
+palette = 0=#0b0b0b
+palette = 1=#b93535
+palette = 2=#1a8633
+palette = 3=#92400e
+palette = 4=#184f95
+palette = 5=#615ba0
+palette = 6=#3f7562
+palette = 7=#52514e
+palette = 8=#a5a49a
+palette = 9=#d03b3b
+palette = 10=#0ca30c
+palette = 11=#db9300
+palette = 12=#2a78d6
+palette = 13=#827dbd
+palette = 14=#629987
+palette = 15=#0b0b0b
+background = #fcfcfb
+foreground = #0b0b0b
+cursor-color = #c6613f
+selection-background = #f5e1da
+selection-foreground = #0b0b0b

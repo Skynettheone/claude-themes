@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1f1f1f"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#1f1f1f"
+selection_bg = "#4a4a4a"
+selection_fg = "#cccccc"
+ansi = ["#131313", "#f80b00", "#73c991", "#cca700", "#0086fc", "#c586c0", "#3aa8c6", "#cccccc"]
+brights = ["#424242", "#f93c33", "#8fd4a7", "#d6b933", "#339efd", "#d19ecd", "#61b9d1", "#d6d6d6"]
+
+[metadata]
+name = "Saturated Dark Modern"

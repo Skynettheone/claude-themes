@@ -1,0 +1,23 @@
+{
+  "name": "Runic Minimal",
+  "background": "#181a1b",
+  "foreground": "#d1d1d1",
+  "cursorColor": "#d1d1d1",
+  "selectionBackground": "#262829",
+  "black": "#000000",
+  "brightBlack": "#686868",
+  "red": "#ff3b30",
+  "brightRed": "#ff3b30",
+  "green": "#4cd964",
+  "brightGreen": "#4cd964",
+  "yellow": "#ffcc00",
+  "brightYellow": "#ffcc00",
+  "blue": "#0095ff",
+  "brightBlue": "#0095ff",
+  "purple": "#ff2d55",
+  "brightPurple": "#ff2d55",
+  "cyan": "#5ac8fa",
+  "brightCyan": "#5ac8fa",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

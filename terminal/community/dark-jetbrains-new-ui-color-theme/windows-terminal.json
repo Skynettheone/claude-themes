@@ -1,0 +1,23 @@
+{
+  "name": "Dark JetBrains New UI Color Theme",
+  "background": "#1e1f22",
+  "foreground": "#bcbec4",
+  "cursorColor": "#bcbec4",
+  "selectionBackground": "#214283",
+  "black": "#000000",
+  "brightBlack": "#595959",
+  "red": "#f0524f",
+  "brightRed": "#ff4050",
+  "green": "#5c962c",
+  "brightGreen": "#4fc414",
+  "yellow": "#a68a0d",
+  "brightYellow": "#e5bf00",
+  "blue": "#3993d4",
+  "brightBlue": "#1fb0ff",
+  "purple": "#a771bf",
+  "brightPurple": "#ed7eed",
+  "cyan": "#00a3a3",
+  "brightCyan": "#00e5e5",
+  "white": "#808080",
+  "brightWhite": "#ffffff"
+}

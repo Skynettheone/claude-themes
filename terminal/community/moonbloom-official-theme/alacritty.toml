@@ -1,0 +1,32 @@
+# Moonbloom Official Theme
+[colors.primary]
+background = "#1d1e27"
+foreground = "#d1d2e8"
+
+[colors.cursor]
+cursor = "#e1e2ed"
+text = "#1d1e27"
+
+[colors.selection]
+background = "#554265"
+text = "#d1d2e8"
+
+[colors.normal]
+black = "#191a21"
+red = "#e66d75"
+green = "#93c591"
+yellow = "#d9b469"
+blue = "#5a9bcf"
+magenta = "#bb83d8"
+cyan = "#4fa8b8"
+white = "#9b9bba"
+
+[colors.bright]
+black = "#8282a9"
+red = "#f17c88"
+green = "#a1d79f"
+yellow = "#e8c87e"
+blue = "#6eb4e0"
+magenta = "#c993e9"
+cyan = "#68c7d6"
+white = "#e1e2ed"

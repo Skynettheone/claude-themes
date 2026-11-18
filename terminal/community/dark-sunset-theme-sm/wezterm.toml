@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8e8e0"
+background = "#1a0f0a"
+cursor_bg = "#ff6b35"
+cursor_border = "#ff6b35"
+cursor_fg = "#1a0f0a"
+selection_bg = "#532615"
+selection_fg = "#f8e8e0"
+ansi = ["#100906", "#ff8080", "#73c991", "#ffb366", "#ff6b35", "#c586c0", "#b99a63", "#f8e8e0"]
+brights = ["#403a38", "#ff9999", "#8fd4a7", "#ffc285", "#ff895d", "#d19ecd", "#c7ae82", "#f9ede6"]
+
+[metadata]
+name = "Dark Sunset Theme (SM)"

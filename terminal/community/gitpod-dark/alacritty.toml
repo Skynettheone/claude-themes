@@ -1,0 +1,32 @@
+# Gitpod Dark
+[colors.primary]
+background = "#12100c"
+foreground = "#d4d4d4"
+
+[colors.cursor]
+cursor = "#d4d4d4"
+text = "#12100c"
+
+[colors.selection]
+background = "#a35800"
+text = "#d4d4d4"
+
+[colors.normal]
+black = "#0b0a07"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#ffb45b"
+magenta = "#c586c0"
+cyan = "#b9be76"
+white = "#d4d4d4"
+
+[colors.bright]
+black = "#3c3b39"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#ffc37c"
+magenta = "#d19ecd"
+cyan = "#c7cb91"
+white = "#dddddd"

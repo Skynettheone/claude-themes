@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6e6e6"
+background = "#292a2b"
+cursor_bg = "#ff4b82"
+cursor_border = "#ff4b82"
+cursor_fg = "#292a2b"
+selection_bg = "#5f4e3b"
+selection_fg = "#e6e6e6"
+ansi = ["#19191a", "#ff2c6d", "#19f9d8", "#ffb86c", "#45a9f9", "#ff75b5", "#b084eb", "#cdcdcd"]
+brights = ["#757575", "#ff2c6d", "#19f9d8", "#ffcc95", "#6fc1ff", "#ff9ac1", "#bcaafe", "#e6e6e6"]
+
+[metadata]
+name = "Panda Syntax"

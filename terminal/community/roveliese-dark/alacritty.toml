@@ -1,0 +1,32 @@
+# Roveliese Dark
+[colors.primary]
+background = "#14141c"
+foreground = "#cdd6f4"
+
+[colors.cursor]
+cursor = "#89dceb"
+text = "#14141c"
+
+[colors.selection]
+background = "#585b70"
+text = "#cdd6f4"
+
+[colors.normal]
+black = "#656b83"
+red = "#cc7c8a"
+green = "#8fb368"
+yellow = "#e4b75f"
+blue = "#79b3ef"
+magenta = "#cd82c9"
+cyan = "#89dceb"
+white = "#cdd6f4"
+
+[colors.bright]
+black = "#7f849c"
+red = "#f37799"
+green = "#89d88b"
+yellow = "#ebd391"
+blue = "#74a8fc"
+magenta = "#f2aede"
+cyan = "#6bd7ca"
+white = "#bac2de"

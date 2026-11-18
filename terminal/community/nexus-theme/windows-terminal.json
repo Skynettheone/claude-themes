@@ -1,0 +1,23 @@
+{
+  "name": "Nexus Theme",
+  "background": "#0c0c0c",
+  "foreground": "#d6d6dd",
+  "cursorColor": "#ffcc00",
+  "selectionBackground": "#163761",
+  "black": "#42444d",
+  "brightBlack": "#8f9aae",
+  "red": "#fc2e51",
+  "brightRed": "#ff637f",
+  "green": "#25a45c",
+  "brightGreen": "#3fc56a",
+  "yellow": "#ff9369",
+  "brightYellow": "#f9c858",
+  "blue": "#3375fe",
+  "brightBlue": "#10b0fe",
+  "purple": "#9f7efe",
+  "brightPurple": "#ff78f8",
+  "cyan": "#4483aa",
+  "brightCyan": "#5fb9bc",
+  "white": "#cdd3e0",
+  "brightWhite": "#ffffff"
+}

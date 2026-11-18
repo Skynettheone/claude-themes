@@ -1,0 +1,23 @@
+{
+  "name": "Nightcall",
+  "background": "#1c1d2d",
+  "foreground": "#d9c6fa",
+  "cursorColor": "#d9c6fa",
+  "selectionBackground": "#906286",
+  "black": "#2f2f4b",
+  "brightBlack": "#4f4f7d",
+  "red": "#f56c9a",
+  "brightRed": "#f9a5c2",
+  "green": "#40e88d",
+  "brightGreen": "#7bf1a8",
+  "yellow": "#ffc618",
+  "brightYellow": "#fee685",
+  "blue": "#8faafb",
+  "brightBlue": "#a0b7f6",
+  "purple": "#ecaef9",
+  "brightPurple": "#eeb4fa",
+  "cyan": "#2adff8",
+  "brightCyan": "#53eafd",
+  "white": "#b0b0cc",
+  "brightWhite": "#e2e2ec"
+}

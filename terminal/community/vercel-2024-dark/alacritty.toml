@@ -1,0 +1,32 @@
+# Vercel 2024 Dark
+[colors.primary]
+background = "#000000"
+foreground = "#ededed"
+
+[colors.cursor]
+cursor = "#ededed"
+text = "#000000"
+
+[colors.selection]
+background = "#2f2f2f"
+text = "#ededed"
+
+[colors.normal]
+black = "#000000"
+red = "#d14d41"
+green = "#00ca51"
+yellow = "#e5b800"
+blue = "#47a8ff"
+magenta = "#4cc0ba"
+cyan = "#4cc0ba"
+white = "#ededed"
+
+[colors.bright]
+black = "#333333"
+red = "#da7167"
+green = "#33d574"
+yellow = "#eac633"
+blue = "#6cb9ff"
+magenta = "#70cdc8"
+cyan = "#70cdc8"
+white = "#f1f1f1"

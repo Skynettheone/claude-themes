@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8f0e8"
+background = "#0f1410"
+cursor_bg = "#8fcc8f"
+cursor_border = "#8fcc8f"
+cursor_fg = "#0f1410"
+selection_bg = "#2f4230"
+selection_fg = "#e8f0e8"
+ansi = ["#090c0a", "#ff8080", "#73c991", "#e6cc7f", "#8fcc8f", "#c586c0", "#81ca90", "#e8f0e8"]
+brights = ["#3a3d3b", "#ff9999", "#8fd4a7", "#ebd699", "#a5d6a5", "#d19ecd", "#9ad5a6", "#edf3ed"]
+
+[metadata]
+name = "Dark Forest Theme (SM)"

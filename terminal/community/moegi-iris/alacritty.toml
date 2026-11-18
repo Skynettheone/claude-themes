@@ -1,0 +1,32 @@
+# Moegi Iris
+[colors.primary]
+background = "#efeaf5"
+foreground = "#534758"
+
+[colors.cursor]
+cursor = "#e38181"
+text = "#efeaf5"
+
+[colors.selection]
+background = "#b5d5cd"
+text = "#534758"
+
+[colors.normal]
+black = "#635768"
+red = "#e47474"
+green = "#66b395"
+yellow = "#e2c97e"
+blue = "#7098d4"
+magenta = "#b290ba"
+cyan = "#6ab8c0"
+white = "#e8dfd7"
+
+[colors.bright]
+black = "#938798"
+red = "#f48484"
+green = "#76c3a5"
+yellow = "#f2d98e"
+blue = "#80a8e4"
+magenta = "#c2a0ca"
+cyan = "#7ac8d0"
+white = "#efeaf5"

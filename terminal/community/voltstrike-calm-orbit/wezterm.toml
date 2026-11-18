@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5dce8"
+background = "#101622"
+cursor_bg = "#7ec8d8"
+cursor_border = "#7ec8d8"
+cursor_fg = "#101622"
+selection_bg = "#1a3048"
+selection_fg = "#d5dce8"
+ansi = ["#101622", "#e86868", "#4aba9a", "#d4a84b", "#5ec8d4", "#e09090", "#7ec8d8", "#d5dce8"]
+brights = ["#6b7a90", "#e86868", "#4aba9a", "#d4a84b", "#c8e4f0", "#e09090", "#c8e4f0", "#ffffff"]
+
+[metadata]
+name = "Voltstrike Calm Orbit"

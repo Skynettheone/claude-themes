@@ -1,0 +1,23 @@
+{
+  "name": "SpaceBox",
+  "background": "#0d1116",
+  "foreground": "#c9cce6",
+  "cursorColor": "#c9cce6",
+  "selectionBackground": "#0c4269",
+  "black": "#000d1c",
+  "brightBlack": "#666666",
+  "red": "#ef56ff",
+  "brightRed": "#de72ff",
+  "green": "#8e76ff",
+  "brightGreen": "#9891ff",
+  "yellow": "#735aff",
+  "brightYellow": "#a3a0ff",
+  "blue": "#2b4fff",
+  "brightBlue": "#5c78ff",
+  "purple": "#2883ff",
+  "brightPurple": "#5ea2ff",
+  "cyan": "#28b9ff",
+  "brightCyan": "#5ac8ff",
+  "white": "#f1f1f1",
+  "brightWhite": "#ffffff"
+}

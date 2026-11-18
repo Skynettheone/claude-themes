@@ -1,0 +1,23 @@
+{
+  "name": "Aion",
+  "background": "#14181f",
+  "foreground": "#a7acb7",
+  "cursorColor": "#e4c058",
+  "selectionBackground": "#122339",
+  "black": "#22262e",
+  "brightBlack": "#8b909a",
+  "red": "#d86e6c",
+  "brightRed": "#ed807e",
+  "green": "#67ba75",
+  "brightGreen": "#7bce88",
+  "yellow": "#d1ad43",
+  "brightYellow": "#e4c058",
+  "blue": "#6b9fe2",
+  "brightBlue": "#7db2f7",
+  "purple": "#aa84d5",
+  "brightPurple": "#bd96e9",
+  "cyan": "#43b9b5",
+  "brightCyan": "#59cdc8",
+  "white": "#a7acb7",
+  "brightWhite": "#e2e8f3"
+}

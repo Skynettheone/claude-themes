@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cecece"
+background = "#141414"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#141414"
+selection_bg = "#1b6ea8"
+selection_fg = "#cecece"
+ansi = ["#1e1e1e", "#c42e2e", "#0cb870", "#dada0e", "#2272c8", "#b03cb0", "#10a4c8", "#dcdcdc"]
+brights = ["#606060", "#ee4848", "#20c880", "#eded44", "#3888e8", "#cc6cd0", "#26b4d8", "#dcdcdc"]
+
+[metadata]
+name = "Vibe Black Lite"

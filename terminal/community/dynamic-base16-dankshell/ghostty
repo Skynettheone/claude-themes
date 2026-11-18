@@ -1,0 +1,22 @@
+# Dynamic Base16 DankShell
+palette = 0=#10101c
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#a78bfa
+palette = 5=#c586c0
+palette = 6=#8daac6
+palette = 7=#e4e4e7
+palette = 8=#404049
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#b9a2fb
+palette = 13=#d19ecd
+palette = 14=#a4bbd1
+palette = 15=#e9e9ec
+background = #1a1a2e
+foreground = #e4e4e7
+cursor-color = #a78bfa
+selection-background = #4c1d95
+selection-foreground = #e4e4e7

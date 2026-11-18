@@ -1,0 +1,22 @@
+# Light (Lynx Theme)
+palette = 0=#2d2d2d
+palette = 1=#d64545
+palette = 2=#479671
+palette = 3=#c5952e
+palette = 4=#4a90d9
+palette = 5=#9475ff
+palette = 6=#2d99ff
+palette = 7=#2d2d2d
+palette = 8=#5a5a5a
+palette = 9=#d55555
+palette = 10=#2eb82e
+palette = 11=#c5952e
+palette = 12=#4dc9ff
+palette = 13=#a475ff
+palette = 14=#2db5c7
+palette = 15=#2d2d2d
+background = #f5f5f5
+foreground = #2d3d2d
+cursor-color = #479671
+selection-background = #90adfa
+selection-foreground = #2d3d2d

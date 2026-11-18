@@ -1,0 +1,13 @@
+[colors]
+foreground = "#24292e"
+background = "#fafafa"
+cursor_bg = "#1e754f"
+cursor_border = "#1e754f"
+cursor_fg = "#fafafa"
+selection_bg = "#b6d1c5"
+selection_fg = "#24292e"
+ansi = ["#777777", "#e5484d", "#46a758", "#e5c07b", "#0070f3", "#e93d82", "#14b8a6", "#cccccc"]
+brights = ["#393a34", "#da3036", "#63c174", "#e5c07b", "#0060d1", "#de2670", "#0d8c7d", "#cccccc"]
+
+[metadata]
+name = "Sugar Light"

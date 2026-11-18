@@ -1,0 +1,23 @@
+{
+  "name": "Charcoal Mint",
+  "background": "#2c2f2c",
+  "foreground": "#f0f5f0",
+  "cursorColor": "#98fb98",
+  "selectionBackground": "#405540",
+  "black": "#202220",
+  "brightBlack": "#495057",
+  "red": "#ff6b6b",
+  "brightRed": "#ff8787",
+  "green": "#98fb98",
+  "brightGreen": "#00ff7f",
+  "yellow": "#ffd93d",
+  "brightYellow": "#ffec99",
+  "blue": "#74c0fc",
+  "brightBlue": "#91a7ff",
+  "purple": "#da77f2",
+  "brightPurple": "#e599f7",
+  "cyan": "#9fe2bf",
+  "brightCyan": "#50c878",
+  "white": "#f0f5f0",
+  "brightWhite": "#ffffff"
+}

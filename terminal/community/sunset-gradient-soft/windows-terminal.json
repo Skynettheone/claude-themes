@@ -1,0 +1,23 @@
+{
+  "name": "Sunset Gradient Soft",
+  "background": "#2a1836",
+  "foreground": "#f5ede0",
+  "cursorColor": "#f5ede0",
+  "selectionBackground": "#46223b",
+  "black": "#1a0f1f",
+  "brightBlack": "#4a2c5a",
+  "red": "#e85a5a",
+  "brightRed": "#f07a70",
+  "green": "#5ca85c",
+  "brightGreen": "#71b774",
+  "yellow": "#e89626",
+  "brightYellow": "#f0bb02",
+  "blue": "#3a94e5",
+  "brightBlue": "#54a4e6",
+  "purple": "#9a42ac",
+  "brightPurple": "#be83c8",
+  "cyan": "#24b6ca",
+  "brightCyan": "#3dc0d1",
+  "white": "#f5ede0",
+  "brightWhite": "#ffffff"
+}

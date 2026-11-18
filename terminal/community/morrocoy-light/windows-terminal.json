@@ -1,0 +1,23 @@
+{
+  "name": "Morrocoy Light",
+  "background": "#f3f4f6",
+  "foreground": "#101828",
+  "cursorColor": "#52525c",
+  "selectionBackground": "#b9bec8",
+  "black": "#99a1af",
+  "brightBlack": "#99a1af",
+  "red": "#ff6467",
+  "brightRed": "#ff6467",
+  "green": "#00a63e",
+  "brightGreen": "#00a63e",
+  "yellow": "#fe9a00",
+  "brightYellow": "#fe9a00",
+  "blue": "#2b7fff",
+  "brightBlue": "#2b7fff",
+  "purple": "#0084d1",
+  "brightPurple": "#0084d1",
+  "cyan": "#00a63e",
+  "brightCyan": "#00a63e",
+  "white": "#101828",
+  "brightWhite": "#101828"
+}

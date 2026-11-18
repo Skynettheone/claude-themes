@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f2"
+background = "#222222"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#222222"
+selection_bg = "#444444"
+selection_fg = "#f8f8f2"
+ansi = ["#333333", "#c3255e", "#85b22b", "#b2b22b", "#697cc8", "#8b69c8", "#55abbc", "#e3e3dd"]
+brights = ["#666666", "#f92672", "#a6e22e", "#e2e22e", "#819aff", "#ae81ff", "#66d9ef", "#f8f8f2"]
+
+[metadata]
+name = "monokai4d"

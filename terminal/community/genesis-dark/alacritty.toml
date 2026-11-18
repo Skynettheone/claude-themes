@@ -1,0 +1,32 @@
+# Genesis Dark
+[colors.primary]
+background = "#1f1f1f"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#0078d4"
+text = "#1f1f1f"
+
+[colors.selection]
+background = "#264778"
+text = "#cccccc"
+
+[colors.normal]
+black = "#2b2b2b"
+red = "#f85149"
+green = "#2ea043"
+yellow = "#bb8009"
+blue = "#0078d4"
+magenta = "#9d9d9d"
+cyan = "#4daafc"
+white = "#cccccc"
+
+[colors.bright]
+black = "#868686"
+red = "#ff7b72"
+green = "#56d364"
+yellow = "#d7a84a"
+blue = "#4daafc"
+magenta = "#c0c0c0"
+cyan = "#8ccbff"
+white = "#ffffff"

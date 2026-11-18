@@ -1,0 +1,32 @@
+# Ravenwood Svartalfheim
+[colors.primary]
+background = "#121430"
+foreground = "#c8cce0"
+
+[colors.cursor]
+cursor = "#c8cce0"
+text = "#121430"
+
+[colors.selection]
+background = "#292b54"
+text = "#c8cce0"
+
+[colors.normal]
+black = "#1c1e40"
+red = "#b06a8a"
+green = "#5a9a6a"
+yellow = "#8a905a"
+blue = "#5a7aaa"
+magenta = "#8a6aaa"
+cyan = "#5a8a9a"
+white = "#c8cce0"
+
+[colors.bright]
+black = "#7a7ea2"
+red = "#b06a8a"
+green = "#5a9a6a"
+yellow = "#8a905a"
+blue = "#5a7aaa"
+magenta = "#8a6aaa"
+cyan = "#5a8a9a"
+white = "#c8cce0"

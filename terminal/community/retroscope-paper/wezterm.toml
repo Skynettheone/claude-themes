@@ -1,0 +1,13 @@
+[colors]
+foreground = "#462b1f"
+background = "#f8edde"
+cursor_bg = "#cb1f34"
+cursor_border = "#cb1f34"
+cursor_fg = "#f8edde"
+selection_bg = "#e6d7c5"
+selection_fg = "#462b1f"
+ansi = ["#462b1f", "#cb1f34", "#4d8343", "#8a5e00", "#00689e", "#a880d2", "#007388", "#f8edde"]
+brights = ["#8c7765", "#cb1f34", "#4d8343", "#82552a", "#006ea8", "#4e2686", "#007388", "#462b1f"]
+
+[metadata]
+name = "Retroscope Paper"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#171717"
+background = "#ffffff"
+cursor_bg = "#171717"
+cursor_border = "#171717"
+cursor_fg = "#ffffff"
+selection_bg = "#c1c1c1"
+selection_fg = "#171717"
+ansi = ["#121212", "#af3029", "#0f7e32", "#b38f00", "#0060f1", "#1b9e97", "#1b9e97", "#bfbfbf"]
+brights = ["#0e0e0e", "#8c2621", "#0c6528", "#8f7200", "#004dc1", "#167e79", "#167e79", "#999999"]
+
+[metadata]
+name = "Vercel 2024 Light"

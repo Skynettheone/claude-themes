@@ -1,0 +1,22 @@
+# Xcode 11 Default Dark
+palette = 0=#19191d
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#427ea9
+palette = 5=#c586c0
+palette = 6=#5aa49d
+palette = 7=#dededf
+palette = 8=#47474a
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#6898ba
+palette = 13=#d19ecd
+palette = 14=#7bb6b1
+palette = 15=#e5e5e5
+background = #292a30
+foreground = #dededf
+cursor-color = #ffffff
+selection-background = #646f83
+selection-foreground = #dededf

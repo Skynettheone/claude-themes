@@ -1,0 +1,32 @@
+# Xcode 11 Default Dark
+[colors.primary]
+background = "#292a30"
+foreground = "#dededf"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#292a30"
+
+[colors.selection]
+background = "#646f83"
+text = "#dededf"
+
+[colors.normal]
+black = "#19191d"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#427ea9"
+magenta = "#c586c0"
+cyan = "#5aa49d"
+white = "#dededf"
+
+[colors.bright]
+black = "#47474a"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#6898ba"
+magenta = "#d19ecd"
+cyan = "#7bb6b1"
+white = "#e5e5e5"

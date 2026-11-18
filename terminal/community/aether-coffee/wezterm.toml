@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8dcc6"
+background = "#181310"
+cursor_bg = "#d4914a"
+cursor_border = "#d4914a"
+cursor_fg = "#181310"
+selection_bg = "#45321d"
+selection_fg = "#e8dcc6"
+ansi = ["#1e1810", "#d68a8a", "#9cb883", "#bfae72", "#8fadc2", "#c39bbb", "#82ada7", "#a3927a"]
+brights = ["#6b573c", "#e0a3a3", "#b3cc9c", "#d4c48c", "#a8c3d6", "#d6b5cf", "#9cc3bd", "#e8dcc6"]
+
+[metadata]
+name = "Aether Coffee"

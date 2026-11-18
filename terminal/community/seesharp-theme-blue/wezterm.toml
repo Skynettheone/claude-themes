@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#1f303f"
+cursor_bg = "#49f249"
+cursor_border = "#49f249"
+cursor_fg = "#1f303f"
+selection_bg = "#426dbf"
+selection_fg = "#ffffff"
+ansi = ["#14151a", "#f22468", "#49f249", "#ffff60", "#0078d4", "#b973ff", "#16bbfc", "#ffffff"]
+brights = ["#3b4149", "#f22468", "#49f249", "#f2ff00", "#4083ff", "#ff66cc", "#45daff", "#ffffff"]
+
+[metadata]
+name = "SeeSharp Theme - Blue"

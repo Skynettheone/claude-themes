@@ -1,0 +1,23 @@
+{
+  "name": "Abelfubu Everforest",
+  "background": "#1e222a",
+  "foreground": "#cad2c5",
+  "cursorColor": "#7fbbb3",
+  "selectionBackground": "#575552",
+  "black": "#1e222a",
+  "brightBlack": "#5a6374",
+  "red": "#e06c75",
+  "brightRed": "#e06c75",
+  "green": "#98c379",
+  "brightGreen": "#98c379",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#7fbbb3",
+  "brightBlue": "#7fbbb3",
+  "purple": "#1e222a",
+  "brightPurple": "#1e222a",
+  "cyan": "#56b6c2",
+  "brightCyan": "#56b6c2",
+  "white": "#dcdfe4",
+  "brightWhite": "#dcdfe4"
+}

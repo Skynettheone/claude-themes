@@ -1,0 +1,23 @@
+{
+  "name": "Lotus Light",
+  "background": "#fff0f6",
+  "foreground": "#121212",
+  "cursorColor": "#121212",
+  "selectionBackground": "#fde0ea",
+  "black": "#222222",
+  "brightBlack": "#595959",
+  "red": "#d33c62",
+  "brightRed": "#ff6188",
+  "green": "#81b84a",
+  "brightGreen": "#6fde00",
+  "yellow": "#c09c31",
+  "brightYellow": "#cf9a00",
+  "blue": "#d97645",
+  "brightBlue": "#fc9867",
+  "purple": "#7b6cc9",
+  "brightPurple": "#836df2",
+  "cyan": "#4eadb8",
+  "brightCyan": "#78dce8",
+  "white": "#c7c7c5",
+  "brightWhite": "#c7c7c5"
+}

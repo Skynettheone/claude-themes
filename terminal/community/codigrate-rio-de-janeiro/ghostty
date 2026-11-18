@@ -1,0 +1,22 @@
+# Codigrate Rio de Janeiro
+palette = 0=#0f161e
+palette = 1=#d15647
+palette = 2=#73c991
+palette = 3=#e6c41a
+palette = 4=#2287d5
+palette = 5=#c586c0
+palette = 6=#4aa8b3
+palette = 7=#b9bcb8
+palette = 8=#0c1218
+palette = 9=#a74539
+palette = 10=#5ca174
+palette = 11=#b89d15
+palette = 12=#1b6caa
+palette = 13=#9e6b9a
+palette = 14=#3b868f
+palette = 15=#949693
+background = #f7faf6
+foreground = #1a510a
+cursor-color = #4a873f
+selection-background = #cadfc2
+selection-foreground = #1a510a

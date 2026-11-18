@@ -1,0 +1,23 @@
+{
+  "name": "Akari Night",
+  "background": "#25231f",
+  "foreground": "#e6ded3",
+  "cursorColor": "#e26a3b",
+  "selectionBackground": "#51422e",
+  "black": "#1e1c19",
+  "brightBlack": "#716a5f",
+  "red": "#d25046",
+  "brightRed": "#de7f77",
+  "green": "#7faf6a",
+  "brightGreen": "#a1c492",
+  "yellow": "#d4a05a",
+  "brightYellow": "#e4c397",
+  "blue": "#7a8fa2",
+  "brightBlue": "#a7b5c1",
+  "purple": "#8e7ba0",
+  "brightPurple": "#b4a7c0",
+  "cyan": "#6f8f8a",
+  "brightCyan": "#9ab1ad",
+  "white": "#e6ded3",
+  "brightWhite": "#efeae3"
+}

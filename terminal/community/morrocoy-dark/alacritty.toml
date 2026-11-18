@@ -1,0 +1,32 @@
+# Morrocoy Dark
+[colors.primary]
+background = "#052f4a"
+foreground = "#cad5e2"
+
+[colors.cursor]
+cursor = "#cad5e2"
+text = "#052f4a"
+
+[colors.selection]
+background = "#2e4860"
+text = "#cad5e2"
+
+[colors.normal]
+black = "#45556c"
+red = "#ff6467"
+green = "#00a63e"
+yellow = "#fe9a00"
+blue = "#2b7fff"
+magenta = "#74d4ff"
+cyan = "#00a63e"
+white = "#cad5e2"
+
+[colors.bright]
+black = "#45556c"
+red = "#ff6467"
+green = "#00a63e"
+yellow = "#fe9a00"
+blue = "#2b7fff"
+magenta = "#74d4ff"
+cyan = "#00a63e"
+white = "#cad5e2"

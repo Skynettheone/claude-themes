@@ -1,0 +1,32 @@
+# Serendipity Midnight Electric
+[colors.primary]
+background = "#0a0e15"
+foreground = "#acb9d9"
+
+[colors.cursor]
+cursor = "#f29e74"
+text = "#0a0e15"
+
+[colors.selection]
+background = "#33415e"
+text = "#acb9d9"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#9e81c9"
+green = "#748e4e"
+yellow = "#c8a662"
+blue = "#78a9ff"
+magenta = "#e879f9"
+cyan = "#73d0ff"
+white = "#9ca3af"
+
+[colors.bright]
+black = "#6b7280"
+red = "#d4bfff"
+green = "#a6cc70"
+yellow = "#fad07b"
+blue = "#415c8a"
+magenta = "#f0abfc"
+cyan = "#67e8f9"
+white = "#ffffff"

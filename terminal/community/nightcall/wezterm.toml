@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9c6fa"
+background = "#1c1d2d"
+cursor_bg = "#d9c6fa"
+cursor_border = "#d9c6fa"
+cursor_fg = "#1c1d2d"
+selection_bg = "#906286"
+selection_fg = "#d9c6fa"
+ansi = ["#2f2f4b", "#f56c9a", "#40e88d", "#ffc618", "#8faafb", "#ecaef9", "#2adff8", "#b0b0cc"]
+brights = ["#4f4f7d", "#f9a5c2", "#7bf1a8", "#fee685", "#a0b7f6", "#eeb4fa", "#53eafd", "#e2e2ec"]
+
+[metadata]
+name = "Nightcall"

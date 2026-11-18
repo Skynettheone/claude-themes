@@ -1,0 +1,22 @@
+# Vercel 2024 Light
+palette = 0=#121212
+palette = 1=#af3029
+palette = 2=#0f7e32
+palette = 3=#b38f00
+palette = 4=#0060f1
+palette = 5=#1b9e97
+palette = 6=#1b9e97
+palette = 7=#bfbfbf
+palette = 8=#0e0e0e
+palette = 9=#8c2621
+palette = 10=#0c6528
+palette = 11=#8f7200
+palette = 12=#004dc1
+palette = 13=#167e79
+palette = 14=#167e79
+palette = 15=#999999
+background = #ffffff
+foreground = #171717
+cursor-color = #171717
+selection-background = #c1c1c1
+selection-foreground = #171717

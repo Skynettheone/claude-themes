@@ -1,0 +1,32 @@
+# Pop N' Lock Theme by Luxcium
+[colors.primary]
+background = "#202010"
+foreground = "#aea8a5"
+
+[colors.cursor]
+cursor = "#ff3333"
+text = "#202010"
+
+[colors.selection]
+background = "#292157"
+text = "#aea8a5"
+
+[colors.normal]
+black = "#201020"
+red = "#cc241d"
+green = "#98971a"
+yellow = "#e7a931"
+blue = "#458588"
+magenta = "#b16286"
+cyan = "#689e6a"
+white = "#c0b0a0"
+
+[colors.bright]
+black = "#928374"
+red = "#f42c3e"
+green = "#b5c033"
+yellow = "#fabe2f"
+blue = "#99c6ca"
+magenta = "#d66282"
+cyan = "#8ae180"
+white = "#ddccaa"

@@ -1,0 +1,32 @@
+# Xcode Classic (Light)
+[colors.primary]
+background = "#ffffff"
+foreground = "#282828"
+
+[colors.cursor]
+cursor = "#282828"
+text = "#ffffff"
+
+[colors.selection]
+background = "#c9c9c9"
+text = "#282828"
+
+[colors.normal]
+black = "#000000"
+red = "#c41a16"
+green = "#007400"
+yellow = "#643820"
+blue = "#272ad8"
+magenta = "#aa0d91"
+cyan = "#3f6e74"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#000000"
+red = "#c41a16"
+green = "#007400"
+yellow = "#643820"
+blue = "#272ad8"
+magenta = "#aa0d91"
+cyan = "#3f6e74"
+white = "#999999"

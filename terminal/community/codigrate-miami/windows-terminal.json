@@ -1,0 +1,23 @@
+{
+  "name": "Codigrate Miami",
+  "background": "#33121d",
+  "foreground": "#d5c6ce",
+  "cursorColor": "#e17cbf",
+  "selectionBackground": "#5d224d",
+  "black": "#1f0b11",
+  "brightBlack": "#4c3c41",
+  "red": "#ec5b54",
+  "brightRed": "#f07c76",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#e6b250",
+  "brightYellow": "#ebc173",
+  "blue": "#53a5dc",
+  "brightBlue": "#75b7e3",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#63b7b6",
+  "brightCyan": "#82c5c5",
+  "white": "#e0e0e0",
+  "brightWhite": "#e6e6e6"
+}

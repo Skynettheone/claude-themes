@@ -1,0 +1,23 @@
+{
+  "name": "Akari Dawn",
+  "background": "#e4ded6",
+  "foreground": "#1a1816",
+  "cursorColor": "#8a4530",
+  "selectionBackground": "#d7c5b1",
+  "black": "#1a1816",
+  "brightBlack": "#514b45",
+  "red": "#6a2828",
+  "brightRed": "#3e1717",
+  "green": "#3a5830",
+  "brightGreen": "#20301a",
+  "yellow": "#b07840",
+  "brightYellow": "#78522c",
+  "blue": "#304050",
+  "brightBlue": "#131a20",
+  "purple": "#806080",
+  "brightPurple": "#543f54",
+  "cyan": "#305858",
+  "brightCyan": "#152727",
+  "white": "#e4ded6",
+  "brightWhite": "#d0c5b7"
+}

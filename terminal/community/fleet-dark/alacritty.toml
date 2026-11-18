@@ -1,0 +1,32 @@
+# Fleet Dark
+[colors.primary]
+background = "#181818"
+foreground = "#cfcfcf"
+
+[colors.cursor]
+cursor = "#cfcfcf"
+text = "#181818"
+
+[colors.selection]
+background = "#626161"
+text = "#cfcfcf"
+
+[colors.normal]
+black = "#cfcfcf"
+red = "#c6001a"
+green = "#029e6e"
+yellow = "#e0911a"
+blue = "#0167e6"
+magenta = "#eb4dde"
+cyan = "#03bad7"
+white = "#626262"
+
+[colors.bright]
+black = "#cfcfcf"
+red = "#c73648"
+green = "#97dc92"
+yellow = "#f9d175"
+blue = "#1d6bcc"
+magenta = "#eb83e2"
+cyan = "#2dcce5"
+white = "#6c6c6c"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9dbe1"
+background = "#15181f"
+cursor_bg = "#ffd43b"
+cursor_border = "#ffd43b"
+cursor_fg = "#15181f"
+selection_bg = "#534a26"
+selection_fg = "#d9dbe1"
+ansi = ["#15181f", "#ff6b6b", "#51cf66", "#ffd43b", "#74c0fc", "#d0bfff", "#66d9ef", "#d9dbe1"]
+brights = ["#6b7280", "#ed217c", "#7ee787", "#e6be36", "#8bb3ff", "#d2a8ff", "#56d4dd", "#ffffff"]
+
+[metadata]
+name = "Demo Time Dark"

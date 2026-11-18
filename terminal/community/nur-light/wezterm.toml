@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5a5e6b"
+background = "#f8f5ed"
+cursor_bg = "#5a5e6b"
+cursor_border = "#5a5e6b"
+cursor_fg = "#f8f5ed"
+selection_bg = "#ced8d0"
+selection_fg = "#5a5e6b"
+ansi = ["#5a5e6b", "#e54837", "#6b8e3d", "#c77f1a", "#4a7fb5", "#c67558", "#5a8a82", "#5a5e6b"]
+brights = ["#5a6a4d", "#e54837", "#6b8e3d", "#b89415", "#70568a", "#c67558", "#5a8a82", "#f8f5ed"]
+
+[metadata]
+name = "Nur Light"

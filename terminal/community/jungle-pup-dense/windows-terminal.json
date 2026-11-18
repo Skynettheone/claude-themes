@@ -1,0 +1,23 @@
+{
+  "name": "Jungle Pup Dense",
+  "background": "#002118",
+  "foreground": "#d9d9d9",
+  "cursorColor": "#d9d9d9",
+  "selectionBackground": "#544846",
+  "black": "#00140e",
+  "brightBlack": "#33433e",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#569c5b",
+  "brightGreen": "#78b07c",
+  "yellow": "#c19a6b",
+  "brightYellow": "#cdae89",
+  "blue": "#d15b8f",
+  "brightBlue": "#da7ca5",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#947c75",
+  "brightCyan": "#a99691",
+  "white": "#d9d9d9",
+  "brightWhite": "#e1e1e1"
+}

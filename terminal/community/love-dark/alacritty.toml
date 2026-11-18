@@ -1,0 +1,32 @@
+# Love Dark
+[colors.primary]
+background = "#1f1731"
+foreground = "#f2efff"
+
+[colors.cursor]
+cursor = "#41c8e5"
+text = "#1f1731"
+
+[colors.selection]
+background = "#3b344c"
+text = "#f2efff"
+
+[colors.normal]
+black = "#130e1d"
+red = "#f99fb1"
+green = "#3bd18a"
+yellow = "#d2b83a"
+blue = "#41c8e5"
+magenta = "#c586c0"
+cyan = "#3eccb8"
+white = "#f2efff"
+
+[colors.bright]
+black = "#423e4a"
+red = "#fab2c1"
+green = "#62daa1"
+yellow = "#dbc661"
+blue = "#67d3ea"
+magenta = "#d19ecd"
+cyan = "#65d6c6"
+white = "#f5f2ff"

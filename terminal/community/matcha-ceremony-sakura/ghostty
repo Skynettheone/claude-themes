@@ -1,0 +1,22 @@
+# Matcha Ceremony Sakura
+palette = 0=#282b25
+palette = 1=#c9a0a0
+palette = 2=#a4c49b
+palette = 3=#d4a574
+palette = 4=#7ba3a3
+palette = 5=#c9a0b8
+palette = 6=#8fa8a0
+palette = 7=#ede8dc
+palette = 8=#6b6357
+palette = 9=#d9b0b0
+palette = 10=#b4d4ab
+palette = 11=#e4b584
+palette = 12=#8bb3b3
+palette = 13=#d9b0c8
+palette = 14=#9fb8b0
+palette = 15=#ffffff
+background = #1d1f1b
+foreground = #ede8dc
+cursor-color = #c9a0a0
+selection-background = #483f3c
+selection-foreground = #ede8dc

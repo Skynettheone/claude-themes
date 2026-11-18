@@ -1,0 +1,32 @@
+# Gleam
+[colors.primary]
+background = "#292d3e"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#292d3e"
+
+[colors.selection]
+background = "#3a4057"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#f44747"
+green = "#aadd8b"
+yellow = "#ffd596"
+blue = "#6796e6"
+magenta = "#fe7ab2"
+cyan = "#b181ec"
+white = "#f7f7f7"
+
+[colors.bright]
+black = "#c4c4c4"
+red = "#ff4a4a"
+green = "#c8ffa7"
+yellow = "#fdffab"
+blue = "#9ce7ff"
+magenta = "#ffaff3"
+cyan = "#d9baff"
+white = "#ffffff"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#242529"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#242529"
+selection_bg = "#444444"
+selection_fg = "#ffffff"
+ansi = ["#161619", "#f14c4c", "#73c991", "#cca700", "#4f4e53", "#c586c0", "#618c72", "#ffffff"]
+brights = ["#454547", "#f47070", "#8fd4a7", "#d6b933", "#727175", "#d19ecd", "#81a38e", "#ffffff"]
+
+[metadata]
+name = "MacOS Modern Dark - Xcode Default"

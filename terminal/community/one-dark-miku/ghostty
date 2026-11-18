@@ -1,0 +1,22 @@
+# One dark Miku
+palette = 0=#2d3140
+palette = 1=#e05561
+palette = 2=#8cc265
+palette = 3=#f5c876
+palette = 4=#d55fde
+palette = 5=#ef596f
+palette = 6=#52adf2
+palette = 7=#e6e6e6
+palette = 8=#4f5666
+palette = 9=#ff7b7b
+palette = 10=#a0e07a
+palette = 11=#f0a45d
+palette = 12=#6bb3ff
+palette = 13=#de73ff
+palette = 14=#4cd1e0
+palette = 15=#ffffff
+background = #090c11
+foreground = #ccd0d7
+cursor-color = #48fff4
+selection-background = #272b32
+selection-foreground = #ccd0d7

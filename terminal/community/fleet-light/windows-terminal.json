@@ -1,0 +1,23 @@
+{
+  "name": "Fleet Light",
+  "background": "#ffffff",
+  "foreground": "#333333",
+  "cursorColor": "#333333",
+  "selectionBackground": "#bbdefb",
+  "black": "#333333",
+  "brightBlack": "#555555",
+  "red": "#d32f2f",
+  "brightRed": "#c62828",
+  "green": "#388e3c",
+  "brightGreen": "#97dc92",
+  "yellow": "#ff8f00",
+  "brightYellow": "#f57f17",
+  "blue": "#1976d2",
+  "brightBlue": "#1565c0",
+  "purple": "#8e24aa",
+  "brightPurple": "#7b1fa2",
+  "cyan": "#0097a7",
+  "brightCyan": "#00838f",
+  "white": "#e0e0e0",
+  "brightWhite": "#f5f5f5"
+}

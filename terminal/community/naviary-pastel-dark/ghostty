@@ -1,0 +1,22 @@
+# Naviary Pastel Dark
+palette = 0=#94a0b2
+palette = 1=#ff6b6b
+palette = 2=#a3be8c
+palette = 3=#ebcb8b
+palette = 4=#8fb9d8
+palette = 5=#c9a4c1
+palette = 6=#98c8d6
+palette = 7=#e5e9f0
+palette = 8=#a0abbc
+palette = 9=#ff7a7a
+palette = 10=#b3c996
+palette = 11=#ffd76a
+palette = 12=#a5b4e8
+palette = 13=#d0b0d6
+palette = 14=#8fbcbb
+palette = 15=#f8fafc
+background = #2e3440
+foreground = #d8dee9
+cursor-color = #ff9a4a
+selection-background = #40556a
+selection-foreground = #d8dee9

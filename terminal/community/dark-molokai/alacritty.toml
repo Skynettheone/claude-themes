@@ -1,0 +1,32 @@
+# Dark (Molokai)
+[colors.primary]
+background = "#1b1d1e"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#1b1d1e"
+
+[colors.selection]
+background = "#403d3d"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#333333"
+red = "#c4265e"
+green = "#86b42b"
+yellow = "#b3b42b"
+blue = "#6a7ec8"
+magenta = "#8c6bc8"
+cyan = "#56adbc"
+white = "#e3e3dd"
+
+[colors.bright]
+black = "#666666"
+red = "#f92672"
+green = "#a6e22e"
+yellow = "#e2e22e"
+blue = "#819aff"
+magenta = "#ae81ff"
+cyan = "#66d9ef"
+white = "#f8f8f2"

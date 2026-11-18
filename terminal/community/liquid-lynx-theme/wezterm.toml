@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0caf5"
+background = "#0c1018"
+cursor_bg = "#7aa2f7"
+cursor_border = "#7aa2f7"
+cursor_fg = "#0c1018"
+selection_bg = "#1d273b"
+selection_fg = "#c0caf5"
+ansi = ["#1a2535", "#f7768e", "#73daca", "#e0af68", "#7aa2f7", "#bb9af7", "#86e1cb", "#c8d8e8"]
+brights = ["#3a5570", "#f7768e", "#73daca", "#e0af68", "#48d8ff", "#bb9af7", "#44f0d8", "#e8f2fc"]
+
+[metadata]
+name = "Liquid (Lynx Theme)"

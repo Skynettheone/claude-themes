@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403f53"
+background = "#f0f0f0"
+cursor_bg = "#90a7b2"
+cursor_border = "#90a7b2"
+cursor_fg = "#f0f0f0"
+selection_bg = "#e0e0e0"
+selection_fg = "#403f53"
+ansi = ["#403f53", "#ca1243", "#107833", "#e0af02", "#0950de", "#9f00bd", "#107874", "#f0f0f0"]
+brights = ["#403f53", "#de3d3b", "#188d3f", "#f2a60d", "#5871ef", "#d6438a", "#107874", "#f0f0f0"]
+
+[metadata]
+name = "VLight"

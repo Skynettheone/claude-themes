@@ -1,0 +1,23 @@
+{
+  "name": "Calmppuccin Mocha",
+  "background": "#1d1d2c",
+  "foreground": "#aeb6cf",
+  "cursorColor": "#a5acbd",
+  "selectionBackground": "#3b3c4e",
+  "black": "#45475a",
+  "brightBlack": "#585b70",
+  "red": "#d47b95",
+  "brightRed": "#e27894",
+  "green": "#95ce8f",
+  "brightGreen": "#89d88b",
+  "yellow": "#d6c08f",
+  "brightYellow": "#e4cc8c",
+  "blue": "#789cd6",
+  "brightBlue": "#6796e2",
+  "purple": "#cfa0c2",
+  "brightPurple": "#e6a3d1",
+  "cyan": "#81c4bc",
+  "brightCyan": "#6bd7ca",
+  "white": "#a6adc8",
+  "brightWhite": "#bac2de"
+}

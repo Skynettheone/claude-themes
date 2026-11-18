@@ -1,0 +1,13 @@
+[colors]
+foreground = "#413a33"
+background = "#ebe2d4"
+cursor_bg = "#4c5670"
+cursor_border = "#4c5670"
+cursor_fg = "#ebe2d4"
+selection_bg = "#dcd0b8"
+selection_fg = "#413a33"
+ansi = ["#413a33", "#a84a49", "#457156", "#8e5c39", "#4a6a8a", "#855a7e", "#387070", "#ebe2d4"]
+brights = ["#7a6f62", "#c96b6a", "#639176", "#bd8352", "#6484a4", "#a5789d", "#569494", "#f4ede3"]
+
+[metadata]
+name = "Aether Light"

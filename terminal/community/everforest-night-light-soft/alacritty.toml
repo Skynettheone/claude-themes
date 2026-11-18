@@ -1,0 +1,32 @@
+# Everforest Night Light Soft
+[colors.primary]
+background = "#fff9e8"
+foreground = "#4f5b62"
+
+[colors.cursor]
+cursor = "#4f5b62"
+text = "#fff9e8"
+
+[colors.selection]
+background = "#e2dbc4"
+text = "#4f5b62"
+
+[colors.normal]
+black = "#ece7d2"
+red = "#ad3b4a"
+green = "#47661b"
+yellow = "#8c5a00"
+blue = "#2e7099"
+magenta = "#8f537f"
+cyan = "#2c7459"
+white = "#4f5b62"
+
+[colors.bright]
+black = "#566054"
+red = "#ad3b4a"
+green = "#47661b"
+yellow = "#8c5a00"
+blue = "#2e7099"
+magenta = "#8f537f"
+cyan = "#2c7459"
+white = "#4f5b62"

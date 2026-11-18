@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4d4d4"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#161221"
+selection_fg = "#d4d4d4"
+ansi = ["#333333", "#cd3131", "#0dbc79", "#e5e510", "#2472c8", "#bc3fbc", "#11a8cd", "#ffffff"]
+brights = ["#444444", "#f14c4c", "#23d18b", "#f5f543", "#3b8eea", "#d670d6", "#29b8db", "#ffffff"]
+
+[metadata]
+name = "Void"

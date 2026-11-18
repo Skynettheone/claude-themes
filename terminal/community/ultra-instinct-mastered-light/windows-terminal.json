@@ -1,0 +1,23 @@
+{
+  "name": "Ultra Instinct Mastered (Light)",
+  "background": "#f8fafc",
+  "foreground": "#334155",
+  "cursorColor": "#9333ea",
+  "selectionBackground": "#e5d5f9",
+  "black": "#000000",
+  "brightBlack": "#334155",
+  "red": "#ef4444",
+  "brightRed": "#f87171",
+  "green": "#10b981",
+  "brightGreen": "#34d399",
+  "yellow": "#f59e0b",
+  "brightYellow": "#fbbf24",
+  "blue": "#3b82f6",
+  "brightBlue": "#60a5fa",
+  "purple": "#9333ea",
+  "brightPurple": "#c084fc",
+  "cyan": "#06b6d4",
+  "brightCyan": "#22d3ee",
+  "white": "#64748b",
+  "brightWhite": "#94a3b8"
+}

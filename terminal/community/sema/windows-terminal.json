@@ -1,0 +1,23 @@
+{
+  "name": "sema",
+  "background": "#0f0f0f",
+  "foreground": "#d6d6d6",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#424242",
+  "black": "#222222",
+  "brightBlack": "#949494",
+  "red": "#f7a597",
+  "brightRed": "#f7a597",
+  "green": "#cfe8b7",
+  "brightGreen": "#d7e3cd",
+  "yellow": "#e1e0c8",
+  "brightYellow": "#e1e0c8",
+  "blue": "#75caf2",
+  "brightBlue": "#cce1f1",
+  "purple": "#f1d6dd",
+  "brightPurple": "#f1d6dd",
+  "cyan": "#dbdcf3",
+  "brightCyan": "#dbdcf3",
+  "white": "#d6d6d6",
+  "brightWhite": "#ffffff"
+}

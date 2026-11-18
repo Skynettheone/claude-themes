@@ -1,0 +1,32 @@
+# Fury (Lynx Theme)
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#d5d5d5"
+
+[colors.cursor]
+cursor = "#373737"
+text = "#0a0a0a"
+
+[colors.selection]
+background = "#212121"
+text = "#d5d5d5"
+
+[colors.normal]
+black = "#000000"
+red = "#e91e63"
+green = "#e8b88a"
+yellow = "#d4a574"
+blue = "#ec407a"
+magenta = "#ec407a"
+cyan = "#d4a574"
+white = "#ffffff"
+
+[colors.bright]
+black = "#545454"
+red = "#f8bbd0"
+green = "#f5c6a5"
+yellow = "#d4a574"
+blue = "#f8bbd0"
+magenta = "#f8bbd0"
+cyan = "#f8bbd0"
+white = "#ffffff"

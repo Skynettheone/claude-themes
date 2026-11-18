@@ -1,0 +1,23 @@
+{
+  "name": "Cherry",
+  "background": "#1f1f2a",
+  "foreground": "#bdc3df",
+  "cursorColor": "#bdc3df",
+  "selectionBackground": "#4c2a3e",
+  "black": "#43435a",
+  "brightBlack": "#53536b",
+  "red": "#ff568e",
+  "brightRed": "#ff69a2",
+  "green": "#64de83",
+  "brightGreen": "#73de8a",
+  "yellow": "#efff73",
+  "brightYellow": "#f3ff85",
+  "blue": "#73a9ff",
+  "brightBlue": "#85b6ff",
+  "purple": "#946ff7",
+  "brightPurple": "#a481f7",
+  "cyan": "#62c6da",
+  "brightCyan": "#71c2d9",
+  "white": "#dedeef",
+  "brightWhite": "#ebebf0"
+}

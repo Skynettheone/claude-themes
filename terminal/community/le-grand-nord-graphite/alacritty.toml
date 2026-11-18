@@ -1,0 +1,32 @@
+# Le Grand Nord Graphite
+[colors.primary]
+background = "#282726"
+foreground = "#dddddd"
+
+[colors.cursor]
+cursor = "#dddddd"
+text = "#282726"
+
+[colors.selection]
+background = "#3f3e23"
+text = "#dddddd"
+
+[colors.normal]
+black = "#181717"
+red = "#f14c4c"
+green = "#b0ff91"
+yellow = "#e7ff91"
+blue = "#ada690"
+magenta = "#ff5fb7"
+cyan = "#8dfef0"
+white = "#eeeeee"
+
+[colors.bright]
+black = "#464545"
+red = "#f47070"
+green = "#c0ffa7"
+yellow = "#ecffa7"
+blue = "#bdb8a6"
+magenta = "#ff7fc5"
+cyan = "#a4fef3"
+white = "#f1f1f1"

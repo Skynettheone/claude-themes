@@ -1,0 +1,22 @@
+# VDark
+palette = 0=#b3b9c5
+palette = 1=#f2779c
+palette = 2=#107833
+palette = 3=#e0af02
+palette = 4=#6ab0f3
+palette = 5=#d68dec
+palette = 6=#4ec9b0
+palette = 7=#2a2a2a
+palette = 8=#b3b9c5
+palette = 9=#dd5954
+palette = 10=#92d192
+palette = 11=#d6a955
+palette = 12=#6bb0f3
+palette = 13=#ee60a7
+palette = 14=#4ec9b0
+palette = 15=#2a2a2a
+background = #2a2a2a
+foreground = #b3b9c5
+cursor-color = #b3b9c5
+selection-background = #4b4b4b
+selection-foreground = #b3b9c5

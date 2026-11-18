@@ -1,0 +1,23 @@
+{
+  "name": "Twin Black",
+  "background": "#232524",
+  "foreground": "#bcc0cc",
+  "cursorColor": "#d5afe9",
+  "selectionBackground": "#4b4e50",
+  "black": "#6a6d6c",
+  "brightBlack": "#8a8d8c",
+  "red": "#e47267",
+  "brightRed": "#e69f99",
+  "green": "#25d483",
+  "brightGreen": "#58d59b",
+  "yellow": "#dbec79",
+  "brightYellow": "#e3edab",
+  "blue": "#71baef",
+  "brightBlue": "#a4d0ef",
+  "purple": "#c181e4",
+  "brightPurple": "#d5afe9",
+  "cyan": "#f4bf5d",
+  "brightCyan": "#f1d093",
+  "white": "#dadddc",
+  "brightWhite": "#fafdfc"
+}

@@ -1,0 +1,32 @@
+# rubdoo-light
+[colors.primary]
+background = "#ffffff"
+foreground = "#808080"
+
+[colors.cursor]
+cursor = "#ff8040"
+text = "#ffffff"
+
+[colors.selection]
+background = "#9fbfff"
+text = "#808080"
+
+[colors.normal]
+black = "#666666"
+red = "#ff8080"
+green = "#80ff80"
+yellow = "#ffc080"
+blue = "#4080ff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#e0e0e0"
+
+[colors.bright]
+black = "#000000"
+red = "#ff4040"
+green = "#00c000"
+yellow = "#ff8040"
+blue = "#0040ff"
+magenta = "#c040c0"
+cyan = "#00c0ff"
+white = "#c0c0c0"

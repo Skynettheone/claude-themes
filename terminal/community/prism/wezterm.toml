@@ -1,0 +1,13 @@
+[colors]
+foreground = "#494949"
+background = "#f8f6f5"
+cursor_bg = "#0095d5"
+cursor_border = "#0095d5"
+cursor_fg = "#f8f6f5"
+selection_bg = "#cbe2fa"
+selection_fg = "#494949"
+ansi = ["#000000", "#d93556", "#669900", "#ee9900", "#008ac6", "#a8005e", "#338855", "#b8c0c7"]
+brights = ["#000000", "#ae2a45", "#669900", "#ee9900", "#0083bc", "#a8005e", "#296d44", "#5a6773"]
+
+[metadata]
+name = "Prism"

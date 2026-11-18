@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1f1731"
+background = "#f2efff"
+cursor_bg = "#144d5a"
+cursor_border = "#144d5a"
+cursor_fg = "#f2efff"
+selection_bg = "#d6d2e4"
+selection_fg = "#1f1731"
+ansi = ["#191227", "#8b123c", "#115133", "#514610", "#144d5a", "#c586c0", "#124f46", "#b6b3bf"]
+brights = ["#140e1f", "#6f0e30", "#0e4129", "#41380d", "#103e48", "#9e6b9a", "#0e3f38", "#928f99"]
+
+[metadata]
+name = "Love Light"

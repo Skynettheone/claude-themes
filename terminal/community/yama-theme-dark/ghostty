@@ -1,0 +1,22 @@
+# YaMa theme dark
+palette = 0=#1e293b
+palette = 1=#f87171
+palette = 2=#34d399
+palette = 3=#fbbf24
+palette = 4=#60a5fa
+palette = 5=#a78bfa
+palette = 6=#2dd4bf
+palette = 7=#94a3b8
+palette = 8=#475569
+palette = 9=#f87171
+palette = 10=#34d399
+palette = 11=#fbbf24
+palette = 12=#60a5fa
+palette = 13=#c084fc
+palette = 14=#2dd4bf
+palette = 15=#e2e8f0
+background = #0a0f14
+foreground = #e2e8f0
+cursor-color = #60a5fa
+selection-background = #162c4d
+selection-foreground = #e2e8f0

@@ -1,0 +1,32 @@
+# Greyburst
+[colors.primary]
+background = "#282828"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#f8f8f2"
+text = "#282828"
+
+[colors.selection]
+background = "#49483e"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#181818"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#65d9ef"
+magenta = "#c586c0"
+cyan = "#6cd1c0"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#464646"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#84e1f2"
+magenta = "#d19ecd"
+cyan = "#89dacd"
+white = "#f9f9f5"

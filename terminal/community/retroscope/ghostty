@@ -1,0 +1,22 @@
+# Retroscope
+palette = 0=#1d1b19
+palette = 1=#f75123
+palette = 2=#adb26b
+palette = 3=#d29834
+palette = 4=#789bb9
+palette = 5=#ad74ee
+palette = 6=#89aea3
+palette = 7=#c9b19f
+palette = 8=#756356
+palette = 9=#e87c7d
+palette = 10=#cfd779
+palette = 11=#f5bd3a
+palette = 12=#8c9caa
+palette = 13=#c79dd7
+palette = 14=#a5b6b1
+palette = 15=#ffcb93
+background = #1d1b19
+foreground = #c9b19f
+cursor-color = #f75123
+selection-background = #4b3e30
+selection-foreground = #c9b19f

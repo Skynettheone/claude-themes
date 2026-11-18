@@ -1,0 +1,13 @@
+[colors]
+foreground = "#babed8"
+background = "#292d3e"
+cursor_bg = "#ffcb6b"
+cursor_border = "#ffcb6b"
+cursor_fg = "#292d3e"
+selection_bg = "#404663"
+selection_fg = "#babed8"
+ansi = ["#000000", "#f07178", "#c3e88d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#ffffff"]
+brights = ["#676e95", "#f07178", "#c3e88d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#ffffff"]
+
+[metadata]
+name = "Material Palenight Theme"

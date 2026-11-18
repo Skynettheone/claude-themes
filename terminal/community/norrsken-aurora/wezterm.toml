@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f7f7fd"
+background = "#101117"
+cursor_bg = "#f7f7fd"
+cursor_border = "#f7f7fd"
+cursor_fg = "#101117"
+selection_bg = "#303040"
+selection_fg = "#f7f7fd"
+ansi = ["#101117", "#ff2e18", "#f5f394", "#98ffc7", "#b5b5fe", "#bbc4d8", "#98ffc7", "#f7f7fd"]
+brights = ["#101117", "#ff2e18", "#f5f394", "#98ffc7", "#b5b5fe", "#bbc4d8", "#98ffc7", "#f7f7fd"]
+
+[metadata]
+name = "Norrsken Aurora"

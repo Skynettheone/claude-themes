@@ -1,0 +1,22 @@
+# Ultra Instinct Mastered (Light)
+palette = 0=#000000
+palette = 1=#ef4444
+palette = 2=#10b981
+palette = 3=#f59e0b
+palette = 4=#3b82f6
+palette = 5=#9333ea
+palette = 6=#06b6d4
+palette = 7=#64748b
+palette = 8=#334155
+palette = 9=#f87171
+palette = 10=#34d399
+palette = 11=#fbbf24
+palette = 12=#60a5fa
+palette = 13=#c084fc
+palette = 14=#22d3ee
+palette = 15=#94a3b8
+background = #f8fafc
+foreground = #334155
+cursor-color = #9333ea
+selection-background = #e5d5f9
+selection-foreground = #334155

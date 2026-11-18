@@ -1,0 +1,32 @@
+# Sweet Dracula Monokai
+[colors.primary]
+background = "#161925"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#66d9ef"
+text = "#161925"
+
+[colors.selection]
+background = "#44475a"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#666666"
+red = "#fd971f"
+green = "#a6e22e"
+yellow = "#e6db74"
+blue = "#ae81ff"
+magenta = "#f92672"
+cyan = "#66d9ef"
+white = "#e3e3dd"
+
+[colors.bright]
+black = "#6272a4"
+red = "#ff5555"
+green = "#50fa7b"
+yellow = "#f1fa8c"
+blue = "#bd93f9"
+magenta = "#ff79c6"
+cyan = "#8be9fd"
+white = "#f8f8f2"

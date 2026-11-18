@@ -1,0 +1,22 @@
+# Naviary Vivid Dark
+palette = 0=#7b8494
+palette = 1=#ff4d6d
+palette = 2=#5eead4
+palette = 3=#ffd133
+palette = 4=#4fc1ff
+palette = 5=#ff6fcf
+palette = 6=#80d8ff
+palette = 7=#e6f0ff
+palette = 8=#a6b2c8
+palette = 9=#ff7a93
+palette = 10=#8ef6e4
+palette = 11=#ffd75a
+palette = 12=#9dcdff
+palette = 13=#ff9ddf
+palette = 14=#b4eaff
+palette = 15=#ffffff
+background = #20242d
+foreground = #e6f0ff
+cursor-color = #ffd133
+selection-background = #7a431f
+selection-foreground = #e6f0ff

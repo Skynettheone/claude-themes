@@ -1,0 +1,23 @@
+{
+  "name": "Nur Light",
+  "background": "#f8f5ed",
+  "foreground": "#5a5e6b",
+  "cursorColor": "#5a5e6b",
+  "selectionBackground": "#ced8d0",
+  "black": "#5a5e6b",
+  "brightBlack": "#5a6a4d",
+  "red": "#e54837",
+  "brightRed": "#e54837",
+  "green": "#6b8e3d",
+  "brightGreen": "#6b8e3d",
+  "yellow": "#c77f1a",
+  "brightYellow": "#b89415",
+  "blue": "#4a7fb5",
+  "brightBlue": "#70568a",
+  "purple": "#c67558",
+  "brightPurple": "#c67558",
+  "cyan": "#5a8a82",
+  "brightCyan": "#5a8a82",
+  "white": "#5a5e6b",
+  "brightWhite": "#f8f5ed"
+}

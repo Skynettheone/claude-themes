@@ -1,0 +1,23 @@
+{
+  "name": "Pittaya Dark",
+  "background": "#1a1a1a",
+  "foreground": "#e8e8e8",
+  "cursorColor": "#ff637e",
+  "selectionBackground": "#4a292f",
+  "black": "#1a1a1a",
+  "brightBlack": "#606060",
+  "red": "#ff637e",
+  "brightRed": "#ff637e",
+  "green": "#8fd460",
+  "brightGreen": "#8fd460",
+  "yellow": "#ffcc66",
+  "brightYellow": "#ffcc66",
+  "blue": "#4d9fff",
+  "brightBlue": "#4d9fff",
+  "purple": "#ff79c6",
+  "brightPurple": "#ff79c6",
+  "cyan": "#8be9fd",
+  "brightCyan": "#8be9fd",
+  "white": "#e0e0e0",
+  "brightWhite": "#ffffff"
+}

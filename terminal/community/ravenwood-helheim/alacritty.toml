@@ -1,0 +1,32 @@
+# Ravenwood Helheim
+[colors.primary]
+background = "#1c1c1c"
+foreground = "#c8c8c8"
+
+[colors.cursor]
+cursor = "#c8c8c8"
+text = "#1c1c1c"
+
+[colors.selection]
+background = "#333333"
+text = "#c8c8c8"
+
+[colors.normal]
+black = "#262626"
+red = "#9a7a7a"
+green = "#6a7a7a"
+yellow = "#7a7a6a"
+blue = "#6a6e7a"
+magenta = "#7a6a7a"
+cyan = "#6a7a76"
+white = "#c8c8c8"
+
+[colors.bright]
+black = "#7a7a7a"
+red = "#9a7a7a"
+green = "#6a7a7a"
+yellow = "#7a7a6a"
+blue = "#6a6e7a"
+magenta = "#7a6a7a"
+cyan = "#6a7a76"
+white = "#c8c8c8"

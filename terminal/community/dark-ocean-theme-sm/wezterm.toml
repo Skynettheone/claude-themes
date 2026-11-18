@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8f4f8"
+background = "#0a1419"
+cursor_bg = "#4a9bcf"
+cursor_border = "#4a9bcf"
+cursor_fg = "#0a1419"
+selection_bg = "#1a3647"
+selection_fg = "#e8f4f8"
+ansi = ["#060c0f", "#ff8080", "#73c991", "#ffb366", "#4a9bcf", "#c586c0", "#5eb2b0", "#e8f4f8"]
+brights = ["#383d3f", "#ff9999", "#8fd4a7", "#ffc285", "#6eafd9", "#d19ecd", "#7ec1c0", "#edf6f9"]
+
+[metadata]
+name = "Dark Ocean Theme (SM)"

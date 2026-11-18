@@ -1,0 +1,32 @@
+# Lukin Theme
+[colors.primary]
+background = "#000000"
+foreground = "#f8f8f0"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#000000"
+
+[colors.selection]
+background = "#404040"
+text = "#f8f8f0"
+
+[colors.normal]
+black = "#000000"
+red = "#ff5252"
+green = "#73c991"
+yellow = "#ffab40"
+blue = "#ff3366"
+magenta = "#c586c0"
+cyan = "#b97e7c"
+white = "#f8f8f0"
+
+[colors.bright]
+black = "#333333"
+red = "#ff7575"
+green = "#8fd4a7"
+yellow = "#ffbc66"
+blue = "#ff5c85"
+magenta = "#d19ecd"
+cyan = "#c79896"
+white = "#f9f9f3"

@@ -1,0 +1,23 @@
+{
+  "name": "Grape Glass",
+  "background": "#151515",
+  "foreground": "#d0bfeb",
+  "cursorColor": "#fbcaff",
+  "selectionBackground": "#433a51",
+  "black": "#073642",
+  "brightBlack": "#002b36",
+  "red": "#ba2c2a",
+  "brightRed": "#d54f17",
+  "green": "#007d4c",
+  "brightGreen": "#8c5dd9",
+  "yellow": "#b98d04",
+  "brightYellow": "#561bb6",
+  "blue": "#268bd2",
+  "brightBlue": "#665189",
+  "purple": "#d33682",
+  "brightPurple": "#6c71c4",
+  "cyan": "#2aa198",
+  "brightCyan": "#93a1a1",
+  "white": "#eee8d5",
+  "brightWhite": "#fdf6e3"
+}

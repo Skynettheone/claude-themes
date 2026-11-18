@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b3b9c5"
+background = "#2a2a2a"
+cursor_bg = "#b3b9c5"
+cursor_border = "#b3b9c5"
+cursor_fg = "#2a2a2a"
+selection_bg = "#4b4b4b"
+selection_fg = "#b3b9c5"
+ansi = ["#b3b9c5", "#f2779c", "#107833", "#e0af02", "#6ab0f3", "#d68dec", "#4ec9b0", "#2a2a2a"]
+brights = ["#b3b9c5", "#dd5954", "#92d192", "#d6a955", "#6bb0f3", "#ee60a7", "#4ec9b0", "#2a2a2a"]
+
+[metadata]
+name = "VDark"

@@ -1,0 +1,32 @@
+# Edge Dark (Aura)
+[colors.primary]
+background = "#2b2d37"
+foreground = "#c5cdd9"
+
+[colors.cursor]
+cursor = "#c5cdd9"
+text = "#2b2d37"
+
+[colors.selection]
+background = "#3b3e4f"
+text = "#c5cdd9"
+
+[colors.normal]
+black = "#363a49"
+red = "#ec7279"
+green = "#a0c980"
+yellow = "#deb974"
+blue = "#6cb6eb"
+magenta = "#d38aea"
+cyan = "#5dbbc1"
+white = "#c5cdd9"
+
+[colors.bright]
+black = "#363a49"
+red = "#ec7279"
+green = "#a0c980"
+yellow = "#deb974"
+blue = "#6cb6eb"
+magenta = "#d38aea"
+cyan = "#5dbbc1"
+white = "#c5cdd9"

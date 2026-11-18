@@ -1,0 +1,23 @@
+{
+  "name": "Matcha Ceremony Sakura",
+  "background": "#1d1f1b",
+  "foreground": "#ede8dc",
+  "cursorColor": "#c9a0a0",
+  "selectionBackground": "#483f3c",
+  "black": "#282b25",
+  "brightBlack": "#6b6357",
+  "red": "#c9a0a0",
+  "brightRed": "#d9b0b0",
+  "green": "#a4c49b",
+  "brightGreen": "#b4d4ab",
+  "yellow": "#d4a574",
+  "brightYellow": "#e4b584",
+  "blue": "#7ba3a3",
+  "brightBlue": "#8bb3b3",
+  "purple": "#c9a0b8",
+  "brightPurple": "#d9b0c8",
+  "cyan": "#8fa8a0",
+  "brightCyan": "#9fb8b0",
+  "white": "#ede8dc",
+  "brightWhite": "#ffffff"
+}

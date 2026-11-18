@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#22222a"
+cursor_bg = "#ff1277"
+cursor_border = "#ff1277"
+cursor_fg = "#22222a"
+selection_bg = "#392635"
+selection_fg = "#abb2bf"
+ansi = ["#ffffff", "#ff0046", "#2dae58", "#cf9c00", "#09a1ed", "#c010ef", "#13bbb7", "#22222a"]
+brights = ["#666666", "#ff2e87", "#25da6a", "#ffc104", "#41b9ff", "#c75af3", "#16dad6", "#ffffff"]
+
+[metadata]
+name = "Pink Candy Dark"

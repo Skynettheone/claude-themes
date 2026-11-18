@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ddd4ee"
+background = "#130e1b"
+cursor_bg = "#9d4dff"
+cursor_border = "#9d4dff"
+cursor_fg = "#130e1b"
+selection_bg = "#38215a"
+selection_fg = "#ddd4ee"
+ansi = ["#191322", "#ff5f5f", "#4fffd0", "#ffcb6b", "#7acfff", "#bd5eff", "#5ee6ff", "#9d90b3"]
+brights = ["#514166", "#ff8080", "#8affde", "#ffe0a3", "#a3e4ff", "#d699ff", "#99f2ff", "#e3e1e6"]
+
+[metadata]
+name = "Aether Dark Space"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f2efff"
+background = "#1f1731"
+cursor_bg = "#41c8e5"
+cursor_border = "#41c8e5"
+cursor_fg = "#1f1731"
+selection_bg = "#3b344c"
+selection_fg = "#f2efff"
+ansi = ["#130e1d", "#f99fb1", "#3bd18a", "#d2b83a", "#41c8e5", "#c586c0", "#3eccb8", "#f2efff"]
+brights = ["#423e4a", "#fab2c1", "#62daa1", "#dbc661", "#67d3ea", "#d19ecd", "#65d6c6", "#f5f2ff"]
+
+[metadata]
+name = "Love Dark"

@@ -1,0 +1,22 @@
+# Office Black Theme (Word) (Experimental)
+palette = 0=#000000
+palette = 1=#ed7d31
+palette = 2=#70ad47
+palette = 3=#ffc000
+palette = 4=#7fa5f9
+palette = 5=#c19dec
+palette = 6=#5b9bd5
+palette = 7=#f6f6f6
+palette = 8=#a5a5a5
+palette = 9=#f38784
+palette = 10=#b0e18d
+palette = 11=#ffd965
+palette = 12=#8eaadb
+palette = 13=#ceb0f4
+palette = 14=#a7c6f1
+palette = 15=#ffffff
+background = #323130
+foreground = #f6f6f6
+cursor-color = #3e6db5
+selection-background = #575757
+selection-foreground = #f6f6f6

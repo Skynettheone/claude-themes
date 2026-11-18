@@ -1,0 +1,23 @@
+{
+  "name": "VLight",
+  "background": "#f0f0f0",
+  "foreground": "#403f53",
+  "cursorColor": "#90a7b2",
+  "selectionBackground": "#e0e0e0",
+  "black": "#403f53",
+  "brightBlack": "#403f53",
+  "red": "#ca1243",
+  "brightRed": "#de3d3b",
+  "green": "#107833",
+  "brightGreen": "#188d3f",
+  "yellow": "#e0af02",
+  "brightYellow": "#f2a60d",
+  "blue": "#0950de",
+  "brightBlue": "#5871ef",
+  "purple": "#9f00bd",
+  "brightPurple": "#d6438a",
+  "cyan": "#107874",
+  "brightCyan": "#107874",
+  "white": "#f0f0f0",
+  "brightWhite": "#f0f0f0"
+}

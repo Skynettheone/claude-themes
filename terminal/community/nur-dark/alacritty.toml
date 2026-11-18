@@ -1,0 +1,32 @@
+# Nur Dark
+[colors.primary]
+background = "#23272b"
+foreground = "#e2dbc4"
+
+[colors.cursor]
+cursor = "#fc7261"
+text = "#23272b"
+
+[colors.selection]
+background = "#404f50"
+text = "#e2dbc4"
+
+[colors.normal]
+black = "#23272b"
+red = "#fc7261"
+green = "#98bc6d"
+yellow = "#e8c547"
+blue = "#9d80b7"
+magenta = "#e89b7e"
+cyan = "#6fa3d2"
+white = "#e2dbc4"
+
+[colors.bright]
+black = "#6e7f5c"
+red = "#fc7261"
+green = "#98bc6d"
+yellow = "#e8c547"
+blue = "#9d80b7"
+magenta = "#e89b7e"
+cyan = "#6fa3d2"
+white = "#ffffff"

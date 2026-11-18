@@ -1,0 +1,32 @@
+# Simple Dark Soft
+[colors.primary]
+background = "#202124"
+foreground = "#bdbdbd"
+
+[colors.cursor]
+cursor = "#bdbdbd"
+text = "#202124"
+
+[colors.selection]
+background = "#444444"
+text = "#bdbdbd"
+
+[colors.normal]
+black = "#131416"
+red = "#f14c4c"
+green = "#56b97f"
+yellow = "#9ccbd1"
+blue = "#00a1f1"
+magenta = "#c586c0"
+cyan = "#2badb8"
+white = "#bdbdbd"
+
+[colors.bright]
+black = "#424345"
+red = "#f47070"
+green = "#78c799"
+yellow = "#b0d5da"
+blue = "#33b4f4"
+magenta = "#d19ecd"
+cyan = "#55bdc6"
+white = "#cacaca"

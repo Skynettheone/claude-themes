@@ -1,0 +1,32 @@
+# Ravenwood GrokDay
+[colors.primary]
+background = "#f5f5f5"
+foreground = "#262626"
+
+[colors.cursor]
+cursor = "#262626"
+text = "#f5f5f5"
+
+[colors.selection]
+background = "#dedede"
+text = "#262626"
+
+[colors.normal]
+black = "#262626"
+red = "#cd3048"
+green = "#378e23"
+yellow = "#a27612"
+blue = "#2f64d2"
+magenta = "#6a619c"
+cyan = "#047857"
+white = "#5c5c5c"
+
+[colors.bright]
+black = "#262626"
+red = "#cd3048"
+green = "#378e23"
+yellow = "#a27612"
+blue = "#2f64d2"
+magenta = "#6a619c"
+cyan = "#047857"
+white = "#e4e4e4"

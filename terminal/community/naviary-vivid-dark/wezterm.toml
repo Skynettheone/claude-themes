@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6f0ff"
+background = "#20242d"
+cursor_bg = "#ffd133"
+cursor_border = "#ffd133"
+cursor_fg = "#20242d"
+selection_bg = "#7a431f"
+selection_fg = "#e6f0ff"
+ansi = ["#7b8494", "#ff4d6d", "#5eead4", "#ffd133", "#4fc1ff", "#ff6fcf", "#80d8ff", "#e6f0ff"]
+brights = ["#a6b2c8", "#ff7a93", "#8ef6e4", "#ffd75a", "#9dcdff", "#ff9ddf", "#b4eaff", "#ffffff"]
+
+[metadata]
+name = "Naviary Vivid Dark"

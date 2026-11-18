@@ -1,0 +1,23 @@
+{
+  "name": "Aether Dark",
+  "background": "#111316",
+  "foreground": "#d6d9de",
+  "cursorColor": "#4d9cf0",
+  "selectionBackground": "#2c3f56",
+  "black": "#16181c",
+  "brightBlack": "#4c525b",
+  "red": "#e5636e",
+  "brightRed": "#f0938c",
+  "green": "#98c379",
+  "brightGreen": "#b5d99c",
+  "yellow": "#e5c07b",
+  "brightYellow": "#f0d49a",
+  "blue": "#5eb0ef",
+  "brightBlue": "#8ac9f7",
+  "purple": "#d18fc0",
+  "brightPurple": "#e3adcf",
+  "cyan": "#56b6c2",
+  "brightCyan": "#7fd0d9",
+  "white": "#a0a6ae",
+  "brightWhite": "#e4e7eb"
+}

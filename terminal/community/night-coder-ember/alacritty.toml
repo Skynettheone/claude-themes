@@ -1,0 +1,32 @@
+# Night Coder Ember
+[colors.primary]
+background = "#030917"
+foreground = "#acaeb3"
+
+[colors.cursor]
+cursor = "#eeeff0"
+text = "#030917"
+
+[colors.selection]
+background = "#353a45"
+text = "#acaeb3"
+
+[colors.normal]
+black = "#353a45"
+red = "#ff7575"
+green = "#85c3ab"
+yellow = "#d9d326"
+blue = "#829dc9"
+magenta = "#c982c1"
+cyan = "#0fc6d7"
+white = "#acaeb3"
+
+[colors.bright]
+black = "#888b92"
+red = "#f18a7e"
+green = "#89b971"
+yellow = "#f5d780"
+blue = "#80bfff"
+magenta = "#f28ca6"
+cyan = "#a0f1f8"
+white = "#c5c6c9"

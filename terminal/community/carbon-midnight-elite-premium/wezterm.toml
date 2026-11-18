@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0c0"
+background = "#1a1a1a"
+cursor_bg = "#00d9ff"
+cursor_border = "#00d9ff"
+cursor_fg = "#1a1a1a"
+selection_bg = "#533713"
+selection_fg = "#c0c0c0"
+ansi = ["#000000", "#8b0000", "#00ff00", "#ff8c00", "#00d9ff", "#ff00ff", "#00ffff", "#c0c0c0"]
+brights = ["#555555", "#ff3333", "#00ff88", "#ffaa00", "#66ddff", "#ff66ff", "#66ffff", "#ffffff"]
+
+[metadata]
+name = "Carbon Midnight Elite Premium"

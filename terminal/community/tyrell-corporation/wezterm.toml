@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffb000"
+background = "#0b0c0f"
+cursor_bg = "#ffb000"
+cursor_border = "#ffb000"
+cursor_fg = "#0b0c0f"
+selection_bg = "#3c2d0c"
+selection_fg = "#ffb000"
+ansi = ["#ffb000", "#c08605", "#cf9003", "#a07007", "#efa501", "#df9b02", "#b07b06", "#906608"]
+brights = ["#ffb000", "#c08605", "#cf9003", "#a07007", "#efa501", "#df9b02", "#b07b06", "#906608"]
+
+[metadata]
+name = "Tyrell Corporation"

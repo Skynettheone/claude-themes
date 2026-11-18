@@ -1,0 +1,23 @@
+{
+  "name": "Purply (Dark)",
+  "background": "#282c34",
+  "foreground": "#abb2bf",
+  "cursorColor": "#a78bfa",
+  "selectionBackground": "#413865",
+  "black": "#282c34",
+  "brightBlack": "#6b5b73",
+  "red": "#ff6b8a",
+  "brightRed": "#ff8fa3",
+  "green": "#22c55e",
+  "brightGreen": "#4ade80",
+  "yellow": "#ffb347",
+  "brightYellow": "#fcd34d",
+  "blue": "#7dd3fc",
+  "brightBlue": "#93c5fd",
+  "purple": "#c4b5fd",
+  "brightPurple": "#ddd6fe",
+  "cyan": "#06b6d4",
+  "brightCyan": "#67e8f9",
+  "white": "#abb2bf",
+  "brightWhite": "#f8fafc"
+}

@@ -1,0 +1,22 @@
+# Pink Candy Dark
+palette = 0=#ffffff
+palette = 1=#ff0046
+palette = 2=#2dae58
+palette = 3=#cf9c00
+palette = 4=#09a1ed
+palette = 5=#c010ef
+palette = 6=#13bbb7
+palette = 7=#22222a
+palette = 8=#666666
+palette = 9=#ff2e87
+palette = 10=#25da6a
+palette = 11=#ffc104
+palette = 12=#41b9ff
+palette = 13=#c75af3
+palette = 14=#16dad6
+palette = 15=#ffffff
+background = #22222a
+foreground = #abb2bf
+cursor-color = #ff1277
+selection-background = #392635
+selection-foreground = #abb2bf

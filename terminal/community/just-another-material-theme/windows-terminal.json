@@ -1,0 +1,23 @@
+{
+  "name": "Just Another Material Theme",
+  "background": "#000000",
+  "foreground": "#eeeeee",
+  "cursorColor": "#eeeeee",
+  "selectionBackground": "#292929",
+  "black": "#121212",
+  "brightBlack": "#424242",
+  "red": "#ff1744",
+  "brightRed": "#ff5252",
+  "green": "#00e676",
+  "brightGreen": "#69f0ae",
+  "yellow": "#ffea00",
+  "brightYellow": "#ffff00",
+  "blue": "#d500f9",
+  "brightBlue": "#e040fb",
+  "purple": "#f50057",
+  "brightPurple": "#ff4081",
+  "cyan": "#00e5ff",
+  "brightCyan": "#18ffff",
+  "white": "#eeeeee",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#131313"
+cursor_bg = "#ffd257"
+cursor_border = "#ffd257"
+cursor_fg = "#131313"
+selection_bg = "#080808"
+selection_fg = "#ffffff"
+ansi = ["#556570", "#ff7272", "#a9ff78", "#ffa478", "#4fd9ff", "#c5b5ff", "#2dced0", "#f8f8f8"]
+brights = ["#313744", "#e17e85", "#c6ff90", "#ffd257", "#66deff", "#a7a7ff", "#14ffde", "#ffffff"]
+
+[metadata]
+name = "FullstacksJS (Dark)"

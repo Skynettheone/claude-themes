@@ -1,0 +1,32 @@
+# Naviary Pastel Dark
+[colors.primary]
+background = "#2e3440"
+foreground = "#d8dee9"
+
+[colors.cursor]
+cursor = "#ff9a4a"
+text = "#2e3440"
+
+[colors.selection]
+background = "#40556a"
+text = "#d8dee9"
+
+[colors.normal]
+black = "#94a0b2"
+red = "#ff6b6b"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#8fb9d8"
+magenta = "#c9a4c1"
+cyan = "#98c8d6"
+white = "#e5e9f0"
+
+[colors.bright]
+black = "#a0abbc"
+red = "#ff7a7a"
+green = "#b3c996"
+yellow = "#ffd76a"
+blue = "#a5b4e8"
+magenta = "#d0b0d6"
+cyan = "#8fbcbb"
+white = "#f8fafc"

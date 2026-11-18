@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f3eff5"
+background = "#0e131f"
+cursor_bg = "#44ffd2"
+cursor_border = "#44ffd2"
+cursor_fg = "#0e131f"
+selection_bg = "#3c3f4a"
+selection_fg = "#f3eff5"
+ansi = ["#141c2d", "#fe4a49", "#11ffc6", "#f5cc00", "#46a1f0", "#ed1292", "#0accd6", "#dad6dc"]
+brights = ["#676965", "#fe6362", "#44ffd2", "#ffe45e", "#5eadf2", "#f141a8", "#15c2cb", "#f3eff5"]
+
+[metadata]
+name = "The unnamed"

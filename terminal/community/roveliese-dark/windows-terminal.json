@@ -1,0 +1,23 @@
+{
+  "name": "Roveliese Dark",
+  "background": "#14141c",
+  "foreground": "#cdd6f4",
+  "cursorColor": "#89dceb",
+  "selectionBackground": "#585b70",
+  "black": "#656b83",
+  "brightBlack": "#7f849c",
+  "red": "#cc7c8a",
+  "brightRed": "#f37799",
+  "green": "#8fb368",
+  "brightGreen": "#89d88b",
+  "yellow": "#e4b75f",
+  "brightYellow": "#ebd391",
+  "blue": "#79b3ef",
+  "brightBlue": "#74a8fc",
+  "purple": "#cd82c9",
+  "brightPurple": "#f2aede",
+  "cyan": "#89dceb",
+  "brightCyan": "#6bd7ca",
+  "white": "#cdd6f4",
+  "brightWhite": "#bac2de"
+}

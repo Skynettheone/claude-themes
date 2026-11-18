@@ -1,0 +1,23 @@
+{
+  "name": "Pierre Dark Soft",
+  "background": "#101010",
+  "foreground": "#8a8a8a",
+  "cursorColor": "#69b1ff",
+  "selectionBackground": "#30465d",
+  "black": "#171717",
+  "brightBlack": "#171717",
+  "red": "#ff2e3f",
+  "brightRed": "#ff2e3f",
+  "green": "#0dbe4e",
+  "brightGreen": "#86c427",
+  "yellow": "#ffca00",
+  "brightYellow": "#ffca00",
+  "blue": "#009fff",
+  "brightBlue": "#009fff",
+  "purple": "#e130ac",
+  "brightPurple": "#e130ac",
+  "cyan": "#08c0ef",
+  "brightCyan": "#08c0ef",
+  "white": "#bcbcbc",
+  "brightWhite": "#bcbcbc"
+}

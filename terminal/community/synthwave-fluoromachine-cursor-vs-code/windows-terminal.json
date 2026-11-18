@@ -1,0 +1,23 @@
+{
+  "name": "Synthwave Fluoromachine (Cursor/VS Code)",
+  "background": "#262335",
+  "foreground": "#ffffff",
+  "cursorColor": "#03edf9",
+  "selectionBackground": "#2a253d",
+  "black": "#171520",
+  "brightBlack": "#45444d",
+  "red": "#fc28a8",
+  "brightRed": "#fc28a8",
+  "green": "#61e2ff",
+  "brightGreen": "#61e2ff",
+  "yellow": "#ffcc00",
+  "brightYellow": "#ffcc00",
+  "blue": "#61e2ff",
+  "brightBlue": "#61e2ff",
+  "purple": "#9963ff",
+  "brightPurple": "#9963ff",
+  "cyan": "#61e2ff",
+  "brightCyan": "#61e2ff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

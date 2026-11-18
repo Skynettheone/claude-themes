@@ -1,0 +1,23 @@
+{
+  "name": "Arduino Dark",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#528bff",
+  "selectionBackground": "#ffd700",
+  "black": "#181a1f",
+  "brightBlack": "#46484c",
+  "red": "#c24038",
+  "brightRed": "#ce6660",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#266f6f",
+  "brightBlue": "#518c8c",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#4c9c80",
+  "brightCyan": "#70b099",
+  "white": "#abb2bf",
+  "brightWhite": "#bcc1cc"
+}

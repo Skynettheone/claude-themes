@@ -1,0 +1,32 @@
+# Retroscope Cassette
+[colors.primary]
+background = "#241720"
+foreground = "#c9aaa5"
+
+[colors.cursor]
+cursor = "#fa4e26"
+text = "#241720"
+
+[colors.selection]
+background = "#553939"
+text = "#c9aaa5"
+
+[colors.normal]
+black = "#241720"
+red = "#fa4e26"
+green = "#9ec17d"
+yellow = "#d19b39"
+blue = "#799fc5"
+magenta = "#b772ea"
+cyan = "#6db8b5"
+white = "#c9aaa5"
+
+[colors.bright]
+black = "#7d6070"
+red = "#ef7a85"
+green = "#b4e08b"
+yellow = "#f3c03a"
+blue = "#8fa1b5"
+magenta = "#d899e0"
+cyan = "#9bc0be"
+white = "#ffd3bd"

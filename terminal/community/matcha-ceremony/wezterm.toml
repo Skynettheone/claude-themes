@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ede8dc"
+background = "#1d1f1b"
+cursor_bg = "#7d9b76"
+cursor_border = "#7d9b76"
+cursor_fg = "#1d1f1b"
+selection_bg = "#353e32"
+selection_fg = "#ede8dc"
+ansi = ["#282b25", "#c47d7d", "#a4c49b", "#d4a574", "#7ba3a3", "#b8a9c9", "#8fa8a0", "#ede8dc"]
+brights = ["#6b6357", "#d4908f", "#b4d4ab", "#e4b584", "#8bb3b3", "#c8b9d9", "#9fb8b0", "#ffffff"]
+
+[metadata]
+name = "Matcha Ceremony"

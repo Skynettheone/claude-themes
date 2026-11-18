@@ -1,0 +1,23 @@
+{
+  "name": "Hopscotch Mono",
+  "background": "#322931",
+  "foreground": "#b9b5b8",
+  "cursorColor": "#b9b5b8",
+  "selectionBackground": "#5d283c",
+  "black": "#1e191d",
+  "brightBlack": "#4b474a",
+  "red": "#fc332b",
+  "brightRed": "#fd948c",
+  "green": "#8fc13e",
+  "brightGreen": "#5fdba7",
+  "yellow": "#fdcb23",
+  "brightYellow": "#fdd54f",
+  "blue": "#1290bf",
+  "brightBlue": "#829bd6",
+  "purple": "#fc608a",
+  "brightPurple": "#f490c1",
+  "cyan": "#19988b",
+  "brightCyan": "#1ac9bf",
+  "white": "#fffde6",
+  "brightWhite": "#ffffff"
+}

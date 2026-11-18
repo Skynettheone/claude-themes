@@ -1,0 +1,23 @@
+{
+  "name": "Night Coder Ember",
+  "background": "#030917",
+  "foreground": "#acaeb3",
+  "cursorColor": "#eeeff0",
+  "selectionBackground": "#353a45",
+  "black": "#353a45",
+  "brightBlack": "#888b92",
+  "red": "#ff7575",
+  "brightRed": "#f18a7e",
+  "green": "#85c3ab",
+  "brightGreen": "#89b971",
+  "yellow": "#d9d326",
+  "brightYellow": "#f5d780",
+  "blue": "#829dc9",
+  "brightBlue": "#80bfff",
+  "purple": "#c982c1",
+  "brightPurple": "#f28ca6",
+  "cyan": "#0fc6d7",
+  "brightCyan": "#a0f1f8",
+  "white": "#acaeb3",
+  "brightWhite": "#c5c6c9"
+}

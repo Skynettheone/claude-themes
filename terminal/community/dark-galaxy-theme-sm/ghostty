@@ -1,0 +1,22 @@
+# Dark Galaxy Theme (SM)
+palette = 0=#070712
+palette = 1=#ff7b9c
+palette = 2=#73c991
+palette = 3=#ffa8d8
+palette = 4=#7b5fd3
+palette = 5=#c586c0
+palette = 6=#7794b2
+palette = 7=#e0e6ff
+palette = 8=#393941
+palette = 9=#ff95b0
+palette = 10=#8fd4a7
+palette = 11=#ffb9e0
+palette = 12=#957fdc
+palette = 13=#d19ecd
+palette = 14=#92a9c1
+palette = 15=#e6ebff
+background = #0b0c1e
+foreground = #e0e6ff
+cursor-color = #b89fff
+selection-background = #27214b
+selection-foreground = #e0e6ff

@@ -1,0 +1,32 @@
+# Indigo Carbon HC
+[colors.primary]
+background = "#191b20"
+foreground = "#e1e4ed"
+
+[colors.cursor]
+cursor = "#9ba9ff"
+text = "#191b20"
+
+[colors.selection]
+background = "#373b44"
+text = "#e1e4ed"
+
+[colors.normal]
+black = "#343843"
+red = "#f2919d"
+green = "#a5d9a1"
+yellow = "#eac382"
+blue = "#8ec7ff"
+magenta = "#c5acf5"
+cyan = "#88d5cf"
+white = "#e1e4ed"
+
+[colors.bright]
+black = "#a1a8ba"
+red = "#ffb0b8"
+green = "#c3e8b8"
+yellow = "#f8dba3"
+blue = "#b3daff"
+magenta = "#dbc7ff"
+cyan = "#afe8e1"
+white = "#ffffff"

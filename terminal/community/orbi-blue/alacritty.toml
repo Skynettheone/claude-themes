@@ -1,0 +1,32 @@
+# Orbi Blue
+[colors.primary]
+background = "#000000"
+foreground = "#868690"
+
+[colors.cursor]
+cursor = "#4f505c"
+text = "#000000"
+
+[colors.selection]
+background = "#131217"
+text = "#868690"
+
+[colors.normal]
+black = "#000000"
+red = "#ff8888"
+green = "#a4ff85"
+yellow = "#ffcb86"
+blue = "#86d3ff"
+magenta = "#d4a8ff"
+cyan = "#a0ffdf"
+white = "#c7c7c7"
+
+[colors.bright]
+black = "#686868"
+red = "#fd7279"
+green = "#cdff68"
+yellow = "#ffa939"
+blue = "#269ee4"
+magenta = "#bc78ff"
+cyan = "#58ffc7"
+white = "#ffffff"

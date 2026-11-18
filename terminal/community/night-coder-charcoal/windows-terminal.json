@@ -1,0 +1,23 @@
+{
+  "name": "Night Coder Charcoal",
+  "background": "#000000",
+  "foreground": "#cccccc",
+  "cursorColor": "#eeeeee",
+  "selectionBackground": "#333333",
+  "black": "#969696",
+  "brightBlack": "#b0b0b0",
+  "red": "#ff6666",
+  "brightRed": "#ff9999",
+  "green": "#00b300",
+  "brightGreen": "#00d100",
+  "yellow": "#b2b300",
+  "brightYellow": "#e5e600",
+  "blue": "#9999ff",
+  "brightBlue": "#ccccff",
+  "purple": "#ff80ff",
+  "brightPurple": "#ffccff",
+  "cyan": "#00cccc",
+  "brightCyan": "#00ffff",
+  "white": "#cccccc",
+  "brightWhite": "#e6e6e6"
+}

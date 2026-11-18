@@ -1,0 +1,23 @@
+{
+  "name": "Pittaya Light",
+  "background": "#fafafa",
+  "foreground": "#2a2a2a",
+  "cursorColor": "#d91656",
+  "selectionBackground": "#fbdbe0",
+  "black": "#000000",
+  "brightBlack": "#606060",
+  "red": "#d91656",
+  "brightRed": "#ff637e",
+  "green": "#2f9e44",
+  "brightGreen": "#50c878",
+  "yellow": "#d97900",
+  "brightYellow": "#ffaa00",
+  "blue": "#1864ab",
+  "brightBlue": "#4d9fff",
+  "purple": "#ae3ec9",
+  "brightPurple": "#da77f2",
+  "cyan": "#0c8599",
+  "brightCyan": "#15aabf",
+  "white": "#2a2a2a",
+  "brightWhite": "#1a1a1a"
+}

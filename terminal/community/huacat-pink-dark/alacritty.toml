@@ -1,0 +1,32 @@
+# Huacat Pink Dark
+[colors.primary]
+background = "#3d173d"
+foreground = "#d1b9c8"
+
+[colors.cursor]
+cursor = "#a27095"
+text = "#3d173d"
+
+[colors.selection]
+background = "#6d3364"
+text = "#d1b9c8"
+
+[colors.normal]
+black = "#3d173d"
+red = "#d14040"
+green = "#489427"
+yellow = "#c4990d"
+blue = "#5782df"
+magenta = "#9045d6"
+cyan = "#3ca89a"
+white = "#d1b9c8"
+
+[colors.bright]
+black = "#978c94"
+red = "#ee7a7a"
+green = "#72c45b"
+yellow = "#d7b853"
+blue = "#7e97f9"
+magenta = "#bb80f1"
+cyan = "#7abecc"
+white = "#dec7d5"

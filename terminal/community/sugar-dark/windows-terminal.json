@@ -1,0 +1,23 @@
+{
+  "name": "Sugar Dark",
+  "background": "#1b1f22",
+  "foreground": "#e4e4e4",
+  "cursorColor": "#059669",
+  "selectionBackground": "#144438",
+  "black": "#393a34",
+  "brightBlack": "#777777",
+  "red": "#da3036",
+  "brightRed": "#e5484d",
+  "green": "#63c174",
+  "brightGreen": "#46a758",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#0060d1",
+  "brightBlue": "#0070f3",
+  "purple": "#de2670",
+  "brightPurple": "#e93d82",
+  "cyan": "#0d8c7d",
+  "brightCyan": "#14b8a6",
+  "white": "#cccccc",
+  "brightWhite": "#cccccc"
+}

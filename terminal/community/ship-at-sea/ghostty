@@ -1,0 +1,22 @@
+# Ship at Sea
+palette = 0=#231e1a
+palette = 1=#e64528
+palette = 2=#f5b56a
+palette = 3=#f07e1b
+palette = 4=#d0a46c
+palette = 5=#f28e43
+palette = 6=#bfafa4
+palette = 7=#eaeaea
+palette = 8=#6e625a
+palette = 9=#e64528
+palette = 10=#f5b56a
+palette = 11=#f07e1b
+palette = 12=#d0a46c
+palette = 13=#f28e43
+palette = 14=#bfafa4
+palette = 15=#eaeaea
+background = #070707
+foreground = #eaeaea
+cursor-color = #eaeaea
+selection-background = #604127
+selection-foreground = #eaeaea

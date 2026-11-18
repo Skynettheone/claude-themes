@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#24283b"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#24283b"
+selection_bg = "#383e5c"
+selection_fg = "#cccccc"
+ansi = ["#000000", "#cd3131", "#54b02a", "#fdb347", "#2472c8", "#bc3fbc", "#11a8cd", "#e5e5e5"]
+brights = ["#727779", "#f14c4c", "#9cce6a", "#e4b571", "#3b8eea", "#d670d6", "#29b8db", "#e5e5e5"]
+
+[metadata]
+name = "Tokyo Storm Gogh"

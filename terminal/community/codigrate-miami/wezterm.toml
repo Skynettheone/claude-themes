@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5c6ce"
+background = "#33121d"
+cursor_bg = "#e17cbf"
+cursor_border = "#e17cbf"
+cursor_fg = "#33121d"
+selection_bg = "#5d224d"
+selection_fg = "#d5c6ce"
+ansi = ["#1f0b11", "#ec5b54", "#73c991", "#e6b250", "#53a5dc", "#c586c0", "#63b7b6", "#e0e0e0"]
+brights = ["#4c3c41", "#f07c76", "#8fd4a7", "#ebc173", "#75b7e3", "#d19ecd", "#82c5c5", "#e6e6e6"]
+
+[metadata]
+name = "Codigrate Miami"

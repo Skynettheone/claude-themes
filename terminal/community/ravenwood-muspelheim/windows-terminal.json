@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Muspelheim",
+  "background": "#140e0a",
+  "foreground": "#e8c8a0",
+  "cursorColor": "#e8c8a0",
+  "selectionBackground": "#2e201c",
+  "black": "#1e1612",
+  "brightBlack": "#7a6e6a",
+  "red": "#e06040",
+  "brightRed": "#e06040",
+  "green": "#5aaa5a",
+  "brightGreen": "#5aaa5a",
+  "yellow": "#d0a030",
+  "brightYellow": "#d0a030",
+  "blue": "#5a7a9a",
+  "brightBlue": "#5a7a9a",
+  "purple": "#a05a8a",
+  "brightPurple": "#a05a8a",
+  "cyan": "#5a9a8a",
+  "brightCyan": "#5a9a8a",
+  "white": "#e8c8a0",
+  "brightWhite": "#e8c8a0"
+}

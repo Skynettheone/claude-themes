@@ -1,0 +1,23 @@
+{
+  "name": "2077",
+  "background": "#0d0936",
+  "foreground": "#e4eeff",
+  "cursorColor": "#ee0077",
+  "selectionBackground": "#310072",
+  "black": "#3a1b75",
+  "brightBlack": "#0c172a",
+  "red": "#ee1682",
+  "brightRed": "#ff2e97",
+  "green": "#06ad00",
+  "brightGreen": "#3dd69c",
+  "yellow": "#ffd400",
+  "brightYellow": "#ffd400",
+  "blue": "#3787d6",
+  "brightBlue": "#5994ce",
+  "purple": "#ea00d9",
+  "brightPurple": "#ea00d9",
+  "cyan": "#0ab2fa",
+  "brightCyan": "#4bc5fa",
+  "white": "#f2f8ff",
+  "brightWhite": "#ffffff"
+}

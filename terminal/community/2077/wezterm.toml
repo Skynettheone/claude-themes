@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4eeff"
+background = "#0d0936"
+cursor_bg = "#ee0077"
+cursor_border = "#ee0077"
+cursor_fg = "#0d0936"
+selection_bg = "#310072"
+selection_fg = "#e4eeff"
+ansi = ["#3a1b75", "#ee1682", "#06ad00", "#ffd400", "#3787d6", "#ea00d9", "#0ab2fa", "#f2f8ff"]
+brights = ["#0c172a", "#ff2e97", "#3dd69c", "#ffd400", "#5994ce", "#ea00d9", "#4bc5fa", "#ffffff"]
+
+[metadata]
+name = "2077"

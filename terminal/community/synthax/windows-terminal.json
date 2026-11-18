@@ -1,0 +1,23 @@
+{
+  "name": "Synthax",
+  "background": "#11002e",
+  "foreground": "#d0b7ff",
+  "cursorColor": "#d65cd3",
+  "selectionBackground": "#4b0958",
+  "black": "#0a001c",
+  "brightBlack": "#3b3349",
+  "red": "#d40078",
+  "brightRed": "#d40078",
+  "green": "#21ce97",
+  "brightGreen": "#21ce97",
+  "yellow": "#e08c26",
+  "brightYellow": "#e6a351",
+  "blue": "#2de2e6",
+  "brightBlue": "#2de2e6",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7c95b5",
+  "brightCyan": "#96aac4",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

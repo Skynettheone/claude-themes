@@ -1,0 +1,32 @@
+# Dark Ocean Theme (SM)
+[colors.primary]
+background = "#0a1419"
+foreground = "#e8f4f8"
+
+[colors.cursor]
+cursor = "#4a9bcf"
+text = "#0a1419"
+
+[colors.selection]
+background = "#1a3647"
+text = "#e8f4f8"
+
+[colors.normal]
+black = "#060c0f"
+red = "#ff8080"
+green = "#73c991"
+yellow = "#ffb366"
+blue = "#4a9bcf"
+magenta = "#c586c0"
+cyan = "#5eb2b0"
+white = "#e8f4f8"
+
+[colors.bright]
+black = "#383d3f"
+red = "#ff9999"
+green = "#8fd4a7"
+yellow = "#ffc285"
+blue = "#6eafd9"
+magenta = "#d19ecd"
+cyan = "#7ec1c0"
+white = "#edf6f9"

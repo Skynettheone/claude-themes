@@ -1,0 +1,22 @@
+# Dyno
+palette = 0=#2f3b54
+palette = 1=#ff5555
+palette = 2=#bae67e
+palette = 3=#ec60ce
+palette = 4=#5ccfe6
+palette = 5=#c3a6ff
+palette = 6=#5ccfe6
+palette = 7=#a2aabc
+palette = 8=#444a5e
+palette = 9=#ff5555
+palette = 10=#bae67e
+palette = 11=#ec60ce
+palette = 12=#5ccfe6
+palette = 13=#c3a6ff
+palette = 14=#5ccfe6
+palette = 15=#a2aabc
+background = #171c28
+foreground = #a2aabc
+cursor-color = #ec60ce
+selection-background = #363f53
+selection-foreground = #a2aabc

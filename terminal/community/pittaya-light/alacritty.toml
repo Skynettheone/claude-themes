@@ -1,0 +1,32 @@
+# Pittaya Light
+[colors.primary]
+background = "#fafafa"
+foreground = "#2a2a2a"
+
+[colors.cursor]
+cursor = "#d91656"
+text = "#fafafa"
+
+[colors.selection]
+background = "#fbdbe0"
+text = "#2a2a2a"
+
+[colors.normal]
+black = "#000000"
+red = "#d91656"
+green = "#2f9e44"
+yellow = "#d97900"
+blue = "#1864ab"
+magenta = "#ae3ec9"
+cyan = "#0c8599"
+white = "#2a2a2a"
+
+[colors.bright]
+black = "#606060"
+red = "#ff637e"
+green = "#50c878"
+yellow = "#ffaa00"
+blue = "#4d9fff"
+magenta = "#da77f2"
+cyan = "#15aabf"
+white = "#1a1a1a"

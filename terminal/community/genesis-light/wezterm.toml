@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3b3b3b"
+background = "#ffffff"
+cursor_bg = "#005fb8"
+cursor_border = "#005fb8"
+cursor_fg = "#ffffff"
+selection_bg = "#e5ebf1"
+selection_fg = "#3b3b3b"
+ansi = ["#3b3b3b", "#c72e0f", "#2ea043", "#895503", "#005fb8", "#6b6b6b", "#4f4f4f", "#d4d4d4"]
+brights = ["#868686", "#e05a47", "#4ab35d", "#a06a12", "#2678c9", "#8a8a8a", "#6f6f6f", "#f8f8f8"]
+
+[metadata]
+name = "Genesis Light"

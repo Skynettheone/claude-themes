@@ -1,0 +1,23 @@
+{
+  "name": "Monokai++ Unified",
+  "background": "#1c1c1c",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#757575",
+  "black": "#1c1c1c",
+  "brightBlack": "#696d70",
+  "red": "#e62a19",
+  "brightRed": "#e62a19",
+  "green": "#2be98a",
+  "brightGreen": "#2be98a",
+  "yellow": "#e6db74",
+  "brightYellow": "#e6db74",
+  "blue": "#328eff",
+  "brightBlue": "#328eff",
+  "purple": "#f92672",
+  "brightPurple": "#f92672",
+  "cyan": "#49e0fd",
+  "brightCyan": "#49e0fd",
+  "white": "#cccccc",
+  "brightWhite": "#f1f1f1"
+}

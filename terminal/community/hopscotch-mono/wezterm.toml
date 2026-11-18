@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b9b5b8"
+background = "#322931"
+cursor_bg = "#b9b5b8"
+cursor_border = "#b9b5b8"
+cursor_fg = "#322931"
+selection_bg = "#5d283c"
+selection_fg = "#b9b5b8"
+ansi = ["#1e191d", "#fc332b", "#8fc13e", "#fdcb23", "#1290bf", "#fc608a", "#19988b", "#fffde6"]
+brights = ["#4b474a", "#fd948c", "#5fdba7", "#fdd54f", "#829bd6", "#f490c1", "#1ac9bf", "#ffffff"]
+
+[metadata]
+name = "Hopscotch Mono"

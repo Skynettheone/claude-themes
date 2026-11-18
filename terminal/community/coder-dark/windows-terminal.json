@@ -1,0 +1,23 @@
+{
+  "name": "Coder Dark",
+  "background": "#1a2024",
+  "foreground": "#cccccc",
+  "cursorColor": "#cdd7db",
+  "selectionBackground": "#314e5c",
+  "black": "#171d20",
+  "brightBlack": "#454a4d",
+  "red": "#ff7b72",
+  "brightRed": "#ff958e",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#e8c07d",
+  "brightYellow": "#edcd97",
+  "blue": "#5db4d9",
+  "brightBlue": "#7dc3e1",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#68beb5",
+  "brightCyan": "#86cbc4",
+  "white": "#cdd7db",
+  "brightWhite": "#d7dfe2"
+}

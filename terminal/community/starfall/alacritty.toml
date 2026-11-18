@@ -1,0 +1,32 @@
+# Starfall
+[colors.primary]
+background = "#1b2636"
+foreground = "#cacde2"
+
+[colors.cursor]
+cursor = "#cacde2"
+text = "#1b2636"
+
+[colors.selection]
+background = "#294c65"
+text = "#cacde2"
+
+[colors.normal]
+black = "#4e5c7e"
+red = "#fb7185"
+green = "#82f1b1"
+yellow = "#ffcb6b"
+blue = "#54bef2"
+magenta = "#c792ea"
+cyan = "#67e8f9"
+white = "#ffffff"
+
+[colors.bright]
+black = "#6d88a7"
+red = "#fb7185"
+green = "#82f1b1"
+yellow = "#ffcb6b"
+blue = "#54bef2"
+magenta = "#c792ea"
+cyan = "#67e8f9"
+white = "#ffffff"

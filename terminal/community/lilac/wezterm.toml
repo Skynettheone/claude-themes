@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0ceed"
+background = "#000000"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#000000"
+selection_bg = "#42225b"
+selection_fg = "#e0ceed"
+ansi = ["#151217", "#ba0e2e", "#a29dfa", "#b657ff", "#f5b0ef", "#8e6da6", "#8e69c9", "#ece1f4"]
+brights = ["#3b3442", "#f03e5f", "#fefeff", "#e2bdff", "#ffffff", "#bfaccd", "#c7b4e4", "#ffffff"]
+
+[metadata]
+name = "Lilac"

@@ -1,0 +1,32 @@
+# One dark Miku
+[colors.primary]
+background = "#090c11"
+foreground = "#ccd0d7"
+
+[colors.cursor]
+cursor = "#48fff4"
+text = "#090c11"
+
+[colors.selection]
+background = "#272b32"
+text = "#ccd0d7"
+
+[colors.normal]
+black = "#2d3140"
+red = "#e05561"
+green = "#8cc265"
+yellow = "#f5c876"
+blue = "#d55fde"
+magenta = "#ef596f"
+cyan = "#52adf2"
+white = "#e6e6e6"
+
+[colors.bright]
+black = "#4f5666"
+red = "#ff7b7b"
+green = "#a0e07a"
+yellow = "#f0a45d"
+blue = "#6bb3ff"
+magenta = "#de73ff"
+cyan = "#4cd1e0"
+white = "#ffffff"

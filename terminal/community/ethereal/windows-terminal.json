@@ -1,0 +1,23 @@
+{
+  "name": "ethereal",
+  "background": "#100a1c",
+  "foreground": "#c5bdd6",
+  "cursorColor": "#cf88ff",
+  "selectionBackground": "#362153",
+  "black": "#0a0612",
+  "brightBlack": "#5d4d75",
+  "red": "#f48771",
+  "brightRed": "#ff9d8a",
+  "green": "#88e0b3",
+  "brightGreen": "#8edcb0",
+  "yellow": "#e8b27e",
+  "brightYellow": "#e0b27e",
+  "blue": "#9dbaff",
+  "brightBlue": "#b5cdff",
+  "purple": "#cf88ff",
+  "brightPurple": "#e0a3ff",
+  "cyan": "#7dc8d4",
+  "brightCyan": "#7ac5cf",
+  "white": "#c5bdd6",
+  "brightWhite": "#d8d2e8"
+}

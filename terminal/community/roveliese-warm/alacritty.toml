@@ -1,0 +1,32 @@
+# Roveliese Warm
+[colors.primary]
+background = "#1b1516"
+foreground = "#ead9cf"
+
+[colors.cursor]
+cursor = "#d59a72"
+text = "#1b1516"
+
+[colors.selection]
+background = "#66535a"
+text = "#ead9cf"
+
+[colors.normal]
+black = "#1c1516"
+red = "#d07b88"
+green = "#b0cc78"
+yellow = "#edc66d"
+blue = "#8abfff"
+magenta = "#e89bc8"
+cyan = "#d59a72"
+white = "#ead9cf"
+
+[colors.bright]
+black = "#72606a"
+red = "#f07b93"
+green = "#8ccf8a"
+yellow = "#e6c981"
+blue = "#78a8f3"
+magenta = "#f0a9d8"
+cyan = "#6ccfc5"
+white = "#dfd0c9"

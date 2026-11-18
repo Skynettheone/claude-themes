@@ -1,0 +1,23 @@
+{
+  "name": "Cute",
+  "background": "#ffffff",
+  "foreground": "#333333",
+  "cursorColor": "#333333",
+  "selectionBackground": "#cccccc",
+  "black": "#292929",
+  "brightBlack": "#212121",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#ff4574",
+  "brightBlue": "#cc375d",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#b98782",
+  "brightCyan": "#946c68",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

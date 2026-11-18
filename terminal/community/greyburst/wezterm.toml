@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f2"
+background = "#282828"
+cursor_bg = "#f8f8f2"
+cursor_border = "#f8f8f2"
+cursor_fg = "#282828"
+selection_bg = "#49483e"
+selection_fg = "#f8f8f2"
+ansi = ["#181818", "#f14c4c", "#73c991", "#cca700", "#65d9ef", "#c586c0", "#6cd1c0", "#f8f8f2"]
+brights = ["#464646", "#f47070", "#8fd4a7", "#d6b933", "#84e1f2", "#d19ecd", "#89dacd", "#f9f9f5"]
+
+[metadata]
+name = "Greyburst"

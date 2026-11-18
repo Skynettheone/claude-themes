@@ -1,0 +1,13 @@
+[colors]
+foreground = "#121212"
+background = "#fff0f6"
+cursor_bg = "#121212"
+cursor_border = "#121212"
+cursor_fg = "#fff0f6"
+selection_bg = "#fde0ea"
+selection_fg = "#121212"
+ansi = ["#222222", "#d33c62", "#81b84a", "#c09c31", "#d97645", "#7b6cc9", "#4eadb8", "#c7c7c5"]
+brights = ["#595959", "#ff6188", "#6fde00", "#cf9a00", "#fc9867", "#836df2", "#78dce8", "#c7c7c5"]
+
+[metadata]
+name = "Lotus Light"

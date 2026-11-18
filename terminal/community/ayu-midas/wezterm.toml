@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfbdb6"
+background = "#0d1017"
+cursor_bg = "#e6b450"
+cursor_border = "#e6b450"
+cursor_fg = "#0d1017"
+selection_bg = "#1a3451"
+selection_fg = "#bfbdb6"
+ansi = ["#11151c", "#ea6c73", "#87d96c", "#f9af4f", "#53bdfa", "#cda1fa", "#90e1c6", "#cccac2"]
+brights = ["#707a8c", "#f07178", "#aad94c", "#ffb454", "#59c2ff", "#d2a6ff", "#95e6cb", "#ffffff"]
+
+[metadata]
+name = "ayu MiDas"

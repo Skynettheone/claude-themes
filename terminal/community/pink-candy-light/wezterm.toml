@@ -1,0 +1,13 @@
+[colors]
+foreground = "#565869"
+background = "#fafbfc"
+cursor_bg = "#ff1277"
+cursor_border = "#ff1277"
+cursor_fg = "#fafbfc"
+selection_bg = "#fbe3ee"
+selection_fg = "#565869"
+ansi = ["#fafbfc", "#ff5c57", "#2dae58", "#c69613", "#09a1ed", "#c75af3", "#27b0ac", "#565869"]
+brights = ["#8b8fa0", "#db3839", "#1e9347", "#a1790c", "#1684c2", "#a853cb", "#288d8a", "#343545"]
+
+[metadata]
+name = "Pink Candy Light"

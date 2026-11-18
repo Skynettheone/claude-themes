@@ -1,0 +1,13 @@
+[colors]
+foreground = "#111b27"
+background = "#e3eaf2"
+cursor_bg = "#111b27"
+cursor_border = "#111b27"
+cursor_fg = "#e3eaf2"
+selection_bg = "#8da1b9"
+selection_fg = "#111b27"
+ansi = ["#e3eaf2", "#c22f2e", "#116b00", "#755f00", "#005a8e", "#af00af", "#006d6d", "#111b27"]
+brights = ["#3c526d", "#c22f2e", "#116b00", "#755f00", "#005a8e", "#af00af", "#006d6d", "#0b121b"]
+
+[metadata]
+name = "Coldark - Cold"

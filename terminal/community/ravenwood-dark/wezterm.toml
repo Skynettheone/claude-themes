@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8d5b7"
+background = "#222822"
+cursor_bg = "#e8d5b7"
+cursor_border = "#e8d5b7"
+cursor_fg = "#222822"
+selection_bg = "#404e42"
+selection_fg = "#e8d5b7"
+ansi = ["#2d3830", "#e67e80", "#4ade80", "#fbbf24", "#22d3ee", "#f472b6", "#34d399", "#e8d5b7"]
+brights = ["#859289", "#e67e80", "#4ade80", "#fbbf24", "#22d3ee", "#f472b6", "#34d399", "#e8d5b7"]
+
+[metadata]
+name = "Ravenwood Dark"

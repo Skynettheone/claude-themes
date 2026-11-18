@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f0e6c5"
+background = "#2a1840"
+cursor_bg = "#f0e6c5"
+cursor_border = "#f0e6c5"
+cursor_fg = "#2a1840"
+selection_bg = "#453364"
+selection_fg = "#f0e6c5"
+ansi = ["#362450", "#e67e80", "#7ecf8a", "#f0c040", "#7ab0d4", "#c084d0", "#6fc1b0", "#f0e6c5"]
+brights = ["#9d8eb0", "#e67e80", "#7ecf8a", "#f0c040", "#7ab0d4", "#c084d0", "#6fc1b0", "#f0e6c5"]
+
+[metadata]
+name = "Ravenwood Asgard"

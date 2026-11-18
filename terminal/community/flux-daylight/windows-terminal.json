@@ -1,0 +1,23 @@
+{
+  "name": "Flux Daylight",
+  "background": "#ffffff",
+  "foreground": "#4f5869",
+  "cursorColor": "#fd8c53",
+  "selectionBackground": "#e9eaed",
+  "black": "#393f4c",
+  "brightBlack": "#4f5869",
+  "red": "#f50a51",
+  "brightRed": "#f73b73",
+  "green": "#04d279",
+  "brightGreen": "#35de95",
+  "yellow": "#fda92b",
+  "brightYellow": "#fdb953",
+  "blue": "#2b94fd",
+  "brightBlue": "#53a8fd",
+  "purple": "#fd2bef",
+  "brightPurple": "#fd53f2",
+  "cyan": "#05e1fa",
+  "brightCyan": "#35e9fd",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

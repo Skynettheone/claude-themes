@@ -1,0 +1,32 @@
+# santi020k hc dark
+[colors.primary]
+background = "#090410"
+foreground = "#f0ebfa"
+
+[colors.cursor]
+cursor = "#a570ff"
+text = "#090410"
+
+[colors.selection]
+background = "#2b0868"
+text = "#f0ebfa"
+
+[colors.normal]
+black = "#8e70c2"
+red = "#ff7070"
+green = "#60e098"
+yellow = "#ffc060"
+blue = "#6090e0"
+magenta = "#a570ff"
+cyan = "#60c8e0"
+white = "#ddd4ed"
+
+[colors.bright]
+black = "#957cc0"
+red = "#ff9090"
+green = "#80e0a0"
+yellow = "#ffe070"
+blue = "#90a8f0"
+magenta = "#c5a3ff"
+cyan = "#80d8f0"
+white = "#f0ebfa"

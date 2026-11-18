@@ -1,0 +1,32 @@
+# SeeSharp Theme-Material High Contrast
+[colors.primary]
+background = "#263238"
+foreground = "#eeffff"
+
+[colors.cursor]
+cursor = "#ffcb6b"
+text = "#263238"
+
+[colors.selection]
+background = "#31454a"
+text = "#eeffff"
+
+[colors.normal]
+black = "#000000"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#546e7a"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"

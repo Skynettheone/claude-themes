@@ -1,0 +1,23 @@
+{
+  "name": "oxford-blue",
+  "background": "#001a39",
+  "foreground": "#72abd6",
+  "cursorColor": "#efff73",
+  "selectionBackground": "#002e64",
+  "black": "#001022",
+  "brightBlack": "#33404e",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#efff73",
+  "brightBlue": "#f2ff8f",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b1e482",
+  "brightCyan": "#c1e99b",
+  "white": "#72abd6",
+  "brightWhite": "#8ebcde"
+}

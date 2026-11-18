@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#282c34"
+cursor_bg = "#528bff"
+cursor_border = "#528bff"
+cursor_fg = "#282c34"
+selection_bg = "#3f4554"
+selection_fg = "#abb2bf"
+ansi = ["#181a1f", "#ff6347", "#43d08a", "#e0c285", "#6494ed", "#c586c0", "#54b2bc", "#abb2bf"]
+brights = ["#46484c", "#ff826c", "#69d9a1", "#e6ce9d", "#83a9f1", "#d19ecd", "#76c1c9", "#bcc1cc"]
+
+[metadata]
+name = "Atomize"

@@ -1,0 +1,22 @@
+# Dark Sunset Theme (SM)
+palette = 0=#100906
+palette = 1=#ff8080
+palette = 2=#73c991
+palette = 3=#ffb366
+palette = 4=#ff6b35
+palette = 5=#c586c0
+palette = 6=#b99a63
+palette = 7=#f8e8e0
+palette = 8=#403a38
+palette = 9=#ff9999
+palette = 10=#8fd4a7
+palette = 11=#ffc285
+palette = 12=#ff895d
+palette = 13=#d19ecd
+palette = 14=#c7ae82
+palette = 15=#f9ede6
+background = #1a0f0a
+foreground = #f8e8e0
+cursor-color = #ff6b35
+selection-background = #532615
+selection-foreground = #f8e8e0

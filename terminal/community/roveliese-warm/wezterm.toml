@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ead9cf"
+background = "#1b1516"
+cursor_bg = "#d59a72"
+cursor_border = "#d59a72"
+cursor_fg = "#1b1516"
+selection_bg = "#66535a"
+selection_fg = "#ead9cf"
+ansi = ["#1c1516", "#d07b88", "#b0cc78", "#edc66d", "#8abfff", "#e89bc8", "#d59a72", "#ead9cf"]
+brights = ["#72606a", "#f07b93", "#8ccf8a", "#e6c981", "#78a8f3", "#f0a9d8", "#6ccfc5", "#dfd0c9"]
+
+[metadata]
+name = "Roveliese Warm"

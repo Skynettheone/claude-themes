@@ -1,0 +1,32 @@
+# Naviary Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#24292f"
+
+[colors.cursor]
+cursor = "#247b80"
+text = "#ffffff"
+
+[colors.selection]
+background = "#f4cfb4"
+text = "#24292f"
+
+[colors.normal]
+black = "#24292f"
+red = "#c83232"
+green = "#337b5d"
+yellow = "#806600"
+blue = "#2f6fad"
+magenta = "#8b5aa5"
+cyan = "#247b80"
+white = "#57606a"
+
+[colors.bright]
+black = "#6e7781"
+red = "#c83737"
+green = "#2f7658"
+yellow = "#9a6400"
+blue = "#2f6fd4"
+magenta = "#7d4fa3"
+cyan = "#23737a"
+white = "#24292f"

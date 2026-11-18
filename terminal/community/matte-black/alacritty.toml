@@ -1,0 +1,32 @@
+# Matte Black
+[colors.primary]
+background = "#121212"
+foreground = "#eaeaea"
+
+[colors.cursor]
+cursor = "#f59e0b"
+text = "#121212"
+
+[colors.selection]
+background = "#333333"
+text = "#eaeaea"
+
+[colors.normal]
+black = "#333333"
+red = "#b91c1c"
+green = "#129b70"
+yellow = "#f59e0b"
+blue = "#325dca"
+magenta = "#8d20b2"
+cyan = "#1ea7a0"
+white = "#bebebe"
+
+[colors.bright]
+black = "#8a8a8d"
+red = "#e62222"
+green = "#22c55e"
+yellow = "#f1cb42"
+blue = "#3c71f6"
+magenta = "#b027de"
+cyan = "#24d0c7"
+white = "#ffffff"

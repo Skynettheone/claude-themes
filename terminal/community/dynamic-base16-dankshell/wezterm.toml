@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4e4e7"
+background = "#1a1a2e"
+cursor_bg = "#a78bfa"
+cursor_border = "#a78bfa"
+cursor_fg = "#1a1a2e"
+selection_bg = "#4c1d95"
+selection_fg = "#e4e4e7"
+ansi = ["#10101c", "#f14c4c", "#73c991", "#cca700", "#a78bfa", "#c586c0", "#8daac6", "#e4e4e7"]
+brights = ["#404049", "#f47070", "#8fd4a7", "#d6b933", "#b9a2fb", "#d19ecd", "#a4bbd1", "#e9e9ec"]
+
+[metadata]
+name = "Dynamic Base16 DankShell"

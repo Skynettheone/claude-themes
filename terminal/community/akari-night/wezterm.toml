@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6ded3"
+background = "#25231f"
+cursor_bg = "#e26a3b"
+cursor_border = "#e26a3b"
+cursor_fg = "#25231f"
+selection_bg = "#51422e"
+selection_fg = "#e6ded3"
+ansi = ["#1e1c19", "#d25046", "#7faf6a", "#d4a05a", "#7a8fa2", "#8e7ba0", "#6f8f8a", "#e6ded3"]
+brights = ["#716a5f", "#de7f77", "#a1c492", "#e4c397", "#a7b5c1", "#b4a7c0", "#9ab1ad", "#efeae3"]
+
+[metadata]
+name = "Akari Night"

@@ -1,0 +1,32 @@
+# Pierre Dark
+[colors.primary]
+background = "#171717"
+foreground = "#a3a3a3"
+
+[colors.cursor]
+cursor = "#009fff"
+text = "#171717"
+
+[colors.selection]
+background = "#073754"
+text = "#a3a3a3"
+
+[colors.normal]
+black = "#171717"
+red = "#ff2e3f"
+green = "#0dbe4e"
+yellow = "#ffca00"
+blue = "#009fff"
+magenta = "#e130ac"
+cyan = "#08c0ef"
+white = "#bcbcbc"
+
+[colors.bright]
+black = "#171717"
+red = "#ff2e3f"
+green = "#86c427"
+yellow = "#ffca00"
+blue = "#009fff"
+magenta = "#e130ac"
+cyan = "#08c0ef"
+white = "#bcbcbc"

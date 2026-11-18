@@ -1,0 +1,32 @@
+# Hack The Box
+[colors.primary]
+background = "#111927"
+foreground = "#a4b1cd"
+
+[colors.cursor]
+cursor = "#a4b1cd"
+text = "#111927"
+
+[colors.selection]
+background = "#455166"
+text = "#a4b1cd"
+
+[colors.normal]
+black = "#0c111a"
+red = "#ff3e3e"
+green = "#9fef00"
+yellow = "#ffaf00"
+blue = "#004cff"
+magenta = "#9f00ff"
+cyan = "#2ee7b6"
+white = "#ffffff"
+
+[colors.bright]
+black = "#3d4148"
+red = "#ff8484"
+green = "#c5f467"
+yellow = "#ffcc5c"
+blue = "#5cb2ff"
+magenta = "#c16cfa"
+cyan = "#5cecc6"
+white = "#ffffff"

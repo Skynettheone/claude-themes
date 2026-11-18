@@ -1,0 +1,23 @@
+{
+  "name": "raspberryCandy",
+  "background": "#160021",
+  "foreground": "#00feff",
+  "cursorColor": "#dcbaf9",
+  "selectionBackground": "#104058",
+  "black": "#0d0014",
+  "brightBlack": "#3d3343",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#dcbaf9",
+  "brightBlue": "#e3c8fa",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#a8c2c5",
+  "brightCyan": "#b9ced1",
+  "white": "#00feff",
+  "brightWhite": "#33feff"
+}

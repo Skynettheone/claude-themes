@@ -1,0 +1,32 @@
+# Vibe Black
+[colors.primary]
+background = "#000000"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+cursor = "#c8c8c8"
+text = "#000000"
+
+[colors.selection]
+background = "#1e5899"
+text = "#c0c0c0"
+
+[colors.normal]
+black = "#1e1e1e"
+red = "#cd3131"
+green = "#0dbc79"
+yellow = "#e5e510"
+blue = "#2472c8"
+magenta = "#bc3fbc"
+cyan = "#11a8cd"
+white = "#e5e5e5"
+
+[colors.bright]
+black = "#666666"
+red = "#f14c4c"
+green = "#23d18b"
+yellow = "#f5f543"
+blue = "#3b8eea"
+magenta = "#d670d6"
+cyan = "#29b8db"
+white = "#e5e5e5"

@@ -1,0 +1,32 @@
+# SeeSharp Theme - Tailwind
+[colors.primary]
+background = "#1e293b"
+foreground = "#f8fafc"
+
+[colors.cursor]
+cursor = "#49f249"
+text = "#1e293b"
+
+[colors.selection]
+background = "#545d6b"
+text = "#f8fafc"
+
+[colors.normal]
+black = "#14151a"
+red = "#f22468"
+green = "#49f249"
+yellow = "#ffff60"
+blue = "#0078d4"
+magenta = "#b973ff"
+cyan = "#36d0ff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#3b4149"
+red = "#f22468"
+green = "#49f249"
+yellow = "#f2ff00"
+blue = "#4083ff"
+magenta = "#ff66cc"
+cyan = "#45daff"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Ember High Contrast (orange)
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#000000"
+
+[colors.selection]
+background = "#3924be"
+text = "#ffffff"
+
+[colors.normal]
+black = "#8f8f8f"
+red = "#f43f1a"
+green = "#98d800"
+yellow = "#f9b031"
+blue = "#5ccaef"
+magenta = "#f57f00"
+cyan = "#a57fff"
+white = "#f1f1f1"
+
+[colors.bright]
+black = "#8f8f8f"
+red = "#f43f1a"
+green = "#98d800"
+yellow = "#f9b031"
+blue = "#5ccaef"
+magenta = "#f57f00"
+cyan = "#a57fff"
+white = "#f1f1f1"

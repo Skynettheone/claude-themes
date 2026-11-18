@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2c2730"
+background = "#fff9f1"
+cursor_bg = "#a35a00"
+cursor_border = "#a35a00"
+cursor_fg = "#fff9f1"
+selection_bg = "#dbd0e8"
+selection_fg = "#2c2730"
+ansi = ["#2c2730", "#c2385c", "#4e7b20", "#a35a00", "#007c8a", "#6e56cf", "#007c8a", "#fff9f1"]
+brights = ["#7b7282", "#c2385c", "#4e7b20", "#b86100", "#007c8a", "#6e56cf", "#007c8a", "#2c2730"]
+
+[metadata]
+name = "Monikai Light"

@@ -1,0 +1,32 @@
+# Night (Lynx Theme)
+[colors.primary]
+background = "#0c1519"
+foreground = "#c8e8e8"
+
+[colors.cursor]
+cursor = "#2db8b0"
+text = "#0c1519"
+
+[colors.selection]
+background = "#1d5f5f"
+text = "#c8e8e8"
+
+[colors.normal]
+black = "#111c21"
+red = "#e05858"
+green = "#1fa870"
+yellow = "#c8a030"
+blue = "#6aaedd"
+magenta = "#a870d8"
+cyan = "#2db8b0"
+white = "#b0ccd0"
+
+[colors.bright]
+black = "#3d5560"
+red = "#f09090"
+green = "#3de070"
+yellow = "#e8cc60"
+blue = "#60c8f0"
+magenta = "#c898f0"
+cyan = "#3dd8ce"
+white = "#eef8f8"

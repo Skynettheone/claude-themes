@@ -1,0 +1,23 @@
+{
+  "name": "Sakura Night Saturated Theme",
+  "background": "#1c2021",
+  "foreground": "#d9d9d9",
+  "cursorColor": "#ff7aad",
+  "selectionBackground": "#543644",
+  "black": "#1c2021",
+  "brightBlack": "#494d4d",
+  "red": "#f27979",
+  "brightRed": "#ff8686",
+  "green": "#a4d964",
+  "brightGreen": "#b2ef68",
+  "yellow": "#f2d466",
+  "brightYellow": "#ffe173",
+  "blue": "#6ccaf0",
+  "brightBlue": "#77d7ff",
+  "purple": "#ff7aad",
+  "brightPurple": "#ff94bd",
+  "cyan": "#6ff2da",
+  "brightCyan": "#7cffe7",
+  "white": "#d9d9d9",
+  "brightWhite": "#fcfcfc"
+}

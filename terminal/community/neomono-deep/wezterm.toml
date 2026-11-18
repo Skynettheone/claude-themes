@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e8e0"
+background = "#1a1c29"
+cursor_bg = "#e8e8e0"
+cursor_border = "#e8e8e0"
+cursor_fg = "#1a1c29"
+selection_bg = "#2d3044"
+selection_fg = "#e8e8e0"
+ansi = ["#151620", "#e04040", "#3dd660", "#d8e070", "#a576e0", "#e85aa8", "#6dd0e8", "#e8e8e0"]
+brights = ["#4a5678", "#d05050", "#50d878", "#d8d880", "#b890e0", "#d870b0", "#85d8e8", "#ffffff"]
+
+[metadata]
+name = "Neomono Deep"

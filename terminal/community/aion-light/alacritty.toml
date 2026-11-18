@@ -1,0 +1,32 @@
+# Aion Light
+[colors.primary]
+background = "#eff2f7"
+foreground = "#505357"
+
+[colors.cursor]
+cursor = "#6c5400"
+text = "#eff2f7"
+
+[colors.selection]
+background = "#e7eaef"
+text = "#505357"
+
+[colors.normal]
+black = "#10141b"
+red = "#8c1824"
+green = "#00531c"
+yellow = "#594500"
+blue = "#03478c"
+magenta = "#5c3483"
+cyan = "#00514b"
+white = "#36383c"
+
+[colors.bright]
+black = "#626569"
+red = "#a02e34"
+green = "#006624"
+yellow = "#6c5400"
+blue = "#1b589f"
+magenta = "#6d4596"
+cyan = "#00635d"
+white = "#16181c"

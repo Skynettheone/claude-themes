@@ -1,0 +1,23 @@
+{
+  "name": "Andromeda Night Dusk",
+  "background": "#1d1d21",
+  "foreground": "#e0e0e0",
+  "cursorColor": "#3a9aa8",
+  "selectionBackground": "#26434a",
+  "black": "#151518",
+  "brightBlack": "#d2529f",
+  "red": "#7e9cd8",
+  "brightRed": "#7e9cd8",
+  "green": "#70d0b3",
+  "brightGreen": "#70d0b3",
+  "yellow": "#e8d06a",
+  "brightYellow": "#e8d06a",
+  "blue": "#3a9aa8",
+  "brightBlue": "#3a9aa8",
+  "purple": "#d2529f",
+  "brightPurple": "#d2529f",
+  "cyan": "#70d0b3",
+  "brightCyan": "#70d0b3",
+  "white": "#f5f5f5",
+  "brightWhite": "#f5f5f5"
+}

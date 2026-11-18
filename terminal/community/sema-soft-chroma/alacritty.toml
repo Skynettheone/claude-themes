@@ -1,0 +1,32 @@
+# sema soft chroma
+[colors.primary]
+background = "#222222"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#eeeeee"
+text = "#222222"
+
+[colors.selection]
+background = "#4e4e4e"
+text = "#cccccc"
+
+[colors.normal]
+black = "#333333"
+red = "#fda293"
+green = "#bedd9f"
+yellow = "#d6d4a6"
+blue = "#6bcbf7"
+magenta = "#f4c1cf"
+cyan = "#ccccf8"
+white = "#cccccc"
+
+[colors.bright]
+black = "#959595"
+red = "#fda293"
+green = "#c4d9b0"
+yellow = "#d6d4a6"
+blue = "#aed7f5"
+magenta = "#f4c1cf"
+cyan = "#ccccf8"
+white = "#eeeeee"

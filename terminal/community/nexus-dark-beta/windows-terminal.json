@@ -1,0 +1,23 @@
+{
+  "name": "Nexus Dark (Beta)",
+  "background": "#0c0c0c",
+  "foreground": "#d9d9d9",
+  "cursorColor": "#19aad8",
+  "selectionBackground": "#2f4364",
+  "black": "#0d0d0d",
+  "brightBlack": "#0d0d0d",
+  "red": "#d66d5f",
+  "brightRed": "#d66d5f",
+  "green": "#90c85b",
+  "brightGreen": "#90c85b",
+  "yellow": "#dedda9",
+  "brightYellow": "#dedda9",
+  "blue": "#8eb7db",
+  "brightBlue": "#8eb7db",
+  "purple": "#d66d5f",
+  "brightPurple": "#d66d5f",
+  "cyan": "#8eb7db",
+  "brightCyan": "#8eb7db",
+  "white": "#d9d9d9",
+  "brightWhite": "#d9d9d9"
+}

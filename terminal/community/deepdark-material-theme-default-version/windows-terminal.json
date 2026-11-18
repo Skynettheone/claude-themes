@@ -1,0 +1,23 @@
+{
+  "name": "Deepdark Material Theme Default Version",
+  "background": "#080808",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#50504f",
+  "black": "#050505",
+  "brightBlack": "#373737",
+  "red": "#f3002b",
+  "brightRed": "#f53355",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#f3c900",
+  "brightYellow": "#f5d433",
+  "blue": "#080808",
+  "brightBlue": "#393939",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3e684c",
+  "brightCyan": "#658670",
+  "white": "#f8f8f2",
+  "brightWhite": "#f9f9f5"
+}

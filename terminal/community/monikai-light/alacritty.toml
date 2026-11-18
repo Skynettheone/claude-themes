@@ -1,0 +1,32 @@
+# Monikai Light
+[colors.primary]
+background = "#fff9f1"
+foreground = "#2c2730"
+
+[colors.cursor]
+cursor = "#a35a00"
+text = "#fff9f1"
+
+[colors.selection]
+background = "#dbd0e8"
+text = "#2c2730"
+
+[colors.normal]
+black = "#2c2730"
+red = "#c2385c"
+green = "#4e7b20"
+yellow = "#a35a00"
+blue = "#007c8a"
+magenta = "#6e56cf"
+cyan = "#007c8a"
+white = "#fff9f1"
+
+[colors.bright]
+black = "#7b7282"
+red = "#c2385c"
+green = "#4e7b20"
+yellow = "#b86100"
+blue = "#007c8a"
+magenta = "#6e56cf"
+cyan = "#007c8a"
+white = "#2c2730"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1a1816"
+background = "#e4ded6"
+cursor_bg = "#8a4530"
+cursor_border = "#8a4530"
+cursor_fg = "#e4ded6"
+selection_bg = "#d7c5b1"
+selection_fg = "#1a1816"
+ansi = ["#1a1816", "#6a2828", "#3a5830", "#b07840", "#304050", "#806080", "#305858", "#e4ded6"]
+brights = ["#514b45", "#3e1717", "#20301a", "#78522c", "#131a20", "#543f54", "#152727", "#d0c5b7"]
+
+[metadata]
+name = "Akari Dawn"

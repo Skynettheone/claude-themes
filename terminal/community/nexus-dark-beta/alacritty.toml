@@ -1,0 +1,32 @@
+# Nexus Dark (Beta)
+[colors.primary]
+background = "#0c0c0c"
+foreground = "#d9d9d9"
+
+[colors.cursor]
+cursor = "#19aad8"
+text = "#0c0c0c"
+
+[colors.selection]
+background = "#2f4364"
+text = "#d9d9d9"
+
+[colors.normal]
+black = "#0d0d0d"
+red = "#d66d5f"
+green = "#90c85b"
+yellow = "#dedda9"
+blue = "#8eb7db"
+magenta = "#d66d5f"
+cyan = "#8eb7db"
+white = "#d9d9d9"
+
+[colors.bright]
+black = "#0d0d0d"
+red = "#d66d5f"
+green = "#90c85b"
+yellow = "#dedda9"
+blue = "#8eb7db"
+magenta = "#d66d5f"
+cyan = "#8eb7db"
+white = "#d9d9d9"

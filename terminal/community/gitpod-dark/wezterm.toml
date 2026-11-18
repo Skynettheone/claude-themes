@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4d4d4"
+background = "#12100c"
+cursor_bg = "#d4d4d4"
+cursor_border = "#d4d4d4"
+cursor_fg = "#12100c"
+selection_bg = "#a35800"
+selection_fg = "#d4d4d4"
+ansi = ["#0b0a07", "#f14c4c", "#73c991", "#cca700", "#ffb45b", "#c586c0", "#b9be76", "#d4d4d4"]
+brights = ["#3c3b39", "#f47070", "#8fd4a7", "#d6b933", "#ffc37c", "#d19ecd", "#c7cb91", "#dddddd"]
+
+[metadata]
+name = "Gitpod Dark"

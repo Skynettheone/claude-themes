@@ -1,0 +1,23 @@
+{
+  "name": "MacOS Modern Dark - Xcode Default",
+  "background": "#242529",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#444444",
+  "black": "#161619",
+  "brightBlack": "#454547",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#4f4e53",
+  "brightBlue": "#727175",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#618c72",
+  "brightCyan": "#81a38e",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,22 @@
+# Liquid (Lynx Theme)
+palette = 0=#1a2535
+palette = 1=#f7768e
+palette = 2=#73daca
+palette = 3=#e0af68
+palette = 4=#7aa2f7
+palette = 5=#bb9af7
+palette = 6=#86e1cb
+palette = 7=#c8d8e8
+palette = 8=#3a5570
+palette = 9=#f7768e
+palette = 10=#73daca
+palette = 11=#e0af68
+palette = 12=#48d8ff
+palette = 13=#bb9af7
+palette = 14=#44f0d8
+palette = 15=#e8f2fc
+background = #0c1018
+foreground = #c0caf5
+cursor-color = #7aa2f7
+selection-background = #1d273b
+selection-foreground = #c0caf5

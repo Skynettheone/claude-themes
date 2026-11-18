@@ -1,0 +1,32 @@
+# CodeNebula Light
+[colors.primary]
+background = "#eae2d5"
+foreground = "#302820"
+
+[colors.cursor]
+cursor = "#965018"
+text = "#eae2d5"
+
+[colors.selection]
+background = "#e7d8c6"
+text = "#302820"
+
+[colors.normal]
+black = "#302820"
+red = "#a83820"
+green = "#2a8055"
+yellow = "#8a5510"
+blue = "#126080"
+magenta = "#6a3868"
+cyan = "#1a7070"
+white = "#806050"
+
+[colors.bright]
+black = "#806050"
+red = "#b84830"
+green = "#3a9065"
+yellow = "#9a6520"
+blue = "#227090"
+magenta = "#7a4878"
+cyan = "#2a8080"
+white = "#302820"

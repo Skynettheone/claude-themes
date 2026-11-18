@@ -1,0 +1,32 @@
+# Saturated Dark Modern
+[colors.primary]
+background = "#1f1f1f"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#1f1f1f"
+
+[colors.selection]
+background = "#4a4a4a"
+text = "#cccccc"
+
+[colors.normal]
+black = "#131313"
+red = "#f80b00"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#0086fc"
+magenta = "#c586c0"
+cyan = "#3aa8c6"
+white = "#cccccc"
+
+[colors.bright]
+black = "#424242"
+red = "#f93c33"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#339efd"
+magenta = "#d19ecd"
+cyan = "#61b9d1"
+white = "#d6d6d6"

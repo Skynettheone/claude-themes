@@ -1,0 +1,13 @@
+[colors]
+foreground = "#282828"
+background = "#ffffff"
+cursor_bg = "#282828"
+cursor_border = "#282828"
+cursor_fg = "#ffffff"
+selection_bg = "#c9c9c9"
+selection_fg = "#282828"
+ansi = ["#000000", "#c41a16", "#007400", "#643820", "#272ad8", "#aa0d91", "#3f6e74", "#bfbfbf"]
+brights = ["#000000", "#c41a16", "#007400", "#643820", "#272ad8", "#aa0d91", "#3f6e74", "#999999"]
+
+[metadata]
+name = "Xcode Classic (Light)"

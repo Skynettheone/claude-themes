@@ -1,0 +1,22 @@
+# Moondust: Near Side of the Moon
+palette = 0=#363b41
+palette = 1=#b35900
+palette = 2=#434a51
+palette = 3=#434a51
+palette = 4=#3882c2
+palette = 5=#c586c0
+palette = 6=#3e668a
+palette = 7=#bfbfbf
+palette = 8=#2b2f34
+palette = 9=#8f4700
+palette = 10=#363b41
+palette = 11=#363b41
+palette = 12=#2d689b
+palette = 13=#9e6b9a
+palette = 14=#32526e
+palette = 15=#999999
+background = #ffffff
+foreground = #434a51
+cursor-color = #71787f
+selection-background = #bbd7ec
+selection-foreground = #434a51

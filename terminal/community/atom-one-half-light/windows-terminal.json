@@ -1,0 +1,23 @@
+{
+  "name": "Atom One Half Light",
+  "background": "#fafafa",
+  "foreground": "#383a42",
+  "cursorColor": "#cc00be",
+  "selectionBackground": "#bfceff",
+  "black": "#383a42",
+  "brightBlack": "#797979",
+  "red": "#e45649",
+  "brightRed": "#e06c75",
+  "green": "#50a14f",
+  "brightGreen": "#98c379",
+  "yellow": "#c18401",
+  "brightYellow": "#e5c07b",
+  "blue": "#2f5af3",
+  "brightBlue": "#4b72ff",
+  "purple": "#a626a4",
+  "brightPurple": "#c678dd",
+  "cyan": "#00b7eb",
+  "brightCyan": "#00b7eb",
+  "white": "#fafafa",
+  "brightWhite": "#fafafa"
+}

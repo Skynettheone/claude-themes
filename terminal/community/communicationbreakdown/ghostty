@@ -1,0 +1,22 @@
+# CommunicationBreakdown
+palette = 0=#000000
+palette = 1=#bb1133
+palette = 2=#000000
+palette = 3=#000070
+palette = 4=#323e34
+palette = 5=#c586c0
+palette = 6=#191f1a
+palette = 7=#bcbcbc
+palette = 8=#000000
+palette = 9=#960e29
+palette = 10=#000000
+palette = 11=#00005a
+palette = 12=#28322a
+palette = 13=#9e6b9a
+palette = 14=#141915
+palette = 15=#969696
+background = #fbfbfb
+foreground = #000000
+cursor-color = #000000
+selection-background = #cccccc
+selection-foreground = #000000

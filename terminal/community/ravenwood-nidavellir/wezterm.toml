@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8d0b0"
+background = "#221e1a"
+cursor_bg = "#e8d0b0"
+cursor_border = "#e8d0b0"
+cursor_fg = "#221e1a"
+selection_bg = "#3d3935"
+selection_fg = "#e8d0b0"
+ansi = ["#2e2a26", "#d06a5a", "#5aaa6a", "#d0a030", "#5a7aaa", "#8a5a8a", "#5a9aaa", "#e8d0b0"]
+brights = ["#7a7a76", "#d06a5a", "#5aaa6a", "#d0a030", "#5a7aaa", "#8a5a8a", "#5a9aaa", "#e8d0b0"]
+
+[metadata]
+name = "Ravenwood Nidavellir"

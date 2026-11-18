@@ -1,0 +1,23 @@
+{
+  "name": "Nebula Aura Dark",
+  "background": "#1a1b26",
+  "foreground": "#d5d8e8",
+  "cursorColor": "#d5d8e8",
+  "selectionBackground": "#4b4e64",
+  "black": "#151621",
+  "brightBlack": "#6b7094",
+  "red": "#e06a7a",
+  "brightRed": "#f07888",
+  "green": "#7fd99a",
+  "brightGreen": "#8fe8aa",
+  "yellow": "#d4c878",
+  "brightYellow": "#e4d888",
+  "blue": "#6cb4ee",
+  "brightBlue": "#7cc4f8",
+  "purple": "#8b9fd4",
+  "brightPurple": "#9bafe4",
+  "cyan": "#7ec8e8",
+  "brightCyan": "#9edcf0",
+  "white": "#d5d8e8",
+  "brightWhite": "#f0f2fa"
+}

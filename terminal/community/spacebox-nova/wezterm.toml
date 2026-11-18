@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c9cce6"
+background = "#131822"
+cursor_bg = "#c9cce6"
+cursor_border = "#c9cce6"
+cursor_fg = "#131822"
+selection_bg = "#33314a"
+selection_fg = "#c9cce6"
+ansi = ["#000d1c", "#ef56ff", "#8e76ff", "#735aff", "#2b4fff", "#2883ff", "#28b9ff", "#f1f1f1"]
+brights = ["#666666", "#de72ff", "#9891ff", "#a3a0ff", "#5c78ff", "#5ea2ff", "#5ac8ff", "#ffffff"]
+
+[metadata]
+name = "SpaceBox Nova"

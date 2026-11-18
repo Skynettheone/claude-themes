@@ -1,0 +1,22 @@
+# Demo Time Dark
+palette = 0=#15181f
+palette = 1=#ff6b6b
+palette = 2=#51cf66
+palette = 3=#ffd43b
+palette = 4=#74c0fc
+palette = 5=#d0bfff
+palette = 6=#66d9ef
+palette = 7=#d9dbe1
+palette = 8=#6b7280
+palette = 9=#ed217c
+palette = 10=#7ee787
+palette = 11=#e6be36
+palette = 12=#8bb3ff
+palette = 13=#d2a8ff
+palette = 14=#56d4dd
+palette = 15=#ffffff
+background = #15181f
+foreground = #d9dbe1
+cursor-color = #ffd43b
+selection-background = #534a26
+selection-foreground = #d9dbe1

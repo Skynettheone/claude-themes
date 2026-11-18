@@ -1,0 +1,23 @@
+{
+  "name": "Nebula Aura Violet",
+  "background": "#171320",
+  "foreground": "#e8e4f0",
+  "cursorColor": "#e8e4f0",
+  "selectionBackground": "#4e4563",
+  "black": "#12101c",
+  "brightBlack": "#7a6e98",
+  "red": "#e06baa",
+  "brightRed": "#f07898",
+  "green": "#6ee7a8",
+  "brightGreen": "#7ef8b8",
+  "yellow": "#e8dc78",
+  "brightYellow": "#f0e888",
+  "blue": "#67cfe9",
+  "brightBlue": "#78d8f8",
+  "purple": "#a78bfa",
+  "brightPurple": "#b89bfa",
+  "cyan": "#8ae8dc",
+  "brightCyan": "#a8ffff",
+  "white": "#e8e4f0",
+  "brightWhite": "#f8f6fc"
+}

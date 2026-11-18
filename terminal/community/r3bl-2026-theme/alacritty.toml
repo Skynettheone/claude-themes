@@ -1,0 +1,32 @@
+# R3BL 2026 Theme
+[colors.primary]
+background = "#191a1b"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#dc8add"
+text = "#191a1b"
+
+[colors.selection]
+background = "#172a32"
+text = "#cccccc"
+
+[colors.normal]
+black = "#08090a"
+red = "#ff5555"
+green = "#2fd651"
+yellow = "#e5ba7d"
+blue = "#48a0c7"
+magenta = "#c586c0"
+cyan = "#5eb4ac"
+white = "#bbbebf"
+
+[colors.bright]
+black = "#393a3b"
+red = "#ff7777"
+green = "#59de74"
+yellow = "#eac897"
+blue = "#6db3d2"
+magenta = "#d19ecd"
+cyan = "#7ec3bd"
+white = "#c9cbcc"

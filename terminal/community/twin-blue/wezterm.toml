@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcc0cc"
+background = "#0e1c2f"
+cursor_bg = "#dbec79"
+cursor_border = "#dbec79"
+cursor_fg = "#0e1c2f"
+selection_bg = "#37455a"
+selection_fg = "#bcc0cc"
+ansi = ["#4a4d4c", "#e84030", "#14b369", "#d6f042", "#38a6f5", "#b04ce6", "#fcaf22", "#babdbc"]
+brights = ["#6a6d6c", "#e47267", "#25d483", "#dbec79", "#71baef", "#c181e4", "#f4bf5d", "#dadddc"]
+
+[metadata]
+name = "Twin Blue"

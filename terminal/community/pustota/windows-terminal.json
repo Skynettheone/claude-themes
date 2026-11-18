@@ -1,0 +1,23 @@
+{
+  "name": "pustota",
+  "background": "#0a0e14",
+  "foreground": "#b3b1ad",
+  "cursorColor": "#e6b450",
+  "selectionBackground": "#273747",
+  "black": "#00010a",
+  "brightBlack": "#686868",
+  "red": "#ea6c73",
+  "brightRed": "#f07178",
+  "green": "#91b362",
+  "brightGreen": "#c2d94c",
+  "yellow": "#f9af4f",
+  "brightYellow": "#ffb454",
+  "blue": "#53bdfa",
+  "brightBlue": "#59c2ff",
+  "purple": "#fae994",
+  "brightPurple": "#ffee99",
+  "cyan": "#90e1c6",
+  "brightCyan": "#95e6cb",
+  "white": "#c7c7c7",
+  "brightWhite": "#ffffff"
+}

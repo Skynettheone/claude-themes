@@ -1,0 +1,32 @@
+# AmericanDad
+[colors.primary]
+background = "#171717"
+foreground = "#fdfdfd"
+
+[colors.cursor]
+cursor = "#12a8c2"
+text = "#171717"
+
+[colors.selection]
+background = "#555555"
+text = "#fdfdfd"
+
+[colors.normal]
+black = "#0e0e0e"
+red = "#f14c4c"
+green = "#ffff11"
+yellow = "#f6cbc1"
+blue = "#d8dc88"
+magenta = "#c586c0"
+cyan = "#ecee4c"
+white = "#fdfdfd"
+
+[colors.bright]
+black = "#3e3e3e"
+red = "#f47070"
+green = "#ffff41"
+yellow = "#f8d5cd"
+blue = "#e0e3a0"
+magenta = "#d19ecd"
+cyan = "#f0f170"
+white = "#fdfdfd"

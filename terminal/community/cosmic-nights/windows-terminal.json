@@ -1,0 +1,23 @@
+{
+  "name": "Cosmic Nights",
+  "background": "#0f172a",
+  "foreground": "#e2e8f0",
+  "cursorColor": "#8b5cf6",
+  "selectionBackground": "#3e4e6e",
+  "black": "#090e19",
+  "brightBlack": "#3a3e47",
+  "red": "#ef4444",
+  "brightRed": "#f26969",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#f59e0b",
+  "brightYellow": "#f7b13c",
+  "blue": "#8b5cf6",
+  "brightBlue": "#a27df8",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7f92c4",
+  "brightCyan": "#99a8d0",
+  "white": "#e2e8f0",
+  "brightWhite": "#e8edf3"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Le Grand Nord",
+  "background": "#212525",
+  "foreground": "#dddddd",
+  "cursorColor": "#dddddd",
+  "selectionBackground": "#393c22",
+  "black": "#141616",
+  "brightBlack": "#434545",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#b0ff91",
+  "brightGreen": "#c0ffa7",
+  "yellow": "#e7ff91",
+  "brightYellow": "#ecffa7",
+  "blue": "#506865",
+  "brightBlue": "#738684",
+  "purple": "#ff5fb7",
+  "brightPurple": "#ff7fc5",
+  "cyan": "#8dfef0",
+  "brightCyan": "#a4fef3",
+  "white": "#eeeeee",
+  "brightWhite": "#f1f1f1"
+}

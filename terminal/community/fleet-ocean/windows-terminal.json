@@ -1,0 +1,23 @@
+{
+  "name": "Fleet Ocean",
+  "background": "#191b20",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#46474b",
+  "black": "#717171",
+  "brightBlack": "#d1d1d1",
+  "red": "#c6001a",
+  "brightRed": "#c73648",
+  "green": "#029e6e",
+  "brightGreen": "#97dc92",
+  "yellow": "#e0911a",
+  "brightYellow": "#f9d175",
+  "blue": "#0167e6",
+  "brightBlue": "#1d6bcc",
+  "purple": "#eb4dde",
+  "brightPurple": "#eb83e2",
+  "cyan": "#03bad7",
+  "brightCyan": "#2dcce5",
+  "white": "#626262",
+  "brightWhite": "#6c6c6c"
+}

@@ -1,0 +1,32 @@
+# Ghibli (Lynx Theme)
+[colors.primary]
+background = "#f8f0e5"
+foreground = "#6b5d4f"
+
+[colors.cursor]
+cursor = "#b19b7d"
+text = "#f8f0e5"
+
+[colors.selection]
+background = "#9db1c6"
+text = "#6b5d4f"
+
+[colors.normal]
+black = "#4a3f35"
+red = "#b5836a"
+green = "#b19b7d"
+yellow = "#c4a373"
+blue = "#7faacc"
+magenta = "#c4a894"
+cyan = "#d47f3a"
+white = "#f2e6d3"
+
+[colors.bright]
+black = "#8a7b6d"
+red = "#d4bfa0"
+green = "#d49d3a"
+yellow = "#dcc189"
+blue = "#b5c8d8"
+magenta = "#d4bfa0"
+cyan = "#a8beb5"
+white = "#faf5ea"

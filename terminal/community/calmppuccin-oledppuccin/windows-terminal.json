@@ -1,0 +1,23 @@
+{
+  "name": "Calmppuccin Oledppuccin",
+  "background": "#0b0b11",
+  "foreground": "#8c92a7",
+  "cursorColor": "#a3aab9",
+  "selectionBackground": "#2b2c36",
+  "black": "#333542",
+  "brightBlack": "#31333f",
+  "red": "#bd7087",
+  "brightRed": "#c5738b",
+  "green": "#85b480",
+  "brightGreen": "#92c78c",
+  "yellow": "#bba981",
+  "brightYellow": "#c9b487",
+  "blue": "#708fc0",
+  "brightBlue": "#7598cc",
+  "purple": "#ad8ba4",
+  "brightPurple": "#bd94b2",
+  "cyan": "#78afa9",
+  "brightCyan": "#81c0b9",
+  "white": "#959baf",
+  "brightWhite": "#a1a9c2"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#fbfbfb"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#fbfbfb"
+selection_bg = "#cccccc"
+selection_fg = "#000000"
+ansi = ["#000000", "#bb1133", "#000000", "#000070", "#323e34", "#c586c0", "#191f1a", "#bcbcbc"]
+brights = ["#000000", "#960e29", "#000000", "#00005a", "#28322a", "#9e6b9a", "#141915", "#969696"]
+
+[metadata]
+name = "CommunicationBreakdown"

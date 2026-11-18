@@ -1,0 +1,32 @@
+# Calmppuccin Macchiato
+[colors.primary]
+background = "#24273a"
+foreground = "#c2cae9"
+
+[colors.cursor]
+cursor = "#a5acbd"
+text = "#24273a"
+
+[colors.selection]
+background = "#3f4358"
+text = "#c2cae9"
+
+[colors.normal]
+black = "#494d64"
+red = "#d87c97"
+green = "#a6da95"
+yellow = "#eed49f"
+blue = "#799fdb"
+magenta = "#f5bde6"
+cyan = "#85cac2"
+white = "#a5adcb"
+
+[colors.bright]
+black = "#5b6078"
+red = "#ec7486"
+green = "#8ccf7f"
+yellow = "#e1c682"
+blue = "#78a1f6"
+magenta = "#f2a9dd"
+cyan = "#63cbc0"
+white = "#b8c0e0"

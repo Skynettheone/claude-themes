@@ -1,0 +1,23 @@
+{
+  "name": "Paper",
+  "background": "#fcf8e8",
+  "foreground": "#c5c6c9",
+  "cursorColor": "#5b5b5a",
+  "selectionBackground": "#dad6c9",
+  "black": "#353a45",
+  "brightBlack": "#888b92",
+  "red": "#ff7575",
+  "brightRed": "#ef7b6d",
+  "green": "#85c3ab",
+  "brightGreen": "#89b971",
+  "yellow": "#d9d326",
+  "brightYellow": "#f5d780",
+  "blue": "#859dc3",
+  "brightBlue": "#80bfff",
+  "purple": "#c385bc",
+  "brightPurple": "#f28ca6",
+  "cyan": "#0fc6d7",
+  "brightCyan": "#0fa5d7",
+  "white": "#c5c6c9",
+  "brightWhite": "#fffefb"
+}

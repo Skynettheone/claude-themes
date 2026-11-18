@@ -1,0 +1,23 @@
+{
+  "name": "Forest Mist Soft",
+  "background": "#2a2f3e",
+  "foreground": "#e8eaec",
+  "cursorColor": "#e8eaec",
+  "selectionBackground": "#303a41",
+  "black": "#1c212c",
+  "brightBlack": "#7a8088",
+  "red": "#b8743a",
+  "brightRed": "#c2691e",
+  "green": "#567856",
+  "brightGreen": "#6b9052",
+  "yellow": "#7fa87f",
+  "brightYellow": "#90c058",
+  "blue": "#7bb8d3",
+  "brightBlue": "#529bd2",
+  "purple": "#a0b4d0",
+  "brightPurple": "#b5c9dd",
+  "cyan": "#7fa87f",
+  "brightCyan": "#90c058",
+  "white": "#e8eaec",
+  "brightWhite": "#f5f5f5"
+}

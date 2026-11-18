@@ -1,0 +1,13 @@
+[colors]
+foreground = "#202736"
+background = "#ffffff"
+cursor_bg = "#a08000"
+cursor_border = "#a08000"
+cursor_fg = "#ffffff"
+selection_bg = "#fff4cb"
+selection_fg = "#202736"
+ansi = ["#24292e", "#d73a49", "#00b8a2", "#a08000", "#005cc5", "#6f42c1", "#17a2b8", "#6a737d"]
+brights = ["#505869", "#b73545", "#00b8a2", "#916c00", "#005cc5", "#6f42c1", "#0891b2", "#9ba4b7"]
+
+[metadata]
+name = "Demo Time Light"

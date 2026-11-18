@@ -1,0 +1,23 @@
+{
+  "name": "Lotus Dark",
+  "background": "#222222",
+  "foreground": "#cdcdcd",
+  "cursorColor": "#fcfcfa",
+  "selectionBackground": "#393939",
+  "black": "#222222",
+  "brightBlack": "#595959",
+  "red": "#d33c62",
+  "brightRed": "#ff6188",
+  "green": "#81b84a",
+  "brightGreen": "#a9dc76",
+  "yellow": "#c09c31",
+  "brightYellow": "#fff48a",
+  "blue": "#d97645",
+  "brightBlue": "#fc9867",
+  "purple": "#7b6cc9",
+  "brightPurple": "#ab9df2",
+  "cyan": "#4eadb8",
+  "brightCyan": "#78dce8",
+  "white": "#939293",
+  "brightWhite": "#fcfcfa"
+}

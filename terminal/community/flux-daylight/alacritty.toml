@@ -1,0 +1,32 @@
+# Flux Daylight
+[colors.primary]
+background = "#ffffff"
+foreground = "#4f5869"
+
+[colors.cursor]
+cursor = "#fd8c53"
+text = "#ffffff"
+
+[colors.selection]
+background = "#e9eaed"
+text = "#4f5869"
+
+[colors.normal]
+black = "#393f4c"
+red = "#f50a51"
+green = "#04d279"
+yellow = "#fda92b"
+blue = "#2b94fd"
+magenta = "#fd2bef"
+cyan = "#05e1fa"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#4f5869"
+red = "#f73b73"
+green = "#35de95"
+yellow = "#fdb953"
+blue = "#53a8fd"
+magenta = "#fd53f2"
+cyan = "#35e9fd"
+white = "#999999"

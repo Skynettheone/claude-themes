@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1d1d1"
+background = "#16101e"
+cursor_bg = "#abe9b3"
+cursor_border = "#abe9b3"
+cursor_fg = "#16101e"
+selection_bg = "#51494a"
+selection_fg = "#d1d1d1"
+ansi = ["#16101e", "#f38ba8", "#abe9b3", "#f9e2af", "#89b4fa", "#d699b6", "#89dceb", "#dcdfe4"]
+brights = ["#5a6374", "#f38ba8", "#abe9b3", "#f9e2af", "#89b4fa", "#d699b6", "#89dceb", "#dcdfe4"]
+
+[metadata]
+name = "Abelfubu Catppuccin Contrast"

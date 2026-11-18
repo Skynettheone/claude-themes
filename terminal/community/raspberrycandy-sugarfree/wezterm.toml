@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5d08e5"
+background = "#f6f6f6"
+cursor_bg = "#5d08e5"
+cursor_border = "#5d08e5"
+cursor_fg = "#f6f6f6"
+selection_bg = "#d0baf2"
+selection_fg = "#5d08e5"
+ansi = ["#4a06b7", "#f14c4c", "#73c991", "#cca700", "#f6f6f6", "#c586c0", "#b4e0c4", "#b8b8b8"]
+brights = ["#3b0592", "#c13d3d", "#5ca174", "#a38600", "#c5c5c5", "#9e6b9a", "#90b39d", "#939393"]
+
+[metadata]
+name = "raspberryCandy - sugarFree"

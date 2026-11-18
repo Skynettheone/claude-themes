@@ -1,0 +1,22 @@
+# Aether Dark Space
+palette = 0=#191322
+palette = 1=#ff5f5f
+palette = 2=#4fffd0
+palette = 3=#ffcb6b
+palette = 4=#7acfff
+palette = 5=#bd5eff
+palette = 6=#5ee6ff
+palette = 7=#9d90b3
+palette = 8=#514166
+palette = 9=#ff8080
+palette = 10=#8affde
+palette = 11=#ffe0a3
+palette = 12=#a3e4ff
+palette = 13=#d699ff
+palette = 14=#99f2ff
+palette = 15=#e3e1e6
+background = #130e1b
+foreground = #ddd4ee
+cursor-color = #9d4dff
+selection-background = #38215a
+selection-foreground = #ddd4ee

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bebebe"
+background = "#0f0f0f"
+cursor_bg = "#315b80"
+cursor_border = "#315b80"
+cursor_fg = "#0f0f0f"
+selection_bg = "#3e586f"
+selection_fg = "#bebebe"
+ansi = ["#555555", "#6e0008", "#005500", "#ff9900", "#1e4798", "#9900cc", "#336699", "#969696"]
+brights = ["#1e1e1e", "#aa0000", "#009600", "#ffcc00", "#0066cc", "#ff00cc", "#3399ff", "#e1e1e1"]
+
+[metadata]
+name = "Blackboard"

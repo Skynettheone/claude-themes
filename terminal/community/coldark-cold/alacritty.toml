@@ -1,0 +1,32 @@
+# Coldark - Cold
+[colors.primary]
+background = "#e3eaf2"
+foreground = "#111b27"
+
+[colors.cursor]
+cursor = "#111b27"
+text = "#e3eaf2"
+
+[colors.selection]
+background = "#8da1b9"
+text = "#111b27"
+
+[colors.normal]
+black = "#e3eaf2"
+red = "#c22f2e"
+green = "#116b00"
+yellow = "#755f00"
+blue = "#005a8e"
+magenta = "#af00af"
+cyan = "#006d6d"
+white = "#111b27"
+
+[colors.bright]
+black = "#3c526d"
+red = "#c22f2e"
+green = "#116b00"
+yellow = "#755f00"
+blue = "#005a8e"
+magenta = "#af00af"
+cyan = "#006d6d"
+white = "#0b121b"

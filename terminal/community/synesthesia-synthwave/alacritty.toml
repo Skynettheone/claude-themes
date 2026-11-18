@@ -1,0 +1,32 @@
+# Synesthesia Synthwave
+[colors.primary]
+background = "#0f0e17"
+foreground = "#e4f0fb"
+
+[colors.cursor]
+cursor = "#ff6ac1"
+text = "#0f0e17"
+
+[colors.selection]
+background = "#4b2542"
+text = "#e4f0fb"
+
+[colors.normal]
+black = "#1a1826"
+red = "#ff5370"
+green = "#a6e3a1"
+yellow = "#fab387"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#e4f0fb"
+
+[colors.bright]
+black = "#2d2b3d"
+red = "#ff6ac1"
+green = "#72f1b8"
+yellow = "#ffcb6b"
+blue = "#9ac1ff"
+magenta = "#d4a0ea"
+cyan = "#9ae5ff"
+white = "#ffffff"

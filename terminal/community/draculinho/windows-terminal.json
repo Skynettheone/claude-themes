@@ -1,0 +1,23 @@
+{
+  "name": "Draculinho",
+  "background": "#1e1f29",
+  "foreground": "#cdd0dd",
+  "cursorColor": "#cdd0dd",
+  "selectionBackground": "#44475a",
+  "black": "#21222c",
+  "brightBlack": "#7a86ad",
+  "red": "#ff5555",
+  "brightRed": "#ff5555",
+  "green": "#3dcf62",
+  "brightGreen": "#69ff94",
+  "yellow": "#e2dd61",
+  "brightYellow": "#ffffa5",
+  "blue": "#bd93f9",
+  "brightBlue": "#d6acff",
+  "purple": "#ff79c6",
+  "brightPurple": "#ff92df",
+  "cyan": "#00b5dc",
+  "brightCyan": "#a4ffff",
+  "white": "#cdd0dd",
+  "brightWhite": "#ffffff"
+}

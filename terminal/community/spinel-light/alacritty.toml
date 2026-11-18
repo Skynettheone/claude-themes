@@ -1,0 +1,32 @@
+# Spinel Light
+[colors.primary]
+background = "#e3e2ec"
+foreground = "#595959"
+
+[colors.cursor]
+cursor = "#595959"
+text = "#e3e2ec"
+
+[colors.selection]
+background = "#d8d8db"
+text = "#595959"
+
+[colors.normal]
+black = "#474747"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#acabb3"
+magenta = "#c586c0"
+cyan = "#90baa2"
+white = "#aaaab1"
+
+[colors.bright]
+black = "#393939"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#8a898f"
+magenta = "#9e6b9a"
+cyan = "#739582"
+white = "#88888e"

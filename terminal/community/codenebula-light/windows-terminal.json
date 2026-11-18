@@ -1,0 +1,23 @@
+{
+  "name": "CodeNebula Light",
+  "background": "#eae2d5",
+  "foreground": "#302820",
+  "cursorColor": "#965018",
+  "selectionBackground": "#e7d8c6",
+  "black": "#302820",
+  "brightBlack": "#806050",
+  "red": "#a83820",
+  "brightRed": "#b84830",
+  "green": "#2a8055",
+  "brightGreen": "#3a9065",
+  "yellow": "#8a5510",
+  "brightYellow": "#9a6520",
+  "blue": "#126080",
+  "brightBlue": "#227090",
+  "purple": "#6a3868",
+  "brightPurple": "#7a4878",
+  "cyan": "#1a7070",
+  "brightCyan": "#2a8080",
+  "white": "#806050",
+  "brightWhite": "#302820"
+}

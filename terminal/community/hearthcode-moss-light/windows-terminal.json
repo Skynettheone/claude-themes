@@ -1,0 +1,23 @@
+{
+  "name": "HearthCode Moss Light",
+  "background": "#e7e5d8",
+  "foreground": "#342d28",
+  "cursorColor": "#486a59",
+  "selectionBackground": "#e0d5ba",
+  "black": "#3a342e",
+  "brightBlack": "#8c7c69",
+  "red": "#ba5146",
+  "brightRed": "#c9675c",
+  "green": "#718246",
+  "brightGreen": "#79914c",
+  "yellow": "#9d7124",
+  "brightYellow": "#ab8034",
+  "blue": "#517d76",
+  "brightBlue": "#658d85",
+  "purple": "#a26179",
+  "brightPurple": "#b9758b",
+  "cyan": "#608763",
+  "brightCyan": "#70946f",
+  "white": "#43382e",
+  "brightWhite": "#2d241e"
+}

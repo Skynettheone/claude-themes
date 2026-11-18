@@ -1,0 +1,23 @@
+{
+  "name": "Dark (Chalice)",
+  "background": "#0e1415",
+  "foreground": "#8dafb2",
+  "cursorColor": "#ffbc5d",
+  "selectionBackground": "#1d2324",
+  "black": "#000000",
+  "brightBlack": "#777777",
+  "red": "#c7423b",
+  "brightRed": "#d46e69",
+  "green": "#95cb82",
+  "brightGreen": "#c4e2b9",
+  "yellow": "#cd974b",
+  "brightYellow": "#d6a96a",
+  "blue": "#0083b2",
+  "brightBlue": "#00a0d9",
+  "purple": "#cc8bc9",
+  "brightPurple": "#d8a6d6",
+  "cyan": "#71ade7",
+  "brightCyan": "#93c0ed",
+  "white": "#bbbbbb",
+  "brightWhite": "#ffffff"
+}

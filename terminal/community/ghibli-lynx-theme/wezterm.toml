@@ -1,0 +1,13 @@
+[colors]
+foreground = "#6b5d4f"
+background = "#f8f0e5"
+cursor_bg = "#b19b7d"
+cursor_border = "#b19b7d"
+cursor_fg = "#f8f0e5"
+selection_bg = "#9db1c6"
+selection_fg = "#6b5d4f"
+ansi = ["#4a3f35", "#b5836a", "#b19b7d", "#c4a373", "#7faacc", "#c4a894", "#d47f3a", "#f2e6d3"]
+brights = ["#8a7b6d", "#d4bfa0", "#d49d3a", "#dcc189", "#b5c8d8", "#d4bfa0", "#a8beb5", "#faf5ea"]
+
+[metadata]
+name = "Ghibli (Lynx Theme)"

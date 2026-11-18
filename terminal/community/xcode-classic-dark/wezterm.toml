@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dfdfe0"
+background = "#292a30"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#292a30"
+selection_bg = "#414651"
+selection_fg = "#dfdfe0"
+ansi = ["#19191d", "#e21514", "#73c991", "#f5c443", "#6699ff", "#c586c0", "#6cb1c8", "#dfdfe0"]
+brights = ["#47474a", "#e84443", "#8fd4a7", "#f7d069", "#85adff", "#d19ecd", "#89c1d3", "#e5e5e6"]
+
+[metadata]
+name = "Xcode Classic (Dark)"

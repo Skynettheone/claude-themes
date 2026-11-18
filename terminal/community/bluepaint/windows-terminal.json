@@ -1,0 +1,23 @@
+{
+  "name": "BluePaint",
+  "background": "#fafafa",
+  "foreground": "#000000",
+  "cursorColor": "#1565c0",
+  "selectionBackground": "#607d8b",
+  "black": "#263238",
+  "brightBlack": "#37474f",
+  "red": "#d32f2f",
+  "brightRed": "#f44336",
+  "green": "#43a047",
+  "brightGreen": "#66bb6a",
+  "yellow": "#f57c00",
+  "brightYellow": "#ffa726",
+  "blue": "#1565c0",
+  "brightBlue": "#4472c4",
+  "purple": "#6a1b9a",
+  "brightPurple": "#9c27b0",
+  "cyan": "#0097a7",
+  "brightCyan": "#26c6da",
+  "white": "#f5f5f5",
+  "brightWhite": "#ffffff"
+}

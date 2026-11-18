@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d8dee9"
+background = "#2e3440"
+cursor_bg = "#ff9a4a"
+cursor_border = "#ff9a4a"
+cursor_fg = "#2e3440"
+selection_bg = "#40556a"
+selection_fg = "#d8dee9"
+ansi = ["#94a0b2", "#ff6b6b", "#a3be8c", "#ebcb8b", "#8fb9d8", "#c9a4c1", "#98c8d6", "#e5e9f0"]
+brights = ["#a0abbc", "#ff7a7a", "#b3c996", "#ffd76a", "#a5b4e8", "#d0b0d6", "#8fbcbb", "#f8fafc"]
+
+[metadata]
+name = "Naviary Pastel Dark"

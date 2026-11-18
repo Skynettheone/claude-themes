@@ -1,0 +1,23 @@
+{
+  "name": "Demo Time Dark",
+  "background": "#15181f",
+  "foreground": "#d9dbe1",
+  "cursorColor": "#ffd43b",
+  "selectionBackground": "#534a26",
+  "black": "#15181f",
+  "brightBlack": "#6b7280",
+  "red": "#ff6b6b",
+  "brightRed": "#ed217c",
+  "green": "#51cf66",
+  "brightGreen": "#7ee787",
+  "yellow": "#ffd43b",
+  "brightYellow": "#e6be36",
+  "blue": "#74c0fc",
+  "brightBlue": "#8bb3ff",
+  "purple": "#d0bfff",
+  "brightPurple": "#d2a8ff",
+  "cyan": "#66d9ef",
+  "brightCyan": "#56d4dd",
+  "white": "#d9dbe1",
+  "brightWhite": "#ffffff"
+}

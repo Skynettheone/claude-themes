@@ -1,0 +1,32 @@
+# Akari Night
+[colors.primary]
+background = "#25231f"
+foreground = "#e6ded3"
+
+[colors.cursor]
+cursor = "#e26a3b"
+text = "#25231f"
+
+[colors.selection]
+background = "#51422e"
+text = "#e6ded3"
+
+[colors.normal]
+black = "#1e1c19"
+red = "#d25046"
+green = "#7faf6a"
+yellow = "#d4a05a"
+blue = "#7a8fa2"
+magenta = "#8e7ba0"
+cyan = "#6f8f8a"
+white = "#e6ded3"
+
+[colors.bright]
+black = "#716a5f"
+red = "#de7f77"
+green = "#a1c492"
+yellow = "#e4c397"
+blue = "#a7b5c1"
+magenta = "#b4a7c0"
+cyan = "#9ab1ad"
+white = "#efeae3"

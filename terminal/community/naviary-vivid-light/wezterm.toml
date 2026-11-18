@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1f2933"
+background = "#fbfcfe"
+cursor_bg = "#ff781d"
+cursor_border = "#ff781d"
+cursor_fg = "#fbfcfe"
+selection_bg = "#cfe6ff"
+selection_fg = "#1f2933"
+ansi = ["#1f2933", "#b12c52", "#008248", "#a35b00", "#005fb8", "#8a3ffc", "#007c89", "#52606d"]
+brights = ["#667085", "#b8325a", "#007a3d", "#b15c00", "#0066cc", "#8038c2", "#007a99", "#1f2933"]
+
+[metadata]
+name = "Naviary Vivid Light"

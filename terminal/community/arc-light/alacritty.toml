@@ -1,0 +1,32 @@
+# Arc+ (Light)
+[colors.primary]
+background = "#f3f3f3"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#f3f3f3"
+
+[colors.selection]
+background = "#b6b6b6"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#e7e8eb"
+magenta = "#c586c0"
+cyan = "#add8be"
+white = "#b6b6b6"
+
+[colors.bright]
+black = "#000000"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#b9babc"
+magenta = "#9e6b9a"
+cyan = "#8aad98"
+white = "#929292"

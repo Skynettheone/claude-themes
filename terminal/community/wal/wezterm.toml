@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4d4d4"
+background = "#222222"
+cursor_bg = "#9a3057"
+cursor_border = "#9a3057"
+cursor_fg = "#222222"
+selection_bg = "#3e565a"
+selection_fg = "#d4d4d4"
+ansi = ["#222222", "#9a3057", "#c83752", "#06608f", "#026b95", "#4a5f94", "#05a9cd", "#d4d4d4"]
+brights = ["#5f919b", "#9a3057", "#c83752", "#06608f", "#026b95", "#4a5f94", "#05a9cd", "#89d0de"]
+
+[metadata]
+name = "Wal"

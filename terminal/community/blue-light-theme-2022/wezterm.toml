@@ -1,0 +1,13 @@
+[colors]
+foreground = "#9b9b9b"
+background = "#ffffff"
+cursor_bg = "#3cbaef"
+cursor_border = "#3cbaef"
+cursor_fg = "#ffffff"
+selection_bg = "#e2e8fb"
+selection_fg = "#9b9b9b"
+ansi = ["#012339", "#a56416", "#428226", "#a56416", "#3778b7", "#b052a1", "#3778b7", "#f7f7f7"]
+brights = ["#9b9b9b", "#a56416", "#428226", "#a56416", "#3778b7", "#b052a1", "#3778b7", "#f7f7f7"]
+
+[metadata]
+name = "Blue Light Theme 2022"

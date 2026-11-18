@@ -1,0 +1,23 @@
+{
+  "name": "FullstacksJS (Main)",
+  "background": "#23252e",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffd257",
+  "selectionBackground": "#181a20",
+  "black": "#556570",
+  "brightBlack": "#313744",
+  "red": "#ff7272",
+  "brightRed": "#e17e85",
+  "green": "#a9ff78",
+  "brightGreen": "#c6ff90",
+  "yellow": "#ffa478",
+  "brightYellow": "#ffd257",
+  "blue": "#4fd9ff",
+  "brightBlue": "#66deff",
+  "purple": "#c5b5ff",
+  "brightPurple": "#a7a7ff",
+  "cyan": "#2dced0",
+  "brightCyan": "#14ffde",
+  "white": "#f8f8f8",
+  "brightWhite": "#ffffff"
+}

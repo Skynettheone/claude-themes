@@ -1,0 +1,23 @@
+{
+  "name": "Islands Light",
+  "background": "#ffffff",
+  "foreground": "#080808",
+  "cursorColor": "#000000",
+  "selectionBackground": "#a6d2ff",
+  "black": "#000000",
+  "brightBlack": "#6c707e",
+  "red": "#de1b2e",
+  "brightRed": "#f50000",
+  "green": "#067d17",
+  "brightGreen": "#0a8a21",
+  "yellow": "#9e880d",
+  "brightYellow": "#b89910",
+  "blue": "#0033b3",
+  "brightBlue": "#174be6",
+  "purple": "#871094",
+  "brightPurple": "#a01cac",
+  "cyan": "#007ebd",
+  "brightCyan": "#0095d4",
+  "white": "#808080",
+  "brightWhite": "#aeb3c2"
+}

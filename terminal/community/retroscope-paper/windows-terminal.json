@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope Paper",
+  "background": "#f8edde",
+  "foreground": "#462b1f",
+  "cursorColor": "#cb1f34",
+  "selectionBackground": "#e6d7c5",
+  "black": "#462b1f",
+  "brightBlack": "#8c7765",
+  "red": "#cb1f34",
+  "brightRed": "#cb1f34",
+  "green": "#4d8343",
+  "brightGreen": "#4d8343",
+  "yellow": "#8a5e00",
+  "brightYellow": "#82552a",
+  "blue": "#00689e",
+  "brightBlue": "#006ea8",
+  "purple": "#a880d2",
+  "brightPurple": "#4e2686",
+  "cyan": "#007388",
+  "brightCyan": "#007388",
+  "white": "#f8edde",
+  "brightWhite": "#462b1f"
+}

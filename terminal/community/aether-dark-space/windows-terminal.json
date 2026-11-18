@@ -1,0 +1,23 @@
+{
+  "name": "Aether Dark Space",
+  "background": "#130e1b",
+  "foreground": "#ddd4ee",
+  "cursorColor": "#9d4dff",
+  "selectionBackground": "#38215a",
+  "black": "#191322",
+  "brightBlack": "#514166",
+  "red": "#ff5f5f",
+  "brightRed": "#ff8080",
+  "green": "#4fffd0",
+  "brightGreen": "#8affde",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffe0a3",
+  "blue": "#7acfff",
+  "brightBlue": "#a3e4ff",
+  "purple": "#bd5eff",
+  "brightPurple": "#d699ff",
+  "cyan": "#5ee6ff",
+  "brightCyan": "#99f2ff",
+  "white": "#9d90b3",
+  "brightWhite": "#e3e1e6"
+}

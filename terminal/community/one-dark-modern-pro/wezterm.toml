@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1f1f1f"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#1f1f1f"
+selection_bg = "#4a4a4a"
+selection_fg = "#cccccc"
+ansi = ["#3f4451", "#e05561", "#8cc265", "#d18f52", "#4aa5f0", "#c162de", "#42b3c2", "#d7dae0"]
+brights = ["#4f5666", "#ff616e", "#a5e075", "#f0a45d", "#4dc4ff", "#de73ff", "#4cd1e0", "#e6e6e6"]
+
+[metadata]
+name = "One Dark Modern Pro"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#181a2a"
+background = "#ffffff"
+cursor_bg = "#2b2e4b"
+cursor_border = "#2b2e4b"
+cursor_fg = "#ffffff"
+selection_bg = "#e4e5e8"
+selection_fg = "#181a2a"
+ansi = ["#dee1e8", "#ff3557", "#00d368", "#bbac00", "#4c6aff", "#3d91ff", "#2eafff", "#2b2e4b"]
+brights = ["#c0c6d3", "#ff6680", "#00eb74", "#f0dc00", "#8a9fff", "#8abdff", "#85d6ff", "#181a2a"]
+
+[metadata]
+name = "Anirak (Light)"

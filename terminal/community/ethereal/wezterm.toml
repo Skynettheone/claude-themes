@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5bdd6"
+background = "#100a1c"
+cursor_bg = "#cf88ff"
+cursor_border = "#cf88ff"
+cursor_fg = "#100a1c"
+selection_bg = "#362153"
+selection_fg = "#c5bdd6"
+ansi = ["#0a0612", "#f48771", "#88e0b3", "#e8b27e", "#9dbaff", "#cf88ff", "#7dc8d4", "#c5bdd6"]
+brights = ["#5d4d75", "#ff9d8a", "#8edcb0", "#e0b27e", "#b5cdff", "#e0a3ff", "#7ac5cf", "#d8d2e8"]
+
+[metadata]
+name = "ethereal"

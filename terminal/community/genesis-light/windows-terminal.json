@@ -1,0 +1,23 @@
+{
+  "name": "Genesis Light",
+  "background": "#ffffff",
+  "foreground": "#3b3b3b",
+  "cursorColor": "#005fb8",
+  "selectionBackground": "#e5ebf1",
+  "black": "#3b3b3b",
+  "brightBlack": "#868686",
+  "red": "#c72e0f",
+  "brightRed": "#e05a47",
+  "green": "#2ea043",
+  "brightGreen": "#4ab35d",
+  "yellow": "#895503",
+  "brightYellow": "#a06a12",
+  "blue": "#005fb8",
+  "brightBlue": "#2678c9",
+  "purple": "#6b6b6b",
+  "brightPurple": "#8a8a8a",
+  "cyan": "#4f4f4f",
+  "brightCyan": "#6f6f6f",
+  "white": "#d4d4d4",
+  "brightWhite": "#f8f8f8"
+}

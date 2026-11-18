@@ -1,0 +1,32 @@
+# Obsidian Dark
+[colors.primary]
+background = "#11151a"
+foreground = "#8b949e"
+
+[colors.cursor]
+cursor = "#58a6ff"
+text = "#11151a"
+
+[colors.selection]
+background = "#1a3657"
+text = "#8b949e"
+
+[colors.normal]
+black = "#484f58"
+red = "#ff7b72"
+green = "#3fb950"
+yellow = "#d29922"
+blue = "#58a6ff"
+magenta = "#bc8cff"
+cyan = "#39c5cf"
+white = "#b1bac4"
+
+[colors.bright]
+black = "#6e7681"
+red = "#ffa198"
+green = "#56d364"
+yellow = "#e3b341"
+blue = "#79c0ff"
+magenta = "#d2a8ff"
+cyan = "#56d4dd"
+white = "#f0f6fc"

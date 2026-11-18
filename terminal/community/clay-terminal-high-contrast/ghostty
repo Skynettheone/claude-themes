@@ -1,0 +1,22 @@
+# Clay Terminal High Contrast
+palette = 0=#000000
+palette = 1=#ec7e7e
+palette = 2=#5cc95c
+palette = 3=#fab219
+palette = 4=#6da7ec
+palette = 5=#a096eb
+palette = 6=#bcd1ca
+palette = 7=#ffffff
+palette = 8=#c3c2b7
+palette = 9=#ec7e7e
+palette = 10=#5cc95c
+palette = 11=#fab219
+palette = 12=#6da7ec
+palette = 13=#cbcadb
+palette = 14=#bcd1ca
+palette = 15=#ffffff
+background = #000000
+foreground = #ffffff
+cursor-color = #d97757
+selection-background = #573023
+selection-foreground = #ffffff

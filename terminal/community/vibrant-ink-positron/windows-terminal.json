@@ -1,0 +1,23 @@
+{
+  "name": "Vibrant Ink Positron",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffff00",
+  "selectionBackground": "#403300",
+  "black": "#000000",
+  "brightBlack": "#333333",
+  "red": "#ff73fd",
+  "brightRed": "#ff8ffd",
+  "green": "#a8ff60",
+  "brightGreen": "#b9ff80",
+  "yellow": "#66d9ef",
+  "brightYellow": "#85e1f2",
+  "blue": "#aa4400",
+  "brightBlue": "#bb6933",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#a9a230",
+  "brightCyan": "#bab559",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

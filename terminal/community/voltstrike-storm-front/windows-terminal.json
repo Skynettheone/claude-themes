@@ -1,0 +1,23 @@
+{
+  "name": "Voltstrike Storm Front",
+  "background": "#0c1018",
+  "foreground": "#e2e8f0",
+  "cursorColor": "#f0f9ff",
+  "selectionBackground": "#1e3a5f",
+  "black": "#0c1018",
+  "brightBlack": "#64748b",
+  "red": "#ff4d42",
+  "brightRed": "#ff4d42",
+  "green": "#34d399",
+  "brightGreen": "#34d399",
+  "yellow": "#fbbf24",
+  "brightYellow": "#fbbf24",
+  "blue": "#38bdf8",
+  "brightBlue": "#f0f9ff",
+  "purple": "#fb7185",
+  "brightPurple": "#fb7185",
+  "cyan": "#7dd3fc",
+  "brightCyan": "#f0f9ff",
+  "white": "#e2e8f0",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,22 @@
+# Draculinho
+palette = 0=#21222c
+palette = 1=#ff5555
+palette = 2=#3dcf62
+palette = 3=#e2dd61
+palette = 4=#bd93f9
+palette = 5=#ff79c6
+palette = 6=#00b5dc
+palette = 7=#cdd0dd
+palette = 8=#7a86ad
+palette = 9=#ff5555
+palette = 10=#69ff94
+palette = 11=#ffffa5
+palette = 12=#d6acff
+palette = 13=#ff92df
+palette = 14=#a4ffff
+palette = 15=#ffffff
+background = #1e1f29
+foreground = #cdd0dd
+cursor-color = #cdd0dd
+selection-background = #44475a
+selection-foreground = #cdd0dd

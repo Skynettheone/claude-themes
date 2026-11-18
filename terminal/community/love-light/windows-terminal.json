@@ -1,0 +1,23 @@
+{
+  "name": "Love Light",
+  "background": "#f2efff",
+  "foreground": "#1f1731",
+  "cursorColor": "#144d5a",
+  "selectionBackground": "#d6d2e4",
+  "black": "#191227",
+  "brightBlack": "#140e1f",
+  "red": "#8b123c",
+  "brightRed": "#6f0e30",
+  "green": "#115133",
+  "brightGreen": "#0e4129",
+  "yellow": "#514610",
+  "brightYellow": "#41380d",
+  "blue": "#144d5a",
+  "brightBlue": "#103e48",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#124f46",
+  "brightCyan": "#0e3f38",
+  "white": "#b6b3bf",
+  "brightWhite": "#928f99"
+}

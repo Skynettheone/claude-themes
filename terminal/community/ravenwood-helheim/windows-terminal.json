@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Helheim",
+  "background": "#1c1c1c",
+  "foreground": "#c8c8c8",
+  "cursorColor": "#c8c8c8",
+  "selectionBackground": "#333333",
+  "black": "#262626",
+  "brightBlack": "#7a7a7a",
+  "red": "#9a7a7a",
+  "brightRed": "#9a7a7a",
+  "green": "#6a7a7a",
+  "brightGreen": "#6a7a7a",
+  "yellow": "#7a7a6a",
+  "brightYellow": "#7a7a6a",
+  "blue": "#6a6e7a",
+  "brightBlue": "#6a6e7a",
+  "purple": "#7a6a7a",
+  "brightPurple": "#7a6a7a",
+  "cyan": "#6a7a76",
+  "brightCyan": "#6a7a76",
+  "white": "#c8c8c8",
+  "brightWhite": "#c8c8c8"
+}

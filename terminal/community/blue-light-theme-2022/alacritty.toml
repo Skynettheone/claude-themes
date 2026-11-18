@@ -1,0 +1,32 @@
+# Blue Light Theme 2022
+[colors.primary]
+background = "#ffffff"
+foreground = "#9b9b9b"
+
+[colors.cursor]
+cursor = "#3cbaef"
+text = "#ffffff"
+
+[colors.selection]
+background = "#e2e8fb"
+text = "#9b9b9b"
+
+[colors.normal]
+black = "#012339"
+red = "#a56416"
+green = "#428226"
+yellow = "#a56416"
+blue = "#3778b7"
+magenta = "#b052a1"
+cyan = "#3778b7"
+white = "#f7f7f7"
+
+[colors.bright]
+black = "#9b9b9b"
+red = "#a56416"
+green = "#428226"
+yellow = "#a56416"
+blue = "#3778b7"
+magenta = "#b052a1"
+cyan = "#3778b7"
+white = "#f7f7f7"

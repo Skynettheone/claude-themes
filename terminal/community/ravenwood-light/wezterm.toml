@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3f4a45"
+background = "#f5f4ed"
+cursor_bg = "#3f4a45"
+cursor_border = "#3f4a45"
+cursor_fg = "#f5f4ed"
+selection_bg = "#e8e7de"
+selection_fg = "#3f4a45"
+ansi = ["#3f4a45", "#c92a2a", "#064e3b", "#92400e", "#2563eb", "#c026a3", "#0f766e", "#6b7566"]
+brights = ["#3f4a45", "#c92a2a", "#064e3b", "#92400e", "#2563eb", "#c026a3", "#0f766e", "#e8e7dc"]
+
+[metadata]
+name = "Ravenwood Light"

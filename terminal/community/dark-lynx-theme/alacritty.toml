@@ -1,0 +1,32 @@
+# Dark (Lynx Theme)
+[colors.primary]
+background = "#060806"
+foreground = "#c8dcd0"
+
+[colors.cursor]
+cursor = "#10b981"
+text = "#060806"
+
+[colors.selection]
+background = "#0a3b29"
+text = "#c8dcd0"
+
+[colors.normal]
+black = "#0a0c0a"
+red = "#ff5c6a"
+green = "#10b981"
+yellow = "#f5c842"
+blue = "#4db8ff"
+magenta = "#c870ff"
+cyan = "#00e8c8"
+white = "#c8dcd0"
+
+[colors.bright]
+black = "#3d5c48"
+red = "#ff7888"
+green = "#34d399"
+yellow = "#f5c842"
+blue = "#7de4ff"
+magenta = "#d4a5ff"
+cyan = "#4de5f0"
+white = "#e8f0ec"

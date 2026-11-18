@@ -1,0 +1,22 @@
+# apathy /// storm
+palette = 0=#2a3248
+palette = 1=#ff00af
+palette = 2=#d6eb7a
+palette = 3=#ffdb67
+palette = 4=#ac82ff
+palette = 5=#a696e9
+palette = 6=#80d3c4
+palette = 7=#d5d7de
+palette = 8=#394258
+palette = 9=#ff7f87
+palette = 10=#d7f2a6
+palette = 11=#ffe082
+palette = 12=#9ec3ff
+palette = 13=#dda4ff
+palette = 14=#a3eeff
+palette = 15=#ffffff
+background = #020304
+foreground = #626274
+cursor-color = #d0d1d5
+selection-background = #191e2e
+selection-foreground = #626274

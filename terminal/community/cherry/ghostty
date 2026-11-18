@@ -1,0 +1,22 @@
+# Cherry
+palette = 0=#43435a
+palette = 1=#ff568e
+palette = 2=#64de83
+palette = 3=#efff73
+palette = 4=#73a9ff
+palette = 5=#946ff7
+palette = 6=#62c6da
+palette = 7=#dedeef
+palette = 8=#53536b
+palette = 9=#ff69a2
+palette = 10=#73de8a
+palette = 11=#f3ff85
+palette = 12=#85b6ff
+palette = 13=#a481f7
+palette = 14=#71c2d9
+palette = 15=#ebebf0
+background = #1f1f2a
+foreground = #bdc3df
+cursor-color = #bdc3df
+selection-background = #4c2a3e
+selection-foreground = #bdc3df

@@ -1,0 +1,23 @@
+{
+  "name": "Adey Coder - Deep Dark",
+  "background": "#0a170a",
+  "foreground": "#81a281",
+  "cursorColor": "#7ed77e",
+  "selectionBackground": "#0e150e",
+  "black": "#363636",
+  "brightBlack": "#a3a3a3",
+  "red": "#ff7776",
+  "brightRed": "#ffa8a8",
+  "green": "#9bff9b",
+  "brightGreen": "#9eff9e",
+  "yellow": "#f0ff77",
+  "brightYellow": "#f5ff8a",
+  "blue": "#5060ff",
+  "brightBlue": "#94a9ff",
+  "purple": "#ff81f7",
+  "brightPurple": "#ffb1fa",
+  "cyan": "#89ffff",
+  "brightCyan": "#bdffff",
+  "white": "#ededed",
+  "brightWhite": "#ffffff"
+}

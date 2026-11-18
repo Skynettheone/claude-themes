@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#262335"
+cursor_bg = "#03edf9"
+cursor_border = "#03edf9"
+cursor_fg = "#262335"
+selection_bg = "#2a253d"
+selection_fg = "#ffffff"
+ansi = ["#171520", "#fc28a8", "#61e2ff", "#ffcc00", "#61e2ff", "#9963ff", "#61e2ff", "#ffffff"]
+brights = ["#45444d", "#fc28a8", "#61e2ff", "#ffcc00", "#61e2ff", "#9963ff", "#61e2ff", "#ffffff"]
+
+[metadata]
+name = "Synthwave Fluoromachine (Cursor/VS Code)"

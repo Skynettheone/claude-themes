@@ -1,0 +1,23 @@
+{
+  "name": "Rider Light",
+  "background": "#ffffff",
+  "foreground": "#202020",
+  "cursorColor": "#202020",
+  "selectionBackground": "#c7c7c7",
+  "black": "#1a1a1a",
+  "brightBlack": "#151515",
+  "red": "#d91400",
+  "brightRed": "#ae1000",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#826a00",
+  "brightYellow": "#685500",
+  "blue": "#0f54d6",
+  "brightBlue": "#0c43ab",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#418eb4",
+  "brightCyan": "#347290",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

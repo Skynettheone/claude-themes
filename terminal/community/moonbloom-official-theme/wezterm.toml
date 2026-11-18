@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1d2e8"
+background = "#1d1e27"
+cursor_bg = "#e1e2ed"
+cursor_border = "#e1e2ed"
+cursor_fg = "#1d1e27"
+selection_bg = "#554265"
+selection_fg = "#d1d2e8"
+ansi = ["#191a21", "#e66d75", "#93c591", "#d9b469", "#5a9bcf", "#bb83d8", "#4fa8b8", "#9b9bba"]
+brights = ["#8282a9", "#f17c88", "#a1d79f", "#e8c87e", "#6eb4e0", "#c993e9", "#68c7d6", "#e1e2ed"]
+
+[metadata]
+name = "Moonbloom Official Theme"

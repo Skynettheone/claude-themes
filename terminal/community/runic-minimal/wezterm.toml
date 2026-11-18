@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1d1d1"
+background = "#181a1b"
+cursor_bg = "#d1d1d1"
+cursor_border = "#d1d1d1"
+cursor_fg = "#181a1b"
+selection_bg = "#262829"
+selection_fg = "#d1d1d1"
+ansi = ["#000000", "#ff3b30", "#4cd964", "#ffcc00", "#0095ff", "#ff2d55", "#5ac8fa", "#ffffff"]
+brights = ["#686868", "#ff3b30", "#4cd964", "#ffcc00", "#0095ff", "#ff2d55", "#5ac8fa", "#ffffff"]
+
+[metadata]
+name = "Runic Minimal"

@@ -1,0 +1,32 @@
+# CommunicationBreakdown
+[colors.primary]
+background = "#fbfbfb"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#fbfbfb"
+
+[colors.selection]
+background = "#cccccc"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#bb1133"
+green = "#000000"
+yellow = "#000070"
+blue = "#323e34"
+magenta = "#c586c0"
+cyan = "#191f1a"
+white = "#bcbcbc"
+
+[colors.bright]
+black = "#000000"
+red = "#960e29"
+green = "#000000"
+yellow = "#00005a"
+blue = "#28322a"
+magenta = "#9e6b9a"
+cyan = "#141915"
+white = "#969696"

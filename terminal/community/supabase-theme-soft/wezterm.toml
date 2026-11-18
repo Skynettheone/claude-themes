@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f2f2f2"
+background = "#0d1f17"
+cursor_bg = "#f2f2f2"
+cursor_border = "#f2f2f2"
+cursor_fg = "#0d1f17"
+selection_bg = "#1c3a2d"
+selection_fg = "#f2f2f2"
+ansi = ["#0d1511", "#cc6f6b", "#4a9973", "#cbc661", "#a499d1", "#bb7f94", "#56b78b", "#f2f2f2"]
+brights = ["#717874", "#d88782", "#56b78b", "#d6d178", "#b7abe5", "#c791a5", "#72c6bf", "#ffffff"]
+
+[metadata]
+name = "Supabase Theme Soft"

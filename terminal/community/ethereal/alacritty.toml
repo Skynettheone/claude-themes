@@ -1,0 +1,32 @@
+# ethereal
+[colors.primary]
+background = "#100a1c"
+foreground = "#c5bdd6"
+
+[colors.cursor]
+cursor = "#cf88ff"
+text = "#100a1c"
+
+[colors.selection]
+background = "#362153"
+text = "#c5bdd6"
+
+[colors.normal]
+black = "#0a0612"
+red = "#f48771"
+green = "#88e0b3"
+yellow = "#e8b27e"
+blue = "#9dbaff"
+magenta = "#cf88ff"
+cyan = "#7dc8d4"
+white = "#c5bdd6"
+
+[colors.bright]
+black = "#5d4d75"
+red = "#ff9d8a"
+green = "#8edcb0"
+yellow = "#e0b27e"
+blue = "#b5cdff"
+magenta = "#e0a3ff"
+cyan = "#7ac5cf"
+white = "#d8d2e8"

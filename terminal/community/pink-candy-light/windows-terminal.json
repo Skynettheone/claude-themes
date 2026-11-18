@@ -1,0 +1,23 @@
+{
+  "name": "Pink Candy Light",
+  "background": "#fafbfc",
+  "foreground": "#565869",
+  "cursorColor": "#ff1277",
+  "selectionBackground": "#fbe3ee",
+  "black": "#fafbfc",
+  "brightBlack": "#8b8fa0",
+  "red": "#ff5c57",
+  "brightRed": "#db3839",
+  "green": "#2dae58",
+  "brightGreen": "#1e9347",
+  "yellow": "#c69613",
+  "brightYellow": "#a1790c",
+  "blue": "#09a1ed",
+  "brightBlue": "#1684c2",
+  "purple": "#c75af3",
+  "brightPurple": "#a853cb",
+  "cyan": "#27b0ac",
+  "brightCyan": "#288d8a",
+  "white": "#565869",
+  "brightWhite": "#343545"
+}

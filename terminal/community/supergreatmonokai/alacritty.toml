@@ -1,0 +1,32 @@
+# SuperGreatMonokai
+[colors.primary]
+background = "#121212"
+foreground = "#ececec"
+
+[colors.cursor]
+cursor = "#ececec"
+text = "#121212"
+
+[colors.selection]
+background = "#571552"
+text = "#ececec"
+
+[colors.normal]
+black = "#000000"
+red = "#ac1400"
+green = "#00a500"
+yellow = "#ffd700"
+blue = "#0050b2"
+magenta = "#b300b3"
+cyan = "#03a5b2"
+white = "#d3d3d3"
+
+[colors.bright]
+black = "#666666"
+red = "#ff0000"
+green = "#07d800"
+yellow = "#ffff00"
+blue = "#005aff"
+magenta = "#ff00ff"
+cyan = "#03e5e6"
+white = "#ffffff"

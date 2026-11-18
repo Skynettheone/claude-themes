@@ -1,0 +1,23 @@
+{
+  "name": "One Dark Pro Monokai Darker",
+  "background": "#121212",
+  "foreground": "#bbbbbb",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#3e4451",
+  "black": "#0b0b0b",
+  "brightBlack": "#3c3c3c",
+  "red": "#704040",
+  "brightRed": "#8d6666",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#407040",
+  "brightYellow": "#668d66",
+  "blue": "#181a1f",
+  "brightBlue": "#46484c",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#467258",
+  "brightCyan": "#6b8e79",
+  "white": "#bbbbbb",
+  "brightWhite": "#c9c9c9"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Roveliese Warm",
+  "background": "#1b1516",
+  "foreground": "#ead9cf",
+  "cursorColor": "#d59a72",
+  "selectionBackground": "#66535a",
+  "black": "#1c1516",
+  "brightBlack": "#72606a",
+  "red": "#d07b88",
+  "brightRed": "#f07b93",
+  "green": "#b0cc78",
+  "brightGreen": "#8ccf8a",
+  "yellow": "#edc66d",
+  "brightYellow": "#e6c981",
+  "blue": "#8abfff",
+  "brightBlue": "#78a8f3",
+  "purple": "#e89bc8",
+  "brightPurple": "#f0a9d8",
+  "cyan": "#d59a72",
+  "brightCyan": "#6ccfc5",
+  "white": "#ead9cf",
+  "brightWhite": "#dfd0c9"
+}

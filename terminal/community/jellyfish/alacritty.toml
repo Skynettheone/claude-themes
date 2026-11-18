@@ -1,0 +1,32 @@
+# JellyFish
+[colors.primary]
+background = "#00002c"
+foreground = "#ff92a5"
+
+[colors.cursor]
+cursor = "#00f7ff"
+text = "#00002c"
+
+[colors.selection]
+background = "#334261"
+text = "#ff92a5"
+
+[colors.normal]
+black = "#00001a"
+red = "#ff0000"
+green = "#00ff22"
+yellow = "#de9106"
+blue = "#00d9ff"
+magenta = "#c586c0"
+cyan = "#00ec90"
+white = "#ffffff"
+
+[colors.bright]
+black = "#333348"
+red = "#ff3333"
+green = "#33ff4e"
+yellow = "#e5a738"
+blue = "#33e1ff"
+magenta = "#d19ecd"
+cyan = "#33f0a6"
+white = "#ffffff"

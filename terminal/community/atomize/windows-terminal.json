@@ -1,0 +1,23 @@
+{
+  "name": "Atomize",
+  "background": "#282c34",
+  "foreground": "#abb2bf",
+  "cursorColor": "#528bff",
+  "selectionBackground": "#3f4554",
+  "black": "#181a1f",
+  "brightBlack": "#46484c",
+  "red": "#ff6347",
+  "brightRed": "#ff826c",
+  "green": "#43d08a",
+  "brightGreen": "#69d9a1",
+  "yellow": "#e0c285",
+  "brightYellow": "#e6ce9d",
+  "blue": "#6494ed",
+  "brightBlue": "#83a9f1",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#54b2bc",
+  "brightCyan": "#76c1c9",
+  "white": "#abb2bf",
+  "brightWhite": "#bcc1cc"
+}

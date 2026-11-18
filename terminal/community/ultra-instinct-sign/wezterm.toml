@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dce0e5"
+background = "#0d1017"
+cursor_bg = "#00e5ff"
+cursor_border = "#00e5ff"
+cursor_fg = "#0d1017"
+selection_bg = "#161e42"
+selection_fg = "#dce0e5"
+ansi = ["#0d1017", "#ff3366", "#00ff99", "#ffcb6b", "#3d5afe", "#aa00ff", "#00e5ff", "#dce0e5"]
+brights = ["#606080", "#ff6688", "#66ffaa", "#ffe082", "#82b1ff", "#ea80fc", "#80f0ff", "#ffffff"]
+
+[metadata]
+name = "Ultra Instinct Sign"

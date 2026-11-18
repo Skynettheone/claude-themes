@@ -1,0 +1,23 @@
+{
+  "name": "Just Black",
+  "background": "#000000",
+  "foreground": "#8f93a2",
+  "cursorColor": "#ffcb6b",
+  "selectionBackground": "#232738",
+  "black": "#000000",
+  "brightBlack": "#464b5d",
+  "red": "#ff5370",
+  "brightRed": "#ff5370",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#bb77ff",
+  "brightPurple": "#bb77ff",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "SeeSharp Theme - Tailwind",
+  "background": "#1e293b",
+  "foreground": "#f8fafc",
+  "cursorColor": "#49f249",
+  "selectionBackground": "#545d6b",
+  "black": "#14151a",
+  "brightBlack": "#3b4149",
+  "red": "#f22468",
+  "brightRed": "#f22468",
+  "green": "#49f249",
+  "brightGreen": "#49f249",
+  "yellow": "#ffff60",
+  "brightYellow": "#f2ff00",
+  "blue": "#0078d4",
+  "brightBlue": "#4083ff",
+  "purple": "#b973ff",
+  "brightPurple": "#ff66cc",
+  "cyan": "#36d0ff",
+  "brightCyan": "#45daff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cab294"
+background = "#221507"
+cursor_bg = "#f64d20"
+cursor_border = "#f64d20"
+cursor_fg = "#221507"
+selection_bg = "#51391e"
+selection_fg = "#cab294"
+ansi = ["#221507", "#f64d20", "#b6bb6b", "#d39a2f", "#6ca1bc", "#c36fd3", "#7eb3a0", "#cab294"]
+brights = ["#7a614b", "#e7777b", "#d2d977", "#f2bc23", "#88a2b0", "#d898cc", "#a0bcb1", "#ffdca5"]
+
+[metadata]
+name = "Retroscope Amber"

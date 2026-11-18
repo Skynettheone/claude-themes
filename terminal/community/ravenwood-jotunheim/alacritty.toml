@@ -1,0 +1,32 @@
+# Ravenwood Jotunheim
+[colors.primary]
+background = "#10242c"
+foreground = "#d8e8f0"
+
+[colors.cursor]
+cursor = "#d8e8f0"
+text = "#10242c"
+
+[colors.selection]
+background = "#223b47"
+text = "#d8e8f0"
+
+[colors.normal]
+black = "#182e38"
+red = "#a06a7a"
+green = "#5a9a7a"
+yellow = "#8a9060"
+blue = "#5a8ac0"
+magenta = "#7a7aaa"
+cyan = "#5a9aaa"
+white = "#d8e8f0"
+
+[colors.bright]
+black = "#608098"
+red = "#a06a7a"
+green = "#5a9a7a"
+yellow = "#8a9060"
+blue = "#5a8ac0"
+magenta = "#7a7aaa"
+cyan = "#5a9aaa"
+white = "#d8e8f0"

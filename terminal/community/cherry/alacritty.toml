@@ -1,0 +1,32 @@
+# Cherry
+[colors.primary]
+background = "#1f1f2a"
+foreground = "#bdc3df"
+
+[colors.cursor]
+cursor = "#bdc3df"
+text = "#1f1f2a"
+
+[colors.selection]
+background = "#4c2a3e"
+text = "#bdc3df"
+
+[colors.normal]
+black = "#43435a"
+red = "#ff568e"
+green = "#64de83"
+yellow = "#efff73"
+blue = "#73a9ff"
+magenta = "#946ff7"
+cyan = "#62c6da"
+white = "#dedeef"
+
+[colors.bright]
+black = "#53536b"
+red = "#ff69a2"
+green = "#73de8a"
+yellow = "#f3ff85"
+blue = "#85b6ff"
+magenta = "#a481f7"
+cyan = "#71c2d9"
+white = "#ebebf0"

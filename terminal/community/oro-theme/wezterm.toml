@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#161616"
+cursor_bg = "#dddddd"
+cursor_border = "#dddddd"
+cursor_fg = "#161616"
+selection_bg = "#283840"
+selection_fg = "#dddddd"
+ansi = ["#0d0d0d", "#e04444", "#63dbc1", "#e0cd78", "#70c2e7", "#c586c0", "#6aced4", "#dddddd"]
+brights = ["#3d3d3d", "#e66969", "#82e2cd", "#e6d793", "#8dceec", "#d19ecd", "#88d8dd", "#e4e4e4"]
+
+[metadata]
+name = "Oro Theme"

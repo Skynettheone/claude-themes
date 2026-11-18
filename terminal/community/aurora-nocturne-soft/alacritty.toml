@@ -1,0 +1,32 @@
+# Aurora Nocturne Soft
+[colors.primary]
+background = "#141829"
+foreground = "#d4e4f7"
+
+[colors.cursor]
+cursor = "#d4e4f7"
+text = "#141829"
+
+[colors.selection]
+background = "#11303b"
+text = "#d4e4f7"
+
+[colors.normal]
+black = "#0f1421"
+red = "#c45a96"
+green = "#00d4b8"
+yellow = "#e8f0ff"
+blue = "#4a9bd1"
+magenta = "#7a25d1"
+cyan = "#00d4b8"
+white = "#d4e4f7"
+
+[colors.bright]
+black = "#6b7a9f"
+red = "#e66bb5"
+green = "#40e6c7"
+yellow = "#f0f6ff"
+blue = "#6bb8e0"
+magenta = "#9a4de8"
+cyan = "#6bb8e0"
+white = "#f8f8ff"

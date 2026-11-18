@@ -1,0 +1,23 @@
+{
+  "name": "Ship at Sea",
+  "background": "#070707",
+  "foreground": "#eaeaea",
+  "cursorColor": "#eaeaea",
+  "selectionBackground": "#604127",
+  "black": "#231e1a",
+  "brightBlack": "#6e625a",
+  "red": "#e64528",
+  "brightRed": "#e64528",
+  "green": "#f5b56a",
+  "brightGreen": "#f5b56a",
+  "yellow": "#f07e1b",
+  "brightYellow": "#f07e1b",
+  "blue": "#d0a46c",
+  "brightBlue": "#d0a46c",
+  "purple": "#f28e43",
+  "brightPurple": "#f28e43",
+  "cyan": "#bfafa4",
+  "brightCyan": "#bfafa4",
+  "white": "#eaeaea",
+  "brightWhite": "#eaeaea"
+}

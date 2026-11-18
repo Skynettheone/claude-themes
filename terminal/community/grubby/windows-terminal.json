@@ -1,0 +1,23 @@
+{
+  "name": "Grubby",
+  "background": "#282828",
+  "foreground": "#d5c4a1",
+  "cursorColor": "#d5c4a1",
+  "selectionBackground": "#174750",
+  "black": "#080808",
+  "brightBlack": "#080808",
+  "red": "#fb4934",
+  "brightRed": "#fb4934",
+  "green": "#b8bb26",
+  "brightGreen": "#b8bb26",
+  "yellow": "#fabd2f",
+  "brightYellow": "#fabd2f",
+  "blue": "#83a598",
+  "brightBlue": "#83a598",
+  "purple": "#d3869b",
+  "brightPurple": "#d3869b",
+  "cyan": "#81ae70",
+  "brightCyan": "#81ae70",
+  "white": "#f9f5d7",
+  "brightWhite": "#f9f5d7"
+}

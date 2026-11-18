@@ -1,0 +1,23 @@
+{
+  "name": "Darcula Stormy",
+  "background": "#232525",
+  "foreground": "#a9b7c6",
+  "cursorColor": "#a9b7c6",
+  "selectionBackground": "#444a4d",
+  "black": "#151616",
+  "brightBlack": "#444545",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#cc666e",
+  "brightGreen": "#d6858b",
+  "yellow": "#719dbe",
+  "brightYellow": "#8db1cb",
+  "blue": "#555555",
+  "brightBlue": "#777777",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#905e62",
+  "brightCyan": "#a67e81",
+  "white": "#a9b7c6",
+  "brightWhite": "#bac5d1"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8b7a8"
+background = "#12100e"
+cursor_bg = "#ff7445"
+cursor_border = "#ff7445"
+cursor_fg = "#12100e"
+selection_bg = "#433528"
+selection_fg = "#c8b7a8"
+ansi = ["#12100e", "#ff7445", "#c1c673", "#d29834", "#80a3c1", "#bd83ff", "#89aea3", "#c8b7a8"]
+brights = ["#8d7a6d", "#f58288", "#cfd779", "#f1c13c", "#91a1af", "#c79dd7", "#a5b6b1", "#ffcc9e"]
+
+[metadata]
+name = "Retroscope High Contrast"

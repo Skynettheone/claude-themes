@@ -1,0 +1,23 @@
+{
+  "name": "Kiro (Lynx Theme)",
+  "background": "#0e0c14",
+  "foreground": "#e8e3f0",
+  "cursorColor": "#a78bfa",
+  "selectionBackground": "#55477e",
+  "black": "#1a1625",
+  "brightBlack": "#564d66",
+  "red": "#e05868",
+  "brightRed": "#f08090",
+  "green": "#5dba78",
+  "brightGreen": "#7dd895",
+  "yellow": "#d8b040",
+  "brightYellow": "#f0d060",
+  "blue": "#c4a8ff",
+  "brightBlue": "#6ec8f5",
+  "purple": "#b888f0",
+  "brightPurple": "#d4a0ff",
+  "cyan": "#2ab8c8",
+  "brightCyan": "#40d4e0",
+  "white": "#c8c0d8",
+  "brightWhite": "#f0ecff"
+}

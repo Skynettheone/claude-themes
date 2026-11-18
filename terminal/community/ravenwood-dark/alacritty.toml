@@ -1,0 +1,32 @@
+# Ravenwood Dark
+[colors.primary]
+background = "#222822"
+foreground = "#e8d5b7"
+
+[colors.cursor]
+cursor = "#e8d5b7"
+text = "#222822"
+
+[colors.selection]
+background = "#404e42"
+text = "#e8d5b7"
+
+[colors.normal]
+black = "#2d3830"
+red = "#e67e80"
+green = "#4ade80"
+yellow = "#fbbf24"
+blue = "#22d3ee"
+magenta = "#f472b6"
+cyan = "#34d399"
+white = "#e8d5b7"
+
+[colors.bright]
+black = "#859289"
+red = "#e67e80"
+green = "#4ade80"
+yellow = "#fbbf24"
+blue = "#22d3ee"
+magenta = "#f472b6"
+cyan = "#34d399"
+white = "#e8d5b7"

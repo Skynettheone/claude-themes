@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0bfeb"
+background = "#151515"
+cursor_bg = "#fbcaff"
+cursor_border = "#fbcaff"
+cursor_fg = "#151515"
+selection_bg = "#433a51"
+selection_fg = "#d0bfeb"
+ansi = ["#073642", "#ba2c2a", "#007d4c", "#b98d04", "#268bd2", "#d33682", "#2aa198", "#eee8d5"]
+brights = ["#002b36", "#d54f17", "#8c5dd9", "#561bb6", "#665189", "#6c71c4", "#93a1a1", "#fdf6e3"]
+
+[metadata]
+name = "Grape Glass"

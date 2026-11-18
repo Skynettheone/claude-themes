@@ -1,0 +1,23 @@
+{
+  "name": "ini Dark",
+  "background": "#171717",
+  "foreground": "#e5e5e5",
+  "cursorColor": "#fafafa",
+  "selectionBackground": "#383838",
+  "black": "#262626",
+  "brightBlack": "#525252",
+  "red": "#f87171",
+  "brightRed": "#f87171",
+  "green": "#34d399",
+  "brightGreen": "#34d399",
+  "yellow": "#fbbf24",
+  "brightYellow": "#fbbf24",
+  "blue": "#fafafa",
+  "brightBlue": "#fafafa",
+  "purple": "#262626",
+  "brightPurple": "#262626",
+  "cyan": "#38bdf8",
+  "brightCyan": "#38bdf8",
+  "white": "#e5e5e5",
+  "brightWhite": "#e5e5e5"
+}

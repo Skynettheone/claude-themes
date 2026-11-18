@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e1dd"
+background = "#13062b"
+cursor_bg = "#e0e1dd"
+cursor_border = "#e0e1dd"
+cursor_fg = "#13062b"
+selection_bg = "#261447"
+selection_fg = "#e0e1dd"
+ansi = ["#0b041a", "#f14c4c", "#73c991", "#cca700", "#261447", "#c586c0", "#4c6e6c", "#e0e1dd"]
+brights = ["#3c3648", "#f47070", "#8fd4a7", "#d6b933", "#51436c", "#d19ecd", "#708b89", "#e6e7e4"]
+
+[metadata]
+name = "90s Anime"

@@ -1,0 +1,22 @@
+# Everforest Night Light Soft
+palette = 0=#ece7d2
+palette = 1=#ad3b4a
+palette = 2=#47661b
+palette = 3=#8c5a00
+palette = 4=#2e7099
+palette = 5=#8f537f
+palette = 6=#2c7459
+palette = 7=#4f5b62
+palette = 8=#566054
+palette = 9=#ad3b4a
+palette = 10=#47661b
+palette = 11=#8c5a00
+palette = 12=#2e7099
+palette = 13=#8f537f
+palette = 14=#2c7459
+palette = 15=#4f5b62
+background = #fff9e8
+foreground = #4f5b62
+cursor-color = #4f5b62
+selection-background = #e2dbc4
+selection-foreground = #4f5b62

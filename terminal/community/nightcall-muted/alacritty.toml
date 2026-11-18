@@ -1,0 +1,32 @@
+# Nightcall Muted
+[colors.primary]
+background = "#27283f"
+foreground = "#e3d5fb"
+
+[colors.cursor]
+cursor = "#e3d5fb"
+text = "#27283f"
+
+[colors.selection]
+background = "#976e94"
+text = "#e3d5fb"
+
+[colors.normal]
+black = "#3f3f64"
+red = "#f77fa7"
+green = "#40e88d"
+yellow = "#ffd230"
+blue = "#8faafb"
+magenta = "#eba7f9"
+cyan = "#2adff8"
+white = "#b0b0cc"
+
+[colors.bright]
+black = "#5e5e97"
+red = "#faafc9"
+green = "#9af5bc"
+yellow = "#feea96"
+blue = "#b3c6f7"
+magenta = "#efbafa"
+cyan = "#7beffd"
+white = "#e2e2ec"

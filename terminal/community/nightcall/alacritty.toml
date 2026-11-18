@@ -1,0 +1,32 @@
+# Nightcall
+[colors.primary]
+background = "#1c1d2d"
+foreground = "#d9c6fa"
+
+[colors.cursor]
+cursor = "#d9c6fa"
+text = "#1c1d2d"
+
+[colors.selection]
+background = "#906286"
+text = "#d9c6fa"
+
+[colors.normal]
+black = "#2f2f4b"
+red = "#f56c9a"
+green = "#40e88d"
+yellow = "#ffc618"
+blue = "#8faafb"
+magenta = "#ecaef9"
+cyan = "#2adff8"
+white = "#b0b0cc"
+
+[colors.bright]
+black = "#4f4f7d"
+red = "#f9a5c2"
+green = "#7bf1a8"
+yellow = "#fee685"
+blue = "#a0b7f6"
+magenta = "#eeb4fa"
+cyan = "#53eafd"
+white = "#e2e2ec"

@@ -1,0 +1,23 @@
+{
+  "name": "XD Theme",
+  "background": "#242938",
+  "foreground": "#bfc9d5",
+  "cursorColor": "#ff9900",
+  "selectionBackground": "#445872",
+  "black": "#242938",
+  "brightBlack": "#5e718a",
+  "red": "#ff5572",
+  "brightRed": "#f07178",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#fec355",
+  "brightYellow": "#ddd790",
+  "blue": "#82aaff",
+  "brightBlue": "#03a1ec",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#eeffff",
+  "brightWhite": "#ffffff"
+}

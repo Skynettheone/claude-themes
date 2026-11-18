@@ -1,0 +1,32 @@
+# Ravenwood Muspelheim
+[colors.primary]
+background = "#140e0a"
+foreground = "#e8c8a0"
+
+[colors.cursor]
+cursor = "#e8c8a0"
+text = "#140e0a"
+
+[colors.selection]
+background = "#2e201c"
+text = "#e8c8a0"
+
+[colors.normal]
+black = "#1e1612"
+red = "#e06040"
+green = "#5aaa5a"
+yellow = "#d0a030"
+blue = "#5a7a9a"
+magenta = "#a05a8a"
+cyan = "#5a9a8a"
+white = "#e8c8a0"
+
+[colors.bright]
+black = "#7a6e6a"
+red = "#e06040"
+green = "#5aaa5a"
+yellow = "#d0a030"
+blue = "#5a7a9a"
+magenta = "#a05a8a"
+cyan = "#5a9a8a"
+white = "#e8c8a0"

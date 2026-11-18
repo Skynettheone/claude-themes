@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bcbec4"
+background = "#191a1c"
+cursor_bg = "#ced0d6"
+cursor_border = "#ced0d6"
+cursor_fg = "#191a1c"
+selection_bg = "#373b39"
+selection_fg = "#bcbec4"
+ansi = ["#191a1c", "#f75464", "#6aab73", "#e0bb65", "#56a8f5", "#c77dbb", "#2aacb8", "#bcbec4"]
+brights = ["#6f737a", "#fa6675", "#73bd79", "#f2c55c", "#70aeff", "#cf84cf", "#42c3d4", "#ced0d6"]
+
+[metadata]
+name = "Islands Dark"

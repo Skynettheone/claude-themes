@@ -1,0 +1,32 @@
+# Ultra Instinct Sign
+[colors.primary]
+background = "#0d1017"
+foreground = "#dce0e5"
+
+[colors.cursor]
+cursor = "#00e5ff"
+text = "#0d1017"
+
+[colors.selection]
+background = "#161e42"
+text = "#dce0e5"
+
+[colors.normal]
+black = "#0d1017"
+red = "#ff3366"
+green = "#00ff99"
+yellow = "#ffcb6b"
+blue = "#3d5afe"
+magenta = "#aa00ff"
+cyan = "#00e5ff"
+white = "#dce0e5"
+
+[colors.bright]
+black = "#606080"
+red = "#ff6688"
+green = "#66ffaa"
+yellow = "#ffe082"
+blue = "#82b1ff"
+magenta = "#ea80fc"
+cyan = "#80f0ff"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Lilac
+[colors.primary]
+background = "#000000"
+foreground = "#e0ceed"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#000000"
+
+[colors.selection]
+background = "#42225b"
+text = "#e0ceed"
+
+[colors.normal]
+black = "#151217"
+red = "#ba0e2e"
+green = "#a29dfa"
+yellow = "#b657ff"
+blue = "#f5b0ef"
+magenta = "#8e6da6"
+cyan = "#8e69c9"
+white = "#ece1f4"
+
+[colors.bright]
+black = "#3b3442"
+red = "#f03e5f"
+green = "#fefeff"
+yellow = "#e2bdff"
+blue = "#ffffff"
+magenta = "#bfaccd"
+cyan = "#c7b4e4"
+white = "#ffffff"

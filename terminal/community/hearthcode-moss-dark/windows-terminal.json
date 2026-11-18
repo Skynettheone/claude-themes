@@ -1,0 +1,23 @@
+{
+  "name": "HearthCode Moss Dark",
+  "background": "#1b1d1a",
+  "foreground": "#d2bea2",
+  "cursorColor": "#8bb49e",
+  "selectionBackground": "#3b321b",
+  "black": "#1d201f",
+  "brightBlack": "#675d52",
+  "red": "#e06c5e",
+  "brightRed": "#ee8376",
+  "green": "#9fb86f",
+  "brightGreen": "#b6c97f",
+  "yellow": "#d2ab61",
+  "brightYellow": "#deba72",
+  "blue": "#79a89f",
+  "brightBlue": "#92bbb1",
+  "purple": "#ca8ea5",
+  "brightPurple": "#dc9fb2",
+  "cyan": "#8fb686",
+  "brightCyan": "#9bc099",
+  "white": "#d6c3a3",
+  "brightWhite": "#f1e6d4"
+}

@@ -1,0 +1,32 @@
+# Liquid (Lynx Theme)
+[colors.primary]
+background = "#0c1018"
+foreground = "#c0caf5"
+
+[colors.cursor]
+cursor = "#7aa2f7"
+text = "#0c1018"
+
+[colors.selection]
+background = "#1d273b"
+text = "#c0caf5"
+
+[colors.normal]
+black = "#1a2535"
+red = "#f7768e"
+green = "#73daca"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#86e1cb"
+white = "#c8d8e8"
+
+[colors.bright]
+black = "#3a5570"
+red = "#f7768e"
+green = "#73daca"
+yellow = "#e0af68"
+blue = "#48d8ff"
+magenta = "#bb9af7"
+cyan = "#44f0d8"
+white = "#e8f2fc"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4c4b4e"
+background = "#fdfdfe"
+cursor_bg = "#4c4b4e"
+cursor_border = "#4c4b4e"
+cursor_fg = "#fdfdfe"
+selection_bg = "#f9eab2"
+selection_fg = "#4c4b4e"
+ansi = ["#4c4b4e", "#c06159", "#667e44", "#b39119", "#527b98", "#806f9b", "#468173", "#9c96a2"]
+brights = ["#78737d", "#d67e76", "#9bae7e", "#e4c158", "#80a4be", "#ac9bc5", "#5f9b8d", "#b8b1be"]
+
+[metadata]
+name = "Squirrelsong Light"

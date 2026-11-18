@@ -1,0 +1,32 @@
+# Sunset Gradient Soft
+[colors.primary]
+background = "#2a1836"
+foreground = "#f5ede0"
+
+[colors.cursor]
+cursor = "#f5ede0"
+text = "#2a1836"
+
+[colors.selection]
+background = "#46223b"
+text = "#f5ede0"
+
+[colors.normal]
+black = "#1a0f1f"
+red = "#e85a5a"
+green = "#5ca85c"
+yellow = "#e89626"
+blue = "#3a94e5"
+magenta = "#9a42ac"
+cyan = "#24b6ca"
+white = "#f5ede0"
+
+[colors.bright]
+black = "#4a2c5a"
+red = "#f07a70"
+green = "#71b774"
+yellow = "#f0bb02"
+blue = "#54a4e6"
+magenta = "#be83c8"
+cyan = "#3dc0d1"
+white = "#ffffff"

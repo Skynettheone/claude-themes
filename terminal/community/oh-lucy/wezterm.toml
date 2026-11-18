@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d7d7d7"
+background = "#292c38"
+cursor_bg = "#d7d7d7"
+cursor_border = "#d7d7d7"
+cursor_fg = "#292c38"
+selection_bg = "#3c3f47"
+selection_fg = "#d7d7d7"
+ansi = ["#292c38", "#fb7da7", "#76c5a4", "#e3cf65", "#fdad5d", "#af98e6", "#51c7da", "#d7d7d7"]
+brights = ["#5e6173", "#fb7da7", "#76c5a4", "#e3cf65", "#fdad5d", "#af98e6", "#51c7da", "#d7d7d7"]
+
+[metadata]
+name = "oh-lucy"

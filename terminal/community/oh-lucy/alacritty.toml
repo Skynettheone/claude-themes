@@ -1,0 +1,32 @@
+# oh-lucy
+[colors.primary]
+background = "#292c38"
+foreground = "#d7d7d7"
+
+[colors.cursor]
+cursor = "#d7d7d7"
+text = "#292c38"
+
+[colors.selection]
+background = "#3c3f47"
+text = "#d7d7d7"
+
+[colors.normal]
+black = "#292c38"
+red = "#fb7da7"
+green = "#76c5a4"
+yellow = "#e3cf65"
+blue = "#fdad5d"
+magenta = "#af98e6"
+cyan = "#51c7da"
+white = "#d7d7d7"
+
+[colors.bright]
+black = "#5e6173"
+red = "#fb7da7"
+green = "#76c5a4"
+yellow = "#e3cf65"
+blue = "#fdad5d"
+magenta = "#af98e6"
+cyan = "#51c7da"
+white = "#d7d7d7"

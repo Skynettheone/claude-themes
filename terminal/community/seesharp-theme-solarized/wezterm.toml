@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#05222a"
+cursor_bg = "#2fde73"
+cursor_border = "#2fde73"
+cursor_fg = "#05222a"
+selection_bg = "#44595f"
+selection_fg = "#ffffff"
+ansi = ["#14151a", "#f22468", "#49f249", "#ffff00", "#0078d4", "#b973ff", "#59d0ff", "#d7dae0"]
+brights = ["#5c6673", "#f22468", "#49f249", "#f8ff7b", "#2370ff", "#ff66cc", "#5de9ff", "#f0f1f2"]
+
+[metadata]
+name = "SeeSharp Theme - Solarized"

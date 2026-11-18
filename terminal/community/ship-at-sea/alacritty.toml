@@ -1,0 +1,32 @@
+# Ship at Sea
+[colors.primary]
+background = "#070707"
+foreground = "#eaeaea"
+
+[colors.cursor]
+cursor = "#eaeaea"
+text = "#070707"
+
+[colors.selection]
+background = "#604127"
+text = "#eaeaea"
+
+[colors.normal]
+black = "#231e1a"
+red = "#e64528"
+green = "#f5b56a"
+yellow = "#f07e1b"
+blue = "#d0a46c"
+magenta = "#f28e43"
+cyan = "#bfafa4"
+white = "#eaeaea"
+
+[colors.bright]
+black = "#6e625a"
+red = "#e64528"
+green = "#f5b56a"
+yellow = "#f07e1b"
+blue = "#d0a46c"
+magenta = "#f28e43"
+cyan = "#bfafa4"
+white = "#eaeaea"

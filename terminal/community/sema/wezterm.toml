@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6d6d6"
+background = "#0f0f0f"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0f0f0f"
+selection_bg = "#424242"
+selection_fg = "#d6d6d6"
+ansi = ["#222222", "#f7a597", "#cfe8b7", "#e1e0c8", "#75caf2", "#f1d6dd", "#dbdcf3", "#d6d6d6"]
+brights = ["#949494", "#f7a597", "#d7e3cd", "#e1e0c8", "#cce1f1", "#f1d6dd", "#dbdcf3", "#ffffff"]
+
+[metadata]
+name = "sema"

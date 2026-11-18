@@ -1,0 +1,32 @@
+# Orange Flavor (Light)
+[colors.primary]
+background = "#f0e8eb"
+foreground = "#051014"
+
+[colors.cursor]
+cursor = "#f47c20"
+text = "#f0e8eb"
+
+[colors.selection]
+background = "#f4c9be"
+text = "#051014"
+
+[colors.normal]
+black = "#051014"
+red = "#7c3626"
+green = "#2a7f7f"
+yellow = "#f47c20"
+blue = "#2a7f7f"
+magenta = "#7c3626"
+cyan = "#2a7f7f"
+white = "#f8f4f9"
+
+[colors.bright]
+black = "#7c3626"
+red = "#f47c20"
+green = "#2a7f7f"
+yellow = "#f8f4f9"
+blue = "#7c3626"
+magenta = "#f47c20"
+cyan = "#2a7f7f"
+white = "#f8f4f9"

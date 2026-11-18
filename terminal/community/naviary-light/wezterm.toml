@@ -1,0 +1,13 @@
+[colors]
+foreground = "#24292f"
+background = "#ffffff"
+cursor_bg = "#247b80"
+cursor_border = "#247b80"
+cursor_fg = "#ffffff"
+selection_bg = "#f4cfb4"
+selection_fg = "#24292f"
+ansi = ["#24292f", "#c83232", "#337b5d", "#806600", "#2f6fad", "#8b5aa5", "#247b80", "#57606a"]
+brights = ["#6e7781", "#c83737", "#2f7658", "#9a6400", "#2f6fd4", "#7d4fa3", "#23737a", "#24292f"]
+
+[metadata]
+name = "Naviary Light"

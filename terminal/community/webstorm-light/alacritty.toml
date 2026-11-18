@@ -1,0 +1,32 @@
+# WebStorm Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#ffffff"
+
+[colors.selection]
+background = "#a6d2ff"
+text = "#000000"
+
+[colors.normal]
+black = "#060606"
+red = "#f14c4c"
+green = "#0a7700"
+yellow = "#0032a0"
+blue = "#315fbd"
+magenta = "#c586c0"
+cyan = "#1e6b5e"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#050505"
+red = "#c13d3d"
+green = "#085f00"
+yellow = "#002880"
+blue = "#274c97"
+magenta = "#9e6b9a"
+cyan = "#18564b"
+white = "#999999"

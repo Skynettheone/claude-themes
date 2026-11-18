@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Yellow Dark",
+  "background": "#2a2018",
+  "foreground": "#f8f4e8",
+  "cursorColor": "#ffe680",
+  "selectionBackground": "#554531",
+  "black": "#2a2018",
+  "brightBlack": "#7a6850",
+  "red": "#f65a5a",
+  "brightRed": "#ff7b7b",
+  "green": "#a8b878",
+  "brightGreen": "#c8d898",
+  "yellow": "#ffe680",
+  "brightYellow": "#ffe8a0",
+  "blue": "#8b8ec8",
+  "brightBlue": "#a8b0e8",
+  "purple": "#735e7a",
+  "brightPurple": "#a88ec8",
+  "cyan": "#7ab8b0",
+  "brightCyan": "#a8d8d0",
+  "white": "#e8dcce",
+  "brightWhite": "#ffe680"
+}

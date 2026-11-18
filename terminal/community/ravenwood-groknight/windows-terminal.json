@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood GrokNight",
+  "background": "#0a0a0a",
+  "foreground": "#e1e1e1",
+  "cursorColor": "#e1e1e1",
+  "selectionBackground": "#282828",
+  "black": "#1c1c1c",
+  "brightBlack": "#9a9a9a",
+  "red": "#f7768e",
+  "brightRed": "#f7768e",
+  "green": "#9ece6a",
+  "brightGreen": "#9ece6a",
+  "yellow": "#e0af68",
+  "brightYellow": "#e0af68",
+  "blue": "#7aa2f7",
+  "brightBlue": "#7aa2f7",
+  "purple": "#b4a7d6",
+  "brightPurple": "#b4a7d6",
+  "cyan": "#34d399",
+  "brightCyan": "#34d399",
+  "white": "#e1e1e1",
+  "brightWhite": "#e1e1e1"
+}

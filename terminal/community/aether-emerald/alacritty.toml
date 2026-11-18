@@ -1,0 +1,32 @@
+# Aether Emerald
+[colors.primary]
+background = "#06120f"
+foreground = "#a7f3d0"
+
+[colors.cursor]
+cursor = "#34d399"
+text = "#06120f"
+
+[colors.selection]
+background = "#1a4736"
+text = "#a7f3d0"
+
+[colors.normal]
+black = "#081a15"
+red = "#f4888c"
+green = "#34d399"
+yellow = "#f0c96a"
+blue = "#5ac8e6"
+magenta = "#c9a9f0"
+cyan = "#7fe0c6"
+white = "#93c6b1"
+
+[colors.bright]
+black = "#3a5f54"
+red = "#f7a5a8"
+green = "#6ee7b7"
+yellow = "#f7d98a"
+blue = "#8dd6ef"
+magenta = "#dbc0f7"
+cyan = "#a3ecd8"
+white = "#e9f3ed"

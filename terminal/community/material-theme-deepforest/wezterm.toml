@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c2edd3"
+background = "#141f1d"
+cursor_bg = "#ffcb6b"
+cursor_border = "#ffcb6b"
+cursor_fg = "#141f1d"
+selection_bg = "#314e3c"
+selection_fg = "#c2edd3"
+ansi = ["#000000", "#f07178", "#c3e88d", "#ffcb6b", "#6fa0de", "#a68dcd", "#74c9de", "#ffffff"]
+brights = ["#476352", "#f07178", "#c3e88d", "#ffcb6b", "#6fa0de", "#a68dcd", "#74c9de", "#ffffff"]
+
+[metadata]
+name = "Material Theme Deepforest"

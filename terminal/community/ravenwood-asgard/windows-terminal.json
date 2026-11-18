@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Asgard",
+  "background": "#2a1840",
+  "foreground": "#f0e6c5",
+  "cursorColor": "#f0e6c5",
+  "selectionBackground": "#453364",
+  "black": "#362450",
+  "brightBlack": "#9d8eb0",
+  "red": "#e67e80",
+  "brightRed": "#e67e80",
+  "green": "#7ecf8a",
+  "brightGreen": "#7ecf8a",
+  "yellow": "#f0c040",
+  "brightYellow": "#f0c040",
+  "blue": "#7ab0d4",
+  "brightBlue": "#7ab0d4",
+  "purple": "#c084d0",
+  "brightPurple": "#c084d0",
+  "cyan": "#6fc1b0",
+  "brightCyan": "#6fc1b0",
+  "white": "#f0e6c5",
+  "brightWhite": "#f0e6c5"
+}

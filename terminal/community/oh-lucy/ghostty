@@ -1,0 +1,22 @@
+# oh-lucy
+palette = 0=#292c38
+palette = 1=#fb7da7
+palette = 2=#76c5a4
+palette = 3=#e3cf65
+palette = 4=#fdad5d
+palette = 5=#af98e6
+palette = 6=#51c7da
+palette = 7=#d7d7d7
+palette = 8=#5e6173
+palette = 9=#fb7da7
+palette = 10=#76c5a4
+palette = 11=#e3cf65
+palette = 12=#fdad5d
+palette = 13=#af98e6
+palette = 14=#51c7da
+palette = 15=#d7d7d7
+background = #292c38
+foreground = #d7d7d7
+cursor-color = #d7d7d7
+selection-background = #3c3f47
+selection-foreground = #d7d7d7

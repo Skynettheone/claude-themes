@@ -1,0 +1,32 @@
+# Runic Minimal
+[colors.primary]
+background = "#181a1b"
+foreground = "#d1d1d1"
+
+[colors.cursor]
+cursor = "#d1d1d1"
+text = "#181a1b"
+
+[colors.selection]
+background = "#262829"
+text = "#d1d1d1"
+
+[colors.normal]
+black = "#000000"
+red = "#ff3b30"
+green = "#4cd964"
+yellow = "#ffcc00"
+blue = "#0095ff"
+magenta = "#ff2d55"
+cyan = "#5ac8fa"
+white = "#ffffff"
+
+[colors.bright]
+black = "#686868"
+red = "#ff3b30"
+green = "#4cd964"
+yellow = "#ffcc00"
+blue = "#0095ff"
+magenta = "#ff2d55"
+cyan = "#5ac8fa"
+white = "#ffffff"

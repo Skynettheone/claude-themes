@@ -1,0 +1,22 @@
+# Noel
+palette = 0=#2a3235
+palette = 1=#dc9e8f
+palette = 2=#8bb993
+palette = 3=#e7bea6
+palette = 4=#66b9d2
+palette = 5=#eeb9c1
+palette = 6=#b3dce2
+palette = 7=#deeef3
+palette = 8=#526b6f
+palette = 9=#dc9e8f
+palette = 10=#8bb993
+palette = 11=#e7bea6
+palette = 12=#66b9d2
+palette = 13=#eeb9c1
+palette = 14=#b3dce2
+palette = 15=#deeef3
+background = #2a3235
+foreground = #deeef3
+cursor-color = #deeef3
+selection-background = #3c494c
+selection-foreground = #deeef3

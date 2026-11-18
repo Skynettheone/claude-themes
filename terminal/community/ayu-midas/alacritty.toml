@@ -1,0 +1,32 @@
+# ayu MiDas
+[colors.primary]
+background = "#0d1017"
+foreground = "#bfbdb6"
+
+[colors.cursor]
+cursor = "#e6b450"
+text = "#0d1017"
+
+[colors.selection]
+background = "#1a3451"
+text = "#bfbdb6"
+
+[colors.normal]
+black = "#11151c"
+red = "#ea6c73"
+green = "#87d96c"
+yellow = "#f9af4f"
+blue = "#53bdfa"
+magenta = "#cda1fa"
+cyan = "#90e1c6"
+white = "#cccac2"
+
+[colors.bright]
+black = "#707a8c"
+red = "#f07178"
+green = "#aad94c"
+yellow = "#ffb454"
+blue = "#59c2ff"
+magenta = "#d2a6ff"
+cyan = "#95e6cb"
+white = "#ffffff"

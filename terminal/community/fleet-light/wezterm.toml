@@ -1,0 +1,13 @@
+[colors]
+foreground = "#333333"
+background = "#ffffff"
+cursor_bg = "#333333"
+cursor_border = "#333333"
+cursor_fg = "#ffffff"
+selection_bg = "#bbdefb"
+selection_fg = "#333333"
+ansi = ["#333333", "#d32f2f", "#388e3c", "#ff8f00", "#1976d2", "#8e24aa", "#0097a7", "#e0e0e0"]
+brights = ["#555555", "#c62828", "#97dc92", "#f57f17", "#1565c0", "#7b1fa2", "#00838f", "#f5f5f5"]
+
+[metadata]
+name = "Fleet Light"

@@ -1,0 +1,32 @@
+# Akari Dawn
+[colors.primary]
+background = "#e4ded6"
+foreground = "#1a1816"
+
+[colors.cursor]
+cursor = "#8a4530"
+text = "#e4ded6"
+
+[colors.selection]
+background = "#d7c5b1"
+text = "#1a1816"
+
+[colors.normal]
+black = "#1a1816"
+red = "#6a2828"
+green = "#3a5830"
+yellow = "#b07840"
+blue = "#304050"
+magenta = "#806080"
+cyan = "#305858"
+white = "#e4ded6"
+
+[colors.bright]
+black = "#514b45"
+red = "#3e1717"
+green = "#20301a"
+yellow = "#78522c"
+blue = "#131a20"
+magenta = "#543f54"
+cyan = "#152727"
+white = "#d0c5b7"

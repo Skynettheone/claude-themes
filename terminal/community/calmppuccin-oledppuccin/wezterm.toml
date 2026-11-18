@@ -1,0 +1,13 @@
+[colors]
+foreground = "#8c92a7"
+background = "#0b0b11"
+cursor_bg = "#a3aab9"
+cursor_border = "#a3aab9"
+cursor_fg = "#0b0b11"
+selection_bg = "#2b2c36"
+selection_fg = "#8c92a7"
+ansi = ["#333542", "#bd7087", "#85b480", "#bba981", "#708fc0", "#ad8ba4", "#78afa9", "#959baf"]
+brights = ["#31333f", "#c5738b", "#92c78c", "#c9b487", "#7598cc", "#bd94b2", "#81c0b9", "#a1a9c2"]
+
+[metadata]
+name = "Calmppuccin Oledppuccin"

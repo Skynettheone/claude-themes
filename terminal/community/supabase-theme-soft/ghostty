@@ -1,0 +1,22 @@
+# Supabase Theme Soft
+palette = 0=#0d1511
+palette = 1=#cc6f6b
+palette = 2=#4a9973
+palette = 3=#cbc661
+palette = 4=#a499d1
+palette = 5=#bb7f94
+palette = 6=#56b78b
+palette = 7=#f2f2f2
+palette = 8=#717874
+palette = 9=#d88782
+palette = 10=#56b78b
+palette = 11=#d6d178
+palette = 12=#b7abe5
+palette = 13=#c791a5
+palette = 14=#72c6bf
+palette = 15=#ffffff
+background = #0d1f17
+foreground = #f2f2f2
+cursor-color = #f2f2f2
+selection-background = #1c3a2d
+selection-foreground = #f2f2f2

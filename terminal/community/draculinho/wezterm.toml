@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdd0dd"
+background = "#1e1f29"
+cursor_bg = "#cdd0dd"
+cursor_border = "#cdd0dd"
+cursor_fg = "#1e1f29"
+selection_bg = "#44475a"
+selection_fg = "#cdd0dd"
+ansi = ["#21222c", "#ff5555", "#3dcf62", "#e2dd61", "#bd93f9", "#ff79c6", "#00b5dc", "#cdd0dd"]
+brights = ["#7a86ad", "#ff5555", "#69ff94", "#ffffa5", "#d6acff", "#ff92df", "#a4ffff", "#ffffff"]
+
+[metadata]
+name = "Draculinho"

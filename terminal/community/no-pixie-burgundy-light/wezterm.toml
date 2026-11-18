@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3a2028"
+background = "#f5e0e5"
+cursor_bg = "#7a2540"
+cursor_border = "#7a2540"
+cursor_fg = "#f5e0e5"
+selection_bg = "#f9e6ea"
+selection_fg = "#3a2028"
+ansi = ["#3a2028", "#b42a2a", "#4a9a6a", "#b8721e", "#5560a0", "#7a2540", "#3a8a82", "#d9b8c0"]
+brights = ["#8a6870", "#d44a4a", "#6abf8f", "#d89838", "#7580c0", "#c15b72", "#5ac0b8", "#fceaee"]
+
+[metadata]
+name = "No Pixie Burgundy Light"

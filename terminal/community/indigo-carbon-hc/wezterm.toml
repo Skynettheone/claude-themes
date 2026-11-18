@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e4ed"
+background = "#191b20"
+cursor_bg = "#9ba9ff"
+cursor_border = "#9ba9ff"
+cursor_fg = "#191b20"
+selection_bg = "#373b44"
+selection_fg = "#e1e4ed"
+ansi = ["#343843", "#f2919d", "#a5d9a1", "#eac382", "#8ec7ff", "#c5acf5", "#88d5cf", "#e1e4ed"]
+brights = ["#a1a8ba", "#ffb0b8", "#c3e8b8", "#f8dba3", "#b3daff", "#dbc7ff", "#afe8e1", "#ffffff"]
+
+[metadata]
+name = "Indigo Carbon HC"

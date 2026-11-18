@@ -1,0 +1,23 @@
+{
+  "name": "Armada",
+  "background": "#181818",
+  "foreground": "#e0e1e4",
+  "cursorColor": "#e0e1e4",
+  "selectionBackground": "#626161",
+  "black": "#e0e1e4",
+  "brightBlack": "#595959",
+  "red": "#eb4056",
+  "brightRed": "#c7001b",
+  "green": "#82d2ce",
+  "brightGreen": "#009e6f",
+  "yellow": "#fad075",
+  "brightYellow": "#e09119",
+  "blue": "#4b8dec",
+  "brightBlue": "#0067e6",
+  "purple": "#eb83e2",
+  "brightPurple": "#eb4dde",
+  "cyan": "#2ccce6",
+  "brightCyan": "#00bad6",
+  "white": "#18191b",
+  "brightWhite": "#18191b"
+}

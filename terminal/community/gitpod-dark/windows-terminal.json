@@ -1,0 +1,23 @@
+{
+  "name": "Gitpod Dark",
+  "background": "#12100c",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#d4d4d4",
+  "selectionBackground": "#a35800",
+  "black": "#0b0a07",
+  "brightBlack": "#3c3b39",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#ffb45b",
+  "brightBlue": "#ffc37c",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b9be76",
+  "brightCyan": "#c7cb91",
+  "white": "#d4d4d4",
+  "brightWhite": "#dddddd"
+}

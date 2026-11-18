@@ -1,0 +1,23 @@
+{
+  "name": "Abelfubu Catppuccin Contrast",
+  "background": "#16101e",
+  "foreground": "#d1d1d1",
+  "cursorColor": "#abe9b3",
+  "selectionBackground": "#51494a",
+  "black": "#16101e",
+  "brightBlack": "#5a6374",
+  "red": "#f38ba8",
+  "brightRed": "#f38ba8",
+  "green": "#abe9b3",
+  "brightGreen": "#abe9b3",
+  "yellow": "#f9e2af",
+  "brightYellow": "#f9e2af",
+  "blue": "#89b4fa",
+  "brightBlue": "#89b4fa",
+  "purple": "#d699b6",
+  "brightPurple": "#d699b6",
+  "cyan": "#89dceb",
+  "brightCyan": "#89dceb",
+  "white": "#dcdfe4",
+  "brightWhite": "#dcdfe4"
+}

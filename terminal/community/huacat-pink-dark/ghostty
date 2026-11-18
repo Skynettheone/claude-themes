@@ -1,0 +1,22 @@
+# Huacat Pink Dark
+palette = 0=#3d173d
+palette = 1=#d14040
+palette = 2=#489427
+palette = 3=#c4990d
+palette = 4=#5782df
+palette = 5=#9045d6
+palette = 6=#3ca89a
+palette = 7=#d1b9c8
+palette = 8=#978c94
+palette = 9=#ee7a7a
+palette = 10=#72c45b
+palette = 11=#d7b853
+palette = 12=#7e97f9
+palette = 13=#bb80f1
+palette = 14=#7abecc
+palette = 15=#dec7d5
+background = #3d173d
+foreground = #d1b9c8
+cursor-color = #a27095
+selection-background = #6d3364
+selection-foreground = #d1b9c8

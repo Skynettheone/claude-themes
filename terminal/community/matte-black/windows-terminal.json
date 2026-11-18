@@ -1,0 +1,23 @@
+{
+  "name": "Matte Black",
+  "background": "#121212",
+  "foreground": "#eaeaea",
+  "cursorColor": "#f59e0b",
+  "selectionBackground": "#333333",
+  "black": "#333333",
+  "brightBlack": "#8a8a8d",
+  "red": "#b91c1c",
+  "brightRed": "#e62222",
+  "green": "#129b70",
+  "brightGreen": "#22c55e",
+  "yellow": "#f59e0b",
+  "brightYellow": "#f1cb42",
+  "blue": "#325dca",
+  "brightBlue": "#3c71f6",
+  "purple": "#8d20b2",
+  "brightPurple": "#b027de",
+  "cyan": "#1ea7a0",
+  "brightCyan": "#24d0c7",
+  "white": "#bebebe",
+  "brightWhite": "#ffffff"
+}

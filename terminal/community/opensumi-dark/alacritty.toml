@@ -1,0 +1,32 @@
+# OpenSumi Dark
+[colors.primary]
+background = "#202224"
+foreground = "#d7dbde"
+
+[colors.cursor]
+cursor = "#d7dbde"
+text = "#202224"
+
+[colors.selection]
+background = "#303336"
+text = "#d7dbde"
+
+[colors.normal]
+black = "#131416"
+red = "#d21f28"
+green = "#8fd460"
+yellow = "#f3cc62"
+blue = "#167cdb"
+magenta = "#c586c0"
+cyan = "#52a89e"
+white = "#d7dbde"
+
+[colors.bright]
+black = "#424345"
+red = "#db4c53"
+green = "#a5dd80"
+yellow = "#f5d681"
+blue = "#4596e2"
+magenta = "#d19ecd"
+cyan = "#75b9b1"
+white = "#dfe2e5"

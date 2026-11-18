@@ -1,0 +1,32 @@
+# MD Reader Light
+[colors.primary]
+background = "#f3f1ed"
+foreground = "#3b3b3b"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#f3f1ed"
+
+[colors.selection]
+background = "#add6ff"
+text = "#3b3b3b"
+
+[colors.normal]
+black = "#3b3b3b"
+red = "#cd3131"
+green = "#00bc00"
+yellow = "#949800"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#555555"
+
+[colors.bright]
+black = "#666666"
+red = "#cd3131"
+green = "#14ce14"
+yellow = "#b5ba00"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#a5a5a5"

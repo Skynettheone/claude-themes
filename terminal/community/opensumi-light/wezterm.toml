@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4d4d4d"
+background = "#ffffff"
+cursor_bg = "#4d4d4d"
+cursor_border = "#4d4d4d"
+cursor_fg = "#ffffff"
+selection_bg = "#f2f2f2"
+selection_fg = "#4d4d4d"
+ansi = ["#3e3e3e", "#a1260d", "#52c41a", "#faad14", "#1785eb", "#c586c0", "#34a482", "#bfbfbf"]
+brights = ["#323232", "#811e0a", "#429d15", "#c88a10", "#126abc", "#9e6b9a", "#2a8368", "#999999"]
+
+[metadata]
+name = "OpenSumi Light"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c5c6c9"
+background = "#fcf8e8"
+cursor_bg = "#5b5b5a"
+cursor_border = "#5b5b5a"
+cursor_fg = "#fcf8e8"
+selection_bg = "#dad6c9"
+selection_fg = "#c5c6c9"
+ansi = ["#353a45", "#ff7575", "#85c3ab", "#d9d326", "#859dc3", "#c385bc", "#0fc6d7", "#c5c6c9"]
+brights = ["#888b92", "#ef7b6d", "#89b971", "#f5d780", "#80bfff", "#f28ca6", "#0fa5d7", "#fffefb"]
+
+[metadata]
+name = "Paper"

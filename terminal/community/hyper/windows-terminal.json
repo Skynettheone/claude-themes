@@ -1,0 +1,23 @@
+{
+  "name": "Hyper",
+  "background": "#000000",
+  "foreground": "#c8c8c8",
+  "cursorColor": "#14fa50",
+  "selectionBackground": "#353a43",
+  "black": "#2d3139",
+  "brightBlack": "#575a61",
+  "red": "#c24038",
+  "brightRed": "#ce6660",
+  "green": "#98c379",
+  "brightGreen": "#adcf94",
+  "yellow": "#b4881d",
+  "brightYellow": "#c3a04a",
+  "blue": "#2e8ccf",
+  "brightBlue": "#58a3d9",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6c8566",
+  "brightCyan": "#899d85",
+  "white": "#d4d4d4",
+  "brightWhite": "#dddddd"
+}

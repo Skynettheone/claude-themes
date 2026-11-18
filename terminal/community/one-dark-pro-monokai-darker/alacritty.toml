@@ -1,0 +1,32 @@
+# One Dark Pro Monokai Darker
+[colors.primary]
+background = "#121212"
+foreground = "#bbbbbb"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#121212"
+
+[colors.selection]
+background = "#3e4451"
+text = "#bbbbbb"
+
+[colors.normal]
+black = "#0b0b0b"
+red = "#704040"
+green = "#73c991"
+yellow = "#407040"
+blue = "#181a1f"
+magenta = "#c586c0"
+cyan = "#467258"
+white = "#bbbbbb"
+
+[colors.bright]
+black = "#3c3c3c"
+red = "#8d6666"
+green = "#8fd4a7"
+yellow = "#668d66"
+blue = "#46484c"
+magenta = "#d19ecd"
+cyan = "#6b8e79"
+white = "#c9c9c9"

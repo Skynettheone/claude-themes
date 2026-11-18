@@ -1,0 +1,23 @@
+{
+  "name": "Orange Flavor",
+  "background": "#0a1a1f",
+  "foreground": "#f8f4f9",
+  "cursorColor": "#f47c20",
+  "selectionBackground": "#31150f",
+  "black": "#051014",
+  "brightBlack": "#7c3626",
+  "red": "#7c3626",
+  "brightRed": "#f47c20",
+  "green": "#2a7f7f",
+  "brightGreen": "#2a7f7f",
+  "yellow": "#f47c20",
+  "brightYellow": "#f8f4f9",
+  "blue": "#2a7f7f",
+  "brightBlue": "#7c3626",
+  "purple": "#7c3626",
+  "brightPurple": "#f47c20",
+  "cyan": "#2a7f7f",
+  "brightCyan": "#2a7f7f",
+  "white": "#f8f4f9",
+  "brightWhite": "#f8f4f9"
+}

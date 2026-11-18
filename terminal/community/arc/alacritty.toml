@@ -1,0 +1,32 @@
+# Arc+
+[colors.primary]
+background = "#21252b"
+foreground = "#dfdfdf"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#21252b"
+
+[colors.selection]
+background = "#3e4451"
+text = "#dfdfdf"
+
+[colors.normal]
+black = "#14161a"
+red = "#c24038"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#404754"
+magenta = "#c586c0"
+cyan = "#5a8872"
+white = "#dfdfdf"
+
+[colors.bright]
+black = "#434548"
+red = "#ce6660"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#666c76"
+magenta = "#d19ecd"
+cyan = "#7ba08e"
+white = "#e5e5e5"

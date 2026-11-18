@@ -1,0 +1,22 @@
+# Moonbloom Official Theme
+palette = 0=#191a21
+palette = 1=#e66d75
+palette = 2=#93c591
+palette = 3=#d9b469
+palette = 4=#5a9bcf
+palette = 5=#bb83d8
+palette = 6=#4fa8b8
+palette = 7=#9b9bba
+palette = 8=#8282a9
+palette = 9=#f17c88
+palette = 10=#a1d79f
+palette = 11=#e8c87e
+palette = 12=#6eb4e0
+palette = 13=#c993e9
+palette = 14=#68c7d6
+palette = 15=#e1e2ed
+background = #1d1e27
+foreground = #d1d2e8
+cursor-color = #e1e2ed
+selection-background = #554265
+selection-foreground = #d1d2e8

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#000000"
+cursor_bg = "#eeeeee"
+cursor_border = "#eeeeee"
+cursor_fg = "#000000"
+selection_bg = "#333333"
+selection_fg = "#cccccc"
+ansi = ["#969696", "#ff6666", "#00b300", "#b2b300", "#9999ff", "#ff80ff", "#00cccc", "#cccccc"]
+brights = ["#b0b0b0", "#ff9999", "#00d100", "#e5e600", "#ccccff", "#ffccff", "#00ffff", "#e6e6e6"]
+
+[metadata]
+name = "Night Coder Charcoal"

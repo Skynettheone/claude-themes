@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ba7bcc"
+background = "#0e131b"
+cursor_bg = "#88abf9"
+cursor_border = "#88abf9"
+cursor_fg = "#0e131b"
+selection_bg = "#2a3b5a"
+selection_fg = "#ba7bcc"
+ansi = ["#0e131b", "#e16ba0", "#98c379", "#e8c37d", "#7ecec6", "#c586c0", "#7089b4", "#c8d1df"]
+brights = ["#3e4249", "#e789b3", "#adcf94", "#edcf97", "#98d8d1", "#d19ecd", "#8da1c3", "#d3dae5"]
+
+[metadata]
+name = "After Dark"

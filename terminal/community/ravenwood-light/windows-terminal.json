@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Light",
+  "background": "#f5f4ed",
+  "foreground": "#3f4a45",
+  "cursorColor": "#3f4a45",
+  "selectionBackground": "#e8e7de",
+  "black": "#3f4a45",
+  "brightBlack": "#3f4a45",
+  "red": "#c92a2a",
+  "brightRed": "#c92a2a",
+  "green": "#064e3b",
+  "brightGreen": "#064e3b",
+  "yellow": "#92400e",
+  "brightYellow": "#92400e",
+  "blue": "#2563eb",
+  "brightBlue": "#2563eb",
+  "purple": "#c026a3",
+  "brightPurple": "#c026a3",
+  "cyan": "#0f766e",
+  "brightCyan": "#0f766e",
+  "white": "#6b7566",
+  "brightWhite": "#e8e7dc"
+}

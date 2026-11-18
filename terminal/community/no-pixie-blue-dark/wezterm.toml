@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f0f5fa"
+background = "#1a2028"
+cursor_bg = "#50d8ff"
+cursor_border = "#50d8ff"
+cursor_fg = "#1a2028"
+selection_bg = "#384e62"
+selection_fg = "#f0f5fa"
+ansi = ["#1a2028", "#f65a5a", "#5ac8c8", "#50d8ff", "#5aa8e8", "#4a7fb8", "#4ac8c5", "#d8e2ea"]
+brights = ["#6a7888", "#ff7b7b", "#80d8d0", "#4dd8ff", "#78b8f8", "#7ab8e8", "#5ae8e5", "#a0e5f8"]
+
+[metadata]
+name = "No Pixie Blue Dark"

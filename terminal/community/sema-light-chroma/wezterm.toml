@@ -1,0 +1,13 @@
+[colors]
+foreground = "#333333"
+background = "#ffffff"
+cursor_bg = "#161616"
+cursor_border = "#161616"
+cursor_fg = "#ffffff"
+selection_bg = "#bebebd"
+selection_fg = "#333333"
+ansi = ["#e4e4e4", "#ce7162", "#5e7d3b", "#797430", "#259cca", "#9c5a6f", "#6c6aa4", "#333333"]
+brights = ["#696969", "#ce7162", "#607c42", "#797430", "#3a78a1", "#9c5a6f", "#6c6aa4", "#161616"]
+
+[metadata]
+name = "sema light chroma"

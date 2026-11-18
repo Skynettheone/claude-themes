@@ -1,0 +1,23 @@
+{
+  "name": "Fleet",
+  "background": "#18191b",
+  "foreground": "#dddddd",
+  "cursorColor": "#dddddd",
+  "selectionBackground": "#494a4c",
+  "black": "#cfcfcf",
+  "brightBlack": "#dfe0e3",
+  "red": "#e10013",
+  "brightRed": "#e90215",
+  "green": "#469c72",
+  "brightGreen": "#97dc92",
+  "yellow": "#d5943a",
+  "brightYellow": "#f3d282",
+  "blue": "#2a66de",
+  "brightBlue": "#5b8ce5",
+  "purple": "#ce55cd",
+  "brightPurple": "#dd88dd",
+  "cyan": "#53b7d3",
+  "brightCyan": "#64c9e2",
+  "white": "#ffffff",
+  "brightWhite": "#c3c5c9"
+}

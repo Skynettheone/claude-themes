@@ -1,0 +1,32 @@
+# Dynamic Base16 DankShell
+[colors.primary]
+background = "#1a1a2e"
+foreground = "#e4e4e7"
+
+[colors.cursor]
+cursor = "#a78bfa"
+text = "#1a1a2e"
+
+[colors.selection]
+background = "#4c1d95"
+text = "#e4e4e7"
+
+[colors.normal]
+black = "#10101c"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#a78bfa"
+magenta = "#c586c0"
+cyan = "#8daac6"
+white = "#e4e4e7"
+
+[colors.bright]
+black = "#404049"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#b9a2fb"
+magenta = "#d19ecd"
+cyan = "#a4bbd1"
+white = "#e9e9ec"

@@ -1,0 +1,32 @@
+# raspberryCandy
+[colors.primary]
+background = "#160021"
+foreground = "#00feff"
+
+[colors.cursor]
+cursor = "#dcbaf9"
+text = "#160021"
+
+[colors.selection]
+background = "#104058"
+text = "#00feff"
+
+[colors.normal]
+black = "#0d0014"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#dcbaf9"
+magenta = "#c586c0"
+cyan = "#a8c2c5"
+white = "#00feff"
+
+[colors.bright]
+black = "#3d3343"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#e3c8fa"
+magenta = "#d19ecd"
+cyan = "#b9ced1"
+white = "#33feff"

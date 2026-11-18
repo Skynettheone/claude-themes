@@ -1,0 +1,32 @@
+# Helios Theme
+[colors.primary]
+background = "#ffffff"
+foreground = "#4e5f66"
+
+[colors.cursor]
+cursor = "#566870"
+text = "#ffffff"
+
+[colors.selection]
+background = "#dadee0"
+text = "#4e5f66"
+
+[colors.normal]
+black = "#4e5f66"
+red = "#c72100"
+green = "#3c8500"
+yellow = "#946f00"
+blue = "#007ac0"
+magenta = "#cc3b81"
+cyan = "#108279"
+white = "#fcfcfc"
+
+[colors.bright]
+black = "#4e5f66"
+red = "#9f1a00"
+green = "#3c8500"
+yellow = "#946f00"
+blue = "#007ac0"
+magenta = "#cc3b81"
+cyan = "#108279"
+white = "#fcfcfc"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d2d6db"
+background = "#080d14"
+cursor_bg = "#efefef"
+cursor_border = "#efefef"
+cursor_fg = "#080d14"
+selection_bg = "#2d3137"
+selection_fg = "#d2d6db"
+ansi = ["#666666", "#da6771", "#4eb071", "#fff099", "#399ef4", "#b168df", "#21c5c7", "#efefef"]
+brights = ["#666666", "#da6771", "#4eb071", "#fff099", "#399ef4", "#b168df", "#21c5c7", "#efefef"]
+
+[metadata]
+name = "AposTheme"

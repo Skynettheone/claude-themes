@@ -1,0 +1,23 @@
+{
+  "name": "Pierre Light Soft",
+  "background": "#f7f7f7",
+  "foreground": "#737373",
+  "cursorColor": "#009fff",
+  "selectionBackground": "#d1eeff",
+  "black": "#1d1d1d",
+  "brightBlack": "#1d1d1d",
+  "red": "#ff2e3f",
+  "brightRed": "#ff2e3f",
+  "green": "#0dbe4e",
+  "brightGreen": "#86c427",
+  "yellow": "#ffca00",
+  "brightYellow": "#ffca00",
+  "blue": "#009fff",
+  "brightBlue": "#009fff",
+  "purple": "#e130ac",
+  "brightPurple": "#e130ac",
+  "cyan": "#08c0ef",
+  "brightCyan": "#08c0ef",
+  "white": "#bcbcbc",
+  "brightWhite": "#bcbcbc"
+}

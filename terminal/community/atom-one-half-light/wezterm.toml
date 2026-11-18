@@ -1,0 +1,13 @@
+[colors]
+foreground = "#383a42"
+background = "#fafafa"
+cursor_bg = "#cc00be"
+cursor_border = "#cc00be"
+cursor_fg = "#fafafa"
+selection_bg = "#bfceff"
+selection_fg = "#383a42"
+ansi = ["#383a42", "#e45649", "#50a14f", "#c18401", "#2f5af3", "#a626a4", "#00b7eb", "#fafafa"]
+brights = ["#797979", "#e06c75", "#98c379", "#e5c07b", "#4b72ff", "#c678dd", "#00b7eb", "#fafafa"]
+
+[metadata]
+name = "Atom One Half Light"

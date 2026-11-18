@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1ddd8"
+background = "#080706"
+cursor_bg = "#d47a45"
+cursor_border = "#d47a45"
+cursor_fg = "#080706"
+selection_bg = "#2b170c"
+selection_fg = "#e1ddd8"
+ansi = ["#17100c", "#a4514a", "#5c8579", "#c5a34a", "#8a93a3", "#a0775e", "#4f857c", "#d3cec7"]
+brights = ["#58504a", "#be6a5e", "#7fae99", "#d5b355", "#a6b0c0", "#c09a85", "#77a89f", "#efeae2"]
+
+[metadata]
+name = "Eclipse: Solar"

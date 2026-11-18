@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dededf"
+background = "#292a30"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#292a30"
+selection_bg = "#646f83"
+selection_fg = "#dededf"
+ansi = ["#19191d", "#f14c4c", "#73c991", "#cca700", "#427ea9", "#c586c0", "#5aa49d", "#dededf"]
+brights = ["#47474a", "#f47070", "#8fd4a7", "#d6b933", "#6898ba", "#d19ecd", "#7bb6b1", "#e5e5e5"]
+
+[metadata]
+name = "Xcode 11 Default Dark"

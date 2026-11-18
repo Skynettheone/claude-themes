@@ -1,0 +1,23 @@
+{
+  "name": "Aion Light",
+  "background": "#eff2f7",
+  "foreground": "#505357",
+  "cursorColor": "#6c5400",
+  "selectionBackground": "#e7eaef",
+  "black": "#10141b",
+  "brightBlack": "#626569",
+  "red": "#8c1824",
+  "brightRed": "#a02e34",
+  "green": "#00531c",
+  "brightGreen": "#006624",
+  "yellow": "#594500",
+  "brightYellow": "#6c5400",
+  "blue": "#03478c",
+  "brightBlue": "#1b589f",
+  "purple": "#5c3483",
+  "brightPurple": "#6d4596",
+  "cyan": "#00514b",
+  "brightCyan": "#00635d",
+  "white": "#36383c",
+  "brightWhite": "#16181c"
+}

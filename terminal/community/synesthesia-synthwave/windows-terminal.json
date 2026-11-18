@@ -1,0 +1,23 @@
+{
+  "name": "Synesthesia Synthwave",
+  "background": "#0f0e17",
+  "foreground": "#e4f0fb",
+  "cursorColor": "#ff6ac1",
+  "selectionBackground": "#4b2542",
+  "black": "#1a1826",
+  "brightBlack": "#2d2b3d",
+  "red": "#ff5370",
+  "brightRed": "#ff6ac1",
+  "green": "#a6e3a1",
+  "brightGreen": "#72f1b8",
+  "yellow": "#fab387",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#9ac1ff",
+  "purple": "#c792ea",
+  "brightPurple": "#d4a0ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#9ae5ff",
+  "white": "#e4f0fb",
+  "brightWhite": "#ffffff"
+}

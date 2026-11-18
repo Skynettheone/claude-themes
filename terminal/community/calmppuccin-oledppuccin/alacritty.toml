@@ -1,0 +1,32 @@
+# Calmppuccin Oledppuccin
+[colors.primary]
+background = "#0b0b11"
+foreground = "#8c92a7"
+
+[colors.cursor]
+cursor = "#a3aab9"
+text = "#0b0b11"
+
+[colors.selection]
+background = "#2b2c36"
+text = "#8c92a7"
+
+[colors.normal]
+black = "#333542"
+red = "#bd7087"
+green = "#85b480"
+yellow = "#bba981"
+blue = "#708fc0"
+magenta = "#ad8ba4"
+cyan = "#78afa9"
+white = "#959baf"
+
+[colors.bright]
+black = "#31333f"
+red = "#c5738b"
+green = "#92c78c"
+yellow = "#c9b487"
+blue = "#7598cc"
+magenta = "#bd94b2"
+cyan = "#81c0b9"
+white = "#a1a9c2"

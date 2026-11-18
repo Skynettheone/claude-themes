@@ -1,0 +1,22 @@
+# Synthax
+palette = 0=#0a001c
+palette = 1=#d40078
+palette = 2=#21ce97
+palette = 3=#e08c26
+palette = 4=#2de2e6
+palette = 5=#c586c0
+palette = 6=#7c95b5
+palette = 7=#ffffff
+palette = 8=#3b3349
+palette = 9=#d40078
+palette = 10=#21ce97
+palette = 11=#e6a351
+palette = 12=#2de2e6
+palette = 13=#d19ecd
+palette = 14=#96aac4
+palette = 15=#ffffff
+background = #11002e
+foreground = #d0b7ff
+cursor-color = #d65cd3
+selection-background = #4b0958
+selection-foreground = #d0b7ff

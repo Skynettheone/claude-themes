@@ -1,0 +1,22 @@
+# rubdoo-light
+palette = 0=#666666
+palette = 1=#ff8080
+palette = 2=#80ff80
+palette = 3=#ffc080
+palette = 4=#4080ff
+palette = 5=#ff00ff
+palette = 6=#00ffff
+palette = 7=#e0e0e0
+palette = 8=#000000
+palette = 9=#ff4040
+palette = 10=#00c000
+palette = 11=#ff8040
+palette = 12=#0040ff
+palette = 13=#c040c0
+palette = 14=#00c0ff
+palette = 15=#c0c0c0
+background = #ffffff
+foreground = #808080
+cursor-color = #ff8040
+selection-background = #9fbfff
+selection-foreground = #808080

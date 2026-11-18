@@ -1,0 +1,32 @@
+# Ravenwood Light
+[colors.primary]
+background = "#f5f4ed"
+foreground = "#3f4a45"
+
+[colors.cursor]
+cursor = "#3f4a45"
+text = "#f5f4ed"
+
+[colors.selection]
+background = "#e8e7de"
+text = "#3f4a45"
+
+[colors.normal]
+black = "#3f4a45"
+red = "#c92a2a"
+green = "#064e3b"
+yellow = "#92400e"
+blue = "#2563eb"
+magenta = "#c026a3"
+cyan = "#0f766e"
+white = "#6b7566"
+
+[colors.bright]
+black = "#3f4a45"
+red = "#c92a2a"
+green = "#064e3b"
+yellow = "#92400e"
+blue = "#2563eb"
+magenta = "#c026a3"
+cyan = "#0f766e"
+white = "#e8e7dc"

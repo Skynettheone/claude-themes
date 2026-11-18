@@ -1,0 +1,23 @@
+{
+  "name": "Night Wolf (dark blue)",
+  "background": "#101e2c",
+  "foreground": "#bdd2e7",
+  "cursorColor": "#ff50ff",
+  "selectionBackground": "#18364f",
+  "black": "#000000",
+  "brightBlack": "#5f82a5",
+  "red": "#ff7878",
+  "brightRed": "#ff7878",
+  "green": "#aae682",
+  "brightGreen": "#aae682",
+  "yellow": "#ffdc96",
+  "brightYellow": "#ffdc96",
+  "blue": "#00b1ff",
+  "brightBlue": "#00b1ff",
+  "purple": "#ff50ff",
+  "brightPurple": "#ff50ff",
+  "cyan": "#00dcdc",
+  "brightCyan": "#00dcdc",
+  "white": "#bdd2e7",
+  "brightWhite": "#ffffff"
+}

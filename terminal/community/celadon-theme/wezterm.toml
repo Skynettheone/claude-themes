@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cedddd"
+background = "#1b2222"
+cursor_bg = "#75c2b3"
+cursor_border = "#75c2b3"
+cursor_fg = "#1b2222"
+selection_bg = "#38615b"
+selection_fg = "#cedddd"
+ansi = ["#1b2222", "#e66e6e", "#b4e380", "#c1b374", "#62abe3", "#8c74a8", "#509fb3", "#cedddd"]
+brights = ["#494e4e", "#eb8b8b", "#c3e999", "#c1b374", "#81bce9", "#a390b9", "#73b2c2", "#d8e4e4"]
+
+[metadata]
+name = "Celadon Theme"

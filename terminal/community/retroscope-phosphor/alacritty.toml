@@ -1,0 +1,32 @@
+# Retroscope Phosphor
+[colors.primary]
+background = "#141e17"
+foreground = "#beb59d"
+
+[colors.cursor]
+cursor = "#f95023"
+text = "#141e17"
+
+[colors.selection]
+background = "#41422f"
+text = "#beb59d"
+
+[colors.normal]
+black = "#141e17"
+red = "#f95023"
+green = "#82ce86"
+yellow = "#ce9c38"
+blue = "#74a0c2"
+magenta = "#a67bea"
+cyan = "#65babe"
+white = "#beb59d"
+
+[colors.bright]
+black = "#596d5e"
+red = "#e77b7f"
+green = "#91ea96"
+yellow = "#f4bd30"
+blue = "#8da2b3"
+magenta = "#c7a0da"
+cyan = "#98c0c2"
+white = "#eedea1"

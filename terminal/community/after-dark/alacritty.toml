@@ -1,0 +1,32 @@
+# After Dark
+[colors.primary]
+background = "#0e131b"
+foreground = "#ba7bcc"
+
+[colors.cursor]
+cursor = "#88abf9"
+text = "#0e131b"
+
+[colors.selection]
+background = "#2a3b5a"
+text = "#ba7bcc"
+
+[colors.normal]
+black = "#0e131b"
+red = "#e16ba0"
+green = "#98c379"
+yellow = "#e8c37d"
+blue = "#7ecec6"
+magenta = "#c586c0"
+cyan = "#7089b4"
+white = "#c8d1df"
+
+[colors.bright]
+black = "#3e4249"
+red = "#e789b3"
+green = "#adcf94"
+yellow = "#edcf97"
+blue = "#98d8d1"
+magenta = "#d19ecd"
+cyan = "#8da1c3"
+white = "#d3dae5"

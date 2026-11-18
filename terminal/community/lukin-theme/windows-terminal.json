@@ -1,0 +1,23 @@
+{
+  "name": "Lukin Theme",
+  "background": "#000000",
+  "foreground": "#f8f8f0",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#404040",
+  "black": "#000000",
+  "brightBlack": "#333333",
+  "red": "#ff5252",
+  "brightRed": "#ff7575",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffab40",
+  "brightYellow": "#ffbc66",
+  "blue": "#ff3366",
+  "brightBlue": "#ff5c85",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b97e7c",
+  "brightCyan": "#c79896",
+  "white": "#f8f8f0",
+  "brightWhite": "#f9f9f3"
+}

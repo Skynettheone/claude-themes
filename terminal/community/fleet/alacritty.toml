@@ -1,0 +1,32 @@
+# Fleet
+[colors.primary]
+background = "#18191b"
+foreground = "#dddddd"
+
+[colors.cursor]
+cursor = "#dddddd"
+text = "#18191b"
+
+[colors.selection]
+background = "#494a4c"
+text = "#dddddd"
+
+[colors.normal]
+black = "#cfcfcf"
+red = "#e10013"
+green = "#469c72"
+yellow = "#d5943a"
+blue = "#2a66de"
+magenta = "#ce55cd"
+cyan = "#53b7d3"
+white = "#ffffff"
+
+[colors.bright]
+black = "#dfe0e3"
+red = "#e90215"
+green = "#97dc92"
+yellow = "#f3d282"
+blue = "#5b8ce5"
+magenta = "#dd88dd"
+cyan = "#64c9e2"
+white = "#c3c5c9"

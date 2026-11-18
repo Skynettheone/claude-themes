@@ -1,0 +1,32 @@
+# Ultra Instinct Mastered
+[colors.primary]
+background = "#141118"
+foreground = "#dce0e5"
+
+[colors.cursor]
+cursor = "#7b42ff"
+text = "#141118"
+
+[colors.selection]
+background = "#271a43"
+text = "#dce0e5"
+
+[colors.normal]
+black = "#141118"
+red = "#ff3366"
+green = "#00ff99"
+yellow = "#ffcb6b"
+blue = "#33c7ff"
+magenta = "#7b42ff"
+cyan = "#00eaff"
+white = "#dce0e5"
+
+[colors.bright]
+black = "#606080"
+red = "#ff6688"
+green = "#66ffaa"
+yellow = "#ffe082"
+blue = "#80d8ff"
+magenta = "#d0a0ff"
+cyan = "#80f0ff"
+white = "#ffffff"

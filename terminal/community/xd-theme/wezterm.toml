@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfc9d5"
+background = "#242938"
+cursor_bg = "#ff9900"
+cursor_border = "#ff9900"
+cursor_fg = "#242938"
+selection_bg = "#445872"
+selection_fg = "#bfc9d5"
+ansi = ["#242938", "#ff5572", "#c3e88d", "#fec355", "#82aaff", "#c792ea", "#89ddff", "#eeffff"]
+brights = ["#5e718a", "#f07178", "#c3e88d", "#ddd790", "#03a1ec", "#c792ea", "#89ddff", "#ffffff"]
+
+[metadata]
+name = "XD Theme"

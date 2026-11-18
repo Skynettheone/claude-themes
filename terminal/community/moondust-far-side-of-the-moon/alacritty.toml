@@ -1,0 +1,32 @@
+# Moondust: Far Side of the Moon
+[colors.primary]
+background = "#161a1d"
+foreground = "#b1b6b9"
+
+[colors.cursor]
+cursor = "#637179"
+text = "#161a1d"
+
+[colors.selection]
+background = "#1c4c82"
+text = "#b1b6b9"
+
+[colors.normal]
+black = "#0d1011"
+red = "#f14c4c"
+green = "#b1b6b9"
+yellow = "#b1b6b9"
+blue = "#4d8fdb"
+magenta = "#c586c0"
+cyan = "#7fa2ca"
+white = "#b1b6b9"
+
+[colors.bright]
+black = "#3d4041"
+red = "#f47070"
+green = "#c1c5c7"
+yellow = "#c1c5c7"
+blue = "#71a5e2"
+magenta = "#d19ecd"
+cyan = "#99b5d5"
+white = "#c1c5c7"

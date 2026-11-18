@@ -1,0 +1,23 @@
+{
+  "name": "Pitaya smoothie",
+  "background": "#181036",
+  "foreground": "#fefeff",
+  "cursorColor": "#f85e9f",
+  "selectionBackground": "#211353",
+  "black": "#000000",
+  "brightBlack": "#5c5c61",
+  "red": "#fd1d53",
+  "brightRed": "#f74b73",
+  "green": "#45f5cf",
+  "brightGreen": "#6df7d9",
+  "yellow": "#f5d131",
+  "brightYellow": "#fce687",
+  "blue": "#7998f2",
+  "brightBlue": "#95acf1",
+  "purple": "#a56cf5",
+  "brightPurple": "#b991f1",
+  "cyan": "#80fcff",
+  "brightCyan": "#a1f7f8",
+  "white": "#ffffff",
+  "brightWhite": "#2d2b55"
+}

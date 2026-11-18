@@ -1,0 +1,32 @@
+# Simple Dark
+[colors.primary]
+background = "#202124"
+foreground = "#bdbdbd"
+
+[colors.cursor]
+cursor = "#bdbdbd"
+text = "#202124"
+
+[colors.selection]
+background = "#444444"
+text = "#bdbdbd"
+
+[colors.normal]
+black = "#131416"
+red = "#f14c4c"
+green = "#00e673"
+yellow = "#8be9fd"
+blue = "#00a1f1"
+magenta = "#c586c0"
+cyan = "#00c4b2"
+white = "#bdbdbd"
+
+[colors.bright]
+black = "#424345"
+red = "#f47070"
+green = "#33eb8f"
+yellow = "#a2edfd"
+blue = "#33b4f4"
+magenta = "#d19ecd"
+cyan = "#33d0c1"
+white = "#cacaca"

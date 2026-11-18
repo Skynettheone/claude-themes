@@ -1,0 +1,23 @@
+{
+  "name": "Dark Galaxy Theme (SM)",
+  "background": "#0b0c1e",
+  "foreground": "#e0e6ff",
+  "cursorColor": "#b89fff",
+  "selectionBackground": "#27214b",
+  "black": "#070712",
+  "brightBlack": "#393941",
+  "red": "#ff7b9c",
+  "brightRed": "#ff95b0",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffa8d8",
+  "brightYellow": "#ffb9e0",
+  "blue": "#7b5fd3",
+  "brightBlue": "#957fdc",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7794b2",
+  "brightCyan": "#92a9c1",
+  "white": "#e0e6ff",
+  "brightWhite": "#e6ebff"
+}

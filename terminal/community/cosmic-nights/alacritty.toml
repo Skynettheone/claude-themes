@@ -1,0 +1,32 @@
+# Cosmic Nights
+[colors.primary]
+background = "#0f172a"
+foreground = "#e2e8f0"
+
+[colors.cursor]
+cursor = "#8b5cf6"
+text = "#0f172a"
+
+[colors.selection]
+background = "#3e4e6e"
+text = "#e2e8f0"
+
+[colors.normal]
+black = "#090e19"
+red = "#ef4444"
+green = "#73c991"
+yellow = "#f59e0b"
+blue = "#8b5cf6"
+magenta = "#c586c0"
+cyan = "#7f92c4"
+white = "#e2e8f0"
+
+[colors.bright]
+black = "#3a3e47"
+red = "#f26969"
+green = "#8fd4a7"
+yellow = "#f7b13c"
+blue = "#a27df8"
+magenta = "#d19ecd"
+cyan = "#99a8d0"
+white = "#e8edf3"

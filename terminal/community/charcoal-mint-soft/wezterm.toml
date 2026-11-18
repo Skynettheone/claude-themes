@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8ede8"
+background = "#2a2d2a"
+cursor_bg = "#85e885"
+cursor_border = "#85e885"
+cursor_fg = "#2a2d2a"
+selection_bg = "#374837"
+selection_fg = "#e8ede8"
+ansi = ["#1e201e", "#e85555", "#85e885", "#e8c547", "#66b3e8", "#c766e8", "#8dd4a8", "#e8ede8"]
+brights = ["#424542", "#e87575", "#75e875", "#e8d975", "#8599e8", "#d485e8", "#47b366", "#f5f8f5"]
+
+[metadata]
+name = "Charcoal Mint Soft"

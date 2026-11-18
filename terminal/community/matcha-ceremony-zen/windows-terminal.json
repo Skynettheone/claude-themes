@@ -1,0 +1,23 @@
+{
+  "name": "Matcha Ceremony Zen",
+  "background": "#181a17",
+  "foreground": "#d5d0c5",
+  "cursorColor": "#6d8a66",
+  "selectionBackground": "#2a3127",
+  "black": "#222420",
+  "brightBlack": "#5a544d",
+  "red": "#a8736f",
+  "brightRed": "#b8837f",
+  "green": "#8ba382",
+  "brightGreen": "#9bb392",
+  "yellow": "#b5917a",
+  "brightYellow": "#c5a18a",
+  "blue": "#6a8a8a",
+  "brightBlue": "#7a9a9a",
+  "purple": "#9a8ca8",
+  "brightPurple": "#aa9cb8",
+  "cyan": "#7a9189",
+  "brightCyan": "#8aa199",
+  "white": "#d5d0c5",
+  "brightWhite": "#e5e0d5"
+}

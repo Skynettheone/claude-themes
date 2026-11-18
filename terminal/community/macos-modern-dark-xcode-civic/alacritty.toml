@@ -1,0 +1,32 @@
+# MacOS Modern Dark - Xcode Civic
+[colors.primary]
+background = "#242529"
+foreground = "#dedede"
+
+[colors.cursor]
+cursor = "#dedede"
+text = "#242529"
+
+[colors.selection]
+background = "#636f83"
+text = "#dedede"
+
+[colors.normal]
+black = "#161619"
+red = "#ece1e0"
+green = "#73c991"
+yellow = "#ffc501"
+blue = "#6699fe"
+magenta = "#c586c0"
+cyan = "#6cb1c8"
+white = "#dedede"
+
+[colors.bright]
+black = "#454547"
+red = "#f0e7e6"
+green = "#8fd4a7"
+yellow = "#ffd134"
+blue = "#85adfe"
+magenta = "#d19ecd"
+cyan = "#89c1d3"
+white = "#e5e5e5"

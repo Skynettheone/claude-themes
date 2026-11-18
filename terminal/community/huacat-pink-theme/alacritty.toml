@@ -1,0 +1,32 @@
+# Huacat Pink Theme
+[colors.primary]
+background = "#f5eaf5"
+foreground = "#72696f"
+
+[colors.cursor]
+cursor = "#e599cd"
+text = "#f5eaf5"
+
+[colors.selection]
+background = "#f0d3e9"
+text = "#72696f"
+
+[colors.normal]
+black = "#38313b"
+red = "#d14040"
+green = "#3d8b1c"
+yellow = "#c4990d"
+blue = "#5782df"
+magenta = "#9045d6"
+cyan = "#3ca89a"
+white = "#72696f"
+
+[colors.bright]
+black = "#6b5d72"
+red = "#db6363"
+green = "#62ad44"
+yellow = "#e2b213"
+blue = "#88a4e2"
+magenta = "#a770db"
+cyan = "#6ac0b9"
+white = "#978c94"

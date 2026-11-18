@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c2c3c3"
+background = "#252525"
+cursor_bg = "#00ad5a"
+cursor_border = "#00ad5a"
+cursor_fg = "#252525"
+selection_bg = "#124c30"
+selection_fg = "#c2c3c3"
+ansi = ["#3c3836", "#f44336", "#98971a", "#ffde03", "#2196f3", "#ff0266", "#00e676", "#a89984"]
+brights = ["#928374", "#fb4934", "#b8bb26", "#fabd2f", "#00e676", "#df6495", "#8ec07c", "#c2c3c3"]
+
+[metadata]
+name = "Gray Theme"

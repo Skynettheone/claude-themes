@@ -1,0 +1,23 @@
+{
+  "name": "Voltstrike Calm Orbit",
+  "background": "#101622",
+  "foreground": "#d5dce8",
+  "cursorColor": "#7ec8d8",
+  "selectionBackground": "#1a3048",
+  "black": "#101622",
+  "brightBlack": "#6b7a90",
+  "red": "#e86868",
+  "brightRed": "#e86868",
+  "green": "#4aba9a",
+  "brightGreen": "#4aba9a",
+  "yellow": "#d4a84b",
+  "brightYellow": "#d4a84b",
+  "blue": "#5ec8d4",
+  "brightBlue": "#c8e4f0",
+  "purple": "#e09090",
+  "brightPurple": "#e09090",
+  "cyan": "#7ec8d8",
+  "brightCyan": "#c8e4f0",
+  "white": "#d5dce8",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# DLUnire Dark
+[colors.primary]
+background = "#010305"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#38a9ff"
+text = "#010305"
+
+[colors.selection]
+background = "#061324"
+text = "#ffffff"
+
+[colors.normal]
+black = "#010305"
+red = "#ff0050"
+green = "#00ff00"
+yellow = "#ffc600"
+blue = "#003855"
+magenta = "#f50057"
+cyan = "#00ffcc"
+white = "#e0f8ff"
+
+[colors.bright]
+black = "#2a4050"
+red = "#ff5588"
+green = "#00ff00"
+yellow = "#ffe066"
+blue = "#38a9ff"
+magenta = "#ff2a85"
+cyan = "#70c8ff"
+white = "#ffffff"

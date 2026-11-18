@@ -1,0 +1,32 @@
+# Grape Glass
+[colors.primary]
+background = "#151515"
+foreground = "#d0bfeb"
+
+[colors.cursor]
+cursor = "#fbcaff"
+text = "#151515"
+
+[colors.selection]
+background = "#433a51"
+text = "#d0bfeb"
+
+[colors.normal]
+black = "#073642"
+red = "#ba2c2a"
+green = "#007d4c"
+yellow = "#b98d04"
+blue = "#268bd2"
+magenta = "#d33682"
+cyan = "#2aa198"
+white = "#eee8d5"
+
+[colors.bright]
+black = "#002b36"
+red = "#d54f17"
+green = "#8c5dd9"
+yellow = "#561bb6"
+blue = "#665189"
+magenta = "#6c71c4"
+cyan = "#93a1a1"
+white = "#fdf6e3"

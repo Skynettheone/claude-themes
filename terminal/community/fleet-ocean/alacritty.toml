@@ -1,0 +1,32 @@
+# Fleet Ocean
+[colors.primary]
+background = "#191b20"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#191b20"
+
+[colors.selection]
+background = "#46474b"
+text = "#cccccc"
+
+[colors.normal]
+black = "#717171"
+red = "#c6001a"
+green = "#029e6e"
+yellow = "#e0911a"
+blue = "#0167e6"
+magenta = "#eb4dde"
+cyan = "#03bad7"
+white = "#626262"
+
+[colors.bright]
+black = "#d1d1d1"
+red = "#c73648"
+green = "#97dc92"
+yellow = "#f9d175"
+blue = "#1d6bcc"
+magenta = "#eb83e2"
+cyan = "#2dcce5"
+white = "#6c6c6c"

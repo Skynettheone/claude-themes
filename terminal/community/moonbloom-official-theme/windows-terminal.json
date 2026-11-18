@@ -1,0 +1,23 @@
+{
+  "name": "Moonbloom Official Theme",
+  "background": "#1d1e27",
+  "foreground": "#d1d2e8",
+  "cursorColor": "#e1e2ed",
+  "selectionBackground": "#554265",
+  "black": "#191a21",
+  "brightBlack": "#8282a9",
+  "red": "#e66d75",
+  "brightRed": "#f17c88",
+  "green": "#93c591",
+  "brightGreen": "#a1d79f",
+  "yellow": "#d9b469",
+  "brightYellow": "#e8c87e",
+  "blue": "#5a9bcf",
+  "brightBlue": "#6eb4e0",
+  "purple": "#bb83d8",
+  "brightPurple": "#c993e9",
+  "cyan": "#4fa8b8",
+  "brightCyan": "#68c7d6",
+  "white": "#9b9bba",
+  "brightWhite": "#e1e2ed"
+}

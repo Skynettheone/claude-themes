@@ -1,0 +1,32 @@
+# Pink Candy Dark
+[colors.primary]
+background = "#22222a"
+foreground = "#abb2bf"
+
+[colors.cursor]
+cursor = "#ff1277"
+text = "#22222a"
+
+[colors.selection]
+background = "#392635"
+text = "#abb2bf"
+
+[colors.normal]
+black = "#ffffff"
+red = "#ff0046"
+green = "#2dae58"
+yellow = "#cf9c00"
+blue = "#09a1ed"
+magenta = "#c010ef"
+cyan = "#13bbb7"
+white = "#22222a"
+
+[colors.bright]
+black = "#666666"
+red = "#ff2e87"
+green = "#25da6a"
+yellow = "#ffc104"
+blue = "#41b9ff"
+magenta = "#c75af3"
+cyan = "#16dad6"
+white = "#ffffff"

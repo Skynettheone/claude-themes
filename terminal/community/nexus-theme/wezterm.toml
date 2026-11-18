@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6d6dd"
+background = "#0c0c0c"
+cursor_bg = "#ffcc00"
+cursor_border = "#ffcc00"
+cursor_fg = "#0c0c0c"
+selection_bg = "#163761"
+selection_fg = "#d6d6dd"
+ansi = ["#42444d", "#fc2e51", "#25a45c", "#ff9369", "#3375fe", "#9f7efe", "#4483aa", "#cdd3e0"]
+brights = ["#8f9aae", "#ff637f", "#3fc56a", "#f9c858", "#10b0fe", "#ff78f8", "#5fb9bc", "#ffffff"]
+
+[metadata]
+name = "Nexus Theme"

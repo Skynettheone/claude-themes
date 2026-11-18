@@ -1,0 +1,32 @@
+# One Hunter Theme Vercel
+[colors.primary]
+background = "#000000"
+foreground = "#dce3ea"
+
+[colors.cursor]
+cursor = "#dce3ea"
+text = "#000000"
+
+[colors.selection]
+background = "#163953"
+text = "#dce3ea"
+
+[colors.normal]
+black = "#34393e"
+red = "#e61f44"
+green = "#5bd1b9"
+yellow = "#43aaf9"
+blue = "#43aaf9"
+magenta = "#dd4f7d"
+cyan = "#b267e6"
+white = "#dce3ea"
+
+[colors.bright]
+black = "#454d54"
+red = "#e61f44"
+green = "#b7f0e5"
+yellow = "#a7d1f5"
+blue = "#a7d1f5"
+magenta = "#dd4f7d"
+cyan = "#d7c9f0"
+white = "#dce3ea"

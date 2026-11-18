@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5c4a1"
+background = "#282828"
+cursor_bg = "#d5c4a1"
+cursor_border = "#d5c4a1"
+cursor_fg = "#282828"
+selection_bg = "#174750"
+selection_fg = "#d5c4a1"
+ansi = ["#080808", "#fb4934", "#b8bb26", "#fabd2f", "#83a598", "#d3869b", "#81ae70", "#f9f5d7"]
+brights = ["#080808", "#fb4934", "#b8bb26", "#fabd2f", "#83a598", "#d3869b", "#81ae70", "#f9f5d7"]
+
+[metadata]
+name = "Grubby"

@@ -1,0 +1,32 @@
+# Dark Midnight Theme (SM)
+[colors.primary]
+background = "#0a0a1a"
+foreground = "#e8e8f8"
+
+[colors.cursor]
+cursor = "#6b4a9f"
+text = "#0a0a1a"
+
+[colors.selection]
+background = "#221a3b"
+text = "#e8e8f8"
+
+[colors.normal]
+black = "#060610"
+red = "#ff8080"
+green = "#73c991"
+yellow = "#b399ff"
+blue = "#6b4a9f"
+magenta = "#c586c0"
+cyan = "#6f8a98"
+white = "#e8e8f8"
+
+[colors.bright]
+black = "#383840"
+red = "#ff9999"
+green = "#8fd4a7"
+yellow = "#c2adff"
+blue = "#896eb2"
+magenta = "#d19ecd"
+cyan = "#8ca1ad"
+white = "#ededf9"

@@ -1,0 +1,23 @@
+{
+  "name": "Spinel Light",
+  "background": "#e3e2ec",
+  "foreground": "#595959",
+  "cursorColor": "#595959",
+  "selectionBackground": "#d8d8db",
+  "black": "#474747",
+  "brightBlack": "#393939",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#acabb3",
+  "brightBlue": "#8a898f",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#90baa2",
+  "brightCyan": "#739582",
+  "white": "#aaaab1",
+  "brightWhite": "#88888e"
+}

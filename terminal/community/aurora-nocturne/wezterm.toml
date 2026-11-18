@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8f4ff"
+background = "#0b0f1c"
+cursor_bg = "#e8f4ff"
+cursor_border = "#e8f4ff"
+cursor_fg = "#0b0f1c"
+selection_bg = "#093a3f"
+selection_fg = "#e8f4ff"
+ansi = ["#070a14", "#d16ba5", "#00f5d4", "#f0f8ff", "#5dade2", "#8a2be2", "#00f5d4", "#e8f4ff"]
+brights = ["#7a8cb0", "#ff79c6", "#50fa7b", "#f8f8f2", "#8be9fd", "#bd93f9", "#8be9fd", "#ffffff"]
+
+[metadata]
+name = "Aurora Nocturne"

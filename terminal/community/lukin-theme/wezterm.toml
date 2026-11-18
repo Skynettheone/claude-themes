@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f0"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#404040"
+selection_fg = "#f8f8f0"
+ansi = ["#000000", "#ff5252", "#73c991", "#ffab40", "#ff3366", "#c586c0", "#b97e7c", "#f8f8f0"]
+brights = ["#333333", "#ff7575", "#8fd4a7", "#ffbc66", "#ff5c85", "#d19ecd", "#c79896", "#f9f9f3"]
+
+[metadata]
+name = "Lukin Theme"

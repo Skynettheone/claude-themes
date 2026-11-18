@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdc3df"
+background = "#1f1f2a"
+cursor_bg = "#bdc3df"
+cursor_border = "#bdc3df"
+cursor_fg = "#1f1f2a"
+selection_bg = "#4c2a3e"
+selection_fg = "#bdc3df"
+ansi = ["#43435a", "#ff568e", "#64de83", "#efff73", "#73a9ff", "#946ff7", "#62c6da", "#dedeef"]
+brights = ["#53536b", "#ff69a2", "#73de8a", "#f3ff85", "#85b6ff", "#a481f7", "#71c2d9", "#ebebf0"]
+
+[metadata]
+name = "Cherry"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#fdfdfd"
+background = "#171717"
+cursor_bg = "#12a8c2"
+cursor_border = "#12a8c2"
+cursor_fg = "#171717"
+selection_bg = "#555555"
+selection_fg = "#fdfdfd"
+ansi = ["#0e0e0e", "#f14c4c", "#ffff11", "#f6cbc1", "#d8dc88", "#c586c0", "#ecee4c", "#fdfdfd"]
+brights = ["#3e3e3e", "#f47070", "#ffff41", "#f8d5cd", "#e0e3a0", "#d19ecd", "#f0f170", "#fdfdfd"]
+
+[metadata]
+name = "AmericanDad"

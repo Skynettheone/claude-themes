@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3b3b3b"
+background = "#f0f1ee"
+cursor_bg = "#2d2d2d"
+cursor_border = "#2d2d2d"
+cursor_fg = "#f0f1ee"
+selection_bg = "#f6dee4"
+selection_fg = "#3b3b3b"
+ansi = ["#2d2d2d", "#c62828", "#2e7d32", "#f9a825", "#e91e63", "#c2185b", "#f48fb1", "#f5f5f5"]
+brights = ["#242424", "#e53935", "#43a047", "#ffb300", "#f06292", "#f06292", "#f78fc0", "#ffffff"]
+
+[metadata]
+name = "Coder Light Sakura"

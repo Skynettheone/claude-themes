@@ -1,0 +1,32 @@
+# Hyper
+[colors.primary]
+background = "#000000"
+foreground = "#c8c8c8"
+
+[colors.cursor]
+cursor = "#14fa50"
+text = "#000000"
+
+[colors.selection]
+background = "#353a43"
+text = "#c8c8c8"
+
+[colors.normal]
+black = "#2d3139"
+red = "#c24038"
+green = "#98c379"
+yellow = "#b4881d"
+blue = "#2e8ccf"
+magenta = "#c586c0"
+cyan = "#6c8566"
+white = "#d4d4d4"
+
+[colors.bright]
+black = "#575a61"
+red = "#ce6660"
+green = "#adcf94"
+yellow = "#c3a04a"
+blue = "#58a3d9"
+magenta = "#d19ecd"
+cyan = "#899d85"
+white = "#dddddd"

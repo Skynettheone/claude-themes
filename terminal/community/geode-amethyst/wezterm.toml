@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0caf5"
+background = "#1a1b26"
+cursor_bg = "#bb9af7"
+cursor_border = "#bb9af7"
+cursor_fg = "#1a1b26"
+selection_bg = "#3b3353"
+selection_fg = "#c0caf5"
+ansi = ["#13141c", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#9d7cd8", "#73daca", "#c0caf5"]
+brights = ["#565f89", "#ff8a9e", "#b4e88d", "#ffca85", "#9dbdff", "#bb9af7", "#8eeadb", "#e0e6ff"]
+
+[metadata]
+name = "Geode Amethyst"

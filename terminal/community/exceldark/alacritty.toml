@@ -1,0 +1,32 @@
+# ExcelDark
+[colors.primary]
+background = "#1f1f1f"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#1f1f1f"
+
+[colors.selection]
+background = "#1c4d31"
+text = "#ffffff"
+
+[colors.normal]
+black = "#131313"
+red = "#ff0000"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#ffffff"
+magenta = "#c586c0"
+cyan = "#b9e4c8"
+white = "#ffffff"
+
+[colors.bright]
+black = "#424242"
+red = "#ff3333"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#ffffff"
+magenta = "#d19ecd"
+cyan = "#c7e9d3"
+white = "#ffffff"

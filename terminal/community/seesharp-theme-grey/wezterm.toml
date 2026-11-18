@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#232323"
+cursor_bg = "#c07020"
+cursor_border = "#c07020"
+cursor_fg = "#232323"
+selection_bg = "#45474a"
+selection_fg = "#ffffff"
+ansi = ["#14151a", "#f22468", "#49f249", "#ffff00", "#0078d4", "#b973ff", "#59d0ff", "#d7dae0"]
+brights = ["#5c6673", "#f22468", "#49f249", "#f8ff7b", "#2370ff", "#ff66cc", "#5de9ff", "#f0f1f2"]
+
+[metadata]
+name = "SeeSharp Theme - Grey"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#deeef3"
+background = "#2a3235"
+cursor_bg = "#deeef3"
+cursor_border = "#deeef3"
+cursor_fg = "#2a3235"
+selection_bg = "#3c494c"
+selection_fg = "#deeef3"
+ansi = ["#2a3235", "#dc9e8f", "#8bb993", "#e7bea6", "#66b9d2", "#eeb9c1", "#b3dce2", "#deeef3"]
+brights = ["#526b6f", "#dc9e8f", "#8bb993", "#e7bea6", "#66b9d2", "#eeb9c1", "#b3dce2", "#deeef3"]
+
+[metadata]
+name = "Noel"

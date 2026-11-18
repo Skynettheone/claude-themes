@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5d5d5"
+background = "#0a0a0a"
+cursor_bg = "#373737"
+cursor_border = "#373737"
+cursor_fg = "#0a0a0a"
+selection_bg = "#212121"
+selection_fg = "#d5d5d5"
+ansi = ["#000000", "#e91e63", "#e8b88a", "#d4a574", "#ec407a", "#ec407a", "#d4a574", "#ffffff"]
+brights = ["#545454", "#f8bbd0", "#f5c6a5", "#d4a574", "#f8bbd0", "#f8bbd0", "#f8bbd0", "#ffffff"]
+
+[metadata]
+name = "Fury (Lynx Theme)"

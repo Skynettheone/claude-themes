@@ -1,0 +1,23 @@
+{
+  "name": "Coder Dark Sakura",
+  "background": "#1a2024",
+  "foreground": "#cccccc",
+  "cursorColor": "#d9d9d9",
+  "selectionBackground": "#503f4c",
+  "black": "#1a2024",
+  "brightBlack": "#484d50",
+  "red": "#f27979",
+  "brightRed": "#ff8686",
+  "green": "#a4d964",
+  "brightGreen": "#b2ef68",
+  "yellow": "#f2d466",
+  "brightYellow": "#ffe173",
+  "blue": "#ff7aad",
+  "brightBlue": "#ff94bd",
+  "purple": "#ff7aad",
+  "brightPurple": "#ff94bd",
+  "cyan": "#ff8cc0",
+  "brightCyan": "#ffa0d0",
+  "white": "#d9d9d9",
+  "brightWhite": "#fcfcfc"
+}

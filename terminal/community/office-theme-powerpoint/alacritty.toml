@@ -1,0 +1,32 @@
+# Office Theme (PowerPoint)
+[colors.primary]
+background = "#fafafa"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#f0623e"
+text = "#fafafa"
+
+[colors.selection]
+background = "#c6c6c6"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#f4b183"
+green = "#a8d08d"
+yellow = "#ffc000"
+blue = "#8eaadb"
+magenta = "#b2a1c7"
+cyan = "#9cc3e5"
+white = "#a5a5a5"
+
+[colors.bright]
+black = "#808080"
+red = "#c0504d"
+green = "#70ad47"
+yellow = "#e0a903"
+blue = "#4472c4"
+magenta = "#8064a2"
+cyan = "#5b9bd5"
+white = "#c9c9c9"

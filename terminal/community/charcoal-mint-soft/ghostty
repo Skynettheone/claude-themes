@@ -1,0 +1,22 @@
+# Charcoal Mint Soft
+palette = 0=#1e201e
+palette = 1=#e85555
+palette = 2=#85e885
+palette = 3=#e8c547
+palette = 4=#66b3e8
+palette = 5=#c766e8
+palette = 6=#8dd4a8
+palette = 7=#e8ede8
+palette = 8=#424542
+palette = 9=#e87575
+palette = 10=#75e875
+palette = 11=#e8d975
+palette = 12=#8599e8
+palette = 13=#d485e8
+palette = 14=#47b366
+palette = 15=#f5f8f5
+background = #2a2d2a
+foreground = #e8ede8
+cursor-color = #85e885
+selection-background = #374837
+selection-foreground = #e8ede8

@@ -1,0 +1,22 @@
+# Recoil
+palette = 0=#8f99a3
+palette = 1=#fd7c68
+palette = 2=#3bf7b8
+palette = 3=#f3d87f
+palette = 4=#8bcefd
+palette = 5=#c69efa
+palette = 6=#6bfaf0
+palette = 7=#d8d2c0
+palette = 8=#b3bdc7
+palette = 9=#fe9a8b
+palette = 10=#a3f5d4
+palette = 11=#fde8aa
+palette = 12=#c2e5fa
+palette = 13=#e0b4fe
+palette = 14=#a2f3f6
+palette = 15=#f2f1ee
+background = #050d14
+foreground = #e4e2c8
+cursor-color = #f2f1ee
+selection-background = #319a88
+selection-foreground = #e4e2c8

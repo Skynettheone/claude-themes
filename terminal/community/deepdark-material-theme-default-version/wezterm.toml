@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f2"
+background = "#080808"
+cursor_bg = "#d0d0d0"
+cursor_border = "#d0d0d0"
+cursor_fg = "#080808"
+selection_bg = "#50504f"
+selection_fg = "#f8f8f2"
+ansi = ["#050505", "#f3002b", "#73c991", "#f3c900", "#080808", "#c586c0", "#3e684c", "#f8f8f2"]
+brights = ["#373737", "#f53355", "#8fd4a7", "#f5d433", "#393939", "#d19ecd", "#658670", "#f9f9f5"]
+
+[metadata]
+name = "Deepdark Material Theme Default Version"

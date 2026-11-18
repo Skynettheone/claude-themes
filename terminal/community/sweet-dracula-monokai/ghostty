@@ -1,0 +1,22 @@
+# Sweet Dracula Monokai
+palette = 0=#666666
+palette = 1=#fd971f
+palette = 2=#a6e22e
+palette = 3=#e6db74
+palette = 4=#ae81ff
+palette = 5=#f92672
+palette = 6=#66d9ef
+palette = 7=#e3e3dd
+palette = 8=#6272a4
+palette = 9=#ff5555
+palette = 10=#50fa7b
+palette = 11=#f1fa8c
+palette = 12=#bd93f9
+palette = 13=#ff79c6
+palette = 14=#8be9fd
+palette = 15=#f8f8f2
+background = #161925
+foreground = #f8f8f2
+cursor-color = #66d9ef
+selection-background = #44475a
+selection-foreground = #f8f8f2

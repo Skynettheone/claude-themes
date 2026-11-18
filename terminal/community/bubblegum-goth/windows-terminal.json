@@ -1,0 +1,23 @@
+{
+  "name": "Bubblegum Goth",
+  "background": "#0f0f0f",
+  "foreground": "#bebebe",
+  "cursorColor": "#ffddff",
+  "selectionBackground": "#9f4c87",
+  "black": "#555555",
+  "brightBlack": "#1e1e1e",
+  "red": "#6e0008",
+  "brightRed": "#aa0000",
+  "green": "#005500",
+  "brightGreen": "#009600",
+  "yellow": "#ff9900",
+  "brightYellow": "#ffcc00",
+  "blue": "#1e4798",
+  "brightBlue": "#0066cc",
+  "purple": "#9900cc",
+  "brightPurple": "#ff00cc",
+  "cyan": "#336699",
+  "brightCyan": "#3399ff",
+  "white": "#969696",
+  "brightWhite": "#e1e1e1"
+}

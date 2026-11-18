@@ -1,0 +1,32 @@
+# Twin Black
+[colors.primary]
+background = "#232524"
+foreground = "#bcc0cc"
+
+[colors.cursor]
+cursor = "#d5afe9"
+text = "#232524"
+
+[colors.selection]
+background = "#4b4e50"
+text = "#bcc0cc"
+
+[colors.normal]
+black = "#6a6d6c"
+red = "#e47267"
+green = "#25d483"
+yellow = "#dbec79"
+blue = "#71baef"
+magenta = "#c181e4"
+cyan = "#f4bf5d"
+white = "#dadddc"
+
+[colors.bright]
+black = "#8a8d8c"
+red = "#e69f99"
+green = "#58d59b"
+yellow = "#e3edab"
+blue = "#a4d0ef"
+magenta = "#d5afe9"
+cyan = "#f1d093"
+white = "#fafdfc"

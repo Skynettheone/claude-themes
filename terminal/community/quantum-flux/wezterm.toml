@@ -1,0 +1,13 @@
+[colors]
+foreground = "#64ffda"
+background = "#000000"
+cursor_bg = "#00f0ff"
+cursor_border = "#00f0ff"
+cursor_fg = "#000000"
+selection_bg = "#1a0a2a"
+selection_fg = "#64ffda"
+ansi = ["#000000", "#ff006e", "#06ffa5", "#d946ef", "#00f0ff", "#b024ff", "#00d9ff", "#64ffda"]
+brights = ["#7b2cbf", "#ff006e", "#06ffa5", "#d946ef", "#00f0ff", "#ff00ff", "#00d9ff", "#ffffff"]
+
+[metadata]
+name = "Quantum Flux"

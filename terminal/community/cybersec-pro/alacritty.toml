@@ -1,0 +1,32 @@
+# CyberSec Pro
+[colors.primary]
+background = "#0d1117"
+foreground = "#c9d1d9"
+
+[colors.cursor]
+cursor = "#4caf50"
+text = "#0d1117"
+
+[colors.selection]
+background = "#151920"
+text = "#c9d1d9"
+
+[colors.normal]
+black = "#484f58"
+red = "#f44336"
+green = "#4caf50"
+yellow = "#ffc107"
+blue = "#2196f3"
+magenta = "#9c27b0"
+cyan = "#00bcd4"
+white = "#b1bac4"
+
+[colors.bright]
+black = "#6a737d"
+red = "#ff5252"
+green = "#66bb6a"
+yellow = "#ffca28"
+blue = "#42a5f5"
+magenta = "#ab47bc"
+cyan = "#26c6da"
+white = "#f0f6fc"

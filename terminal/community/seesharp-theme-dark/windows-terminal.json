@@ -1,0 +1,23 @@
+{
+  "name": "SeeSharp Theme - Dark",
+  "background": "#181a21",
+  "foreground": "#ffffff",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#7a7a7a",
+  "black": "#14151a",
+  "brightBlack": "#5c6673",
+  "red": "#f22468",
+  "brightRed": "#f22468",
+  "green": "#49f249",
+  "brightGreen": "#49f249",
+  "yellow": "#ffff00",
+  "brightYellow": "#f8ff7b",
+  "blue": "#0078d4",
+  "brightBlue": "#2370ff",
+  "purple": "#b973ff",
+  "brightPurple": "#ff66cc",
+  "cyan": "#59d0ff",
+  "brightCyan": "#5de9ff",
+  "white": "#d7dae0",
+  "brightWhite": "#f0f1f2"
+}

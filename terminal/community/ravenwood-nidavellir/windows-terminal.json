@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Nidavellir",
+  "background": "#221e1a",
+  "foreground": "#e8d0b0",
+  "cursorColor": "#e8d0b0",
+  "selectionBackground": "#3d3935",
+  "black": "#2e2a26",
+  "brightBlack": "#7a7a76",
+  "red": "#d06a5a",
+  "brightRed": "#d06a5a",
+  "green": "#5aaa6a",
+  "brightGreen": "#5aaa6a",
+  "yellow": "#d0a030",
+  "brightYellow": "#d0a030",
+  "blue": "#5a7aaa",
+  "brightBlue": "#5a7aaa",
+  "purple": "#8a5a8a",
+  "brightPurple": "#8a5a8a",
+  "cyan": "#5a9aaa",
+  "brightCyan": "#5a9aaa",
+  "white": "#e8d0b0",
+  "brightWhite": "#e8d0b0"
+}

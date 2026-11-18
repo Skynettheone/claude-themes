@@ -1,0 +1,32 @@
+# Sunset Gradient
+[colors.primary]
+background = "#2d1b3d"
+foreground = "#fff3e0"
+
+[colors.cursor]
+cursor = "#fff3e0"
+text = "#2d1b3d"
+
+[colors.selection]
+background = "#552a46"
+text = "#fff3e0"
+
+[colors.normal]
+black = "#1a0f1f"
+red = "#ff6b6b"
+green = "#66bb6a"
+yellow = "#ffa726"
+blue = "#42a5f5"
+magenta = "#ab47bc"
+cyan = "#26c6da"
+white = "#fff3e0"
+
+[colors.bright]
+black = "#4a2c5a"
+red = "#ff8a80"
+green = "#81c784"
+yellow = "#ffcc02"
+blue = "#64b5f6"
+magenta = "#ce93d8"
+cyan = "#4dd0e1"
+white = "#ffffff"

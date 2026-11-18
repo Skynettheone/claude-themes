@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d9d9d9"
+background = "#1c2021"
+cursor_bg = "#ff7aad"
+cursor_border = "#ff7aad"
+cursor_fg = "#1c2021"
+selection_bg = "#543644"
+selection_fg = "#d9d9d9"
+ansi = ["#1c2021", "#f27979", "#a4d964", "#f2d466", "#6ccaf0", "#ff7aad", "#6ff2da", "#d9d9d9"]
+brights = ["#494d4d", "#ff8686", "#b2ef68", "#ffe173", "#77d7ff", "#ff94bd", "#7cffe7", "#fcfcfc"]
+
+[metadata]
+name = "Sakura Night Saturated Theme"

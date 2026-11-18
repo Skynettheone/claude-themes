@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e3d5fb"
+background = "#27283f"
+cursor_bg = "#e3d5fb"
+cursor_border = "#e3d5fb"
+cursor_fg = "#27283f"
+selection_bg = "#976e94"
+selection_fg = "#e3d5fb"
+ansi = ["#3f3f64", "#f77fa7", "#40e88d", "#ffd230", "#8faafb", "#eba7f9", "#2adff8", "#b0b0cc"]
+brights = ["#5e5e97", "#faafc9", "#9af5bc", "#feea96", "#b3c6f7", "#efbafa", "#7beffd", "#e2e2ec"]
+
+[metadata]
+name = "Nightcall Muted"

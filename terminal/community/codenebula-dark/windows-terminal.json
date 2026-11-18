@@ -1,0 +1,23 @@
+{
+  "name": "CodeNebula Dark",
+  "background": "#1e1e1e",
+  "foreground": "#c4b89e",
+  "cursorColor": "#d9a468",
+  "selectionBackground": "#473d32",
+  "black": "#252525",
+  "brightBlack": "#5a5048",
+  "red": "#c06858",
+  "brightRed": "#d07868",
+  "green": "#7eba96",
+  "brightGreen": "#8ec8a6",
+  "yellow": "#ddb86a",
+  "brightYellow": "#e8c87a",
+  "blue": "#6cb4c8",
+  "brightBlue": "#7cc4d8",
+  "purple": "#b890b0",
+  "brightPurple": "#c8a0c0",
+  "cyan": "#7eba96",
+  "brightCyan": "#8ec8a6",
+  "white": "#b89a78",
+  "brightWhite": "#c4b89e"
+}

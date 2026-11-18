@@ -1,0 +1,13 @@
+[colors]
+foreground = "#5d2a42"
+background = "#fff6f4"
+cursor_bg = "#fb6376"
+cursor_border = "#fb6376"
+cursor_fg = "#fff6f4"
+selection_bg = "#fbd0c7"
+selection_fg = "#5d2a42"
+ansi = ["#5d2a42", "#d5467a", "#3a9b6e", "#b38b00", "#2d8ab5", "#9b5bd2", "#3a9b8e", "#5d2a42"]
+brights = ["#b88ca5", "#fb6376", "#5fc48e", "#d4b300", "#70d6ff", "#c49be5", "#7adbc8", "#5d2a42"]
+
+[metadata]
+name = "Pink Lullaby"

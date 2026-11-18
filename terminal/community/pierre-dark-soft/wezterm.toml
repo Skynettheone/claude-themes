@@ -1,0 +1,13 @@
+[colors]
+foreground = "#8a8a8a"
+background = "#101010"
+cursor_bg = "#69b1ff"
+cursor_border = "#69b1ff"
+cursor_fg = "#101010"
+selection_bg = "#30465d"
+selection_fg = "#8a8a8a"
+ansi = ["#171717", "#ff2e3f", "#0dbe4e", "#ffca00", "#009fff", "#e130ac", "#08c0ef", "#bcbcbc"]
+brights = ["#171717", "#ff2e3f", "#86c427", "#ffca00", "#009fff", "#e130ac", "#08c0ef", "#bcbcbc"]
+
+[metadata]
+name = "Pierre Dark Soft"

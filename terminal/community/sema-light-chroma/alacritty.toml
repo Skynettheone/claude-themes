@@ -1,0 +1,32 @@
+# sema light chroma
+[colors.primary]
+background = "#ffffff"
+foreground = "#333333"
+
+[colors.cursor]
+cursor = "#161616"
+text = "#ffffff"
+
+[colors.selection]
+background = "#bebebd"
+text = "#333333"
+
+[colors.normal]
+black = "#e4e4e4"
+red = "#ce7162"
+green = "#5e7d3b"
+yellow = "#797430"
+blue = "#259cca"
+magenta = "#9c5a6f"
+cyan = "#6c6aa4"
+white = "#333333"
+
+[colors.bright]
+black = "#696969"
+red = "#ce7162"
+green = "#607c42"
+yellow = "#797430"
+blue = "#3a78a1"
+magenta = "#9c5a6f"
+cyan = "#6c6aa4"
+white = "#161616"

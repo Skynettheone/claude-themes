@@ -1,0 +1,22 @@
+# Jungle Pup Field
+palette = 0=#26221c
+palette = 1=#f14c4c
+palette = 2=#5c9963
+palette = 3=#d86c00
+palette = 4=#9c33ff
+palette = 5=#c586c0
+palette = 6=#7c66b1
+palette = 7=#bfa0a8
+palette = 8=#1e1b16
+palette = 9=#c13d3d
+palette = 10=#4a7a4f
+palette = 11=#ad5600
+palette = 12=#7d29cc
+palette = 13=#9e6b9a
+palette = 14=#63528e
+palette = 15=#998086
+background = #ffd6e0
+foreground = #2f2b23
+cursor-color = #2f2b23
+selection-background = #dda9f6
+selection-foreground = #2f2b23

@@ -1,0 +1,32 @@
+# Ocean Space Refined
+[colors.primary]
+background = "#0f111a"
+foreground = "#d5ced9"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#0f111a"
+
+[colors.selection]
+background = "#454b5e"
+text = "#d5ced9"
+
+[colors.normal]
+black = "#090a10"
+red = "#fc644d"
+green = "#73c991"
+yellow = "#ff9f2e"
+blue = "#0b0d14"
+magenta = "#c586c0"
+cyan = "#3f6b52"
+white = "#d5ced9"
+
+[colors.bright]
+black = "#3a3b40"
+red = "#fd8371"
+green = "#8fd4a7"
+yellow = "#ffb258"
+blue = "#3c3d43"
+magenta = "#d19ecd"
+cyan = "#658975"
+white = "#ddd8e1"

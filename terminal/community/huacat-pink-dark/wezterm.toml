@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1b9c8"
+background = "#3d173d"
+cursor_bg = "#a27095"
+cursor_border = "#a27095"
+cursor_fg = "#3d173d"
+selection_bg = "#6d3364"
+selection_fg = "#d1b9c8"
+ansi = ["#3d173d", "#d14040", "#489427", "#c4990d", "#5782df", "#9045d6", "#3ca89a", "#d1b9c8"]
+brights = ["#978c94", "#ee7a7a", "#72c45b", "#d7b853", "#7e97f9", "#bb80f1", "#7abecc", "#dec7d5"]
+
+[metadata]
+name = "Huacat Pink Dark"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3c9b8"
+background = "#1f1a17"
+cursor_bg = "#dc8d46"
+cursor_border = "#dc8d46"
+cursor_fg = "#1f1a17"
+selection_bg = "#422f20"
+selection_fg = "#d3c9b8"
+ansi = ["#2f2921", "#c66a52", "#87ab70", "#b89543", "#6f8ca4", "#b38b6a", "#79a8a2", "#d3c9b8"]
+brights = ["#655c4f", "#d37962", "#96b986", "#c7a95b", "#86a4bc", "#c5a080", "#8cb9b3", "#e8ddca"]
+
+[metadata]
+name = "HearthCode Ember Dark"

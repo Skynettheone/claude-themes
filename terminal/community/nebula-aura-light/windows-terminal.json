@@ -1,0 +1,23 @@
+{
+  "name": "Nebula Aura Light",
+  "background": "#f2f1f8",
+  "foreground": "#2e2d3a",
+  "cursorColor": "#2e2d3a",
+  "selectionBackground": "#b4b1c2",
+  "black": "#e2e0ed",
+  "brightBlack": "#9a96b0",
+  "red": "#c04a5a",
+  "brightRed": "#d04a62",
+  "green": "#3d9a6e",
+  "brightGreen": "#4aaf78",
+  "yellow": "#9a8a2e",
+  "brightYellow": "#b09a38",
+  "blue": "#4a6fa5",
+  "brightBlue": "#5a82b8",
+  "purple": "#6b5bd4",
+  "brightPurple": "#7b6be0",
+  "cyan": "#2d9cdb",
+  "brightCyan": "#38a8d8",
+  "white": "#2e2d3a",
+  "brightWhite": "#f7f6fb"
+}

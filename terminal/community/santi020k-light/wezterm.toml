@@ -1,0 +1,13 @@
+[colors]
+foreground = "#302e36"
+background = "#f0edf9"
+cursor_bg = "#6319be"
+cursor_border = "#6319be"
+cursor_fg = "#f0edf9"
+selection_bg = "#c0a3e5"
+selection_fg = "#302e36"
+ansi = ["#302e36", "#c0392b", "#20823a", "#c07a10", "#2060c8", "#6319be", "#1080a0", "#403850"]
+brights = ["#8c82a5", "#e05050", "#3cb858", "#e09030", "#3878d8", "#7730b8", "#2098c0", "#302e36"]
+
+[metadata]
+name = "santi020k light"

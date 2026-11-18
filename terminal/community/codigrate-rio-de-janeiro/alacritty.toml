@@ -1,0 +1,32 @@
+# Codigrate Rio de Janeiro
+[colors.primary]
+background = "#f7faf6"
+foreground = "#1a510a"
+
+[colors.cursor]
+cursor = "#4a873f"
+text = "#f7faf6"
+
+[colors.selection]
+background = "#cadfc2"
+text = "#1a510a"
+
+[colors.normal]
+black = "#0f161e"
+red = "#d15647"
+green = "#73c991"
+yellow = "#e6c41a"
+blue = "#2287d5"
+magenta = "#c586c0"
+cyan = "#4aa8b3"
+white = "#b9bcb8"
+
+[colors.bright]
+black = "#0c1218"
+red = "#a74539"
+green = "#5ca174"
+yellow = "#b89d15"
+blue = "#1b6caa"
+magenta = "#9e6b9a"
+cyan = "#3b868f"
+white = "#949693"

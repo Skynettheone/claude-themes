@@ -1,0 +1,32 @@
+# Catppuccin Noctis Latte
+[colors.primary]
+background = "#e6e9ef"
+foreground = "#4c4f69"
+
+[colors.cursor]
+cursor = "#df8e1d"
+text = "#e6e9ef"
+
+[colors.selection]
+background = "#acb0be"
+text = "#4c4f69"
+
+[colors.normal]
+black = "#e6e9ef"
+red = "#d20f39"
+green = "#40a02b"
+yellow = "#df8e1d"
+blue = "#1e66f5"
+magenta = "#8839ef"
+cyan = "#04a5e5"
+white = "#4c4f69"
+
+[colors.bright]
+black = "#acb0be"
+red = "#d20f39"
+green = "#40a02b"
+yellow = "#df8e1d"
+blue = "#1e66f5"
+magenta = "#8839ef"
+cyan = "#04a5e5"
+white = "#4c4f69"

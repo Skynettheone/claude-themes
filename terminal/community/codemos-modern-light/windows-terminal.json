@@ -1,0 +1,23 @@
+{
+  "name": "Codemos Modern (Light)",
+  "background": "#f3f3f3",
+  "foreground": "#181818",
+  "cursorColor": "#784f3f",
+  "selectionBackground": "#e5e5e5",
+  "black": "#a5a5a5",
+  "brightBlack": "#7a7a7a",
+  "red": "#b70004",
+  "brightRed": "#c35354",
+  "green": "#006904",
+  "brightGreen": "#528256",
+  "yellow": "#7d7000",
+  "brightYellow": "#7d7852",
+  "blue": "#0052c6",
+  "brightBlue": "#5b79a2",
+  "purple": "#ac0074",
+  "brightPurple": "#af5a92",
+  "cyan": "#006560",
+  "brightCyan": "#567e7c",
+  "white": "#444444",
+  "brightWhite": "#000000"
+}

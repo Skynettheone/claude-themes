@@ -1,0 +1,32 @@
+# Dark Monochrome Theme (SM)
+[colors.primary]
+background = "#0d0d0d"
+foreground = "#e8e8e8"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#0d0d0d"
+
+[colors.selection]
+background = "#3b3b3b"
+text = "#e8e8e8"
+
+[colors.normal]
+black = "#080808"
+red = "#aaaaaa"
+green = "#73c991"
+yellow = "#cccccc"
+blue = "#aaaaaa"
+magenta = "#c586c0"
+cyan = "#8eba9e"
+white = "#e8e8e8"
+
+[colors.bright]
+black = "#393939"
+red = "#bbbbbb"
+green = "#8fd4a7"
+yellow = "#d6d6d6"
+blue = "#bbbbbb"
+magenta = "#d19ecd"
+cyan = "#a5c8b1"
+white = "#ededed"

@@ -1,0 +1,22 @@
+# Le Grand Nord Graphite
+palette = 0=#181717
+palette = 1=#f14c4c
+palette = 2=#b0ff91
+palette = 3=#e7ff91
+palette = 4=#ada690
+palette = 5=#ff5fb7
+palette = 6=#8dfef0
+palette = 7=#eeeeee
+palette = 8=#464545
+palette = 9=#f47070
+palette = 10=#c0ffa7
+palette = 11=#ecffa7
+palette = 12=#bdb8a6
+palette = 13=#ff7fc5
+palette = 14=#a4fef3
+palette = 15=#f1f1f1
+background = #282726
+foreground = #dddddd
+cursor-color = #dddddd
+selection-background = #3f3e23
+selection-foreground = #dddddd

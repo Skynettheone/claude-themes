@@ -1,0 +1,23 @@
+{
+  "name": "Charcoal Mint Soft",
+  "background": "#2a2d2a",
+  "foreground": "#e8ede8",
+  "cursorColor": "#85e885",
+  "selectionBackground": "#374837",
+  "black": "#1e201e",
+  "brightBlack": "#424542",
+  "red": "#e85555",
+  "brightRed": "#e87575",
+  "green": "#85e885",
+  "brightGreen": "#75e875",
+  "yellow": "#e8c547",
+  "brightYellow": "#e8d975",
+  "blue": "#66b3e8",
+  "brightBlue": "#8599e8",
+  "purple": "#c766e8",
+  "brightPurple": "#d485e8",
+  "cyan": "#8dd4a8",
+  "brightCyan": "#47b366",
+  "white": "#e8ede8",
+  "brightWhite": "#f5f8f5"
+}

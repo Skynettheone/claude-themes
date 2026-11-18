@@ -1,0 +1,23 @@
+{
+  "name": "Roveliese Light",
+  "background": "#e2dad8",
+  "foreground": "#292529",
+  "cursorColor": "#205866",
+  "selectionBackground": "#b9acb1",
+  "black": "#242423",
+  "brightBlack": "#5f575b",
+  "red": "#ad2748",
+  "brightRed": "#a8324d",
+  "green": "#275335",
+  "brightGreen": "#286b49",
+  "yellow": "#56400e",
+  "brightYellow": "#56400e",
+  "blue": "#184b6b",
+  "brightBlue": "#24658b",
+  "purple": "#544485",
+  "brightPurple": "#873e70",
+  "cyan": "#205866",
+  "brightCyan": "#1e6670",
+  "white": "#292529",
+  "brightWhite": "#403941"
+}

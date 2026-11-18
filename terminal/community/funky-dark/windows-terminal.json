@@ -1,0 +1,23 @@
+{
+  "name": "Funky Dark",
+  "background": "#211e2b",
+  "foreground": "#eff0eb",
+  "cursorColor": "#ffde25",
+  "selectionBackground": "#403e67",
+  "black": "#8e8e8e",
+  "brightBlack": "#c2c2c2",
+  "red": "#ff8282",
+  "brightRed": "#ff718f",
+  "green": "#b9ffba",
+  "brightGreen": "#8bffa8",
+  "yellow": "#f7ffa1",
+  "brightYellow": "#fff9b7",
+  "blue": "#82aaff",
+  "brightBlue": "#9abfff",
+  "purple": "#ffa8e6",
+  "brightPurple": "#eaa9fc",
+  "cyan": "#96e7ff",
+  "brightCyan": "#80ecff",
+  "white": "#eff0eb",
+  "brightWhite": "#ffffff"
+}

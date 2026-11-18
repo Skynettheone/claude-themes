@@ -1,0 +1,22 @@
+# Sunset Gradient Soft
+palette = 0=#1a0f1f
+palette = 1=#e85a5a
+palette = 2=#5ca85c
+palette = 3=#e89626
+palette = 4=#3a94e5
+palette = 5=#9a42ac
+palette = 6=#24b6ca
+palette = 7=#f5ede0
+palette = 8=#4a2c5a
+palette = 9=#f07a70
+palette = 10=#71b774
+palette = 11=#f0bb02
+palette = 12=#54a4e6
+palette = 13=#be83c8
+palette = 14=#3dc0d1
+palette = 15=#ffffff
+background = #2a1836
+foreground = #f5ede0
+cursor-color = #f5ede0
+selection-background = #46223b
+selection-foreground = #f5ede0

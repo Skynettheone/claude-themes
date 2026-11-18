@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e2e8f0"
+background = "#0c1018"
+cursor_bg = "#f0f9ff"
+cursor_border = "#f0f9ff"
+cursor_fg = "#0c1018"
+selection_bg = "#1e3a5f"
+selection_fg = "#e2e8f0"
+ansi = ["#0c1018", "#ff4d42", "#34d399", "#fbbf24", "#38bdf8", "#fb7185", "#7dd3fc", "#e2e8f0"]
+brights = ["#64748b", "#ff4d42", "#34d399", "#fbbf24", "#f0f9ff", "#fb7185", "#f0f9ff", "#ffffff"]
+
+[metadata]
+name = "Voltstrike Storm Front"

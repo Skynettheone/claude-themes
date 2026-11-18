@@ -1,0 +1,32 @@
+# Twin Blue
+[colors.primary]
+background = "#0e1c2f"
+foreground = "#bcc0cc"
+
+[colors.cursor]
+cursor = "#dbec79"
+text = "#0e1c2f"
+
+[colors.selection]
+background = "#37455a"
+text = "#bcc0cc"
+
+[colors.normal]
+black = "#4a4d4c"
+red = "#e84030"
+green = "#14b369"
+yellow = "#d6f042"
+blue = "#38a6f5"
+magenta = "#b04ce6"
+cyan = "#fcaf22"
+white = "#babdbc"
+
+[colors.bright]
+black = "#6a6d6c"
+red = "#e47267"
+green = "#25d483"
+yellow = "#dbec79"
+blue = "#71baef"
+magenta = "#c181e4"
+cyan = "#f4bf5d"
+white = "#dadddc"

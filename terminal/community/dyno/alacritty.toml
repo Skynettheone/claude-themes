@@ -1,0 +1,32 @@
+# Dyno
+[colors.primary]
+background = "#171c28"
+foreground = "#a2aabc"
+
+[colors.cursor]
+cursor = "#ec60ce"
+text = "#171c28"
+
+[colors.selection]
+background = "#363f53"
+text = "#a2aabc"
+
+[colors.normal]
+black = "#2f3b54"
+red = "#ff5555"
+green = "#bae67e"
+yellow = "#ec60ce"
+blue = "#5ccfe6"
+magenta = "#c3a6ff"
+cyan = "#5ccfe6"
+white = "#a2aabc"
+
+[colors.bright]
+black = "#444a5e"
+red = "#ff5555"
+green = "#bae67e"
+yellow = "#ec60ce"
+blue = "#5ccfe6"
+magenta = "#c3a6ff"
+cyan = "#5ccfe6"
+white = "#a2aabc"

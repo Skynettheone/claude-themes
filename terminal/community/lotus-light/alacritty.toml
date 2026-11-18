@@ -1,0 +1,32 @@
+# Lotus Light
+[colors.primary]
+background = "#fff0f6"
+foreground = "#121212"
+
+[colors.cursor]
+cursor = "#121212"
+text = "#fff0f6"
+
+[colors.selection]
+background = "#fde0ea"
+text = "#121212"
+
+[colors.normal]
+black = "#222222"
+red = "#d33c62"
+green = "#81b84a"
+yellow = "#c09c31"
+blue = "#d97645"
+magenta = "#7b6cc9"
+cyan = "#4eadb8"
+white = "#c7c7c5"
+
+[colors.bright]
+black = "#595959"
+red = "#ff6188"
+green = "#6fde00"
+yellow = "#cf9a00"
+blue = "#fc9867"
+magenta = "#836df2"
+cyan = "#78dce8"
+white = "#c7c7c5"

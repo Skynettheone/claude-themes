@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d2bea2"
+background = "#1b1d1a"
+cursor_bg = "#8bb49e"
+cursor_border = "#8bb49e"
+cursor_fg = "#1b1d1a"
+selection_bg = "#3b321b"
+selection_fg = "#d2bea2"
+ansi = ["#1d201f", "#e06c5e", "#9fb86f", "#d2ab61", "#79a89f", "#ca8ea5", "#8fb686", "#d6c3a3"]
+brights = ["#675d52", "#ee8376", "#b6c97f", "#deba72", "#92bbb1", "#dc9fb2", "#9bc099", "#f1e6d4"]
+
+[metadata]
+name = "HearthCode Moss Dark"

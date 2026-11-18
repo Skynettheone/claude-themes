@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8c8a0"
+background = "#140e0a"
+cursor_bg = "#e8c8a0"
+cursor_border = "#e8c8a0"
+cursor_fg = "#140e0a"
+selection_bg = "#2e201c"
+selection_fg = "#e8c8a0"
+ansi = ["#1e1612", "#e06040", "#5aaa5a", "#d0a030", "#5a7a9a", "#a05a8a", "#5a9a8a", "#e8c8a0"]
+brights = ["#7a6e6a", "#e06040", "#5aaa5a", "#d0a030", "#5a7a9a", "#a05a8a", "#5a9a8a", "#e8c8a0"]
+
+[metadata]
+name = "Ravenwood Muspelheim"

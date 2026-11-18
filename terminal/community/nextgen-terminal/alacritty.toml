@@ -1,0 +1,32 @@
+# NextGen Terminal
+[colors.primary]
+background = "#000000"
+foreground = "#00ff41"
+
+[colors.cursor]
+cursor = "#00ff41"
+text = "#000000"
+
+[colors.selection]
+background = "#1a1a1a"
+text = "#00ff41"
+
+[colors.normal]
+black = "#000000"
+red = "#ff0055"
+green = "#00ff41"
+yellow = "#ffaa00"
+blue = "#00aaff"
+magenta = "#ff00ff"
+cyan = "#00d9ff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#4a4a4a"
+red = "#ff3377"
+green = "#39ff14"
+yellow = "#ffc107"
+blue = "#2196f3"
+magenta = "#ff77ff"
+cyan = "#00ffff"
+white = "#ffffff"

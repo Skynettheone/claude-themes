@@ -1,0 +1,22 @@
+# No Pixie Light High Contrast
+palette = 0=#000000
+palette = 1=#c00000
+palette = 2=#008000
+palette = 3=#808000
+palette = 4=#0000c0
+palette = 5=#800080
+palette = 6=#008080
+palette = 7=#c0c0c0
+palette = 8=#808080
+palette = 9=#ff0000
+palette = 10=#00c000
+palette = 11=#c0c000
+palette = 12=#0060ff
+palette = 13=#c000c0
+palette = 14=#00c0c0
+palette = 15=#ffffff
+background = #ffffff
+foreground = #000000
+cursor-color = #000000
+selection-background = #80c0ff
+selection-foreground = #000000

@@ -1,0 +1,32 @@
+# Coldark - Dark
+[colors.primary]
+background = "#111b27"
+foreground = "#e3eaf2"
+
+[colors.cursor]
+cursor = "#e3eaf2"
+text = "#111b27"
+
+[colors.selection]
+background = "#3c526d"
+text = "#e3eaf2"
+
+[colors.normal]
+black = "#111b27"
+red = "#cd6660"
+green = "#91d076"
+yellow = "#e6d37a"
+blue = "#6cb8e6"
+magenta = "#f4adf4"
+cyan = "#66cccc"
+white = "#e3eaf2"
+
+[colors.bright]
+black = "#8da1b9"
+red = "#cd6660"
+green = "#91d076"
+yellow = "#e6d37a"
+blue = "#6cb8e6"
+magenta = "#f4adf4"
+cyan = "#66cccc"
+white = "#f0f4f8"

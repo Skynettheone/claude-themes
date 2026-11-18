@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4e5f66"
+background = "#ffffff"
+cursor_bg = "#566870"
+cursor_border = "#566870"
+cursor_fg = "#ffffff"
+selection_bg = "#dadee0"
+selection_fg = "#4e5f66"
+ansi = ["#4e5f66", "#c72100", "#3c8500", "#946f00", "#007ac0", "#cc3b81", "#108279", "#fcfcfc"]
+brights = ["#4e5f66", "#9f1a00", "#3c8500", "#946f00", "#007ac0", "#cc3b81", "#108279", "#fcfcfc"]
+
+[metadata]
+name = "Helios Theme"

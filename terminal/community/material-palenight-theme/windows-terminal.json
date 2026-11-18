@@ -1,0 +1,23 @@
+{
+  "name": "Material Palenight Theme",
+  "background": "#292d3e",
+  "foreground": "#babed8",
+  "cursorColor": "#ffcb6b",
+  "selectionBackground": "#404663",
+  "black": "#000000",
+  "brightBlack": "#676e95",
+  "red": "#f07178",
+  "brightRed": "#f07178",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Pop Light",
+  "background": "#ffffff",
+  "foreground": "#403c3a",
+  "cursorColor": "#2b2928",
+  "selectionBackground": "#ceecf0",
+  "black": "#111111",
+  "brightBlack": "#574f4a",
+  "red": "#f15d22",
+  "brightRed": "#cb4b16",
+  "green": "#73c48f",
+  "brightGreen": "#574e4a",
+  "yellow": "#faa41a",
+  "brightYellow": "#657b83",
+  "blue": "#3f51b5",
+  "brightBlue": "#839496",
+  "purple": "#9c27b0",
+  "brightPurple": "#6c71c4",
+  "cyan": "#48b9c7",
+  "brightCyan": "#93a1a1",
+  "white": "#dedede",
+  "brightWhite": "#d3d0d0"
+}

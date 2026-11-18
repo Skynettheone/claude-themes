@@ -1,0 +1,23 @@
+{
+  "name": "Pascal Solar",
+  "background": "#ffffff",
+  "foreground": "#24292f",
+  "cursorColor": "#0969da",
+  "selectionBackground": "#d3e4f8",
+  "black": "#57606a",
+  "brightBlack": "#656d76",
+  "red": "#cf222e",
+  "brightRed": "#cf222e",
+  "green": "#1a7f37",
+  "brightGreen": "#1a7f37",
+  "yellow": "#9a6700",
+  "brightYellow": "#9a6700",
+  "blue": "#0969da",
+  "brightBlue": "#0550ae",
+  "purple": "#8250df",
+  "brightPurple": "#8250df",
+  "cyan": "#0a7b83",
+  "brightCyan": "#0a7b83",
+  "white": "#24292f",
+  "brightWhite": "#ffffff"
+}

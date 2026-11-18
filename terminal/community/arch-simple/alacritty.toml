@@ -1,0 +1,32 @@
+# Arch Simple
+[colors.primary]
+background = "#1e1e2e"
+foreground = "#f8f7f2"
+
+[colors.cursor]
+cursor = "#fa7c9a"
+text = "#1e1e2e"
+
+[colors.selection]
+background = "#505074"
+text = "#f8f7f2"
+
+[colors.normal]
+black = "#1e1e2e"
+red = "#f28fad"
+green = "#69ffb4"
+yellow = "#f8f2a0"
+blue = "#87ceeb"
+magenta = "#d5a0e8"
+cyan = "#7fd6c9"
+white = "#f8f7f2"
+
+[colors.bright]
+black = "#b5b5b5"
+red = "#fa7c9a"
+green = "#8affc9"
+yellow = "#faf5b8"
+blue = "#a0dcf5"
+magenta = "#e0b8f0"
+cyan = "#9ce8dd"
+white = "#ffffff"

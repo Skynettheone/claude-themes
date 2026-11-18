@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ede3dc"
+background = "#1a0d11"
+cursor_bg = "#d58a4a"
+cursor_border = "#d58a4a"
+cursor_fg = "#1a0d11"
+selection_bg = "#6e2421"
+selection_fg = "#ede3dc"
+ansi = ["#341519", "#a4504a", "#5e7a6c", "#b08a45", "#7c8595", "#96655a", "#5a807a", "#d5c7bf"]
+brights = ["#5e4c49", "#c46a5c", "#7c9c8c", "#d58a4a", "#9ba4b2", "#bc8a76", "#7ca6a0", "#ede3dc"]
+
+[metadata]
+name = "Eclipse: Blood Moon"

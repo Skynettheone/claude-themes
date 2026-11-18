@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a9b7c6"
+background = "#2b2b2b"
+cursor_bg = "#a9b7c6"
+cursor_border = "#a9b7c6"
+cursor_fg = "#2b2b2b"
+selection_bg = "#4a4e52"
+selection_fg = "#a9b7c6"
+ansi = ["#000000", "#f0524f", "#5c962c", "#a68a0d", "#3993d4", "#a771bf", "#00a3a3", "#808080"]
+brights = ["#595959", "#ff4050", "#4fc414", "#e5bf00", "#10b0ff", "#ed7eed", "#00e5e5", "#ffffff"]
+
+[metadata]
+name = "Steffula Code"

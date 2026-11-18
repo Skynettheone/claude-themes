@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfbdb0"
+background = "#2a2622"
+cursor_bg = "#fa601e"
+cursor_border = "#fa601e"
+cursor_fg = "#2a2622"
+selection_bg = "#524437"
+selection_fg = "#cfbdb0"
+ansi = ["#2a2622", "#fa601e", "#b2b16a", "#d89537", "#7b9aba", "#cb75ec", "#8aaea1", "#cfbdb0"]
+brights = ["#7f6e60", "#fc858a", "#d5d577", "#ecbd23", "#8d9caa", "#cc9cd4", "#a6b6b0", "#ffcb97"]
+
+[metadata]
+name = "Retroscope Soft"

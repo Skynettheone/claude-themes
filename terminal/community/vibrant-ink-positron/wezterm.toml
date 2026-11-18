@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffff00"
+cursor_border = "#ffff00"
+cursor_fg = "#000000"
+selection_bg = "#403300"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#ff73fd", "#a8ff60", "#66d9ef", "#aa4400", "#c586c0", "#a9a230", "#ffffff"]
+brights = ["#333333", "#ff8ffd", "#b9ff80", "#85e1f2", "#bb6933", "#d19ecd", "#bab559", "#ffffff"]
+
+[metadata]
+name = "Vibrant Ink Positron"

@@ -1,0 +1,22 @@
+# Aether Coffee Dark
+palette = 0=#120d09
+palette = 1=#c88080
+palette = 2=#96ac7d
+palette = 3=#b3a46e
+palette = 4=#84a2b5
+palette = 5=#b493c0
+palette = 6=#7ba39d
+palette = 7=#9a8873
+palette = 8=#5f4f39
+palette = 9=#d29898
+palette = 10=#adc196
+palette = 11=#c9bb88
+palette = 12=#9db9c9
+palette = 13=#c9acd3
+palette = 14=#95b8b3
+palette = 15=#ddd0ba
+background = #0a0705
+foreground = #ddd0ba
+cursor-color = #c89050
+selection-background = #3a2b18
+selection-foreground = #ddd0ba

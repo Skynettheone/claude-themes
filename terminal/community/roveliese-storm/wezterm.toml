@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c6d2f0"
+background = "#161b28"
+cursor_bg = "#7ed8f0"
+cursor_border = "#7ed8f0"
+cursor_fg = "#161b28"
+selection_bg = "#40508c"
+selection_fg = "#c6d2f0"
+ansi = ["#5d6f8d", "#c07888", "#a0c878", "#e4c860", "#7cc8ff", "#d888e0", "#7ed8f0", "#c6d2f0"]
+brights = ["#7a88a8", "#f07888", "#82d888", "#dcd090", "#66a8f8", "#e0a8f0", "#62d0c8", "#b0c0de"]
+
+[metadata]
+name = "Roveliese Storm"

@@ -1,0 +1,32 @@
+# Tokyo City Lighter
+[colors.primary]
+background = "#f6f6f8"
+foreground = "#4c505e"
+
+[colors.cursor]
+cursor = "#828594"
+text = "#f6f6f8"
+
+[colors.selection]
+background = "#f6f6f9"
+text = "#4c505e"
+
+[colors.normal]
+black = "#0f0f14"
+red = "#8c4351"
+green = "#33635c"
+yellow = "#8f5e15"
+blue = "#34548a"
+magenta = "#5a4a78"
+cyan = "#0f4b6e"
+white = "#828594"
+
+[colors.bright]
+black = "#0f0f14"
+red = "#8c4351"
+green = "#33635c"
+yellow = "#8f5e15"
+blue = "#34548a"
+magenta = "#5a4a78"
+cyan = "#0f4b6e"
+white = "#828594"

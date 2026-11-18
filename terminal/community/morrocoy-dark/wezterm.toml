@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cad5e2"
+background = "#052f4a"
+cursor_bg = "#cad5e2"
+cursor_border = "#cad5e2"
+cursor_fg = "#052f4a"
+selection_bg = "#2e4860"
+selection_fg = "#cad5e2"
+ansi = ["#45556c", "#ff6467", "#00a63e", "#fe9a00", "#2b7fff", "#74d4ff", "#00a63e", "#cad5e2"]
+brights = ["#45556c", "#ff6467", "#00a63e", "#fe9a00", "#2b7fff", "#74d4ff", "#00a63e", "#cad5e2"]
+
+[metadata]
+name = "Morrocoy Dark"

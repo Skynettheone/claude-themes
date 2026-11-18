@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Jotunheim",
+  "background": "#10242c",
+  "foreground": "#d8e8f0",
+  "cursorColor": "#d8e8f0",
+  "selectionBackground": "#223b47",
+  "black": "#182e38",
+  "brightBlack": "#608098",
+  "red": "#a06a7a",
+  "brightRed": "#a06a7a",
+  "green": "#5a9a7a",
+  "brightGreen": "#5a9a7a",
+  "yellow": "#8a9060",
+  "brightYellow": "#8a9060",
+  "blue": "#5a8ac0",
+  "brightBlue": "#5a8ac0",
+  "purple": "#7a7aaa",
+  "brightPurple": "#7a7aaa",
+  "cyan": "#5a9aaa",
+  "brightCyan": "#5a9aaa",
+  "white": "#d8e8f0",
+  "brightWhite": "#d8e8f0"
+}

@@ -1,0 +1,22 @@
+# Le Grand Nord
+palette = 0=#141616
+palette = 1=#f14c4c
+palette = 2=#b0ff91
+palette = 3=#e7ff91
+palette = 4=#506865
+palette = 5=#ff5fb7
+palette = 6=#8dfef0
+palette = 7=#eeeeee
+palette = 8=#434545
+palette = 9=#f47070
+palette = 10=#c0ffa7
+palette = 11=#ecffa7
+palette = 12=#738684
+palette = 13=#ff7fc5
+palette = 14=#a4fef3
+palette = 15=#f1f1f1
+background = #212525
+foreground = #dddddd
+cursor-color = #dddddd
+selection-background = #393c22
+selection-foreground = #dddddd

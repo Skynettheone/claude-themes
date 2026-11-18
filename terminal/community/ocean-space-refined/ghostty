@@ -1,0 +1,22 @@
+# Ocean Space Refined
+palette = 0=#090a10
+palette = 1=#fc644d
+palette = 2=#73c991
+palette = 3=#ff9f2e
+palette = 4=#0b0d14
+palette = 5=#c586c0
+palette = 6=#3f6b52
+palette = 7=#d5ced9
+palette = 8=#3a3b40
+palette = 9=#fd8371
+palette = 10=#8fd4a7
+palette = 11=#ffb258
+palette = 12=#3c3d43
+palette = 13=#d19ecd
+palette = 14=#658975
+palette = 15=#ddd8e1
+background = #0f111a
+foreground = #d5ced9
+cursor-color = #ffffff
+selection-background = #454b5e
+selection-foreground = #d5ced9

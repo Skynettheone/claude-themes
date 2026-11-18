@@ -1,0 +1,22 @@
+# AmericanDad
+palette = 0=#0e0e0e
+palette = 1=#f14c4c
+palette = 2=#ffff11
+palette = 3=#f6cbc1
+palette = 4=#d8dc88
+palette = 5=#c586c0
+palette = 6=#ecee4c
+palette = 7=#fdfdfd
+palette = 8=#3e3e3e
+palette = 9=#f47070
+palette = 10=#ffff41
+palette = 11=#f8d5cd
+palette = 12=#e0e3a0
+palette = 13=#d19ecd
+palette = 14=#f0f170
+palette = 15=#fdfdfd
+background = #171717
+foreground = #fdfdfd
+cursor-color = #12a8c2
+selection-background = #555555
+selection-foreground = #fdfdfd

@@ -1,0 +1,32 @@
+# Abelfubu Everforest
+[colors.primary]
+background = "#1e222a"
+foreground = "#cad2c5"
+
+[colors.cursor]
+cursor = "#7fbbb3"
+text = "#1e222a"
+
+[colors.selection]
+background = "#575552"
+text = "#cad2c5"
+
+[colors.normal]
+black = "#1e222a"
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#7fbbb3"
+magenta = "#1e222a"
+cyan = "#56b6c2"
+white = "#dcdfe4"
+
+[colors.bright]
+black = "#5a6374"
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#7fbbb3"
+magenta = "#1e222a"
+cyan = "#56b6c2"
+white = "#dcdfe4"

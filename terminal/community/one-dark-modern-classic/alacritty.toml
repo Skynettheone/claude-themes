@@ -1,0 +1,32 @@
+# One Dark Modern Classic
+[colors.primary]
+background = "#282c34"
+foreground = "#abb2bf"
+
+[colors.cursor]
+cursor = "#528bff"
+text = "#282c34"
+
+[colors.selection]
+background = "#404859"
+text = "#abb2bf"
+
+[colors.normal]
+black = "#2d3139"
+red = "#c24038"
+green = "#92d69e"
+yellow = "#ebb07a"
+blue = "#61afef"
+magenta = "#caa6ed"
+cyan = "#5a8068"
+white = "#abb2bf"
+
+[colors.bright]
+black = "#575a61"
+red = "#ce6660"
+green = "#a8deb1"
+yellow = "#efc095"
+blue = "#81bff2"
+magenta = "#caa6ed"
+cyan = "#7b9986"
+white = "#bcc1cc"

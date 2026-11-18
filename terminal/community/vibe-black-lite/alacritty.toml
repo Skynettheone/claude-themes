@@ -1,0 +1,32 @@
+# Vibe Black Lite
+[colors.primary]
+background = "#141414"
+foreground = "#cecece"
+
+[colors.cursor]
+cursor = "#d0d0d0"
+text = "#141414"
+
+[colors.selection]
+background = "#1b6ea8"
+text = "#cecece"
+
+[colors.normal]
+black = "#1e1e1e"
+red = "#c42e2e"
+green = "#0cb870"
+yellow = "#dada0e"
+blue = "#2272c8"
+magenta = "#b03cb0"
+cyan = "#10a4c8"
+white = "#dcdcdc"
+
+[colors.bright]
+black = "#606060"
+red = "#ee4848"
+green = "#20c880"
+yellow = "#eded44"
+blue = "#3888e8"
+magenta = "#cc6cd0"
+cyan = "#26b4d8"
+white = "#dcdcdc"

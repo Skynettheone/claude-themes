@@ -1,0 +1,32 @@
+# VDark
+[colors.primary]
+background = "#2a2a2a"
+foreground = "#b3b9c5"
+
+[colors.cursor]
+cursor = "#b3b9c5"
+text = "#2a2a2a"
+
+[colors.selection]
+background = "#4b4b4b"
+text = "#b3b9c5"
+
+[colors.normal]
+black = "#b3b9c5"
+red = "#f2779c"
+green = "#107833"
+yellow = "#e0af02"
+blue = "#6ab0f3"
+magenta = "#d68dec"
+cyan = "#4ec9b0"
+white = "#2a2a2a"
+
+[colors.bright]
+black = "#b3b9c5"
+red = "#dd5954"
+green = "#92d192"
+yellow = "#d6a955"
+blue = "#6bb0f3"
+magenta = "#ee60a7"
+cyan = "#4ec9b0"
+white = "#2a2a2a"

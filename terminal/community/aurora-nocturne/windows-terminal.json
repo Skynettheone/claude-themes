@@ -1,0 +1,23 @@
+{
+  "name": "Aurora Nocturne",
+  "background": "#0b0f1c",
+  "foreground": "#e8f4ff",
+  "cursorColor": "#e8f4ff",
+  "selectionBackground": "#093a3f",
+  "black": "#070a14",
+  "brightBlack": "#7a8cb0",
+  "red": "#d16ba5",
+  "brightRed": "#ff79c6",
+  "green": "#00f5d4",
+  "brightGreen": "#50fa7b",
+  "yellow": "#f0f8ff",
+  "brightYellow": "#f8f8f2",
+  "blue": "#5dade2",
+  "brightBlue": "#8be9fd",
+  "purple": "#8a2be2",
+  "brightPurple": "#bd93f9",
+  "cyan": "#00f5d4",
+  "brightCyan": "#8be9fd",
+  "white": "#e8f4ff",
+  "brightWhite": "#ffffff"
+}

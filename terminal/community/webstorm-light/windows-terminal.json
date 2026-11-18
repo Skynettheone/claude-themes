@@ -1,0 +1,23 @@
+{
+  "name": "WebStorm Light",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#a6d2ff",
+  "black": "#060606",
+  "brightBlack": "#050505",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#0a7700",
+  "brightGreen": "#085f00",
+  "yellow": "#0032a0",
+  "brightYellow": "#002880",
+  "blue": "#315fbd",
+  "brightBlue": "#274c97",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#1e6b5e",
+  "brightCyan": "#18564b",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#262626"
+background = "#f3f3f3"
+cursor_bg = "#262626"
+cursor_border = "#262626"
+cursor_fg = "#f3f3f3"
+selection_bg = "#e1e1e1"
+selection_fg = "#262626"
+ansi = ["#262626", "#cf2d56", "#1f8a65", "#a16900", "#3c7cab", "#b8448b", "#4c7f8c", "#fcfcfc"]
+brights = ["#5f5f5f", "#e75e78", "#55a583", "#c08532", "#6299c3", "#d06ba6", "#6f9ba6", "#ffffff"]
+
+[metadata]
+name = "Cursor Light"

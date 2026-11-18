@@ -1,0 +1,22 @@
+# One Hunter Theme Light
+palette = 0=#f4f4f4
+palette = 1=#e61f44
+palette = 2=#0ba463
+palette = 3=#0488db
+palette = 4=#0488db
+palette = 5=#e1239a
+palette = 6=#b267e6
+palette = 7=#313131
+palette = 8=#adadad
+palette = 9=#e61f44
+palette = 10=#5bd1b9
+palette = 11=#0488db
+palette = 12=#0488db
+palette = 13=#e1239a
+palette = 14=#d7c9f0
+palette = 15=#313131
+background = #ffffff
+foreground = #313131
+cursor-color = #313131
+selection-background = #abd7f3
+selection-foreground = #313131

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c0c0"
+background = "#181818"
+cursor_bg = "#ff8787"
+cursor_border = "#ff8787"
+cursor_fg = "#181818"
+selection_bg = "#444444"
+selection_fg = "#c0c0c0"
+ansi = ["#333333", "#e47474", "#66b395", "#e2c97e", "#7098d4", "#b290ba", "#6ab8c0", "#dddddd"]
+brights = ["#666666", "#f48484", "#76c3a5", "#f2d98e", "#80a8e4", "#c2a0ca", "#7ac8d0", "#f6f6f6"]
+
+[metadata]
+name = "Moegi Dark"

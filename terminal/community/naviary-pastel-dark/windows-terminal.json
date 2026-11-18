@@ -1,0 +1,23 @@
+{
+  "name": "Naviary Pastel Dark",
+  "background": "#2e3440",
+  "foreground": "#d8dee9",
+  "cursorColor": "#ff9a4a",
+  "selectionBackground": "#40556a",
+  "black": "#94a0b2",
+  "brightBlack": "#a0abbc",
+  "red": "#ff6b6b",
+  "brightRed": "#ff7a7a",
+  "green": "#a3be8c",
+  "brightGreen": "#b3c996",
+  "yellow": "#ebcb8b",
+  "brightYellow": "#ffd76a",
+  "blue": "#8fb9d8",
+  "brightBlue": "#a5b4e8",
+  "purple": "#c9a4c1",
+  "brightPurple": "#d0b0d6",
+  "cyan": "#98c8d6",
+  "brightCyan": "#8fbcbb",
+  "white": "#e5e9f0",
+  "brightWhite": "#f8fafc"
+}

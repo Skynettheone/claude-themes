@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eaeaea"
+background = "#070707"
+cursor_bg = "#eaeaea"
+cursor_border = "#eaeaea"
+cursor_fg = "#070707"
+selection_bg = "#604127"
+selection_fg = "#eaeaea"
+ansi = ["#231e1a", "#e64528", "#f5b56a", "#f07e1b", "#d0a46c", "#f28e43", "#bfafa4", "#eaeaea"]
+brights = ["#6e625a", "#e64528", "#f5b56a", "#f07e1b", "#d0a46c", "#f28e43", "#bfafa4", "#eaeaea"]
+
+[metadata]
+name = "Ship at Sea"

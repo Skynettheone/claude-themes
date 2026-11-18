@@ -1,0 +1,32 @@
+# Carbon Midnight Elite Premium
+[colors.primary]
+background = "#1a1a1a"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+cursor = "#00d9ff"
+text = "#1a1a1a"
+
+[colors.selection]
+background = "#533713"
+text = "#c0c0c0"
+
+[colors.normal]
+black = "#000000"
+red = "#8b0000"
+green = "#00ff00"
+yellow = "#ff8c00"
+blue = "#00d9ff"
+magenta = "#ff00ff"
+cyan = "#00ffff"
+white = "#c0c0c0"
+
+[colors.bright]
+black = "#555555"
+red = "#ff3333"
+green = "#00ff88"
+yellow = "#ffaa00"
+blue = "#66ddff"
+magenta = "#ff66ff"
+cyan = "#66ffff"
+white = "#ffffff"

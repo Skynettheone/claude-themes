@@ -1,0 +1,23 @@
+{
+  "name": "sema soft chroma",
+  "background": "#222222",
+  "foreground": "#cccccc",
+  "cursorColor": "#eeeeee",
+  "selectionBackground": "#4e4e4e",
+  "black": "#333333",
+  "brightBlack": "#959595",
+  "red": "#fda293",
+  "brightRed": "#fda293",
+  "green": "#bedd9f",
+  "brightGreen": "#c4d9b0",
+  "yellow": "#d6d4a6",
+  "brightYellow": "#d6d4a6",
+  "blue": "#6bcbf7",
+  "brightBlue": "#aed7f5",
+  "purple": "#f4c1cf",
+  "brightPurple": "#f4c1cf",
+  "cyan": "#ccccf8",
+  "brightCyan": "#ccccf8",
+  "white": "#cccccc",
+  "brightWhite": "#eeeeee"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Umbre",
+  "background": "#131315",
+  "foreground": "#e4e4e7",
+  "cursorColor": "#f79b2d",
+  "selectionBackground": "#272729",
+  "black": "#18181b",
+  "brightBlack": "#52525c",
+  "red": "#e5615e",
+  "brightRed": "#eb7671",
+  "green": "#5bbe71",
+  "brightGreen": "#72c682",
+  "yellow": "#e39e5a",
+  "brightYellow": "#e7aa70",
+  "blue": "#e0bc61",
+  "brightBlue": "#e4c477",
+  "purple": "#5bb4e5",
+  "brightPurple": "#72bde9",
+  "cyan": "#e37bb2",
+  "brightCyan": "#e88bbb",
+  "white": "#d4d4d8",
+  "brightWhite": "#ffffff"
+}

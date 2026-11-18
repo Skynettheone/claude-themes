@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8dcc4"
+background = "#1a2e2e"
+cursor_bg = "#e8dcc4"
+cursor_border = "#e8dcc4"
+cursor_fg = "#1a2e2e"
+selection_bg = "#34574e"
+selection_fg = "#e8dcc4"
+ansi = ["#244038", "#d47a7a", "#5cc06a", "#c8b040", "#5aa0c0", "#b07ac0", "#4ab89a", "#e8dcc4"]
+brights = ["#7a9a92", "#d47a7a", "#5cc06a", "#c8b040", "#5aa0c0", "#b07ac0", "#4ab89a", "#e8dcc4"]
+
+[metadata]
+name = "Ravenwood Vanaheim"

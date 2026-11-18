@@ -1,0 +1,23 @@
+{
+  "name": "Apex Racer Pro Premium",
+  "background": "#0a0a0a",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffd700",
+  "selectionBackground": "#3f0707",
+  "black": "#000000",
+  "brightBlack": "#666666",
+  "red": "#dc0000",
+  "brightRed": "#ff3333",
+  "green": "#00ff00",
+  "brightGreen": "#00ff88",
+  "yellow": "#ffd700",
+  "brightYellow": "#ffee00",
+  "blue": "#0080ff",
+  "brightBlue": "#66a3ff",
+  "purple": "#ff00ff",
+  "brightPurple": "#ff66ff",
+  "cyan": "#00ffff",
+  "brightCyan": "#66ffff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

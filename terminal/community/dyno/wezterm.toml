@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a2aabc"
+background = "#171c28"
+cursor_bg = "#ec60ce"
+cursor_border = "#ec60ce"
+cursor_fg = "#171c28"
+selection_bg = "#363f53"
+selection_fg = "#a2aabc"
+ansi = ["#2f3b54", "#ff5555", "#bae67e", "#ec60ce", "#5ccfe6", "#c3a6ff", "#5ccfe6", "#a2aabc"]
+brights = ["#444a5e", "#ff5555", "#bae67e", "#ec60ce", "#5ccfe6", "#c3a6ff", "#5ccfe6", "#a2aabc"]
+
+[metadata]
+name = "Dyno"

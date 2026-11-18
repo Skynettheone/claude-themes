@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4f0fb"
+background = "#0f0e17"
+cursor_bg = "#ff6ac1"
+cursor_border = "#ff6ac1"
+cursor_fg = "#0f0e17"
+selection_bg = "#4b2542"
+selection_fg = "#e4f0fb"
+ansi = ["#1a1826", "#ff5370", "#a6e3a1", "#fab387", "#82aaff", "#c792ea", "#89ddff", "#e4f0fb"]
+brights = ["#2d2b3d", "#ff6ac1", "#72f1b8", "#ffcb6b", "#9ac1ff", "#d4a0ea", "#9ae5ff", "#ffffff"]
+
+[metadata]
+name = "Synesthesia Synthwave"

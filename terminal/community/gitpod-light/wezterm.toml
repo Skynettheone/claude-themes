@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#ffe4bc"
+selection_fg = "#000000"
+ansi = ["#000000", "#f14c4c", "#73c991", "#cca700", "#ffb45b", "#c586c0", "#b9be76", "#bfbfbf"]
+brights = ["#000000", "#c13d3d", "#5ca174", "#a38600", "#cc9049", "#9e6b9a", "#94985e", "#999999"]
+
+[metadata]
+name = "Gitpod Light"

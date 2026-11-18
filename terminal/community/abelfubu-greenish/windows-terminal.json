@@ -1,0 +1,23 @@
+{
+  "name": "Abelfubu Greenish",
+  "background": "#282c34",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#61afef",
+  "selectionBackground": "#405a74",
+  "black": "#282c34",
+  "brightBlack": "#5a6374",
+  "red": "#e06c75",
+  "brightRed": "#e06c75",
+  "green": "#98c379",
+  "brightGreen": "#98c379",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#61afef",
+  "brightBlue": "#61afef",
+  "purple": "#c678dd",
+  "brightPurple": "#c678dd",
+  "cyan": "#56b6c2",
+  "brightCyan": "#56b6c2",
+  "white": "#dcdfe4",
+  "brightWhite": "#dcdfe4"
+}

@@ -1,0 +1,32 @@
+# raspberryCandy - sugarFree
+[colors.primary]
+background = "#f6f6f6"
+foreground = "#5d08e5"
+
+[colors.cursor]
+cursor = "#5d08e5"
+text = "#f6f6f6"
+
+[colors.selection]
+background = "#d0baf2"
+text = "#5d08e5"
+
+[colors.normal]
+black = "#4a06b7"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#f6f6f6"
+magenta = "#c586c0"
+cyan = "#b4e0c4"
+white = "#b8b8b8"
+
+[colors.bright]
+black = "#3b0592"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#c5c5c5"
+magenta = "#9e6b9a"
+cyan = "#90b39d"
+white = "#939393"

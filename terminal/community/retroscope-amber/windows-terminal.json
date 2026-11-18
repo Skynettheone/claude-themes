@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope Amber",
+  "background": "#221507",
+  "foreground": "#cab294",
+  "cursorColor": "#f64d20",
+  "selectionBackground": "#51391e",
+  "black": "#221507",
+  "brightBlack": "#7a614b",
+  "red": "#f64d20",
+  "brightRed": "#e7777b",
+  "green": "#b6bb6b",
+  "brightGreen": "#d2d977",
+  "yellow": "#d39a2f",
+  "brightYellow": "#f2bc23",
+  "blue": "#6ca1bc",
+  "brightBlue": "#88a2b0",
+  "purple": "#c36fd3",
+  "brightPurple": "#d898cc",
+  "cyan": "#7eb3a0",
+  "brightCyan": "#a0bcb1",
+  "white": "#cab294",
+  "brightWhite": "#ffdca5"
+}

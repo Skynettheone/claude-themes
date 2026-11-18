@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ede8dc"
+background = "#1d1f1b"
+cursor_bg = "#c9a0a0"
+cursor_border = "#c9a0a0"
+cursor_fg = "#1d1f1b"
+selection_bg = "#483f3c"
+selection_fg = "#ede8dc"
+ansi = ["#282b25", "#c9a0a0", "#a4c49b", "#d4a574", "#7ba3a3", "#c9a0b8", "#8fa8a0", "#ede8dc"]
+brights = ["#6b6357", "#d9b0b0", "#b4d4ab", "#e4b584", "#8bb3b3", "#d9b0c8", "#9fb8b0", "#ffffff"]
+
+[metadata]
+name = "Matcha Ceremony Sakura"

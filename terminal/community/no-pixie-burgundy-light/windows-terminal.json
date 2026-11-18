@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Burgundy Light",
+  "background": "#f5e0e5",
+  "foreground": "#3a2028",
+  "cursorColor": "#7a2540",
+  "selectionBackground": "#f9e6ea",
+  "black": "#3a2028",
+  "brightBlack": "#8a6870",
+  "red": "#b42a2a",
+  "brightRed": "#d44a4a",
+  "green": "#4a9a6a",
+  "brightGreen": "#6abf8f",
+  "yellow": "#b8721e",
+  "brightYellow": "#d89838",
+  "blue": "#5560a0",
+  "brightBlue": "#7580c0",
+  "purple": "#7a2540",
+  "brightPurple": "#c15b72",
+  "cyan": "#3a8a82",
+  "brightCyan": "#5ac0b8",
+  "white": "#d9b8c0",
+  "brightWhite": "#fceaee"
+}

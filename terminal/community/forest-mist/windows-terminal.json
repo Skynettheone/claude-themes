@@ -1,0 +1,23 @@
+{
+  "name": "Forest Mist",
+  "background": "#2d3142",
+  "foreground": "#eef0f2",
+  "cursorColor": "#eef0f2",
+  "selectionBackground": "#364247",
+  "black": "#1a1f2a",
+  "brightBlack": "#8b9199",
+  "red": "#cd853f",
+  "brightRed": "#d2691e",
+  "green": "#5f8a5f",
+  "brightGreen": "#7ba05b",
+  "yellow": "#8fbc8f",
+  "brightYellow": "#a0d468",
+  "blue": "#87ceeb",
+  "brightBlue": "#5dade2",
+  "purple": "#b0c4de",
+  "brightPurple": "#c5d9ed",
+  "cyan": "#8fbc8f",
+  "brightCyan": "#a0d468",
+  "white": "#eef0f2",
+  "brightWhite": "#ffffff"
+}

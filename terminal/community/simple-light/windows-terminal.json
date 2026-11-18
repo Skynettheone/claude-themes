@@ -1,0 +1,23 @@
+{
+  "name": "Simple Light",
+  "background": "#fafafa",
+  "foreground": "#3c4043",
+  "cursorColor": "#3c4043",
+  "selectionBackground": "#e0e0e0",
+  "black": "#303336",
+  "brightBlack": "#26292b",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#048043",
+  "brightGreen": "#036636",
+  "yellow": "#007b83",
+  "brightYellow": "#006269",
+  "blue": "#1a73e8",
+  "brightBlue": "#155cba",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#0f7a96",
+  "brightCyan": "#0c6278",
+  "white": "#bcbcbc",
+  "brightWhite": "#969696"
+}

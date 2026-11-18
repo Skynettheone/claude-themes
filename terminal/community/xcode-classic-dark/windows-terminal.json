@@ -1,0 +1,23 @@
+{
+  "name": "Xcode Classic (Dark)",
+  "background": "#292a30",
+  "foreground": "#dfdfe0",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#414651",
+  "black": "#19191d",
+  "brightBlack": "#47474a",
+  "red": "#e21514",
+  "brightRed": "#e84443",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#f5c443",
+  "brightYellow": "#f7d069",
+  "blue": "#6699ff",
+  "brightBlue": "#85adff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6cb1c8",
+  "brightCyan": "#89c1d3",
+  "white": "#dfdfe0",
+  "brightWhite": "#e5e5e6"
+}

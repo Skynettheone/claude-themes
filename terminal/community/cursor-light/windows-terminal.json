@@ -1,0 +1,23 @@
+{
+  "name": "Cursor Light",
+  "background": "#f3f3f3",
+  "foreground": "#262626",
+  "cursorColor": "#262626",
+  "selectionBackground": "#e1e1e1",
+  "black": "#262626",
+  "brightBlack": "#5f5f5f",
+  "red": "#cf2d56",
+  "brightRed": "#e75e78",
+  "green": "#1f8a65",
+  "brightGreen": "#55a583",
+  "yellow": "#a16900",
+  "brightYellow": "#c08532",
+  "blue": "#3c7cab",
+  "brightBlue": "#6299c3",
+  "purple": "#b8448b",
+  "brightPurple": "#d06ba6",
+  "cyan": "#4c7f8c",
+  "brightCyan": "#6f9ba6",
+  "white": "#fcfcfc",
+  "brightWhite": "#ffffff"
+}

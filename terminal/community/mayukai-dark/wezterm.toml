@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b3b1ad"
+background = "#060b0f"
+cursor_bg = "#ff4057"
+cursor_border = "#ff4057"
+cursor_fg = "#060b0f"
+selection_bg = "#3d424d"
+selection_fg = "#b3b1ad"
+ansi = ["#01060e", "#ea6c73", "#91b362", "#f9af4f", "#95e6cb", "#fae994", "#90e1c6", "#c7c7c7"]
+brights = ["#686868", "#f07178", "#c2d94c", "#ffb454", "#95e6cb", "#ffee99", "#95e6cb", "#ffffff"]
+
+[metadata]
+name = "Mayukai Dark"

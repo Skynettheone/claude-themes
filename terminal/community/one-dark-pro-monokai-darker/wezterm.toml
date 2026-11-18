@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bbbbbb"
+background = "#121212"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#121212"
+selection_bg = "#3e4451"
+selection_fg = "#bbbbbb"
+ansi = ["#0b0b0b", "#704040", "#73c991", "#407040", "#181a1f", "#c586c0", "#467258", "#bbbbbb"]
+brights = ["#3c3c3c", "#8d6666", "#8fd4a7", "#668d66", "#46484c", "#d19ecd", "#6b8e79", "#c9c9c9"]
+
+[metadata]
+name = "One Dark Pro Monokai Darker"

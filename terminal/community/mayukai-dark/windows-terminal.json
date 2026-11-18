@@ -1,0 +1,23 @@
+{
+  "name": "Mayukai Dark",
+  "background": "#060b0f",
+  "foreground": "#b3b1ad",
+  "cursorColor": "#ff4057",
+  "selectionBackground": "#3d424d",
+  "black": "#01060e",
+  "brightBlack": "#686868",
+  "red": "#ea6c73",
+  "brightRed": "#f07178",
+  "green": "#91b362",
+  "brightGreen": "#c2d94c",
+  "yellow": "#f9af4f",
+  "brightYellow": "#ffb454",
+  "blue": "#95e6cb",
+  "brightBlue": "#95e6cb",
+  "purple": "#fae994",
+  "brightPurple": "#ffee99",
+  "cyan": "#90e1c6",
+  "brightCyan": "#95e6cb",
+  "white": "#c7c7c7",
+  "brightWhite": "#ffffff"
+}

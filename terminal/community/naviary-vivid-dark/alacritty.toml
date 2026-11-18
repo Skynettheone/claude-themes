@@ -1,0 +1,32 @@
+# Naviary Vivid Dark
+[colors.primary]
+background = "#20242d"
+foreground = "#e6f0ff"
+
+[colors.cursor]
+cursor = "#ffd133"
+text = "#20242d"
+
+[colors.selection]
+background = "#7a431f"
+text = "#e6f0ff"
+
+[colors.normal]
+black = "#7b8494"
+red = "#ff4d6d"
+green = "#5eead4"
+yellow = "#ffd133"
+blue = "#4fc1ff"
+magenta = "#ff6fcf"
+cyan = "#80d8ff"
+white = "#e6f0ff"
+
+[colors.bright]
+black = "#a6b2c8"
+red = "#ff7a93"
+green = "#8ef6e4"
+yellow = "#ffd75a"
+blue = "#9dcdff"
+magenta = "#ff9ddf"
+cyan = "#b4eaff"
+white = "#ffffff"

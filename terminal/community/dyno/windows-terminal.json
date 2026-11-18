@@ -1,0 +1,23 @@
+{
+  "name": "Dyno",
+  "background": "#171c28",
+  "foreground": "#a2aabc",
+  "cursorColor": "#ec60ce",
+  "selectionBackground": "#363f53",
+  "black": "#2f3b54",
+  "brightBlack": "#444a5e",
+  "red": "#ff5555",
+  "brightRed": "#ff5555",
+  "green": "#bae67e",
+  "brightGreen": "#bae67e",
+  "yellow": "#ec60ce",
+  "brightYellow": "#ec60ce",
+  "blue": "#5ccfe6",
+  "brightBlue": "#5ccfe6",
+  "purple": "#c3a6ff",
+  "brightPurple": "#c3a6ff",
+  "cyan": "#5ccfe6",
+  "brightCyan": "#5ccfe6",
+  "white": "#a2aabc",
+  "brightWhite": "#a2aabc"
+}

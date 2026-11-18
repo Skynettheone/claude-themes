@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b0b5bf"
+background = "#1f242e"
+cursor_bg = "#f99b6c"
+cursor_border = "#f99b6c"
+cursor_fg = "#1f242e"
+selection_bg = "#363e4e"
+selection_fg = "#b0b5bf"
+ansi = ["#363e4e", "#f96c96", "#5af6b3", "#f9c16c", "#6cb2f9", "#f96cef", "#5ae7f6", "#b0b5bf"]
+brights = ["#4d576a", "#f98bac", "#77f8c0", "#f9cd8b", "#8bc2f9", "#f98bf2", "#76ecf9", "#d3d5d9"]
+
+[metadata]
+name = "Flux Night"

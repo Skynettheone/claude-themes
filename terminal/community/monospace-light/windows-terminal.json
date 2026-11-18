@@ -1,0 +1,23 @@
+{
+  "name": "Monospace Light",
+  "background": "#ffffff",
+  "foreground": "#475365",
+  "cursorColor": "#6f4cde",
+  "selectionBackground": "#dde5ff",
+  "black": "#333e4f",
+  "brightBlack": "#000000",
+  "red": "#d03941",
+  "brightRed": "#a52430",
+  "green": "#007b49",
+  "brightGreen": "#00522f",
+  "yellow": "#a65921",
+  "brightYellow": "#904b1a",
+  "blue": "#3c60dd",
+  "brightBlue": "#002487",
+  "purple": "#6f4cde",
+  "brightPurple": "#4d21bb",
+  "cyan": "#0075a2",
+  "brightCyan": "#00607e",
+  "white": "#5d6a7d",
+  "brightWhite": "#475365"
+}

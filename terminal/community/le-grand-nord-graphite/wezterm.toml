@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#282726"
+cursor_bg = "#dddddd"
+cursor_border = "#dddddd"
+cursor_fg = "#282726"
+selection_bg = "#3f3e23"
+selection_fg = "#dddddd"
+ansi = ["#181717", "#f14c4c", "#b0ff91", "#e7ff91", "#ada690", "#ff5fb7", "#8dfef0", "#eeeeee"]
+brights = ["#464545", "#f47070", "#c0ffa7", "#ecffa7", "#bdb8a6", "#ff7fc5", "#a4fef3", "#f1f1f1"]
+
+[metadata]
+name = "Le Grand Nord Graphite"

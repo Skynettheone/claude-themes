@@ -1,0 +1,23 @@
+{
+  "name": "Ravenwood Svartalfheim",
+  "background": "#121430",
+  "foreground": "#c8cce0",
+  "cursorColor": "#c8cce0",
+  "selectionBackground": "#292b54",
+  "black": "#1c1e40",
+  "brightBlack": "#7a7ea2",
+  "red": "#b06a8a",
+  "brightRed": "#b06a8a",
+  "green": "#5a9a6a",
+  "brightGreen": "#5a9a6a",
+  "yellow": "#8a905a",
+  "brightYellow": "#8a905a",
+  "blue": "#5a7aaa",
+  "brightBlue": "#5a7aaa",
+  "purple": "#8a6aaa",
+  "brightPurple": "#8a6aaa",
+  "cyan": "#5a8a9a",
+  "brightCyan": "#5a8a9a",
+  "white": "#c8cce0",
+  "brightWhite": "#c8cce0"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Arch Simple",
+  "background": "#1e1e2e",
+  "foreground": "#f8f7f2",
+  "cursorColor": "#fa7c9a",
+  "selectionBackground": "#505074",
+  "black": "#1e1e2e",
+  "brightBlack": "#b5b5b5",
+  "red": "#f28fad",
+  "brightRed": "#fa7c9a",
+  "green": "#69ffb4",
+  "brightGreen": "#8affc9",
+  "yellow": "#f8f2a0",
+  "brightYellow": "#faf5b8",
+  "blue": "#87ceeb",
+  "brightBlue": "#a0dcf5",
+  "purple": "#d5a0e8",
+  "brightPurple": "#e0b8f0",
+  "cyan": "#7fd6c9",
+  "brightCyan": "#9ce8dd",
+  "white": "#f8f7f2",
+  "brightWhite": "#ffffff"
+}

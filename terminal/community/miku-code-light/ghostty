@@ -1,0 +1,22 @@
+# Miku Code - Light
+palette = 0=#24292f
+palette = 1=#dc2626
+palette = 2=#059669
+palette = 3=#eab308
+palette = 4=#3b82f6
+palette = 5=#9333ea
+palette = 6=#1c868a
+palette = 7=#d1d5db
+palette = 8=#6e7781
+palette = 9=#dc2626
+palette = 10=#10b981
+palette = 11=#facc15
+palette = 12=#2563eb
+palette = 13=#a855f7
+palette = 14=#06b6d4
+palette = 15=#ffffff
+background = #ffffff
+foreground = #24292f
+cursor-color = #dc2626
+selection-background = #d4e8e9
+selection-foreground = #24292f

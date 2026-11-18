@@ -1,0 +1,22 @@
+# Ghibli (Lynx Theme)
+palette = 0=#4a3f35
+palette = 1=#b5836a
+palette = 2=#b19b7d
+palette = 3=#c4a373
+palette = 4=#7faacc
+palette = 5=#c4a894
+palette = 6=#d47f3a
+palette = 7=#f2e6d3
+palette = 8=#8a7b6d
+palette = 9=#d4bfa0
+palette = 10=#d49d3a
+palette = 11=#dcc189
+palette = 12=#b5c8d8
+palette = 13=#d4bfa0
+palette = 14=#a8beb5
+palette = 15=#faf5ea
+background = #f8f0e5
+foreground = #6b5d4f
+cursor-color = #b19b7d
+selection-background = #9db1c6
+selection-foreground = #6b5d4f

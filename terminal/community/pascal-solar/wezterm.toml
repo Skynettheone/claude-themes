@@ -1,0 +1,13 @@
+[colors]
+foreground = "#24292f"
+background = "#ffffff"
+cursor_bg = "#0969da"
+cursor_border = "#0969da"
+cursor_fg = "#ffffff"
+selection_bg = "#d3e4f8"
+selection_fg = "#24292f"
+ansi = ["#57606a", "#cf222e", "#1a7f37", "#9a6700", "#0969da", "#8250df", "#0a7b83", "#24292f"]
+brights = ["#656d76", "#cf222e", "#1a7f37", "#9a6700", "#0550ae", "#8250df", "#0a7b83", "#ffffff"]
+
+[metadata]
+name = "Pascal Solar"

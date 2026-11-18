@@ -1,0 +1,32 @@
+# WebStorm New Dark
+[colors.primary]
+background = "#1e1f22"
+foreground = "#bcbec3"
+
+[colors.cursor]
+cursor = "#bcbec3"
+text = "#1e1f22"
+
+[colors.selection]
+background = "#214283"
+text = "#bcbec3"
+
+[colors.normal]
+black = "#121314"
+red = "#f14c4c"
+green = "#629755"
+yellow = "#6897bb"
+blue = "#6a9bfa"
+magenta = "#c586c0"
+cyan = "#6699a8"
+white = "#bcbec3"
+
+[colors.bright]
+black = "#414243"
+red = "#f47070"
+green = "#81ac77"
+yellow = "#86acc9"
+blue = "#88affb"
+magenta = "#d19ecd"
+cyan = "#85adb9"
+white = "#c9cbcf"

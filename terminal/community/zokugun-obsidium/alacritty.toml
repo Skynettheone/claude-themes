@@ -1,0 +1,32 @@
+# Zokugun Obsidium
+[colors.primary]
+background = "#000000"
+foreground = "#c7c7c7"
+
+[colors.cursor]
+cursor = "#eeee00"
+text = "#000000"
+
+[colors.selection]
+background = "#373b41"
+text = "#c7c7c7"
+
+[colors.normal]
+black = "#000000"
+red = "#b33320"
+green = "#44ac2d"
+yellow = "#999900"
+blue = "#4c41db"
+magenta = "#cf48cf"
+cyan = "#00a6b2"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#828282"
+red = "#e50000"
+green = "#00d900"
+yellow = "#e5e500"
+blue = "#0000ff"
+magenta = "#e500e5"
+cyan = "#00e5e5"
+white = "#e5e5e5"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#080808"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#a6d2ff"
+selection_fg = "#080808"
+ansi = ["#000000", "#de1b2e", "#067d17", "#9e880d", "#0033b3", "#871094", "#007ebd", "#808080"]
+brights = ["#6c707e", "#f50000", "#0a8a21", "#b89910", "#174be6", "#a01cac", "#0095d4", "#aeb3c2"]
+
+[metadata]
+name = "Islands Light"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#1f1f1f"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#1f1f1f"
+selection_bg = "#1c4d31"
+selection_fg = "#ffffff"
+ansi = ["#131313", "#ff0000", "#73c991", "#cca700", "#ffffff", "#c586c0", "#b9e4c8", "#ffffff"]
+brights = ["#424242", "#ff3333", "#8fd4a7", "#d6b933", "#ffffff", "#d19ecd", "#c7e9d3", "#ffffff"]
+
+[metadata]
+name = "ExcelDark"

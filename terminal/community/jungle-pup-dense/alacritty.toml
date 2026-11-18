@@ -1,0 +1,32 @@
+# Jungle Pup Dense
+[colors.primary]
+background = "#002118"
+foreground = "#d9d9d9"
+
+[colors.cursor]
+cursor = "#d9d9d9"
+text = "#002118"
+
+[colors.selection]
+background = "#544846"
+text = "#d9d9d9"
+
+[colors.normal]
+black = "#00140e"
+red = "#f14c4c"
+green = "#569c5b"
+yellow = "#c19a6b"
+blue = "#d15b8f"
+magenta = "#c586c0"
+cyan = "#947c75"
+white = "#d9d9d9"
+
+[colors.bright]
+black = "#33433e"
+red = "#f47070"
+green = "#78b07c"
+yellow = "#cdae89"
+blue = "#da7ca5"
+magenta = "#d19ecd"
+cyan = "#a99691"
+white = "#e1e1e1"

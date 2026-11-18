@@ -1,0 +1,32 @@
+# Wal
+[colors.primary]
+background = "#222222"
+foreground = "#d4d4d4"
+
+[colors.cursor]
+cursor = "#9a3057"
+text = "#222222"
+
+[colors.selection]
+background = "#3e565a"
+text = "#d4d4d4"
+
+[colors.normal]
+black = "#222222"
+red = "#9a3057"
+green = "#c83752"
+yellow = "#06608f"
+blue = "#026b95"
+magenta = "#4a5f94"
+cyan = "#05a9cd"
+white = "#d4d4d4"
+
+[colors.bright]
+black = "#5f919b"
+red = "#9a3057"
+green = "#c83752"
+yellow = "#06608f"
+blue = "#026b95"
+magenta = "#4a5f94"
+cyan = "#05a9cd"
+white = "#89d0de"

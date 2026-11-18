@@ -1,0 +1,32 @@
+# Velvet Orchid Victorian
+[colors.primary]
+background = "#1c1419"
+foreground = "#e8e0d8"
+
+[colors.cursor]
+cursor = "#d4b483"
+text = "#1c1419"
+
+[colors.selection]
+background = "#3a232c"
+text = "#e8e0d8"
+
+[colors.normal]
+black = "#1c1419"
+red = "#c46b6b"
+green = "#7bab7b"
+yellow = "#d4a86c"
+blue = "#7b9bb0"
+magenta = "#a2546e"
+cyan = "#6b9b9b"
+white = "#e8e0d8"
+
+[colors.bright]
+black = "#6d6259"
+red = "#d88888"
+green = "#8fc08f"
+yellow = "#e0bc82"
+blue = "#8fafc4"
+magenta = "#c4728a"
+cyan = "#7fb0b0"
+white = "#f5ede5"

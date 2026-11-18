@@ -1,0 +1,22 @@
+# dark-blue
+palette = 0=#080a0e
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#236ebf
+palette = 5=#c586c0
+palette = 6=#4b9ca8
+palette = 7=#b6f486
+palette = 8=#393b3e
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#4f8bcc
+palette = 13=#d19ecd
+palette = 14=#6fb0b9
+palette = 15=#c5f69e
+background = #0d1117
+foreground = #b3b3b3
+cursor-color = #b3b3b3
+selection-background = #b3b3b3
+selection-foreground = #b3b3b3

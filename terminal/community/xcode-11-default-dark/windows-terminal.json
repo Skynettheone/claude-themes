@@ -1,0 +1,23 @@
+{
+  "name": "Xcode 11 Default Dark",
+  "background": "#292a30",
+  "foreground": "#dededf",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#646f83",
+  "black": "#19191d",
+  "brightBlack": "#47474a",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#427ea9",
+  "brightBlue": "#6898ba",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#5aa49d",
+  "brightCyan": "#7bb6b1",
+  "white": "#dededf",
+  "brightWhite": "#e5e5e5"
+}

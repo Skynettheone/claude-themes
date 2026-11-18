@@ -1,0 +1,13 @@
+[colors]
+foreground = "#4f5869"
+background = "#ffffff"
+cursor_bg = "#fd8c53"
+cursor_border = "#fd8c53"
+cursor_fg = "#ffffff"
+selection_bg = "#e9eaed"
+selection_fg = "#4f5869"
+ansi = ["#393f4c", "#f50a51", "#04d279", "#fda92b", "#2b94fd", "#fd2bef", "#05e1fa", "#bfbfbf"]
+brights = ["#4f5869", "#f73b73", "#35de95", "#fdb953", "#53a8fd", "#fd53f2", "#35e9fd", "#999999"]
+
+[metadata]
+name = "Flux Daylight"

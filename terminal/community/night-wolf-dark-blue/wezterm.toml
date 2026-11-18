@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdd2e7"
+background = "#101e2c"
+cursor_bg = "#ff50ff"
+cursor_border = "#ff50ff"
+cursor_fg = "#101e2c"
+selection_bg = "#18364f"
+selection_fg = "#bdd2e7"
+ansi = ["#000000", "#ff7878", "#aae682", "#ffdc96", "#00b1ff", "#ff50ff", "#00dcdc", "#bdd2e7"]
+brights = ["#5f82a5", "#ff7878", "#aae682", "#ffdc96", "#00b1ff", "#ff50ff", "#00dcdc", "#ffffff"]
+
+[metadata]
+name = "Night Wolf (dark blue)"

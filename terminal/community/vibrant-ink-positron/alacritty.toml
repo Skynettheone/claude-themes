@@ -1,0 +1,32 @@
+# Vibrant Ink Positron
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffff00"
+text = "#000000"
+
+[colors.selection]
+background = "#403300"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#ff73fd"
+green = "#a8ff60"
+yellow = "#66d9ef"
+blue = "#aa4400"
+magenta = "#c586c0"
+cyan = "#a9a230"
+white = "#ffffff"
+
+[colors.bright]
+black = "#333333"
+red = "#ff8ffd"
+green = "#b9ff80"
+yellow = "#85e1f2"
+blue = "#bb6933"
+magenta = "#d19ecd"
+cyan = "#bab559"
+white = "#ffffff"

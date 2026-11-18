@@ -1,0 +1,13 @@
+[colors]
+foreground = "#acb9d9"
+background = "#0a0e15"
+cursor_bg = "#f29e74"
+cursor_border = "#f29e74"
+cursor_fg = "#0a0e15"
+selection_bg = "#33415e"
+selection_fg = "#acb9d9"
+ansi = ["#1c1c1c", "#9e81c9", "#748e4e", "#c8a662", "#78a9ff", "#e879f9", "#73d0ff", "#9ca3af"]
+brights = ["#6b7280", "#d4bfff", "#a6cc70", "#fad07b", "#415c8a", "#f0abfc", "#67e8f9", "#ffffff"]
+
+[metadata]
+name = "Serendipity Midnight Electric"

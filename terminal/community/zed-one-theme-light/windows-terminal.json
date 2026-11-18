@@ -1,0 +1,23 @@
+{
+  "name": "Zed One Theme Light",
+  "background": "#fafafa",
+  "foreground": "#2a2c33",
+  "cursorColor": "#5c78e2",
+  "selectionBackground": "#d4dbf4",
+  "black": "#000000",
+  "brightBlack": "#000000",
+  "red": "#de3e35",
+  "brightRed": "#de3e35",
+  "green": "#3f953a",
+  "brightGreen": "#3f953a",
+  "yellow": "#d2b67c",
+  "brightYellow": "#d2b67c",
+  "blue": "#2f5af3",
+  "brightBlue": "#2f5af3",
+  "purple": "#950095",
+  "brightPurple": "#a00095",
+  "cyan": "#0997b3",
+  "brightCyan": "#0bbcd6",
+  "white": "#bbbbbb",
+  "brightWhite": "#ffffff"
+}

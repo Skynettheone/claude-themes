@@ -1,0 +1,22 @@
+# Hyper
+palette = 0=#2d3139
+palette = 1=#c24038
+palette = 2=#98c379
+palette = 3=#b4881d
+palette = 4=#2e8ccf
+palette = 5=#c586c0
+palette = 6=#6c8566
+palette = 7=#d4d4d4
+palette = 8=#575a61
+palette = 9=#ce6660
+palette = 10=#adcf94
+palette = 11=#c3a04a
+palette = 12=#58a3d9
+palette = 13=#d19ecd
+palette = 14=#899d85
+palette = 15=#dddddd
+background = #000000
+foreground = #c8c8c8
+cursor-color = #14fa50
+selection-background = #353a43
+selection-foreground = #c8c8c8

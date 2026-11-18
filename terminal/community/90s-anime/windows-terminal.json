@@ -1,0 +1,23 @@
+{
+  "name": "90s Anime",
+  "background": "#13062b",
+  "foreground": "#e0e1dd",
+  "cursorColor": "#e0e1dd",
+  "selectionBackground": "#261447",
+  "black": "#0b041a",
+  "brightBlack": "#3c3648",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#261447",
+  "brightBlue": "#51436c",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#4c6e6c",
+  "brightCyan": "#708b89",
+  "white": "#e0e1dd",
+  "brightWhite": "#e6e7e4"
+}

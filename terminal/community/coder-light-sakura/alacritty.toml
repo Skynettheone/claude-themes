@@ -1,0 +1,32 @@
+# Coder Light Sakura
+[colors.primary]
+background = "#f0f1ee"
+foreground = "#3b3b3b"
+
+[colors.cursor]
+cursor = "#2d2d2d"
+text = "#f0f1ee"
+
+[colors.selection]
+background = "#f6dee4"
+text = "#3b3b3b"
+
+[colors.normal]
+black = "#2d2d2d"
+red = "#c62828"
+green = "#2e7d32"
+yellow = "#f9a825"
+blue = "#e91e63"
+magenta = "#c2185b"
+cyan = "#f48fb1"
+white = "#f5f5f5"
+
+[colors.bright]
+black = "#242424"
+red = "#e53935"
+green = "#43a047"
+yellow = "#ffb300"
+blue = "#f06292"
+magenta = "#f06292"
+cyan = "#f78fc0"
+white = "#ffffff"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c9d1d9"
+background = "#0d1117"
+cursor_bg = "#4caf50"
+cursor_border = "#4caf50"
+cursor_fg = "#0d1117"
+selection_bg = "#151920"
+selection_fg = "#c9d1d9"
+ansi = ["#484f58", "#f44336", "#4caf50", "#ffc107", "#2196f3", "#9c27b0", "#00bcd4", "#b1bac4"]
+brights = ["#6a737d", "#ff5252", "#66bb6a", "#ffca28", "#42a5f5", "#ab47bc", "#26c6da", "#f0f6fc"]
+
+[metadata]
+name = "CyberSec Pro"

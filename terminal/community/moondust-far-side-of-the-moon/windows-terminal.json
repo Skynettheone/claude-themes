@@ -1,0 +1,23 @@
+{
+  "name": "Moondust: Far Side of the Moon",
+  "background": "#161a1d",
+  "foreground": "#b1b6b9",
+  "cursorColor": "#637179",
+  "selectionBackground": "#1c4c82",
+  "black": "#0d1011",
+  "brightBlack": "#3d4041",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#b1b6b9",
+  "brightGreen": "#c1c5c7",
+  "yellow": "#b1b6b9",
+  "brightYellow": "#c1c5c7",
+  "blue": "#4d8fdb",
+  "brightBlue": "#71a5e2",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#7fa2ca",
+  "brightCyan": "#99b5d5",
+  "white": "#b1b6b9",
+  "brightWhite": "#c1c5c7"
+}

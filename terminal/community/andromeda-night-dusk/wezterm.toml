@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e0e0"
+background = "#1d1d21"
+cursor_bg = "#3a9aa8"
+cursor_border = "#3a9aa8"
+cursor_fg = "#1d1d21"
+selection_bg = "#26434a"
+selection_fg = "#e0e0e0"
+ansi = ["#151518", "#7e9cd8", "#70d0b3", "#e8d06a", "#3a9aa8", "#d2529f", "#70d0b3", "#f5f5f5"]
+brights = ["#d2529f", "#7e9cd8", "#70d0b3", "#e8d06a", "#3a9aa8", "#d2529f", "#70d0b3", "#f5f5f5"]
+
+[metadata]
+name = "Andromeda Night Dusk"

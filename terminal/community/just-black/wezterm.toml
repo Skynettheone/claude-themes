@@ -1,0 +1,13 @@
+[colors]
+foreground = "#8f93a2"
+background = "#000000"
+cursor_bg = "#ffcb6b"
+cursor_border = "#ffcb6b"
+cursor_fg = "#000000"
+selection_bg = "#232738"
+selection_fg = "#8f93a2"
+ansi = ["#000000", "#ff5370", "#c3e88d", "#ffcb6b", "#82aaff", "#bb77ff", "#89ddff", "#ffffff"]
+brights = ["#464b5d", "#ff5370", "#c3e88d", "#ffcb6b", "#82aaff", "#bb77ff", "#89ddff", "#ffffff"]
+
+[metadata]
+name = "Just Black"

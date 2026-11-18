@@ -1,0 +1,23 @@
+{
+  "name": "Huacat Pink Dark",
+  "background": "#3d173d",
+  "foreground": "#d1b9c8",
+  "cursorColor": "#a27095",
+  "selectionBackground": "#6d3364",
+  "black": "#3d173d",
+  "brightBlack": "#978c94",
+  "red": "#d14040",
+  "brightRed": "#ee7a7a",
+  "green": "#489427",
+  "brightGreen": "#72c45b",
+  "yellow": "#c4990d",
+  "brightYellow": "#d7b853",
+  "blue": "#5782df",
+  "brightBlue": "#7e97f9",
+  "purple": "#9045d6",
+  "brightPurple": "#bb80f1",
+  "cyan": "#3ca89a",
+  "brightCyan": "#7abecc",
+  "white": "#d1b9c8",
+  "brightWhite": "#dec7d5"
+}

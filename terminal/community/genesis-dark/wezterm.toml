@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1f1f1f"
+cursor_bg = "#0078d4"
+cursor_border = "#0078d4"
+cursor_fg = "#1f1f1f"
+selection_bg = "#264778"
+selection_fg = "#cccccc"
+ansi = ["#2b2b2b", "#f85149", "#2ea043", "#bb8009", "#0078d4", "#9d9d9d", "#4daafc", "#cccccc"]
+brights = ["#868686", "#ff7b72", "#56d364", "#d7a84a", "#4daafc", "#c0c0c0", "#8ccbff", "#ffffff"]
+
+[metadata]
+name = "Genesis Dark"

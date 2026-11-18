@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8d7d8"
+background = "#00212b"
+cursor_bg = "#adbcbc"
+cursor_border = "#adbcbc"
+cursor_fg = "#00212b"
+selection_bg = "#2e5c61"
+selection_fg = "#c8d7d8"
+ansi = ["#fdf6e3", "#fd564e", "#80b83c", "#e3b230", "#0096f5", "#f275be", "#39c7b9", "#002b36"]
+brights = ["#fbf3db", "#ed8649", "#80b83c", "#e3b230", "#adbcbc", "#a58cec", "#0096f5", "#00212b"]
+
+[metadata]
+name = "Better Selenized Dark"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#0e3448"
+background = "#fdfeff"
+cursor_bg = "#467196"
+cursor_border = "#467196"
+cursor_fg = "#fdfeff"
+selection_bg = "#d5ece2"
+selection_fg = "#0e3448"
+ansi = ["#0f161e", "#c8534e", "#73c991", "#c8963e", "#397fb7", "#c586c0", "#56a4a4", "#bebebf"]
+brights = ["#0c1218", "#a0423e", "#5ca174", "#a07832", "#2e6692", "#9e6b9a", "#458383", "#989899"]
+
+[metadata]
+name = "Codigrate Everest"

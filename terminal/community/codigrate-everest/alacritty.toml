@@ -1,0 +1,32 @@
+# Codigrate Everest
+[colors.primary]
+background = "#fdfeff"
+foreground = "#0e3448"
+
+[colors.cursor]
+cursor = "#467196"
+text = "#fdfeff"
+
+[colors.selection]
+background = "#d5ece2"
+text = "#0e3448"
+
+[colors.normal]
+black = "#0f161e"
+red = "#c8534e"
+green = "#73c991"
+yellow = "#c8963e"
+blue = "#397fb7"
+magenta = "#c586c0"
+cyan = "#56a4a4"
+white = "#bebebf"
+
+[colors.bright]
+black = "#0c1218"
+red = "#a0423e"
+green = "#5ca174"
+yellow = "#a07832"
+blue = "#2e6692"
+magenta = "#9e6b9a"
+cyan = "#458383"
+white = "#989899"

@@ -1,0 +1,23 @@
+{
+  "name": "Nightcall Muted",
+  "background": "#27283f",
+  "foreground": "#e3d5fb",
+  "cursorColor": "#e3d5fb",
+  "selectionBackground": "#976e94",
+  "black": "#3f3f64",
+  "brightBlack": "#5e5e97",
+  "red": "#f77fa7",
+  "brightRed": "#faafc9",
+  "green": "#40e88d",
+  "brightGreen": "#9af5bc",
+  "yellow": "#ffd230",
+  "brightYellow": "#feea96",
+  "blue": "#8faafb",
+  "brightBlue": "#b3c6f7",
+  "purple": "#eba7f9",
+  "brightPurple": "#efbafa",
+  "cyan": "#2adff8",
+  "brightCyan": "#7beffd",
+  "white": "#b0b0cc",
+  "brightWhite": "#e2e2ec"
+}

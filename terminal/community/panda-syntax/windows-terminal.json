@@ -1,0 +1,23 @@
+{
+  "name": "Panda Syntax",
+  "background": "#292a2b",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#ff4b82",
+  "selectionBackground": "#5f4e3b",
+  "black": "#19191a",
+  "brightBlack": "#757575",
+  "red": "#ff2c6d",
+  "brightRed": "#ff2c6d",
+  "green": "#19f9d8",
+  "brightGreen": "#19f9d8",
+  "yellow": "#ffb86c",
+  "brightYellow": "#ffcc95",
+  "blue": "#45a9f9",
+  "brightBlue": "#6fc1ff",
+  "purple": "#ff75b5",
+  "brightPurple": "#ff9ac1",
+  "cyan": "#b084eb",
+  "brightCyan": "#bcaafe",
+  "white": "#cdcdcd",
+  "brightWhite": "#e6e6e6"
+}

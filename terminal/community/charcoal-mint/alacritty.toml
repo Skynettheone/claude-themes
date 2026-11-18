@@ -1,0 +1,32 @@
+# Charcoal Mint
+[colors.primary]
+background = "#2c2f2c"
+foreground = "#f0f5f0"
+
+[colors.cursor]
+cursor = "#98fb98"
+text = "#2c2f2c"
+
+[colors.selection]
+background = "#405540"
+text = "#f0f5f0"
+
+[colors.normal]
+black = "#202220"
+red = "#ff6b6b"
+green = "#98fb98"
+yellow = "#ffd93d"
+blue = "#74c0fc"
+magenta = "#da77f2"
+cyan = "#9fe2bf"
+white = "#f0f5f0"
+
+[colors.bright]
+black = "#495057"
+red = "#ff8787"
+green = "#00ff7f"
+yellow = "#ffec99"
+blue = "#91a7ff"
+magenta = "#e599f7"
+cyan = "#50c878"
+white = "#ffffff"

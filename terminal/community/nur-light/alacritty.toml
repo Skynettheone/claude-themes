@@ -1,0 +1,32 @@
+# Nur Light
+[colors.primary]
+background = "#f8f5ed"
+foreground = "#5a5e6b"
+
+[colors.cursor]
+cursor = "#5a5e6b"
+text = "#f8f5ed"
+
+[colors.selection]
+background = "#ced8d0"
+text = "#5a5e6b"
+
+[colors.normal]
+black = "#5a5e6b"
+red = "#e54837"
+green = "#6b8e3d"
+yellow = "#c77f1a"
+blue = "#4a7fb5"
+magenta = "#c67558"
+cyan = "#5a8a82"
+white = "#5a5e6b"
+
+[colors.bright]
+black = "#5a6a4d"
+red = "#e54837"
+green = "#6b8e3d"
+yellow = "#b89415"
+blue = "#70568a"
+magenta = "#c67558"
+cyan = "#5a8a82"
+white = "#f8f5ed"

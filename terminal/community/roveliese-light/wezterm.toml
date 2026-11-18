@@ -1,0 +1,13 @@
+[colors]
+foreground = "#292529"
+background = "#e2dad8"
+cursor_bg = "#205866"
+cursor_border = "#205866"
+cursor_fg = "#e2dad8"
+selection_bg = "#b9acb1"
+selection_fg = "#292529"
+ansi = ["#242423", "#ad2748", "#275335", "#56400e", "#184b6b", "#544485", "#205866", "#292529"]
+brights = ["#5f575b", "#a8324d", "#286b49", "#56400e", "#24658b", "#873e70", "#1e6670", "#403941"]
+
+[metadata]
+name = "Roveliese Light"

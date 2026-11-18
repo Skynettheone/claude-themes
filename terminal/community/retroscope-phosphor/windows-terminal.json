@@ -1,0 +1,23 @@
+{
+  "name": "Retroscope Phosphor",
+  "background": "#141e17",
+  "foreground": "#beb59d",
+  "cursorColor": "#f95023",
+  "selectionBackground": "#41422f",
+  "black": "#141e17",
+  "brightBlack": "#596d5e",
+  "red": "#f95023",
+  "brightRed": "#e77b7f",
+  "green": "#82ce86",
+  "brightGreen": "#91ea96",
+  "yellow": "#ce9c38",
+  "brightYellow": "#f4bd30",
+  "blue": "#74a0c2",
+  "brightBlue": "#8da2b3",
+  "purple": "#a67bea",
+  "brightPurple": "#c7a0da",
+  "cyan": "#65babe",
+  "brightCyan": "#98c0c2",
+  "white": "#beb59d",
+  "brightWhite": "#eedea1"
+}

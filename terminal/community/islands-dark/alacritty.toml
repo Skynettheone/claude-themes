@@ -1,0 +1,32 @@
+# Islands Dark
+[colors.primary]
+background = "#191a1c"
+foreground = "#bcbec4"
+
+[colors.cursor]
+cursor = "#ced0d6"
+text = "#191a1c"
+
+[colors.selection]
+background = "#373b39"
+text = "#bcbec4"
+
+[colors.normal]
+black = "#191a1c"
+red = "#f75464"
+green = "#6aab73"
+yellow = "#e0bb65"
+blue = "#56a8f5"
+magenta = "#c77dbb"
+cyan = "#2aacb8"
+white = "#bcbec4"
+
+[colors.bright]
+black = "#6f737a"
+red = "#fa6675"
+green = "#73bd79"
+yellow = "#f2c55c"
+blue = "#70aeff"
+magenta = "#cf84cf"
+cyan = "#42c3d4"
+white = "#ced0d6"

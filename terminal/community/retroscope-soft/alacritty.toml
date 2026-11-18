@@ -1,0 +1,32 @@
+# Retroscope Soft
+[colors.primary]
+background = "#2a2622"
+foreground = "#cfbdb0"
+
+[colors.cursor]
+cursor = "#fa601e"
+text = "#2a2622"
+
+[colors.selection]
+background = "#524437"
+text = "#cfbdb0"
+
+[colors.normal]
+black = "#2a2622"
+red = "#fa601e"
+green = "#b2b16a"
+yellow = "#d89537"
+blue = "#7b9aba"
+magenta = "#cb75ec"
+cyan = "#8aaea1"
+white = "#cfbdb0"
+
+[colors.bright]
+black = "#7f6e60"
+red = "#fc858a"
+green = "#d5d577"
+yellow = "#ecbd23"
+blue = "#8d9caa"
+magenta = "#cc9cd4"
+cyan = "#a6b6b0"
+white = "#ffcb97"

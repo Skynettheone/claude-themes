@@ -1,0 +1,32 @@
+# Forest Mist Soft
+[colors.primary]
+background = "#2a2f3e"
+foreground = "#e8eaec"
+
+[colors.cursor]
+cursor = "#e8eaec"
+text = "#2a2f3e"
+
+[colors.selection]
+background = "#303a41"
+text = "#e8eaec"
+
+[colors.normal]
+black = "#1c212c"
+red = "#b8743a"
+green = "#567856"
+yellow = "#7fa87f"
+blue = "#7bb8d3"
+magenta = "#a0b4d0"
+cyan = "#7fa87f"
+white = "#e8eaec"
+
+[colors.bright]
+black = "#7a8088"
+red = "#c2691e"
+green = "#6b9052"
+yellow = "#90c058"
+blue = "#529bd2"
+magenta = "#b5c9dd"
+cyan = "#90c058"
+white = "#f5f5f5"

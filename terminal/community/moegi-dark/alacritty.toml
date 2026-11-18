@@ -1,0 +1,32 @@
+# Moegi Dark
+[colors.primary]
+background = "#181818"
+foreground = "#c0c0c0"
+
+[colors.cursor]
+cursor = "#ff8787"
+text = "#181818"
+
+[colors.selection]
+background = "#444444"
+text = "#c0c0c0"
+
+[colors.normal]
+black = "#333333"
+red = "#e47474"
+green = "#66b395"
+yellow = "#e2c97e"
+blue = "#7098d4"
+magenta = "#b290ba"
+cyan = "#6ab8c0"
+white = "#dddddd"
+
+[colors.bright]
+black = "#666666"
+red = "#f48484"
+green = "#76c3a5"
+yellow = "#f2d98e"
+blue = "#80a8e4"
+magenta = "#c2a0ca"
+cyan = "#7ac8d0"
+white = "#f6f6f6"

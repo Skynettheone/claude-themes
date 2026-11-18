@@ -1,0 +1,23 @@
+{
+  "name": "rubdoo-light",
+  "background": "#ffffff",
+  "foreground": "#808080",
+  "cursorColor": "#ff8040",
+  "selectionBackground": "#9fbfff",
+  "black": "#666666",
+  "brightBlack": "#000000",
+  "red": "#ff8080",
+  "brightRed": "#ff4040",
+  "green": "#80ff80",
+  "brightGreen": "#00c000",
+  "yellow": "#ffc080",
+  "brightYellow": "#ff8040",
+  "blue": "#4080ff",
+  "brightBlue": "#0040ff",
+  "purple": "#ff00ff",
+  "brightPurple": "#c040c0",
+  "cyan": "#00ffff",
+  "brightCyan": "#00c0ff",
+  "white": "#e0e0e0",
+  "brightWhite": "#c0c0c0"
+}

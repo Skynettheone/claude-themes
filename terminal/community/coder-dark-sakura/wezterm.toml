@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1a2024"
+cursor_bg = "#d9d9d9"
+cursor_border = "#d9d9d9"
+cursor_fg = "#1a2024"
+selection_bg = "#503f4c"
+selection_fg = "#cccccc"
+ansi = ["#1a2024", "#f27979", "#a4d964", "#f2d466", "#ff7aad", "#ff7aad", "#ff8cc0", "#d9d9d9"]
+brights = ["#484d50", "#ff8686", "#b2ef68", "#ffe173", "#ff94bd", "#ff94bd", "#ffa0d0", "#fcfcfc"]
+
+[metadata]
+name = "Coder Dark Sakura"

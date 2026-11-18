@@ -1,0 +1,22 @@
+# Forest Mist Soft
+palette = 0=#1c212c
+palette = 1=#b8743a
+palette = 2=#567856
+palette = 3=#7fa87f
+palette = 4=#7bb8d3
+palette = 5=#a0b4d0
+palette = 6=#7fa87f
+palette = 7=#e8eaec
+palette = 8=#7a8088
+palette = 9=#c2691e
+palette = 10=#6b9052
+palette = 11=#90c058
+palette = 12=#529bd2
+palette = 13=#b5c9dd
+palette = 14=#90c058
+palette = 15=#f5f5f5
+background = #2a2f3e
+foreground = #e8eaec
+cursor-color = #e8eaec
+selection-background = #303a41
+selection-foreground = #e8eaec

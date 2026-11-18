@@ -1,0 +1,23 @@
+{
+  "name": "Twin Blue",
+  "background": "#0e1c2f",
+  "foreground": "#bcc0cc",
+  "cursorColor": "#dbec79",
+  "selectionBackground": "#37455a",
+  "black": "#4a4d4c",
+  "brightBlack": "#6a6d6c",
+  "red": "#e84030",
+  "brightRed": "#e47267",
+  "green": "#14b369",
+  "brightGreen": "#25d483",
+  "yellow": "#d6f042",
+  "brightYellow": "#dbec79",
+  "blue": "#38a6f5",
+  "brightBlue": "#71baef",
+  "purple": "#b04ce6",
+  "brightPurple": "#c181e4",
+  "cyan": "#fcaf22",
+  "brightCyan": "#f4bf5d",
+  "white": "#babdbc",
+  "brightWhite": "#dadddc"
+}

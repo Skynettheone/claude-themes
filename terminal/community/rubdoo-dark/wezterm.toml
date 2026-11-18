@@ -1,0 +1,13 @@
+[colors]
+foreground = "#808080"
+background = "#1e1e1e"
+cursor_bg = "#ff8040"
+cursor_border = "#ff8040"
+cursor_fg = "#1e1e1e"
+selection_bg = "#2f4f8f"
+selection_fg = "#808080"
+ansi = ["#666666", "#ff8080", "#80ff80", "#ffc080", "#4080ff", "#ff00ff", "#00ffff", "#404040"]
+brights = ["#ffffff", "#ff4040", "#00c000", "#ff8040", "#0040ff", "#c040c0", "#00c0ff", "#c0c0c0"]
+
+[metadata]
+name = "rubdoo-dark"

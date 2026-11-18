@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdcdcd"
+background = "#222222"
+cursor_bg = "#fcfcfa"
+cursor_border = "#fcfcfa"
+cursor_fg = "#222222"
+selection_bg = "#393939"
+selection_fg = "#cdcdcd"
+ansi = ["#222222", "#d33c62", "#81b84a", "#c09c31", "#d97645", "#7b6cc9", "#4eadb8", "#939293"]
+brights = ["#595959", "#ff6188", "#a9dc76", "#fff48a", "#fc9867", "#ab9df2", "#78dce8", "#fcfcfa"]
+
+[metadata]
+name = "Lotus Dark"

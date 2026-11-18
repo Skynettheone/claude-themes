@@ -1,0 +1,23 @@
+{
+  "name": "The unnamed",
+  "background": "#0e131f",
+  "foreground": "#f3eff5",
+  "cursorColor": "#44ffd2",
+  "selectionBackground": "#3c3f4a",
+  "black": "#141c2d",
+  "brightBlack": "#676965",
+  "red": "#fe4a49",
+  "brightRed": "#fe6362",
+  "green": "#11ffc6",
+  "brightGreen": "#44ffd2",
+  "yellow": "#f5cc00",
+  "brightYellow": "#ffe45e",
+  "blue": "#46a1f0",
+  "brightBlue": "#5eadf2",
+  "purple": "#ed1292",
+  "brightPurple": "#f141a8",
+  "cyan": "#0accd6",
+  "brightCyan": "#15c2cb",
+  "white": "#dad6dc",
+  "brightWhite": "#f3eff5"
+}

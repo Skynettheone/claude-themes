@@ -1,0 +1,32 @@
+# Hyper.is Theme
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#c839c5"
+text = "#000000"
+
+[colors.selection]
+background = "#c839c5"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#c51e14"
+green = "#1dc121"
+yellow = "#c7c329"
+blue = "#0a2fc4"
+magenta = "#c839c5"
+cyan = "#20c5c6"
+white = "#c7c7c7"
+
+[colors.bright]
+black = "#686868"
+red = "#fd6f6b"
+green = "#67f86f"
+yellow = "#fffa72"
+blue = "#6a76fb"
+magenta = "#fd7cfc"
+cyan = "#68fdfe"
+white = "#ffffff"

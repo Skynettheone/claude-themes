@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#141a1f"
+cursor_bg = "#5599dd"
+cursor_border = "#5599dd"
+cursor_fg = "#141a1f"
+selection_bg = "#2e4d6b"
+selection_fg = "#cccccc"
+ansi = ["#0c1013", "#ff4433", "#73c991", "#ff9955", "#5599dd", "#c586c0", "#64b1b7", "#cccccc"]
+brights = ["#3d4042", "#ff695c", "#8fd4a7", "#ffad77", "#77ade4", "#d19ecd", "#83c1c5", "#d6d6d6"]
+
+[metadata]
+name = "The Best Theme"

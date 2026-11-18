@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffeeee"
+background = "#312b2b"
+cursor_bg = "#ffeeee"
+cursor_border = "#ffeeee"
+cursor_fg = "#312b2b"
+selection_bg = "#554343"
+selection_fg = "#ffeeee"
+ansi = ["#272222", "#ff8787", "#83ff99", "#ffeb86", "#8bd1ff", "#ff7ca6", "#80ffd2", "#cbbebe"]
+brights = ["#7a6a6a", "#ffaeae", "#aeffbb", "#fff5b0", "#abdcff", "#ffb9ce", "#abffe3", "#ffeeee"]
+
+[metadata]
+name = "Pastel Pink (Light Status Bar)"

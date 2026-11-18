@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bad1d5"
+background = "#222d31"
+cursor_bg = "#dde8ea"
+cursor_border = "#dde8ea"
+cursor_fg = "#222d31"
+selection_bg = "#303e42"
+selection_fg = "#bad1d5"
+ansi = ["#131c20", "#cd3131", "#0dbc79", "#e5e510", "#2472c8", "#bc3fbc", "#11a8cd", "#e5e5e5"]
+brights = ["#2c3d43", "#f14c4c", "#23d18b", "#f5f543", "#3b8eea", "#d670d6", "#29b8db", "#e5e5e5"]
+
+[metadata]
+name = "Manjaro OneDark Cool"

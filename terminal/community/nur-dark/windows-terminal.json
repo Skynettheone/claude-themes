@@ -1,0 +1,23 @@
+{
+  "name": "Nur Dark",
+  "background": "#23272b",
+  "foreground": "#e2dbc4",
+  "cursorColor": "#fc7261",
+  "selectionBackground": "#404f50",
+  "black": "#23272b",
+  "brightBlack": "#6e7f5c",
+  "red": "#fc7261",
+  "brightRed": "#fc7261",
+  "green": "#98bc6d",
+  "brightGreen": "#98bc6d",
+  "yellow": "#e8c547",
+  "brightYellow": "#e8c547",
+  "blue": "#9d80b7",
+  "brightBlue": "#9d80b7",
+  "purple": "#e89b7e",
+  "brightPurple": "#e89b7e",
+  "cyan": "#6fa3d2",
+  "brightCyan": "#6fa3d2",
+  "white": "#e2dbc4",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "NoctaliaTheme",
+  "background": "#070722",
+  "foreground": "#ffffff",
+  "cursorColor": "#fff59b",
+  "selectionBackground": "#454340",
+  "black": "#a79ead",
+  "brightBlack": "#ffffff",
+  "red": "#fd4663",
+  "brightRed": "#990018",
+  "green": "#a9aefe",
+  "brightGreen": "#000999",
+  "yellow": "#000999",
+  "brightYellow": "#a9aefe",
+  "blue": "#fff59b",
+  "brightBlue": "#998a00",
+  "purple": "#9bfece",
+  "brightPurple": "#00994f",
+  "cyan": "#00994f",
+  "brightCyan": "#9bfece",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

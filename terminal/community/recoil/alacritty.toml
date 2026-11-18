@@ -1,0 +1,32 @@
+# Recoil
+[colors.primary]
+background = "#050d14"
+foreground = "#e4e2c8"
+
+[colors.cursor]
+cursor = "#f2f1ee"
+text = "#050d14"
+
+[colors.selection]
+background = "#319a88"
+text = "#e4e2c8"
+
+[colors.normal]
+black = "#8f99a3"
+red = "#fd7c68"
+green = "#3bf7b8"
+yellow = "#f3d87f"
+blue = "#8bcefd"
+magenta = "#c69efa"
+cyan = "#6bfaf0"
+white = "#d8d2c0"
+
+[colors.bright]
+black = "#b3bdc7"
+red = "#fe9a8b"
+green = "#a3f5d4"
+yellow = "#fde8aa"
+blue = "#c2e5fa"
+magenta = "#e0b4fe"
+cyan = "#a2f3f6"
+white = "#f2f1ee"

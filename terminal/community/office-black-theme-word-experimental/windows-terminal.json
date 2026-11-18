@@ -1,0 +1,23 @@
+{
+  "name": "Office Black Theme (Word) (Experimental)",
+  "background": "#323130",
+  "foreground": "#f6f6f6",
+  "cursorColor": "#3e6db5",
+  "selectionBackground": "#575757",
+  "black": "#000000",
+  "brightBlack": "#a5a5a5",
+  "red": "#ed7d31",
+  "brightRed": "#f38784",
+  "green": "#70ad47",
+  "brightGreen": "#b0e18d",
+  "yellow": "#ffc000",
+  "brightYellow": "#ffd965",
+  "blue": "#7fa5f9",
+  "brightBlue": "#8eaadb",
+  "purple": "#c19dec",
+  "brightPurple": "#ceb0f4",
+  "cyan": "#5b9bd5",
+  "brightCyan": "#a7c6f1",
+  "white": "#f6f6f6",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c4b89e"
+background = "#1e1e1e"
+cursor_bg = "#d9a468"
+cursor_border = "#d9a468"
+cursor_fg = "#1e1e1e"
+selection_bg = "#473d32"
+selection_fg = "#c4b89e"
+ansi = ["#252525", "#c06858", "#7eba96", "#ddb86a", "#6cb4c8", "#b890b0", "#7eba96", "#b89a78"]
+brights = ["#5a5048", "#d07868", "#8ec8a6", "#e8c87a", "#7cc4d8", "#c8a0c0", "#8ec8a6", "#c4b89e"]
+
+[metadata]
+name = "CodeNebula Dark"

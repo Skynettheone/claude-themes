@@ -1,0 +1,23 @@
+{
+  "name": "Sugar Light",
+  "background": "#fafafa",
+  "foreground": "#24292e",
+  "cursorColor": "#1e754f",
+  "selectionBackground": "#b6d1c5",
+  "black": "#777777",
+  "brightBlack": "#393a34",
+  "red": "#e5484d",
+  "brightRed": "#da3036",
+  "green": "#46a758",
+  "brightGreen": "#63c174",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#0070f3",
+  "brightBlue": "#0060d1",
+  "purple": "#e93d82",
+  "brightPurple": "#de2670",
+  "cyan": "#14b8a6",
+  "brightCyan": "#0d8c7d",
+  "white": "#cccccc",
+  "brightWhite": "#cccccc"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "oh-lucy",
+  "background": "#292c38",
+  "foreground": "#d7d7d7",
+  "cursorColor": "#d7d7d7",
+  "selectionBackground": "#3c3f47",
+  "black": "#292c38",
+  "brightBlack": "#5e6173",
+  "red": "#fb7da7",
+  "brightRed": "#fb7da7",
+  "green": "#76c5a4",
+  "brightGreen": "#76c5a4",
+  "yellow": "#e3cf65",
+  "brightYellow": "#e3cf65",
+  "blue": "#fdad5d",
+  "brightBlue": "#fdad5d",
+  "purple": "#af98e6",
+  "brightPurple": "#af98e6",
+  "cyan": "#51c7da",
+  "brightCyan": "#51c7da",
+  "white": "#d7d7d7",
+  "brightWhite": "#d7d7d7"
+}

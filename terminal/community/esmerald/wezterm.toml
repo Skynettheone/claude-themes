@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a4b1cd"
+background = "#121c2b"
+cursor_bg = "#9fef00"
+cursor_border = "#9fef00"
+cursor_fg = "#121c2b"
+selection_bg = "#434e63"
+selection_fg = "#a4b1cd"
+ansi = ["#090e16", "#ff8f8f", "#82a35d", "#cfb272", "#004cff", "#794a97", "#9fdada", "#e4e4e4"]
+brights = ["#3a3e45", "#c99295", "#a3cb5b", "#edc97a", "#4e95d7", "#caacf1", "#4ec5a8", "#bababa"]
+
+[metadata]
+name = "Esmerald"

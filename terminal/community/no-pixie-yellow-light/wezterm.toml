@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3a2f18"
+background = "#f0e4c8"
+cursor_bg = "#8a6020"
+cursor_border = "#8a6020"
+cursor_fg = "#f0e4c8"
+selection_bg = "#f6efd8"
+selection_fg = "#3a2f18"
+ansi = ["#5a4828", "#d84040", "#7a9850", "#b8842a", "#6a7ab8", "#8b74a0", "#4a8880", "#e8dcce"]
+brights = ["#9a8860", "#f66060", "#8ab860", "#d8a030", "#7a8ad8", "#9a74b8", "#5aa8a0", "#fffef8"]
+
+[metadata]
+name = "No Pixie Yellow Light"

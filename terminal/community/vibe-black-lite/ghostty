@@ -1,0 +1,22 @@
+# Vibe Black Lite
+palette = 0=#1e1e1e
+palette = 1=#c42e2e
+palette = 2=#0cb870
+palette = 3=#dada0e
+palette = 4=#2272c8
+palette = 5=#b03cb0
+palette = 6=#10a4c8
+palette = 7=#dcdcdc
+palette = 8=#606060
+palette = 9=#ee4848
+palette = 10=#20c880
+palette = 11=#eded44
+palette = 12=#3888e8
+palette = 13=#cc6cd0
+palette = 14=#26b4d8
+palette = 15=#dcdcdc
+background = #141414
+foreground = #cecece
+cursor-color = #d0d0d0
+selection-background = #1b6ea8
+selection-foreground = #cecece

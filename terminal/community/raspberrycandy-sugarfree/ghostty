@@ -1,0 +1,22 @@
+# raspberryCandy - sugarFree
+palette = 0=#4a06b7
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#f6f6f6
+palette = 5=#c586c0
+palette = 6=#b4e0c4
+palette = 7=#b8b8b8
+palette = 8=#3b0592
+palette = 9=#c13d3d
+palette = 10=#5ca174
+palette = 11=#a38600
+palette = 12=#c5c5c5
+palette = 13=#9e6b9a
+palette = 14=#90b39d
+palette = 15=#939393
+background = #f6f6f6
+foreground = #5d08e5
+cursor-color = #5d08e5
+selection-background = #d0baf2
+selection-foreground = #5d08e5

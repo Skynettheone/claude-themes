@@ -1,0 +1,32 @@
+# Hopscotch Mono
+[colors.primary]
+background = "#322931"
+foreground = "#b9b5b8"
+
+[colors.cursor]
+cursor = "#b9b5b8"
+text = "#322931"
+
+[colors.selection]
+background = "#5d283c"
+text = "#b9b5b8"
+
+[colors.normal]
+black = "#1e191d"
+red = "#fc332b"
+green = "#8fc13e"
+yellow = "#fdcb23"
+blue = "#1290bf"
+magenta = "#fc608a"
+cyan = "#19988b"
+white = "#fffde6"
+
+[colors.bright]
+black = "#4b474a"
+red = "#fd948c"
+green = "#5fdba7"
+yellow = "#fdd54f"
+blue = "#829bd6"
+magenta = "#f490c1"
+cyan = "#1ac9bf"
+white = "#ffffff"

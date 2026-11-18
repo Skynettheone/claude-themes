@@ -1,0 +1,23 @@
+{
+  "name": "Adey Coder",
+  "background": "#1a291a",
+  "foreground": "#83a683",
+  "cursorColor": "#7ed77e",
+  "selectionBackground": "#121f12",
+  "black": "#363636",
+  "brightBlack": "#a3a3a3",
+  "red": "#ff7776",
+  "brightRed": "#ffa8a8",
+  "green": "#6bff6b",
+  "brightGreen": "#9eff9e",
+  "yellow": "#f0ff57",
+  "brightYellow": "#f5ff8a",
+  "blue": "#5060ff",
+  "brightBlue": "#94a9ff",
+  "purple": "#ff81f7",
+  "brightPurple": "#ffb1fa",
+  "cyan": "#59ffff",
+  "brightCyan": "#bdffff",
+  "white": "#ededed",
+  "brightWhite": "#ffffff"
+}

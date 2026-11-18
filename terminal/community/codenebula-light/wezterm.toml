@@ -1,0 +1,13 @@
+[colors]
+foreground = "#302820"
+background = "#eae2d5"
+cursor_bg = "#965018"
+cursor_border = "#965018"
+cursor_fg = "#eae2d5"
+selection_bg = "#e7d8c6"
+selection_fg = "#302820"
+ansi = ["#302820", "#a83820", "#2a8055", "#8a5510", "#126080", "#6a3868", "#1a7070", "#806050"]
+brights = ["#806050", "#b84830", "#3a9065", "#9a6520", "#227090", "#7a4878", "#2a8080", "#302820"]
+
+[metadata]
+name = "CodeNebula Light"

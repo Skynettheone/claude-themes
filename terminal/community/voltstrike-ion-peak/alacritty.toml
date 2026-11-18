@@ -1,0 +1,32 @@
+# Voltstrike Ion Peak
+[colors.primary]
+background = "#080c14"
+foreground = "#f1f5f9"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#080c14"
+
+[colors.selection]
+background = "#1e4a7a"
+text = "#f1f5f9"
+
+[colors.normal]
+black = "#080c14"
+red = "#ff3b30"
+green = "#4ade80"
+yellow = "#facc15"
+blue = "#22d3ee"
+magenta = "#ff6b6b"
+cyan = "#67e8f9"
+white = "#f1f5f9"
+
+[colors.bright]
+black = "#6b7c94"
+red = "#ff3b30"
+green = "#4ade80"
+yellow = "#facc15"
+blue = "#ffffff"
+magenta = "#ff6b6b"
+cyan = "#ffffff"
+white = "#ffffff"

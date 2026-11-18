@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f0f5f0"
+background = "#2c2f2c"
+cursor_bg = "#98fb98"
+cursor_border = "#98fb98"
+cursor_fg = "#2c2f2c"
+selection_bg = "#405540"
+selection_fg = "#f0f5f0"
+ansi = ["#202220", "#ff6b6b", "#98fb98", "#ffd93d", "#74c0fc", "#da77f2", "#9fe2bf", "#f0f5f0"]
+brights = ["#495057", "#ff8787", "#00ff7f", "#ffec99", "#91a7ff", "#e599f7", "#50c878", "#ffffff"]
+
+[metadata]
+name = "Charcoal Mint"

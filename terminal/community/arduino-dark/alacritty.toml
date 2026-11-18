@@ -1,0 +1,32 @@
+# Arduino Dark
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#528bff"
+text = "#000000"
+
+[colors.selection]
+background = "#ffd700"
+text = "#ffffff"
+
+[colors.normal]
+black = "#181a1f"
+red = "#c24038"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#266f6f"
+magenta = "#c586c0"
+cyan = "#4c9c80"
+white = "#abb2bf"
+
+[colors.bright]
+black = "#46484c"
+red = "#ce6660"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#518c8c"
+magenta = "#d19ecd"
+cyan = "#70b099"
+white = "#bcc1cc"

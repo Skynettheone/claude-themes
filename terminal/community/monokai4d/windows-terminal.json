@@ -1,0 +1,23 @@
+{
+  "name": "monokai4d",
+  "background": "#222222",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#444444",
+  "black": "#333333",
+  "brightBlack": "#666666",
+  "red": "#c3255e",
+  "brightRed": "#f92672",
+  "green": "#85b22b",
+  "brightGreen": "#a6e22e",
+  "yellow": "#b2b22b",
+  "brightYellow": "#e2e22e",
+  "blue": "#697cc8",
+  "brightBlue": "#819aff",
+  "purple": "#8b69c8",
+  "brightPurple": "#ae81ff",
+  "cyan": "#55abbc",
+  "brightCyan": "#66d9ef",
+  "white": "#e3e3dd",
+  "brightWhite": "#f8f8f2"
+}

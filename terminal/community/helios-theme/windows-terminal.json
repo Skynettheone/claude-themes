@@ -1,0 +1,23 @@
+{
+  "name": "Helios Theme",
+  "background": "#ffffff",
+  "foreground": "#4e5f66",
+  "cursorColor": "#566870",
+  "selectionBackground": "#dadee0",
+  "black": "#4e5f66",
+  "brightBlack": "#4e5f66",
+  "red": "#c72100",
+  "brightRed": "#9f1a00",
+  "green": "#3c8500",
+  "brightGreen": "#3c8500",
+  "yellow": "#946f00",
+  "brightYellow": "#946f00",
+  "blue": "#007ac0",
+  "brightBlue": "#007ac0",
+  "purple": "#cc3b81",
+  "brightPurple": "#cc3b81",
+  "cyan": "#108279",
+  "brightCyan": "#108279",
+  "white": "#fcfcfc",
+  "brightWhite": "#fcfcfc"
+}

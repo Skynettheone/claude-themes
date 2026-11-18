@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8fafc"
+background = "#1e293b"
+cursor_bg = "#49f249"
+cursor_border = "#49f249"
+cursor_fg = "#1e293b"
+selection_bg = "#545d6b"
+selection_fg = "#f8fafc"
+ansi = ["#14151a", "#f22468", "#49f249", "#ffff60", "#0078d4", "#b973ff", "#36d0ff", "#ffffff"]
+brights = ["#3b4149", "#f22468", "#49f249", "#f2ff00", "#4083ff", "#ff66cc", "#45daff", "#ffffff"]
+
+[metadata]
+name = "SeeSharp Theme - Tailwind"

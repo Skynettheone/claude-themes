@@ -1,0 +1,13 @@
+[colors]
+foreground = "#b3b3b3"
+background = "#0d1117"
+cursor_bg = "#b3b3b3"
+cursor_border = "#b3b3b3"
+cursor_fg = "#0d1117"
+selection_bg = "#b3b3b3"
+selection_fg = "#b3b3b3"
+ansi = ["#080a0e", "#f14c4c", "#73c991", "#cca700", "#236ebf", "#c586c0", "#4b9ca8", "#b6f486"]
+brights = ["#393b3e", "#f47070", "#8fd4a7", "#d6b933", "#4f8bcc", "#d19ecd", "#6fb0b9", "#c5f69e"]
+
+[metadata]
+name = "dark-blue"

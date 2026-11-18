@@ -1,0 +1,32 @@
+# One Hunter Flexoki Light
+[colors.primary]
+background = "#f2f0e5"
+foreground = "#100f0f"
+
+[colors.cursor]
+cursor = "#100f0f"
+text = "#f2f0e5"
+
+[colors.selection]
+background = "#cecdc3"
+text = "#100f0f"
+
+[colors.normal]
+black = "#fffcf0"
+red = "#d14d41"
+green = "#879a39"
+yellow = "#d0a215"
+blue = "#205ea6"
+magenta = "#ce5d97"
+cyan = "#3aa99f"
+white = "#100f0f"
+
+[colors.bright]
+black = "#dad8ce"
+red = "#af3029"
+green = "#66800b"
+yellow = "#ad8301"
+blue = "#205ea6"
+magenta = "#a02f6f"
+cyan = "#24837b"
+white = "#100f0f"

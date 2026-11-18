@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d7dbde"
+background = "#202224"
+cursor_bg = "#d7dbde"
+cursor_border = "#d7dbde"
+cursor_fg = "#202224"
+selection_bg = "#303336"
+selection_fg = "#d7dbde"
+ansi = ["#131416", "#d21f28", "#8fd460", "#f3cc62", "#167cdb", "#c586c0", "#52a89e", "#d7dbde"]
+brights = ["#424345", "#db4c53", "#a5dd80", "#f5d681", "#4596e2", "#d19ecd", "#75b9b1", "#dfe2e5"]
+
+[metadata]
+name = "OpenSumi Dark"

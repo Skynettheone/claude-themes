@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a7f3d0"
+background = "#06120f"
+cursor_bg = "#34d399"
+cursor_border = "#34d399"
+cursor_fg = "#06120f"
+selection_bg = "#1a4736"
+selection_fg = "#a7f3d0"
+ansi = ["#081a15", "#f4888c", "#34d399", "#f0c96a", "#5ac8e6", "#c9a9f0", "#7fe0c6", "#93c6b1"]
+brights = ["#3a5f54", "#f7a5a8", "#6ee7b7", "#f7d98a", "#8dd6ef", "#dbc0f7", "#a3ecd8", "#e9f3ed"]
+
+[metadata]
+name = "Aether Emerald"

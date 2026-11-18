@@ -1,0 +1,23 @@
+{
+  "name": "Eclipse Light",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#bfbfbf",
+  "black": "#000000",
+  "brightBlack": "#000000",
+  "red": "#ff0080",
+  "brightRed": "#cc0066",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#f4c82d",
+  "brightYellow": "#c3a024",
+  "blue": "#134a8e",
+  "brightBlue": "#0f3b72",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#438a90",
+  "brightCyan": "#366e73",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#aea8a5"
+background = "#202010"
+cursor_bg = "#ff3333"
+cursor_border = "#ff3333"
+cursor_fg = "#202010"
+selection_bg = "#292157"
+selection_fg = "#aea8a5"
+ansi = ["#201020", "#cc241d", "#98971a", "#e7a931", "#458588", "#b16286", "#689e6a", "#c0b0a0"]
+brights = ["#928374", "#f42c3e", "#b5c033", "#fabe2f", "#99c6ca", "#d66282", "#8ae180", "#ddccaa"]
+
+[metadata]
+name = "Pop N' Lock Theme by Luxcium"

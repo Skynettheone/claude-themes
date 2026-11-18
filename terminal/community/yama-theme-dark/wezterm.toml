@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e2e8f0"
+background = "#0a0f14"
+cursor_bg = "#60a5fa"
+cursor_border = "#60a5fa"
+cursor_fg = "#0a0f14"
+selection_bg = "#162c4d"
+selection_fg = "#e2e8f0"
+ansi = ["#1e293b", "#f87171", "#34d399", "#fbbf24", "#60a5fa", "#a78bfa", "#2dd4bf", "#94a3b8"]
+brights = ["#475569", "#f87171", "#34d399", "#fbbf24", "#60a5fa", "#c084fc", "#2dd4bf", "#e2e8f0"]
+
+[metadata]
+name = "YaMa theme dark"

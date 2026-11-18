@@ -1,0 +1,13 @@
+[colors]
+foreground = "#080808"
+background = "#ffffff"
+cursor_bg = "#080808"
+cursor_border = "#080808"
+cursor_fg = "#ffffff"
+selection_bg = "#a6d2ff"
+selection_fg = "#080808"
+ansi = ["#060606", "#ce0505", "#067d17", "#b28c00", "#063fdb", "#b309b3", "#028e8e", "#929292"]
+brights = ["#050505", "#ff1616", "#16b42c", "#ecc32c", "#2d61f0", "#e617e6", "#15c1c1", "#c9c9c9"]
+
+[metadata]
+name = "Light - Android Studio"

@@ -1,0 +1,23 @@
+{
+  "name": "santi020k hc dark",
+  "background": "#090410",
+  "foreground": "#f0ebfa",
+  "cursorColor": "#a570ff",
+  "selectionBackground": "#2b0868",
+  "black": "#8e70c2",
+  "brightBlack": "#957cc0",
+  "red": "#ff7070",
+  "brightRed": "#ff9090",
+  "green": "#60e098",
+  "brightGreen": "#80e0a0",
+  "yellow": "#ffc060",
+  "brightYellow": "#ffe070",
+  "blue": "#6090e0",
+  "brightBlue": "#90a8f0",
+  "purple": "#a570ff",
+  "brightPurple": "#c5a3ff",
+  "cyan": "#60c8e0",
+  "brightCyan": "#80d8f0",
+  "white": "#ddd4ed",
+  "brightWhite": "#f0ebfa"
+}

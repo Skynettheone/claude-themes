@@ -1,0 +1,32 @@
+# Dark Sunset Theme (SM)
+[colors.primary]
+background = "#1a0f0a"
+foreground = "#f8e8e0"
+
+[colors.cursor]
+cursor = "#ff6b35"
+text = "#1a0f0a"
+
+[colors.selection]
+background = "#532615"
+text = "#f8e8e0"
+
+[colors.normal]
+black = "#100906"
+red = "#ff8080"
+green = "#73c991"
+yellow = "#ffb366"
+blue = "#ff6b35"
+magenta = "#c586c0"
+cyan = "#b99a63"
+white = "#f8e8e0"
+
+[colors.bright]
+black = "#403a38"
+red = "#ff9999"
+green = "#8fd4a7"
+yellow = "#ffc285"
+blue = "#ff895d"
+magenta = "#d19ecd"
+cyan = "#c7ae82"
+white = "#f9ede6"

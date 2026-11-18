@@ -1,0 +1,32 @@
+# XD Theme
+[colors.primary]
+background = "#242938"
+foreground = "#bfc9d5"
+
+[colors.cursor]
+cursor = "#ff9900"
+text = "#242938"
+
+[colors.selection]
+background = "#445872"
+text = "#bfc9d5"
+
+[colors.normal]
+black = "#242938"
+red = "#ff5572"
+green = "#c3e88d"
+yellow = "#fec355"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#eeffff"
+
+[colors.bright]
+black = "#5e718a"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ddd790"
+blue = "#03a1ec"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"

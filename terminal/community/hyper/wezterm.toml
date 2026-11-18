@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c8c8c8"
+background = "#000000"
+cursor_bg = "#14fa50"
+cursor_border = "#14fa50"
+cursor_fg = "#000000"
+selection_bg = "#353a43"
+selection_fg = "#c8c8c8"
+ansi = ["#2d3139", "#c24038", "#98c379", "#b4881d", "#2e8ccf", "#c586c0", "#6c8566", "#d4d4d4"]
+brights = ["#575a61", "#ce6660", "#adcf94", "#c3a04a", "#58a3d9", "#d19ecd", "#899d85", "#dddddd"]
+
+[metadata]
+name = "Hyper"

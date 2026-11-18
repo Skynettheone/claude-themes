@@ -1,0 +1,32 @@
+# Monokai Vibrant
+[colors.primary]
+background = "#16171d"
+foreground = "#f8f8f0"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#16171d"
+
+[colors.selection]
+background = "#3e4451"
+text = "#f8f8f0"
+
+[colors.normal]
+black = "#0d0e11"
+red = "#c24038"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#528bff"
+magenta = "#c586c0"
+cyan = "#62aac8"
+white = "#f8f8f0"
+
+[colors.bright]
+black = "#3d3e41"
+red = "#ce6660"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#75a2ff"
+magenta = "#d19ecd"
+cyan = "#81bbd3"
+white = "#f9f9f3"

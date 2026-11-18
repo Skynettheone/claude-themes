@@ -1,0 +1,32 @@
+# Roveliese Light
+[colors.primary]
+background = "#e2dad8"
+foreground = "#292529"
+
+[colors.cursor]
+cursor = "#205866"
+text = "#e2dad8"
+
+[colors.selection]
+background = "#b9acb1"
+text = "#292529"
+
+[colors.normal]
+black = "#242423"
+red = "#ad2748"
+green = "#275335"
+yellow = "#56400e"
+blue = "#184b6b"
+magenta = "#544485"
+cyan = "#205866"
+white = "#292529"
+
+[colors.bright]
+black = "#5f575b"
+red = "#a8324d"
+green = "#286b49"
+yellow = "#56400e"
+blue = "#24658b"
+magenta = "#873e70"
+cyan = "#1e6670"
+white = "#403941"

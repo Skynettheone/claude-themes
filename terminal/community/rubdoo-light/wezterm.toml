@@ -1,0 +1,13 @@
+[colors]
+foreground = "#808080"
+background = "#ffffff"
+cursor_bg = "#ff8040"
+cursor_border = "#ff8040"
+cursor_fg = "#ffffff"
+selection_bg = "#9fbfff"
+selection_fg = "#808080"
+ansi = ["#666666", "#ff8080", "#80ff80", "#ffc080", "#4080ff", "#ff00ff", "#00ffff", "#e0e0e0"]
+brights = ["#000000", "#ff4040", "#00c000", "#ff8040", "#0040ff", "#c040c0", "#00c0ff", "#c0c0c0"]
+
+[metadata]
+name = "rubdoo-light"

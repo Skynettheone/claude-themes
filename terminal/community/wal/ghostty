@@ -1,0 +1,22 @@
+# Wal
+palette = 0=#222222
+palette = 1=#9a3057
+palette = 2=#c83752
+palette = 3=#06608f
+palette = 4=#026b95
+palette = 5=#4a5f94
+palette = 6=#05a9cd
+palette = 7=#d4d4d4
+palette = 8=#5f919b
+palette = 9=#9a3057
+palette = 10=#c83752
+palette = 11=#06608f
+palette = 12=#026b95
+palette = 13=#4a5f94
+palette = 14=#05a9cd
+palette = 15=#89d0de
+background = #222222
+foreground = #d4d4d4
+cursor-color = #9a3057
+selection-background = #3e565a
+selection-foreground = #d4d4d4

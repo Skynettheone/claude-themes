@@ -1,0 +1,23 @@
+{
+  "name": "Simple Dark",
+  "background": "#202124",
+  "foreground": "#bdbdbd",
+  "cursorColor": "#bdbdbd",
+  "selectionBackground": "#444444",
+  "black": "#131416",
+  "brightBlack": "#424345",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#00e673",
+  "brightGreen": "#33eb8f",
+  "yellow": "#8be9fd",
+  "brightYellow": "#a2edfd",
+  "blue": "#00a1f1",
+  "brightBlue": "#33b4f4",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#00c4b2",
+  "brightCyan": "#33d0c1",
+  "white": "#bdbdbd",
+  "brightWhite": "#cacaca"
+}

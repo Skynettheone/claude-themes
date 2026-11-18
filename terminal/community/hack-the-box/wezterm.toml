@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a4b1cd"
+background = "#111927"
+cursor_bg = "#a4b1cd"
+cursor_border = "#a4b1cd"
+cursor_fg = "#111927"
+selection_bg = "#455166"
+selection_fg = "#a4b1cd"
+ansi = ["#0c111a", "#ff3e3e", "#9fef00", "#ffaf00", "#004cff", "#9f00ff", "#2ee7b6", "#ffffff"]
+brights = ["#3d4148", "#ff8484", "#c5f467", "#ffcc5c", "#5cb2ff", "#c16cfa", "#5cecc6", "#ffffff"]
+
+[metadata]
+name = "Hack The Box"

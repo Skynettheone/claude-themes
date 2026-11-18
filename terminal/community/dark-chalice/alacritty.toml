@@ -1,0 +1,32 @@
+# Dark (Chalice)
+[colors.primary]
+background = "#0e1415"
+foreground = "#8dafb2"
+
+[colors.cursor]
+cursor = "#ffbc5d"
+text = "#0e1415"
+
+[colors.selection]
+background = "#1d2324"
+text = "#8dafb2"
+
+[colors.normal]
+black = "#000000"
+red = "#c7423b"
+green = "#95cb82"
+yellow = "#cd974b"
+blue = "#0083b2"
+magenta = "#cc8bc9"
+cyan = "#71ade7"
+white = "#bbbbbb"
+
+[colors.bright]
+black = "#777777"
+red = "#d46e69"
+green = "#c4e2b9"
+yellow = "#d6a96a"
+blue = "#00a0d9"
+magenta = "#d8a6d6"
+cyan = "#93c0ed"
+white = "#ffffff"

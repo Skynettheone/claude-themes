@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2a3340"
+background = "#e8f2f8"
+cursor_bg = "#2a5078"
+cursor_border = "#2a5078"
+cursor_fg = "#e8f2f8"
+selection_bg = "#e6f0f9"
+selection_fg = "#2a3340"
+ansi = ["#2a3340", "#b42a2a", "#2a8a6a", "#1a5f8f", "#2a5078", "#2a5078", "#1a7f7d", "#b8cdd5"]
+brights = ["#6a7580", "#d44a4a", "#3aaf8a", "#1aa8cf", "#4a7fb8", "#5aa8e8", "#2ac8c5", "#e0f0ff"]
+
+[metadata]
+name = "No Pixie Blue Light"

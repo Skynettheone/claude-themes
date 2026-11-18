@@ -1,0 +1,32 @@
+# Naviary Dark
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#ff9a4a"
+text = "#1e1e1e"
+
+[colors.selection]
+background = "#6b3a1d"
+text = "#cccccc"
+
+[colors.normal]
+black = "#858585"
+red = "#ff4d4d"
+green = "#4ec9b0"
+yellow = "#ffc247"
+blue = "#569cd6"
+magenta = "#c586c0"
+cyan = "#4fc1ff"
+white = "#cccccc"
+
+[colors.bright]
+black = "#a8a8a8"
+red = "#ff7a7a"
+green = "#7dddcb"
+yellow = "#ffd76a"
+blue = "#75beff"
+magenta = "#d7a6d2"
+cyan = "#8cdcfe"
+white = "#ffffff"

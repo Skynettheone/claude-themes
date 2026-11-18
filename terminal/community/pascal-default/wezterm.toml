@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d1d5da"
+background = "#121212"
+cursor_bg = "#79b8ff"
+cursor_border = "#79b8ff"
+cursor_fg = "#121212"
+selection_bg = "#1b3451"
+selection_fg = "#d1d5da"
+ansi = ["#586069", "#ea4a5a", "#34d058", "#ffea7f", "#3c96ff", "#b392f0", "#39c5cf", "#d1d5da"]
+brights = ["#c4c4c4", "#f97583", "#85e89d", "#ffea7f", "#79b8ff", "#b392f0", "#56d4dd", "#fafbfc"]
+
+[metadata]
+name = "Pascal (Default)"

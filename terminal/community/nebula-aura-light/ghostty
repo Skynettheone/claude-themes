@@ -1,0 +1,22 @@
+# Nebula Aura Light
+palette = 0=#e2e0ed
+palette = 1=#c04a5a
+palette = 2=#3d9a6e
+palette = 3=#9a8a2e
+palette = 4=#4a6fa5
+palette = 5=#6b5bd4
+palette = 6=#2d9cdb
+palette = 7=#2e2d3a
+palette = 8=#9a96b0
+palette = 9=#d04a62
+palette = 10=#4aaf78
+palette = 11=#b09a38
+palette = 12=#5a82b8
+palette = 13=#7b6be0
+palette = 14=#38a8d8
+palette = 15=#f7f6fb
+background = #f2f1f8
+foreground = #2e2d3a
+cursor-color = #2e2d3a
+selection-background = #b4b1c2
+selection-foreground = #2e2d3a

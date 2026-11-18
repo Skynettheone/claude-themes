@@ -1,0 +1,32 @@
+# Nebula Aura Light
+[colors.primary]
+background = "#f2f1f8"
+foreground = "#2e2d3a"
+
+[colors.cursor]
+cursor = "#2e2d3a"
+text = "#f2f1f8"
+
+[colors.selection]
+background = "#b4b1c2"
+text = "#2e2d3a"
+
+[colors.normal]
+black = "#e2e0ed"
+red = "#c04a5a"
+green = "#3d9a6e"
+yellow = "#9a8a2e"
+blue = "#4a6fa5"
+magenta = "#6b5bd4"
+cyan = "#2d9cdb"
+white = "#2e2d3a"
+
+[colors.bright]
+black = "#9a96b0"
+red = "#d04a62"
+green = "#4aaf78"
+yellow = "#b09a38"
+blue = "#5a82b8"
+magenta = "#7b6be0"
+cyan = "#38a8d8"
+white = "#f7f6fb"

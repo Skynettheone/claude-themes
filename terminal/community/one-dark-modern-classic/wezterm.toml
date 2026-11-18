@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#282c34"
+cursor_bg = "#528bff"
+cursor_border = "#528bff"
+cursor_fg = "#282c34"
+selection_bg = "#404859"
+selection_fg = "#abb2bf"
+ansi = ["#2d3139", "#c24038", "#92d69e", "#ebb07a", "#61afef", "#caa6ed", "#5a8068", "#abb2bf"]
+brights = ["#575a61", "#ce6660", "#a8deb1", "#efc095", "#81bff2", "#caa6ed", "#7b9986", "#bcc1cc"]
+
+[metadata]
+name = "One Dark Modern Classic"

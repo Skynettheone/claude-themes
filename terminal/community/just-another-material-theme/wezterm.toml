@@ -1,0 +1,13 @@
+[colors]
+foreground = "#eeeeee"
+background = "#000000"
+cursor_bg = "#eeeeee"
+cursor_border = "#eeeeee"
+cursor_fg = "#000000"
+selection_bg = "#292929"
+selection_fg = "#eeeeee"
+ansi = ["#121212", "#ff1744", "#00e676", "#ffea00", "#d500f9", "#f50057", "#00e5ff", "#eeeeee"]
+brights = ["#424242", "#ff5252", "#69f0ae", "#ffff00", "#e040fb", "#ff4081", "#18ffff", "#ffffff"]
+
+[metadata]
+name = "Just Another Material Theme"

@@ -1,0 +1,23 @@
+{
+  "name": "sema light chroma",
+  "background": "#ffffff",
+  "foreground": "#333333",
+  "cursorColor": "#161616",
+  "selectionBackground": "#bebebd",
+  "black": "#e4e4e4",
+  "brightBlack": "#696969",
+  "red": "#ce7162",
+  "brightRed": "#ce7162",
+  "green": "#5e7d3b",
+  "brightGreen": "#607c42",
+  "yellow": "#797430",
+  "brightYellow": "#797430",
+  "blue": "#259cca",
+  "brightBlue": "#3a78a1",
+  "purple": "#9c5a6f",
+  "brightPurple": "#9c5a6f",
+  "cyan": "#6c6aa4",
+  "brightCyan": "#6c6aa4",
+  "white": "#333333",
+  "brightWhite": "#161616"
+}

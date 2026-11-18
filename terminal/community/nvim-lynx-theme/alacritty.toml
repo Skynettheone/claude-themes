@@ -1,0 +1,32 @@
+# Nvim (Lynx Theme)
+[colors.primary]
+background = "#0a0b0c"
+foreground = "#c8ccd2"
+
+[colors.cursor]
+cursor = "#3b9eff"
+text = "#0a0b0c"
+
+[colors.selection]
+background = "#0d2437"
+text = "#c8ccd2"
+
+[colors.normal]
+black = "#111113"
+red = "#e5484d"
+green = "#3dd68c"
+yellow = "#f5a623"
+blue = "#3b9eff"
+magenta = "#b36fe0"
+cyan = "#3dd68c"
+white = "#c8ccd2"
+
+[colors.bright]
+black = "#696e77"
+red = "#ff5555"
+green = "#28eb65"
+yellow = "#ffd23f"
+blue = "#60aaff"
+magenta = "#e060b8"
+cyan = "#3dd68c"
+white = "#f0f2f5"

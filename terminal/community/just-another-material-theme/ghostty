@@ -1,0 +1,22 @@
+# Just Another Material Theme
+palette = 0=#121212
+palette = 1=#ff1744
+palette = 2=#00e676
+palette = 3=#ffea00
+palette = 4=#d500f9
+palette = 5=#f50057
+palette = 6=#00e5ff
+palette = 7=#eeeeee
+palette = 8=#424242
+palette = 9=#ff5252
+palette = 10=#69f0ae
+palette = 11=#ffff00
+palette = 12=#e040fb
+palette = 13=#ff4081
+palette = 14=#18ffff
+palette = 15=#ffffff
+background = #000000
+foreground = #eeeeee
+cursor-color = #eeeeee
+selection-background = #292929
+selection-foreground = #eeeeee

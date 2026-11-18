@@ -1,0 +1,32 @@
+# Matcha Ceremony Zen
+[colors.primary]
+background = "#181a17"
+foreground = "#d5d0c5"
+
+[colors.cursor]
+cursor = "#6d8a66"
+text = "#181a17"
+
+[colors.selection]
+background = "#2a3127"
+text = "#d5d0c5"
+
+[colors.normal]
+black = "#222420"
+red = "#a8736f"
+green = "#8ba382"
+yellow = "#b5917a"
+blue = "#6a8a8a"
+magenta = "#9a8ca8"
+cyan = "#7a9189"
+white = "#d5d0c5"
+
+[colors.bright]
+black = "#5a544d"
+red = "#b8837f"
+green = "#9bb392"
+yellow = "#c5a18a"
+blue = "#7a9a9a"
+magenta = "#aa9cb8"
+cyan = "#8aa199"
+white = "#e5e0d5"

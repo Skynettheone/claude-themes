@@ -1,0 +1,22 @@
+# Nebula Aura Midnight
+palette = 0=#050810
+palette = 1=#f87171
+palette = 2=#6ee7b7
+palette = 3=#a7f3d0
+palette = 4=#7c8cff
+palette = 5=#c084fc
+palette = 6=#22d3ee
+palette = 7=#dde7f3
+palette = 8=#64748b
+palette = 9=#fb7185
+palette = 10=#86efac
+palette = 11=#fde68a
+palette = 12=#93a8ff
+palette = 13=#d8b4fe
+palette = 14=#67e8f9
+palette = 15=#f0f6fc
+background = #0b1020
+foreground = #dde7f3
+cursor-color = #dde7f3
+selection-background = #3a4458
+selection-foreground = #dde7f3

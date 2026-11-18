@@ -1,0 +1,32 @@
+# Squirrelsong Light
+[colors.primary]
+background = "#fdfdfe"
+foreground = "#4c4b4e"
+
+[colors.cursor]
+cursor = "#4c4b4e"
+text = "#fdfdfe"
+
+[colors.selection]
+background = "#f9eab2"
+text = "#4c4b4e"
+
+[colors.normal]
+black = "#4c4b4e"
+red = "#c06159"
+green = "#667e44"
+yellow = "#b39119"
+blue = "#527b98"
+magenta = "#806f9b"
+cyan = "#468173"
+white = "#9c96a2"
+
+[colors.bright]
+black = "#78737d"
+red = "#d67e76"
+green = "#9bae7e"
+yellow = "#e4c158"
+blue = "#80a4be"
+magenta = "#ac9bc5"
+cyan = "#5f9b8d"
+white = "#b8b1be"

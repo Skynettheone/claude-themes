@@ -1,0 +1,23 @@
+{
+  "name": "Clay Terminal Light",
+  "background": "#fcfcfb",
+  "foreground": "#0b0b0b",
+  "cursorColor": "#c6613f",
+  "selectionBackground": "#f5e1da",
+  "black": "#0b0b0b",
+  "brightBlack": "#a5a49a",
+  "red": "#b93535",
+  "brightRed": "#d03b3b",
+  "green": "#1a8633",
+  "brightGreen": "#0ca30c",
+  "yellow": "#92400e",
+  "brightYellow": "#db9300",
+  "blue": "#184f95",
+  "brightBlue": "#2a78d6",
+  "purple": "#615ba0",
+  "brightPurple": "#827dbd",
+  "cyan": "#3f7562",
+  "brightCyan": "#629987",
+  "white": "#52514e",
+  "brightWhite": "#0b0b0b"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2c3640"
+background = "#e2e6ec"
+cursor_bg = "#2c3640"
+cursor_border = "#2c3640"
+cursor_fg = "#e2e6ec"
+selection_bg = "#cfd3da"
+selection_fg = "#2c3640"
+ansi = ["#2c3640", "#c04040", "#40a060", "#a09030", "#4070b0", "#9060b0", "#4090a0", "#5a6470"]
+brights = ["#2c3640", "#c04040", "#40a060", "#a09030", "#4070b0", "#9060b0", "#4090a0", "#d8dce4"]
+
+[metadata]
+name = "Ravenwood Alfheim"

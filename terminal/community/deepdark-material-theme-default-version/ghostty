@@ -1,0 +1,22 @@
+# Deepdark Material Theme Default Version
+palette = 0=#050505
+palette = 1=#f3002b
+palette = 2=#73c991
+palette = 3=#f3c900
+palette = 4=#080808
+palette = 5=#c586c0
+palette = 6=#3e684c
+palette = 7=#f8f8f2
+palette = 8=#373737
+palette = 9=#f53355
+palette = 10=#8fd4a7
+palette = 11=#f5d433
+palette = 12=#393939
+palette = 13=#d19ecd
+palette = 14=#658670
+palette = 15=#f9f9f5
+background = #080808
+foreground = #f8f8f2
+cursor-color = #d0d0d0
+selection-background = #50504f
+selection-foreground = #f8f8f2

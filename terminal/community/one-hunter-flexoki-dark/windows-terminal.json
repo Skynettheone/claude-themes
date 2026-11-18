@@ -1,0 +1,23 @@
+{
+  "name": "One Hunter Flexoki Dark",
+  "background": "#1c1b1a",
+  "foreground": "#cecdc3",
+  "cursorColor": "#cecdc3",
+  "selectionBackground": "#403e3c",
+  "black": "#100f0f",
+  "brightBlack": "#343331",
+  "red": "#af3029",
+  "brightRed": "#d14d41",
+  "green": "#66800b",
+  "brightGreen": "#879a39",
+  "yellow": "#ad8301",
+  "brightYellow": "#d0a215",
+  "blue": "#4385be",
+  "brightBlue": "#4385be",
+  "purple": "#a02f6f",
+  "brightPurple": "#ce5d97",
+  "cyan": "#24837b",
+  "brightCyan": "#3aa99f",
+  "white": "#cecdc3",
+  "brightWhite": "#cecdc3"
+}

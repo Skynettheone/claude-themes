@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Light",
+  "background": "#eceef1",
+  "foreground": "#2a2f38",
+  "cursorColor": "#7b4968",
+  "selectionBackground": "#eaedf3",
+  "black": "#2a2f38",
+  "brightBlack": "#6a6f78",
+  "red": "#b42a2a",
+  "brightRed": "#d44a4a",
+  "green": "#3a8a3a",
+  "brightGreen": "#5aaf5a",
+  "yellow": "#7b4a2c",
+  "brightYellow": "#d4a03f",
+  "blue": "#3a4f6f",
+  "brightBlue": "#5a7ca8",
+  "purple": "#7b4968",
+  "brightPurple": "#a066ad",
+  "cyan": "#1a6f6d",
+  "brightCyan": "#3a9f9d",
+  "white": "#b8bdc5",
+  "brightWhite": "#f8e5a0"
+}

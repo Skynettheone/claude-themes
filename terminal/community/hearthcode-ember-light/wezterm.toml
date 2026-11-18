@@ -1,0 +1,13 @@
+[colors]
+foreground = "#30261b"
+background = "#ecdfcd"
+cursor_bg = "#4c7688"
+cursor_border = "#4c7688"
+cursor_fg = "#ecdfcd"
+selection_bg = "#d8d2c4"
+selection_fg = "#30261b"
+ansi = ["#3a3020", "#ad3518", "#2e6a2c", "#7f6531", "#2a5070", "#784418", "#2a6050", "#624a2c"]
+brights = ["#7f6d53", "#be4a2a", "#3b7f38", "#927a3e", "#3a6080", "#885428", "#3a7060", "#2f210e"]
+
+[metadata]
+name = "HearthCode Ember Light"

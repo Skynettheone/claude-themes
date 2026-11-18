@@ -1,0 +1,22 @@
+# 2077
+palette = 0=#3a1b75
+palette = 1=#ee1682
+palette = 2=#06ad00
+palette = 3=#ffd400
+palette = 4=#3787d6
+palette = 5=#ea00d9
+palette = 6=#0ab2fa
+palette = 7=#f2f8ff
+palette = 8=#0c172a
+palette = 9=#ff2e97
+palette = 10=#3dd69c
+palette = 11=#ffd400
+palette = 12=#5994ce
+palette = 13=#ea00d9
+palette = 14=#4bc5fa
+palette = 15=#ffffff
+background = #0d0936
+foreground = #e4eeff
+cursor-color = #ee0077
+selection-background = #310072
+selection-foreground = #e4eeff

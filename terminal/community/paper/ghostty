@@ -1,0 +1,22 @@
+# Paper
+palette = 0=#353a45
+palette = 1=#ff7575
+palette = 2=#85c3ab
+palette = 3=#d9d326
+palette = 4=#859dc3
+palette = 5=#c385bc
+palette = 6=#0fc6d7
+palette = 7=#c5c6c9
+palette = 8=#888b92
+palette = 9=#ef7b6d
+palette = 10=#89b971
+palette = 11=#f5d780
+palette = 12=#80bfff
+palette = 13=#f28ca6
+palette = 14=#0fa5d7
+palette = 15=#fffefb
+background = #fcf8e8
+foreground = #c5c6c9
+cursor-color = #5b5b5a
+selection-background = #dad6c9
+selection-foreground = #c5c6c9

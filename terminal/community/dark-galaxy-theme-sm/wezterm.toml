@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e6ff"
+background = "#0b0c1e"
+cursor_bg = "#b89fff"
+cursor_border = "#b89fff"
+cursor_fg = "#0b0c1e"
+selection_bg = "#27214b"
+selection_fg = "#e0e6ff"
+ansi = ["#070712", "#ff7b9c", "#73c991", "#ffa8d8", "#7b5fd3", "#c586c0", "#7794b2", "#e0e6ff"]
+brights = ["#393941", "#ff95b0", "#8fd4a7", "#ffb9e0", "#957fdc", "#d19ecd", "#92a9c1", "#e6ebff"]
+
+[metadata]
+name = "Dark Galaxy Theme (SM)"

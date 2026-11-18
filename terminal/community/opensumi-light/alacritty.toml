@@ -1,0 +1,32 @@
+# OpenSumi Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#4d4d4d"
+
+[colors.cursor]
+cursor = "#4d4d4d"
+text = "#ffffff"
+
+[colors.selection]
+background = "#f2f2f2"
+text = "#4d4d4d"
+
+[colors.normal]
+black = "#3e3e3e"
+red = "#a1260d"
+green = "#52c41a"
+yellow = "#faad14"
+blue = "#1785eb"
+magenta = "#c586c0"
+cyan = "#34a482"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#323232"
+red = "#811e0a"
+green = "#429d15"
+yellow = "#c88a10"
+blue = "#126abc"
+magenta = "#9e6b9a"
+cyan = "#2a8368"
+white = "#999999"

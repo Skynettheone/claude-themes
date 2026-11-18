@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e8f8"
+background = "#0a0a1a"
+cursor_bg = "#6b4a9f"
+cursor_border = "#6b4a9f"
+cursor_fg = "#0a0a1a"
+selection_bg = "#221a3b"
+selection_fg = "#e8e8f8"
+ansi = ["#060610", "#ff8080", "#73c991", "#b399ff", "#6b4a9f", "#c586c0", "#6f8a98", "#e8e8f8"]
+brights = ["#383840", "#ff9999", "#8fd4a7", "#c2adff", "#896eb2", "#d19ecd", "#8ca1ad", "#ededf9"]
+
+[metadata]
+name = "Dark Midnight Theme (SM)"

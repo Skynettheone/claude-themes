@@ -1,0 +1,22 @@
+# oxford-blue
+palette = 0=#001022
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#efff73
+palette = 5=#c586c0
+palette = 6=#b1e482
+palette = 7=#72abd6
+palette = 8=#33404e
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#f2ff8f
+palette = 13=#d19ecd
+palette = 14=#c1e99b
+palette = 15=#8ebcde
+background = #001a39
+foreground = #72abd6
+cursor-color = #efff73
+selection-background = #002e64
+selection-foreground = #72abd6

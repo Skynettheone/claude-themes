@@ -1,0 +1,32 @@
+# Cursor Light
+[colors.primary]
+background = "#f3f3f3"
+foreground = "#262626"
+
+[colors.cursor]
+cursor = "#262626"
+text = "#f3f3f3"
+
+[colors.selection]
+background = "#e1e1e1"
+text = "#262626"
+
+[colors.normal]
+black = "#262626"
+red = "#cf2d56"
+green = "#1f8a65"
+yellow = "#a16900"
+blue = "#3c7cab"
+magenta = "#b8448b"
+cyan = "#4c7f8c"
+white = "#fcfcfc"
+
+[colors.bright]
+black = "#5f5f5f"
+red = "#e75e78"
+green = "#55a583"
+yellow = "#c08532"
+blue = "#6299c3"
+magenta = "#d06ba6"
+cyan = "#6f9ba6"
+white = "#ffffff"

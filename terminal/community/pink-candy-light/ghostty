@@ -1,0 +1,22 @@
+# Pink Candy Light
+palette = 0=#fafbfc
+palette = 1=#ff5c57
+palette = 2=#2dae58
+palette = 3=#c69613
+palette = 4=#09a1ed
+palette = 5=#c75af3
+palette = 6=#27b0ac
+palette = 7=#565869
+palette = 8=#8b8fa0
+palette = 9=#db3839
+palette = 10=#1e9347
+palette = 11=#a1790c
+palette = 12=#1684c2
+palette = 13=#a853cb
+palette = 14=#288d8a
+palette = 15=#343545
+background = #fafbfc
+foreground = #565869
+cursor-color = #ff1277
+selection-background = #fbe3ee
+selection-foreground = #565869

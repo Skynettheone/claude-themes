@@ -1,0 +1,32 @@
+# Light - Android Studio
+[colors.primary]
+background = "#ffffff"
+foreground = "#080808"
+
+[colors.cursor]
+cursor = "#080808"
+text = "#ffffff"
+
+[colors.selection]
+background = "#a6d2ff"
+text = "#080808"
+
+[colors.normal]
+black = "#060606"
+red = "#ce0505"
+green = "#067d17"
+yellow = "#b28c00"
+blue = "#063fdb"
+magenta = "#b309b3"
+cyan = "#028e8e"
+white = "#929292"
+
+[colors.bright]
+black = "#050505"
+red = "#ff1616"
+green = "#16b42c"
+yellow = "#ecc32c"
+blue = "#2d61f0"
+magenta = "#e617e6"
+cyan = "#15c1c1"
+white = "#c9c9c9"

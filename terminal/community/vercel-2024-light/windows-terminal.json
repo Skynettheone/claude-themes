@@ -1,0 +1,23 @@
+{
+  "name": "Vercel 2024 Light",
+  "background": "#ffffff",
+  "foreground": "#171717",
+  "cursorColor": "#171717",
+  "selectionBackground": "#c1c1c1",
+  "black": "#121212",
+  "brightBlack": "#0e0e0e",
+  "red": "#af3029",
+  "brightRed": "#8c2621",
+  "green": "#0f7e32",
+  "brightGreen": "#0c6528",
+  "yellow": "#b38f00",
+  "brightYellow": "#8f7200",
+  "blue": "#0060f1",
+  "brightBlue": "#004dc1",
+  "purple": "#1b9e97",
+  "brightPurple": "#167e79",
+  "cyan": "#1b9e97",
+  "brightCyan": "#167e79",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

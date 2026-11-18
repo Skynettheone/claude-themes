@@ -1,0 +1,32 @@
+# Rider Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#202020"
+
+[colors.cursor]
+cursor = "#202020"
+text = "#ffffff"
+
+[colors.selection]
+background = "#c7c7c7"
+text = "#202020"
+
+[colors.normal]
+black = "#1a1a1a"
+red = "#d91400"
+green = "#73c991"
+yellow = "#826a00"
+blue = "#0f54d6"
+magenta = "#c586c0"
+cyan = "#418eb4"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#151515"
+red = "#ae1000"
+green = "#5ca174"
+yellow = "#685500"
+blue = "#0c43ab"
+magenta = "#9e6b9a"
+cyan = "#347290"
+white = "#999999"

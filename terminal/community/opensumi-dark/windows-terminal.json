@@ -1,0 +1,23 @@
+{
+  "name": "OpenSumi Dark",
+  "background": "#202224",
+  "foreground": "#d7dbde",
+  "cursorColor": "#d7dbde",
+  "selectionBackground": "#303336",
+  "black": "#131416",
+  "brightBlack": "#424345",
+  "red": "#d21f28",
+  "brightRed": "#db4c53",
+  "green": "#8fd460",
+  "brightGreen": "#a5dd80",
+  "yellow": "#f3cc62",
+  "brightYellow": "#f5d681",
+  "blue": "#167cdb",
+  "brightBlue": "#4596e2",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#52a89e",
+  "brightCyan": "#75b9b1",
+  "white": "#d7dbde",
+  "brightWhite": "#dfe2e5"
+}

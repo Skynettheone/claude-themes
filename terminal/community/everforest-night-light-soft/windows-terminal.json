@@ -1,0 +1,23 @@
+{
+  "name": "Everforest Night Light Soft",
+  "background": "#fff9e8",
+  "foreground": "#4f5b62",
+  "cursorColor": "#4f5b62",
+  "selectionBackground": "#e2dbc4",
+  "black": "#ece7d2",
+  "brightBlack": "#566054",
+  "red": "#ad3b4a",
+  "brightRed": "#ad3b4a",
+  "green": "#47661b",
+  "brightGreen": "#47661b",
+  "yellow": "#8c5a00",
+  "brightYellow": "#8c5a00",
+  "blue": "#2e7099",
+  "brightBlue": "#2e7099",
+  "purple": "#8f537f",
+  "brightPurple": "#8f537f",
+  "cyan": "#2c7459",
+  "brightCyan": "#2c7459",
+  "white": "#4f5b62",
+  "brightWhite": "#4f5b62"
+}

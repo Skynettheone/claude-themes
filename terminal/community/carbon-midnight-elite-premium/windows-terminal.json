@@ -1,0 +1,23 @@
+{
+  "name": "Carbon Midnight Elite Premium",
+  "background": "#1a1a1a",
+  "foreground": "#c0c0c0",
+  "cursorColor": "#00d9ff",
+  "selectionBackground": "#533713",
+  "black": "#000000",
+  "brightBlack": "#555555",
+  "red": "#8b0000",
+  "brightRed": "#ff3333",
+  "green": "#00ff00",
+  "brightGreen": "#00ff88",
+  "yellow": "#ff8c00",
+  "brightYellow": "#ffaa00",
+  "blue": "#00d9ff",
+  "brightBlue": "#66ddff",
+  "purple": "#ff00ff",
+  "brightPurple": "#ff66ff",
+  "cyan": "#00ffff",
+  "brightCyan": "#66ffff",
+  "white": "#c0c0c0",
+  "brightWhite": "#ffffff"
+}

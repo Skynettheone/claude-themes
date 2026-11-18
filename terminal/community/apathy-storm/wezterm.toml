@@ -1,0 +1,13 @@
+[colors]
+foreground = "#626274"
+background = "#020304"
+cursor_bg = "#d0d1d5"
+cursor_border = "#d0d1d5"
+cursor_fg = "#020304"
+selection_bg = "#191e2e"
+selection_fg = "#626274"
+ansi = ["#2a3248", "#ff00af", "#d6eb7a", "#ffdb67", "#ac82ff", "#a696e9", "#80d3c4", "#d5d7de"]
+brights = ["#394258", "#ff7f87", "#d7f2a6", "#ffe082", "#9ec3ff", "#dda4ff", "#a3eeff", "#ffffff"]
+
+[metadata]
+name = "apathy /// storm"

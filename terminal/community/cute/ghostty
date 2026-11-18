@@ -1,0 +1,22 @@
+# Cute
+palette = 0=#292929
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#ff4574
+palette = 5=#c586c0
+palette = 6=#b98782
+palette = 7=#bfbfbf
+palette = 8=#212121
+palette = 9=#c13d3d
+palette = 10=#5ca174
+palette = 11=#a38600
+palette = 12=#cc375d
+palette = 13=#9e6b9a
+palette = 14=#946c68
+palette = 15=#999999
+background = #ffffff
+foreground = #333333
+cursor-color = #333333
+selection-background = #cccccc
+selection-foreground = #333333

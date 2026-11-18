@@ -1,0 +1,22 @@
+# Grubby
+palette = 0=#080808
+palette = 1=#fb4934
+palette = 2=#b8bb26
+palette = 3=#fabd2f
+palette = 4=#83a598
+palette = 5=#d3869b
+palette = 6=#81ae70
+palette = 7=#f9f5d7
+palette = 8=#080808
+palette = 9=#fb4934
+palette = 10=#b8bb26
+palette = 11=#fabd2f
+palette = 12=#83a598
+palette = 13=#d3869b
+palette = 14=#81ae70
+palette = 15=#f9f5d7
+background = #282828
+foreground = #d5c4a1
+cursor-color = #d5c4a1
+selection-background = #174750
+selection-foreground = #d5c4a1

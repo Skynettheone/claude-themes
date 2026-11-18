@@ -1,0 +1,23 @@
+{
+  "name": "Nebula Aura Midnight",
+  "background": "#0b1020",
+  "foreground": "#dde7f3",
+  "cursorColor": "#dde7f3",
+  "selectionBackground": "#3a4458",
+  "black": "#050810",
+  "brightBlack": "#64748b",
+  "red": "#f87171",
+  "brightRed": "#fb7185",
+  "green": "#6ee7b7",
+  "brightGreen": "#86efac",
+  "yellow": "#a7f3d0",
+  "brightYellow": "#fde68a",
+  "blue": "#7c8cff",
+  "brightBlue": "#93a8ff",
+  "purple": "#c084fc",
+  "brightPurple": "#d8b4fe",
+  "cyan": "#22d3ee",
+  "brightCyan": "#67e8f9",
+  "white": "#dde7f3",
+  "brightWhite": "#f0f6fc"
+}

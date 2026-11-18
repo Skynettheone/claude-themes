@@ -1,0 +1,32 @@
+# Fluent Oled
+[colors.primary]
+background = "#000000"
+foreground = "#c9d1d9"
+
+[colors.cursor]
+cursor = "#c9d1d9"
+text = "#000000"
+
+[colors.selection]
+background = "#191a1b"
+text = "#c9d1d9"
+
+[colors.normal]
+black = "#0d1117"
+red = "#ff7b72"
+green = "#3fb950"
+yellow = "#d29922"
+blue = "#58a6ff"
+magenta = "#bc8cff"
+cyan = "#39d2c0"
+white = "#c9d1d9"
+
+[colors.bright]
+black = "#6e7681"
+red = "#ffa198"
+green = "#56d364"
+yellow = "#e3b341"
+blue = "#79c0ff"
+magenta = "#d2a8ff"
+cyan = "#56d4dd"
+white = "#f0f6fc"

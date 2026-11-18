@@ -1,0 +1,32 @@
+# Evro Dark
+[colors.primary]
+background = "#191d22"
+foreground = "#abb2bf"
+
+[colors.cursor]
+cursor = "#67ca9e"
+text = "#191d22"
+
+[colors.selection]
+background = "#3e4451"
+text = "#abb2bf"
+
+[colors.normal]
+black = "#151720"
+red = "#e06c75"
+green = "#67ca9e"
+yellow = "#f5b187"
+blue = "#86aaec"
+magenta = "#9d88d0"
+cyan = "#93cee9"
+white = "#cbced3"
+
+[colors.bright]
+black = "#1c1e27"
+red = "#dd6777"
+green = "#67ca9e"
+yellow = "#dbd594"
+blue = "#86aaec"
+magenta = "#9d88d0"
+cyan = "#93cee9"
+white = "#a5b6cf"

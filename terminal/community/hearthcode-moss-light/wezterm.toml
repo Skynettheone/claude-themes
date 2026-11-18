@@ -1,0 +1,13 @@
+[colors]
+foreground = "#342d28"
+background = "#e7e5d8"
+cursor_bg = "#486a59"
+cursor_border = "#486a59"
+cursor_fg = "#e7e5d8"
+selection_bg = "#e0d5ba"
+selection_fg = "#342d28"
+ansi = ["#3a342e", "#ba5146", "#718246", "#9d7124", "#517d76", "#a26179", "#608763", "#43382e"]
+brights = ["#8c7c69", "#c9675c", "#79914c", "#ab8034", "#658d85", "#b9758b", "#70946f", "#2d241e"]
+
+[metadata]
+name = "HearthCode Moss Light"

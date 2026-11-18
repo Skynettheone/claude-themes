@@ -1,0 +1,23 @@
+{
+  "name": "dark-blue",
+  "background": "#0d1117",
+  "foreground": "#b3b3b3",
+  "cursorColor": "#b3b3b3",
+  "selectionBackground": "#b3b3b3",
+  "black": "#080a0e",
+  "brightBlack": "#393b3e",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#236ebf",
+  "brightBlue": "#4f8bcc",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#4b9ca8",
+  "brightCyan": "#6fb0b9",
+  "white": "#b6f486",
+  "brightWhite": "#c5f69e"
+}

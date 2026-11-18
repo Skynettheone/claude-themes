@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c9aaa5"
+background = "#241720"
+cursor_bg = "#fa4e26"
+cursor_border = "#fa4e26"
+cursor_fg = "#241720"
+selection_bg = "#553939"
+selection_fg = "#c9aaa5"
+ansi = ["#241720", "#fa4e26", "#9ec17d", "#d19b39", "#799fc5", "#b772ea", "#6db8b5", "#c9aaa5"]
+brights = ["#7d6070", "#ef7a85", "#b4e08b", "#f3c03a", "#8fa1b5", "#d899e0", "#9bc0be", "#ffd3bd"]
+
+[metadata]
+name = "Retroscope Cassette"

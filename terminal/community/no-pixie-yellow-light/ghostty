@@ -1,0 +1,22 @@
+# No Pixie Yellow Light
+palette = 0=#5a4828
+palette = 1=#d84040
+palette = 2=#7a9850
+palette = 3=#b8842a
+palette = 4=#6a7ab8
+palette = 5=#8b74a0
+palette = 6=#4a8880
+palette = 7=#e8dcce
+palette = 8=#9a8860
+palette = 9=#f66060
+palette = 10=#8ab860
+palette = 11=#d8a030
+palette = 12=#7a8ad8
+palette = 13=#9a74b8
+palette = 14=#5aa8a0
+palette = 15=#fffef8
+background = #f0e4c8
+foreground = #3a2f18
+cursor-color = #8a6020
+selection-background = #f6efd8
+selection-foreground = #3a2f18

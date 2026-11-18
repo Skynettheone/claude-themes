@@ -1,0 +1,23 @@
+{
+  "name": "Le Grand Nord Graphite",
+  "background": "#282726",
+  "foreground": "#dddddd",
+  "cursorColor": "#dddddd",
+  "selectionBackground": "#3f3e23",
+  "black": "#181717",
+  "brightBlack": "#464545",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#b0ff91",
+  "brightGreen": "#c0ffa7",
+  "yellow": "#e7ff91",
+  "brightYellow": "#ecffa7",
+  "blue": "#ada690",
+  "brightBlue": "#bdb8a6",
+  "purple": "#ff5fb7",
+  "brightPurple": "#ff7fc5",
+  "cyan": "#8dfef0",
+  "brightCyan": "#a4fef3",
+  "white": "#eeeeee",
+  "brightWhite": "#f1f1f1"
+}

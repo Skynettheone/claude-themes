@@ -1,0 +1,32 @@
+# Noel
+[colors.primary]
+background = "#2a3235"
+foreground = "#deeef3"
+
+[colors.cursor]
+cursor = "#deeef3"
+text = "#2a3235"
+
+[colors.selection]
+background = "#3c494c"
+text = "#deeef3"
+
+[colors.normal]
+black = "#2a3235"
+red = "#dc9e8f"
+green = "#8bb993"
+yellow = "#e7bea6"
+blue = "#66b9d2"
+magenta = "#eeb9c1"
+cyan = "#b3dce2"
+white = "#deeef3"
+
+[colors.bright]
+black = "#526b6f"
+red = "#dc9e8f"
+green = "#8bb993"
+yellow = "#e7bea6"
+blue = "#66b9d2"
+magenta = "#eeb9c1"
+cyan = "#b3dce2"
+white = "#deeef3"

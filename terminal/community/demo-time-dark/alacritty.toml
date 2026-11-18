@@ -1,0 +1,32 @@
+# Demo Time Dark
+[colors.primary]
+background = "#15181f"
+foreground = "#d9dbe1"
+
+[colors.cursor]
+cursor = "#ffd43b"
+text = "#15181f"
+
+[colors.selection]
+background = "#534a26"
+text = "#d9dbe1"
+
+[colors.normal]
+black = "#15181f"
+red = "#ff6b6b"
+green = "#51cf66"
+yellow = "#ffd43b"
+blue = "#74c0fc"
+magenta = "#d0bfff"
+cyan = "#66d9ef"
+white = "#d9dbe1"
+
+[colors.bright]
+black = "#6b7280"
+red = "#ed217c"
+green = "#7ee787"
+yellow = "#e6be36"
+blue = "#8bb3ff"
+magenta = "#d2a8ff"
+cyan = "#56d4dd"
+white = "#ffffff"

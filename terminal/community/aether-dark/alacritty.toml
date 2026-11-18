@@ -1,0 +1,32 @@
+# Aether Dark
+[colors.primary]
+background = "#111316"
+foreground = "#d6d9de"
+
+[colors.cursor]
+cursor = "#4d9cf0"
+text = "#111316"
+
+[colors.selection]
+background = "#2c3f56"
+text = "#d6d9de"
+
+[colors.normal]
+black = "#16181c"
+red = "#e5636e"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#5eb0ef"
+magenta = "#d18fc0"
+cyan = "#56b6c2"
+white = "#a0a6ae"
+
+[colors.bright]
+black = "#4c525b"
+red = "#f0938c"
+green = "#b5d99c"
+yellow = "#f0d49a"
+blue = "#8ac9f7"
+magenta = "#e3adcf"
+cyan = "#7fd0d9"
+white = "#e4e7eb"

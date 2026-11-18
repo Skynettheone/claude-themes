@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4e4f7"
+background = "#141829"
+cursor_bg = "#d4e4f7"
+cursor_border = "#d4e4f7"
+cursor_fg = "#141829"
+selection_bg = "#11303b"
+selection_fg = "#d4e4f7"
+ansi = ["#0f1421", "#c45a96", "#00d4b8", "#e8f0ff", "#4a9bd1", "#7a25d1", "#00d4b8", "#d4e4f7"]
+brights = ["#6b7a9f", "#e66bb5", "#40e6c7", "#f0f6ff", "#6bb8e0", "#9a4de8", "#6bb8e0", "#f8f8ff"]
+
+[metadata]
+name = "Aurora Nocturne Soft"

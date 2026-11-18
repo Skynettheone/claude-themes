@@ -1,0 +1,23 @@
+{
+  "name": "Oro Theme",
+  "background": "#161616",
+  "foreground": "#dddddd",
+  "cursorColor": "#dddddd",
+  "selectionBackground": "#283840",
+  "black": "#0d0d0d",
+  "brightBlack": "#3d3d3d",
+  "red": "#e04444",
+  "brightRed": "#e66969",
+  "green": "#63dbc1",
+  "brightGreen": "#82e2cd",
+  "yellow": "#e0cd78",
+  "brightYellow": "#e6d793",
+  "blue": "#70c2e7",
+  "brightBlue": "#8dceec",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6aced4",
+  "brightCyan": "#88d8dd",
+  "white": "#dddddd",
+  "brightWhite": "#e4e4e4"
+}

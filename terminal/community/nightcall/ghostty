@@ -1,0 +1,22 @@
+# Nightcall
+palette = 0=#2f2f4b
+palette = 1=#f56c9a
+palette = 2=#40e88d
+palette = 3=#ffc618
+palette = 4=#8faafb
+palette = 5=#ecaef9
+palette = 6=#2adff8
+palette = 7=#b0b0cc
+palette = 8=#4f4f7d
+palette = 9=#f9a5c2
+palette = 10=#7bf1a8
+palette = 11=#fee685
+palette = 12=#a0b7f6
+palette = 13=#eeb4fa
+palette = 14=#53eafd
+palette = 15=#e2e2ec
+background = #1c1d2d
+foreground = #d9c6fa
+cursor-color = #d9c6fa
+selection-background = #906286
+selection-foreground = #d9c6fa

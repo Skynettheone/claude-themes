@@ -1,0 +1,32 @@
+# Monokai++ Unified
+[colors.primary]
+background = "#1c1c1c"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#1c1c1c"
+
+[colors.selection]
+background = "#757575"
+text = "#cccccc"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#e62a19"
+green = "#2be98a"
+yellow = "#e6db74"
+blue = "#328eff"
+magenta = "#f92672"
+cyan = "#49e0fd"
+white = "#cccccc"
+
+[colors.bright]
+black = "#696d70"
+red = "#e62a19"
+green = "#2be98a"
+yellow = "#e6db74"
+blue = "#328eff"
+magenta = "#f92672"
+cyan = "#49e0fd"
+white = "#f1f1f1"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#070722"
+cursor_bg = "#fff59b"
+cursor_border = "#fff59b"
+cursor_fg = "#070722"
+selection_bg = "#454340"
+selection_fg = "#ffffff"
+ansi = ["#a79ead", "#fd4663", "#a9aefe", "#000999", "#fff59b", "#9bfece", "#00994f", "#ffffff"]
+brights = ["#ffffff", "#990018", "#000999", "#a9aefe", "#998a00", "#00994f", "#9bfece", "#ffffff"]
+
+[metadata]
+name = "NoctaliaTheme"

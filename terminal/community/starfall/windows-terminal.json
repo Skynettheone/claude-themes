@@ -1,0 +1,23 @@
+{
+  "name": "Starfall",
+  "background": "#1b2636",
+  "foreground": "#cacde2",
+  "cursorColor": "#cacde2",
+  "selectionBackground": "#294c65",
+  "black": "#4e5c7e",
+  "brightBlack": "#6d88a7",
+  "red": "#fb7185",
+  "brightRed": "#fb7185",
+  "green": "#82f1b1",
+  "brightGreen": "#82f1b1",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#54bef2",
+  "brightBlue": "#54bef2",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#67e8f9",
+  "brightCyan": "#67e8f9",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

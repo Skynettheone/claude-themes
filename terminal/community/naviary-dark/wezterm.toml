@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1e1e1e"
+cursor_bg = "#ff9a4a"
+cursor_border = "#ff9a4a"
+cursor_fg = "#1e1e1e"
+selection_bg = "#6b3a1d"
+selection_fg = "#cccccc"
+ansi = ["#858585", "#ff4d4d", "#4ec9b0", "#ffc247", "#569cd6", "#c586c0", "#4fc1ff", "#cccccc"]
+brights = ["#a8a8a8", "#ff7a7a", "#7dddcb", "#ffd76a", "#75beff", "#d7a6d2", "#8cdcfe", "#ffffff"]
+
+[metadata]
+name = "Naviary Dark"

@@ -1,0 +1,23 @@
+{
+  "name": "Vesper Light",
+  "background": "#fff7f2",
+  "foreground": "#4a2c21",
+  "cursorColor": "#ad5e2c",
+  "selectionBackground": "#c2d8d3",
+  "black": "#4a2c21",
+  "brightBlack": "#8d6c5e",
+  "red": "#b54545",
+  "brightRed": "#b54545",
+  "green": "#3f8a55",
+  "brightGreen": "#3f8a55",
+  "yellow": "#a77000",
+  "brightYellow": "#a77000",
+  "blue": "#0d7c77",
+  "brightBlue": "#0d7c77",
+  "purple": "#0d7c77",
+  "brightPurple": "#0d7c77",
+  "cyan": "#ad5e2c",
+  "brightCyan": "#c76b31",
+  "white": "#fff7f2",
+  "brightWhite": "#4a2c21"
+}

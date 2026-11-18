@@ -1,0 +1,22 @@
+# Nvim (Lynx Theme)
+palette = 0=#111113
+palette = 1=#e5484d
+palette = 2=#3dd68c
+palette = 3=#f5a623
+palette = 4=#3b9eff
+palette = 5=#b36fe0
+palette = 6=#3dd68c
+palette = 7=#c8ccd2
+palette = 8=#696e77
+palette = 9=#ff5555
+palette = 10=#28eb65
+palette = 11=#ffd23f
+palette = 12=#60aaff
+palette = 13=#e060b8
+palette = 14=#3dd68c
+palette = 15=#f0f2f5
+background = #0a0b0c
+foreground = #c8ccd2
+cursor-color = #3b9eff
+selection-background = #0d2437
+selection-foreground = #c8ccd2

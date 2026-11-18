@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ff92a5"
+background = "#00002c"
+cursor_bg = "#00f7ff"
+cursor_border = "#00f7ff"
+cursor_fg = "#00002c"
+selection_bg = "#334261"
+selection_fg = "#ff92a5"
+ansi = ["#00001a", "#ff0000", "#00ff22", "#de9106", "#00d9ff", "#c586c0", "#00ec90", "#ffffff"]
+brights = ["#333348", "#ff3333", "#33ff4e", "#e5a738", "#33e1ff", "#d19ecd", "#33f0a6", "#ffffff"]
+
+[metadata]
+name = "JellyFish"

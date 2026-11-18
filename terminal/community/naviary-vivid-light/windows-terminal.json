@@ -1,0 +1,23 @@
+{
+  "name": "Naviary Vivid Light",
+  "background": "#fbfcfe",
+  "foreground": "#1f2933",
+  "cursorColor": "#ff781d",
+  "selectionBackground": "#cfe6ff",
+  "black": "#1f2933",
+  "brightBlack": "#667085",
+  "red": "#b12c52",
+  "brightRed": "#b8325a",
+  "green": "#008248",
+  "brightGreen": "#007a3d",
+  "yellow": "#a35b00",
+  "brightYellow": "#b15c00",
+  "blue": "#005fb8",
+  "brightBlue": "#0066cc",
+  "purple": "#8a3ffc",
+  "brightPurple": "#8038c2",
+  "cyan": "#007c89",
+  "brightCyan": "#007a99",
+  "white": "#52606d",
+  "brightWhite": "#1f2933"
+}

@@ -1,0 +1,22 @@
+# Voltstrike Ion Peak
+palette = 0=#080c14
+palette = 1=#ff3b30
+palette = 2=#4ade80
+palette = 3=#facc15
+palette = 4=#22d3ee
+palette = 5=#ff6b6b
+palette = 6=#67e8f9
+palette = 7=#f1f5f9
+palette = 8=#6b7c94
+palette = 9=#ff3b30
+palette = 10=#4ade80
+palette = 11=#facc15
+palette = 12=#ffffff
+palette = 13=#ff6b6b
+palette = 14=#ffffff
+palette = 15=#ffffff
+background = #080c14
+foreground = #f1f5f9
+cursor-color = #ffffff
+selection-background = #1e4a7a
+selection-foreground = #f1f5f9

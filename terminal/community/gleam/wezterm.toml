@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#292d3e"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#292d3e"
+selection_bg = "#3a4057"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#f44747", "#aadd8b", "#ffd596", "#6796e6", "#fe7ab2", "#b181ec", "#f7f7f7"]
+brights = ["#c4c4c4", "#ff4a4a", "#c8ffa7", "#fdffab", "#9ce7ff", "#ffaff3", "#d9baff", "#ffffff"]
+
+[metadata]
+name = "Gleam"

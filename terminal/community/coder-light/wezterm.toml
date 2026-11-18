@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3b3b3b"
+background = "#f0f1ee"
+cursor_bg = "#2a2a2a"
+cursor_border = "#2a2a2a"
+cursor_fg = "#f0f1ee"
+selection_bg = "#dfeaf2"
+selection_fg = "#3b3b3b"
+ansi = ["#222222", "#c42b1c", "#4a8f2e", "#7d8a0a", "#0066cc", "#c586c0", "#257a7d", "#babbb8"]
+brights = ["#1b1b1b", "#9d2216", "#3b7225", "#646e08", "#0052a3", "#9e6b9a", "#1e6264", "#959693"]
+
+[metadata]
+name = "Coder Light"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a3a3a3"
+background = "#171717"
+cursor_bg = "#009fff"
+cursor_border = "#009fff"
+cursor_fg = "#171717"
+selection_bg = "#073754"
+selection_fg = "#a3a3a3"
+ansi = ["#171717", "#ff2e3f", "#0dbe4e", "#ffca00", "#009fff", "#e130ac", "#08c0ef", "#bcbcbc"]
+brights = ["#171717", "#ff2e3f", "#86c427", "#ffca00", "#009fff", "#e130ac", "#08c0ef", "#bcbcbc"]
+
+[metadata]
+name = "Pierre Dark"

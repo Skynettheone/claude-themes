@@ -1,0 +1,32 @@
+# No Pixie Burgundy Dark
+[colors.primary]
+background = "#3d0e16"
+foreground = "#f5ece8"
+
+[colors.cursor]
+cursor = "#e8a34a"
+text = "#3d0e16"
+
+[colors.selection]
+background = "#662f3a"
+text = "#f5ece8"
+
+[colors.normal]
+black = "#3d0e16"
+red = "#f65a5a"
+green = "#8fbb6b"
+yellow = "#e8a34a"
+blue = "#7b85c0"
+magenta = "#a8455f"
+cyan = "#5fa89a"
+white = "#e5d6d2"
+
+[colors.bright]
+black = "#7a6870"
+red = "#ff7b7b"
+green = "#abcf8f"
+yellow = "#f5b860"
+blue = "#a0acd8"
+magenta = "#d4708a"
+cyan = "#a8d4b8"
+white = "#f5dca0"

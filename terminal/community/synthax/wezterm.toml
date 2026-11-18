@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d0b7ff"
+background = "#11002e"
+cursor_bg = "#d65cd3"
+cursor_border = "#d65cd3"
+cursor_fg = "#11002e"
+selection_bg = "#4b0958"
+selection_fg = "#d0b7ff"
+ansi = ["#0a001c", "#d40078", "#21ce97", "#e08c26", "#2de2e6", "#c586c0", "#7c95b5", "#ffffff"]
+brights = ["#3b3349", "#d40078", "#21ce97", "#e6a351", "#2de2e6", "#d19ecd", "#96aac4", "#ffffff"]
+
+[metadata]
+name = "Synthax"

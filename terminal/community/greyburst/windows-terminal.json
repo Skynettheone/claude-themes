@@ -1,0 +1,23 @@
+{
+  "name": "Greyburst",
+  "background": "#282828",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#f8f8f2",
+  "selectionBackground": "#49483e",
+  "black": "#181818",
+  "brightBlack": "#464646",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#65d9ef",
+  "brightBlue": "#84e1f2",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#6cd1c0",
+  "brightCyan": "#89dacd",
+  "white": "#f8f8f2",
+  "brightWhite": "#f9f9f5"
+}

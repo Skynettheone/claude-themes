@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3dfdb"
+background = "#142028"
+cursor_bg = "#f6cc73"
+cursor_border = "#f6cc73"
+cursor_fg = "#142028"
+selection_bg = "#455b4c"
+selection_fg = "#d3dfdb"
+ansi = ["#111c23", "#ee5d75", "#97c892", "#f6cc73", "#5fb2df", "#d194cd", "#59c6c8", "#d3dfdb"]
+brights = ["#5fb2df", "#ee5d75", "#97c892", "#f6cc73", "#5fb2df", "#d194cd", "#59c6c8", "#d3dfdb"]
+
+[metadata]
+name = "SeeSharp Theme - Oceanic Dark"

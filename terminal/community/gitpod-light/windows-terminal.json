@@ -1,0 +1,23 @@
+{
+  "name": "Gitpod Light",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#ffe4bc",
+  "black": "#000000",
+  "brightBlack": "#000000",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#ffb45b",
+  "brightBlue": "#cc9049",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#b9be76",
+  "brightCyan": "#94985e",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

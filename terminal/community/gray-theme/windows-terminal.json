@@ -1,0 +1,23 @@
+{
+  "name": "Gray Theme",
+  "background": "#252525",
+  "foreground": "#c2c3c3",
+  "cursorColor": "#00ad5a",
+  "selectionBackground": "#124c30",
+  "black": "#3c3836",
+  "brightBlack": "#928374",
+  "red": "#f44336",
+  "brightRed": "#fb4934",
+  "green": "#98971a",
+  "brightGreen": "#b8bb26",
+  "yellow": "#ffde03",
+  "brightYellow": "#fabd2f",
+  "blue": "#2196f3",
+  "brightBlue": "#00e676",
+  "purple": "#ff0266",
+  "brightPurple": "#df6495",
+  "cyan": "#00e676",
+  "brightCyan": "#8ec07c",
+  "white": "#a89984",
+  "brightWhite": "#c2c3c3"
+}

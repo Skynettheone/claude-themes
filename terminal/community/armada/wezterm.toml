@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e0e1e4"
+background = "#181818"
+cursor_bg = "#e0e1e4"
+cursor_border = "#e0e1e4"
+cursor_fg = "#181818"
+selection_bg = "#626161"
+selection_fg = "#e0e1e4"
+ansi = ["#e0e1e4", "#eb4056", "#82d2ce", "#fad075", "#4b8dec", "#eb83e2", "#2ccce6", "#18191b"]
+brights = ["#595959", "#c7001b", "#009e6f", "#e09119", "#0067e6", "#eb4dde", "#00bad6", "#18191b"]
+
+[metadata]
+name = "Armada"

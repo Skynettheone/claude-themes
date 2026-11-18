@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo City",
+  "background": "#1d252c",
+  "foreground": "#ffffff",
+  "cursorColor": "#008b94",
+  "selectionBackground": "#272f3b",
+  "black": "#41505e",
+  "brightBlack": "#41505e",
+  "red": "#d95468",
+  "brightRed": "#d95468",
+  "green": "#8bd49c",
+  "brightGreen": "#8bd49c",
+  "yellow": "#ebbf83",
+  "brightYellow": "#ebbf83",
+  "blue": "#539afc",
+  "brightBlue": "#539afc",
+  "purple": "#b62d65",
+  "brightPurple": "#b62d65",
+  "cyan": "#70e1e8",
+  "brightCyan": "#70e1e8",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

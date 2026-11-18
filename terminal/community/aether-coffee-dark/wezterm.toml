@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ddd0ba"
+background = "#0a0705"
+cursor_bg = "#c89050"
+cursor_border = "#c89050"
+cursor_fg = "#0a0705"
+selection_bg = "#3a2b18"
+selection_fg = "#ddd0ba"
+ansi = ["#120d09", "#c88080", "#96ac7d", "#b3a46e", "#84a2b5", "#b493c0", "#7ba39d", "#9a8873"]
+brights = ["#5f4f39", "#d29898", "#adc196", "#c9bb88", "#9db9c9", "#c9acd3", "#95b8b3", "#ddd0ba"]
+
+[metadata]
+name = "Aether Coffee Dark"

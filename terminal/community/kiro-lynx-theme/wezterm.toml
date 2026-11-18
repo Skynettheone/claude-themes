@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e8e3f0"
+background = "#0e0c14"
+cursor_bg = "#a78bfa"
+cursor_border = "#a78bfa"
+cursor_fg = "#0e0c14"
+selection_bg = "#55477e"
+selection_fg = "#e8e3f0"
+ansi = ["#1a1625", "#e05868", "#5dba78", "#d8b040", "#c4a8ff", "#b888f0", "#2ab8c8", "#c8c0d8"]
+brights = ["#564d66", "#f08090", "#7dd895", "#f0d060", "#6ec8f5", "#d4a0ff", "#40d4e0", "#f0ecff"]
+
+[metadata]
+name = "Kiro (Lynx Theme)"

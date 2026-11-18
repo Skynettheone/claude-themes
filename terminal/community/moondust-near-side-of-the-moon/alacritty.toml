@@ -1,0 +1,32 @@
+# Moondust: Near Side of the Moon
+[colors.primary]
+background = "#ffffff"
+foreground = "#434a51"
+
+[colors.cursor]
+cursor = "#71787f"
+text = "#ffffff"
+
+[colors.selection]
+background = "#bbd7ec"
+text = "#434a51"
+
+[colors.normal]
+black = "#363b41"
+red = "#b35900"
+green = "#434a51"
+yellow = "#434a51"
+blue = "#3882c2"
+magenta = "#c586c0"
+cyan = "#3e668a"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#2b2f34"
+red = "#8f4700"
+green = "#363b41"
+yellow = "#363b41"
+blue = "#2d689b"
+magenta = "#9e6b9a"
+cyan = "#32526e"
+white = "#999999"

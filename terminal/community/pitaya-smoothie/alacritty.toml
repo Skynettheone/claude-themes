@@ -1,0 +1,32 @@
+# Pitaya smoothie
+[colors.primary]
+background = "#181036"
+foreground = "#fefeff"
+
+[colors.cursor]
+cursor = "#f85e9f"
+text = "#181036"
+
+[colors.selection]
+background = "#211353"
+text = "#fefeff"
+
+[colors.normal]
+black = "#000000"
+red = "#fd1d53"
+green = "#45f5cf"
+yellow = "#f5d131"
+blue = "#7998f2"
+magenta = "#a56cf5"
+cyan = "#80fcff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#5c5c61"
+red = "#f74b73"
+green = "#6df7d9"
+yellow = "#fce687"
+blue = "#95acf1"
+magenta = "#b991f1"
+cyan = "#a1f7f8"
+white = "#2d2b55"

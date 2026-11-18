@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#18191b"
+cursor_bg = "#dddddd"
+cursor_border = "#dddddd"
+cursor_fg = "#18191b"
+selection_bg = "#494a4c"
+selection_fg = "#dddddd"
+ansi = ["#cfcfcf", "#e10013", "#469c72", "#d5943a", "#2a66de", "#ce55cd", "#53b7d3", "#ffffff"]
+brights = ["#dfe0e3", "#e90215", "#97dc92", "#f3d282", "#5b8ce5", "#dd88dd", "#64c9e2", "#c3c5c9"]
+
+[metadata]
+name = "Fleet"

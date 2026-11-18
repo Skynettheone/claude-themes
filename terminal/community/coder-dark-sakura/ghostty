@@ -1,0 +1,22 @@
+# Coder Dark Sakura
+palette = 0=#1a2024
+palette = 1=#f27979
+palette = 2=#a4d964
+palette = 3=#f2d466
+palette = 4=#ff7aad
+palette = 5=#ff7aad
+palette = 6=#ff8cc0
+palette = 7=#d9d9d9
+palette = 8=#484d50
+palette = 9=#ff8686
+palette = 10=#b2ef68
+palette = 11=#ffe173
+palette = 12=#ff94bd
+palette = 13=#ff94bd
+palette = 14=#ffa0d0
+palette = 15=#fcfcfc
+background = #1a2024
+foreground = #cccccc
+cursor-color = #d9d9d9
+selection-background = #503f4c
+selection-foreground = #cccccc

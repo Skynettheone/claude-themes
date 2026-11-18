@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f8f0"
+background = "#16171d"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#16171d"
+selection_bg = "#3e4451"
+selection_fg = "#f8f8f0"
+ansi = ["#0d0e11", "#c24038", "#73c991", "#cca700", "#528bff", "#c586c0", "#62aac8", "#f8f8f0"]
+brights = ["#3d3e41", "#ce6660", "#8fd4a7", "#d6b933", "#75a2ff", "#d19ecd", "#81bbd3", "#f9f9f3"]
+
+[metadata]
+name = "Monokai Vibrant"

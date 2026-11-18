@@ -1,0 +1,23 @@
+{
+  "name": "No Pixie Blue Dark",
+  "background": "#1a2028",
+  "foreground": "#f0f5fa",
+  "cursorColor": "#50d8ff",
+  "selectionBackground": "#384e62",
+  "black": "#1a2028",
+  "brightBlack": "#6a7888",
+  "red": "#f65a5a",
+  "brightRed": "#ff7b7b",
+  "green": "#5ac8c8",
+  "brightGreen": "#80d8d0",
+  "yellow": "#50d8ff",
+  "brightYellow": "#4dd8ff",
+  "blue": "#5aa8e8",
+  "brightBlue": "#78b8f8",
+  "purple": "#4a7fb8",
+  "brightPurple": "#7ab8e8",
+  "cyan": "#4ac8c5",
+  "brightCyan": "#5ae8e5",
+  "white": "#d8e2ea",
+  "brightWhite": "#a0e5f8"
+}

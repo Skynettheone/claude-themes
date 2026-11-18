@@ -1,0 +1,32 @@
+# Vesper Light
+[colors.primary]
+background = "#fff7f2"
+foreground = "#4a2c21"
+
+[colors.cursor]
+cursor = "#ad5e2c"
+text = "#fff7f2"
+
+[colors.selection]
+background = "#c2d8d3"
+text = "#4a2c21"
+
+[colors.normal]
+black = "#4a2c21"
+red = "#b54545"
+green = "#3f8a55"
+yellow = "#a77000"
+blue = "#0d7c77"
+magenta = "#0d7c77"
+cyan = "#ad5e2c"
+white = "#fff7f2"
+
+[colors.bright]
+black = "#8d6c5e"
+red = "#b54545"
+green = "#3f8a55"
+yellow = "#a77000"
+blue = "#0d7c77"
+magenta = "#0d7c77"
+cyan = "#c76b31"
+white = "#4a2c21"

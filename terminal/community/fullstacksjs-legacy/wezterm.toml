@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#23252e"
+cursor_bg = "#ffd86e"
+cursor_border = "#ffd86e"
+cursor_fg = "#23252e"
+selection_bg = "#32343c"
+selection_fg = "#ffffff"
+ansi = ["#313744", "#e17e85", "#5ecb8c", "#f6ca52", "#4cb2ff", "#9292ff", "#2dced0", "#f8f8f8"]
+brights = ["#556570", "#ff7272", "#5bf29a", "#ffd04f", "#4cb2ff", "#a7a7ff", "#24e8ea", "#ffffff"]
+
+[metadata]
+name = "FullstacksJS (Legacy)"

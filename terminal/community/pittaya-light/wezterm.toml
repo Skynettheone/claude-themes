@@ -1,0 +1,13 @@
+[colors]
+foreground = "#2a2a2a"
+background = "#fafafa"
+cursor_bg = "#d91656"
+cursor_border = "#d91656"
+cursor_fg = "#fafafa"
+selection_bg = "#fbdbe0"
+selection_fg = "#2a2a2a"
+ansi = ["#000000", "#d91656", "#2f9e44", "#d97900", "#1864ab", "#ae3ec9", "#0c8599", "#2a2a2a"]
+brights = ["#606060", "#ff637e", "#50c878", "#ffaa00", "#4d9fff", "#da77f2", "#15aabf", "#1a1a1a"]
+
+[metadata]
+name = "Pittaya Light"

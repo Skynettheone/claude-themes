@@ -1,0 +1,22 @@
+# R3BL 2026 Theme
+palette = 0=#08090a
+palette = 1=#ff5555
+palette = 2=#2fd651
+palette = 3=#e5ba7d
+palette = 4=#48a0c7
+palette = 5=#c586c0
+palette = 6=#5eb4ac
+palette = 7=#bbbebf
+palette = 8=#393a3b
+palette = 9=#ff7777
+palette = 10=#59de74
+palette = 11=#eac897
+palette = 12=#6db3d2
+palette = 13=#d19ecd
+palette = 14=#7ec3bd
+palette = 15=#c9cbcc
+background = #191a1b
+foreground = #cccccc
+cursor-color = #dc8add
+selection-background = #172a32
+selection-foreground = #cccccc

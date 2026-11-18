@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e1e1"
+background = "#0a0a0a"
+cursor_bg = "#e1e1e1"
+cursor_border = "#e1e1e1"
+cursor_fg = "#0a0a0a"
+selection_bg = "#282828"
+selection_fg = "#e1e1e1"
+ansi = ["#1c1c1c", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#b4a7d6", "#34d399", "#e1e1e1"]
+brights = ["#9a9a9a", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#b4a7d6", "#34d399", "#e1e1e1"]
+
+[metadata]
+name = "Ravenwood GrokNight"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#313131"
+background = "#ffffff"
+cursor_bg = "#313131"
+cursor_border = "#313131"
+cursor_fg = "#ffffff"
+selection_bg = "#abd7f3"
+selection_fg = "#313131"
+ansi = ["#f4f4f4", "#e61f44", "#0ba463", "#0488db", "#0488db", "#e1239a", "#b267e6", "#313131"]
+brights = ["#adadad", "#e61f44", "#5bd1b9", "#0488db", "#0488db", "#e1239a", "#d7c9f0", "#313131"]
+
+[metadata]
+name = "One Hunter Theme Light"

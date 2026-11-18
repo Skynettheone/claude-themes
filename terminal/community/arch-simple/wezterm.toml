@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f8f7f2"
+background = "#1e1e2e"
+cursor_bg = "#fa7c9a"
+cursor_border = "#fa7c9a"
+cursor_fg = "#1e1e2e"
+selection_bg = "#505074"
+selection_fg = "#f8f7f2"
+ansi = ["#1e1e2e", "#f28fad", "#69ffb4", "#f8f2a0", "#87ceeb", "#d5a0e8", "#7fd6c9", "#f8f7f2"]
+brights = ["#b5b5b5", "#fa7c9a", "#8affc9", "#faf5b8", "#a0dcf5", "#e0b8f0", "#9ce8dd", "#ffffff"]
+
+[metadata]
+name = "Arch Simple"

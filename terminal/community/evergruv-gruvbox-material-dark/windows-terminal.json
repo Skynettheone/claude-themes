@@ -1,0 +1,23 @@
+{
+  "name": "Evergruv (Gruvbox Material) Dark",
+  "background": "#1d2021",
+  "foreground": "#ddc7a1",
+  "cursorColor": "#7daea3",
+  "selectionBackground": "#353531",
+  "black": "#141617",
+  "brightBlack": "#2b2a29",
+  "red": "#ea6962",
+  "brightRed": "#ea6962",
+  "green": "#a9b665",
+  "brightGreen": "#a9b665",
+  "yellow": "#d8a657",
+  "brightYellow": "#d8a657",
+  "blue": "#7daea3",
+  "brightBlue": "#7daea3",
+  "purple": "#d3869b",
+  "brightPurple": "#d3869b",
+  "cyan": "#89b482",
+  "brightCyan": "#89b482",
+  "white": "#a39377",
+  "brightWhite": "#ffe6ba"
+}

@@ -1,0 +1,32 @@
+# Neomono HC
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#000000"
+
+[colors.selection]
+background = "#1f1f1f"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#ff7878"
+green = "#7dff9c"
+yellow = "#f8ffb0"
+blue = "#d4a8ff"
+magenta = "#ff9ad6"
+cyan = "#a8f2ff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#a0b0cc"
+red = "#ff6e6e"
+green = "#69ff94"
+yellow = "#ffffa5"
+blue = "#d6acff"
+magenta = "#ff92df"
+cyan = "#a4ffff"
+white = "#ffffff"

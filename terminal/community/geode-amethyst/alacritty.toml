@@ -1,0 +1,32 @@
+# Geode Amethyst
+[colors.primary]
+background = "#1a1b26"
+foreground = "#c0caf5"
+
+[colors.cursor]
+cursor = "#bb9af7"
+text = "#1a1b26"
+
+[colors.selection]
+background = "#3b3353"
+text = "#c0caf5"
+
+[colors.normal]
+black = "#13141c"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#9d7cd8"
+cyan = "#73daca"
+white = "#c0caf5"
+
+[colors.bright]
+black = "#565f89"
+red = "#ff8a9e"
+green = "#b4e88d"
+yellow = "#ffca85"
+blue = "#9dbdff"
+magenta = "#bb9af7"
+cyan = "#8eeadb"
+white = "#e0e6ff"

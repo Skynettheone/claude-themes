@@ -1,0 +1,13 @@
+[colors]
+foreground = "#c0c8d8"
+background = "#1a1028"
+cursor_bg = "#d0d8e8"
+cursor_border = "#d0d8e8"
+cursor_fg = "#1a1028"
+selection_bg = "#2a1a38"
+selection_fg = "#c0c8d8"
+ansi = ["#241634", "#b87878", "#5f6a7a", "#b8a078", "#7a8fb8", "#a08fc0", "#6e7a9c", "#b8c0d4"]
+brights = ["#4a3a5c", "#d88888", "#8a94a8", "#d8b878", "#9aabd4", "#b8a8d8", "#8e9cbc", "#d0d8e8"]
+
+[metadata]
+name = "Eclipse: Lunar"

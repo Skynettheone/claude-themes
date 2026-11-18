@@ -1,0 +1,22 @@
+# HearthCode Moss Dark
+palette = 0=#1d201f
+palette = 1=#e06c5e
+palette = 2=#9fb86f
+palette = 3=#d2ab61
+palette = 4=#79a89f
+palette = 5=#ca8ea5
+palette = 6=#8fb686
+palette = 7=#d6c3a3
+palette = 8=#675d52
+palette = 9=#ee8376
+palette = 10=#b6c97f
+palette = 11=#deba72
+palette = 12=#92bbb1
+palette = 13=#dc9fb2
+palette = 14=#9bc099
+palette = 15=#f1e6d4
+background = #1b1d1a
+foreground = #d2bea2
+cursor-color = #8bb49e
+selection-background = #3b321b
+selection-foreground = #d2bea2

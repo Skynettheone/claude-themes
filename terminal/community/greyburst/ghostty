@@ -1,0 +1,22 @@
+# Greyburst
+palette = 0=#181818
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#65d9ef
+palette = 5=#c586c0
+palette = 6=#6cd1c0
+palette = 7=#f8f8f2
+palette = 8=#464646
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#84e1f2
+palette = 13=#d19ecd
+palette = 14=#89dacd
+palette = 15=#f9f9f5
+background = #282828
+foreground = #f8f8f2
+cursor-color = #f8f8f2
+selection-background = #49483e
+selection-foreground = #f8f8f2

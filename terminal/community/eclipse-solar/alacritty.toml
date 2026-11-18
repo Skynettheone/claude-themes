@@ -1,0 +1,32 @@
+# Eclipse: Solar
+[colors.primary]
+background = "#080706"
+foreground = "#e1ddd8"
+
+[colors.cursor]
+cursor = "#d47a45"
+text = "#080706"
+
+[colors.selection]
+background = "#2b170c"
+text = "#e1ddd8"
+
+[colors.normal]
+black = "#17100c"
+red = "#a4514a"
+green = "#5c8579"
+yellow = "#c5a34a"
+blue = "#8a93a3"
+magenta = "#a0775e"
+cyan = "#4f857c"
+white = "#d3cec7"
+
+[colors.bright]
+black = "#58504a"
+red = "#be6a5e"
+green = "#7fae99"
+yellow = "#d5b355"
+blue = "#a6b0c0"
+magenta = "#c09a85"
+cyan = "#77a89f"
+white = "#efeae2"

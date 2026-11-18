@@ -1,0 +1,22 @@
+# GitHub Light Monochrome
+palette = 0=#1d2125
+palette = 1=#cb2431
+palette = 2=#28a745
+palette = 3=#005cc5
+palette = 4=#0366d6
+palette = 5=#c586c0
+palette = 6=#16868e
+palette = 7=#bfbfbf
+palette = 8=#171a1e
+palette = 9=#a21d27
+palette = 10=#208637
+palette = 11=#004a9e
+palette = 12=#0252ab
+palette = 13=#9e6b9a
+palette = 14=#126b72
+palette = 15=#999999
+background = #ffffff
+foreground = #586069
+cursor-color = #044289
+selection-background = #dae9f9
+selection-foreground = #586069

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#a94f31"
+cursor_border = "#a94f31"
+cursor_fg = "#ffffff"
+selection_bg = "#f0c9bc"
+selection_fg = "#000000"
+ansi = ["#000000", "#b93535", "#1a8633", "#8a5a00", "#184f95", "#4a4593", "#0b6b46", "#20201f"]
+brights = ["#52514e", "#b93535", "#1a8633", "#8a5a00", "#184f95", "#4a4593", "#0b6b46", "#000000"]
+
+[metadata]
+name = "Clay Terminal Light High Contrast"

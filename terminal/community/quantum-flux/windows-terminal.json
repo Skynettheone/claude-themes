@@ -1,0 +1,23 @@
+{
+  "name": "Quantum Flux",
+  "background": "#000000",
+  "foreground": "#64ffda",
+  "cursorColor": "#00f0ff",
+  "selectionBackground": "#1a0a2a",
+  "black": "#000000",
+  "brightBlack": "#7b2cbf",
+  "red": "#ff006e",
+  "brightRed": "#ff006e",
+  "green": "#06ffa5",
+  "brightGreen": "#06ffa5",
+  "yellow": "#d946ef",
+  "brightYellow": "#d946ef",
+  "blue": "#00f0ff",
+  "brightBlue": "#00f0ff",
+  "purple": "#b024ff",
+  "brightPurple": "#ff00ff",
+  "cyan": "#00d9ff",
+  "brightCyan": "#00d9ff",
+  "white": "#64ffda",
+  "brightWhite": "#ffffff"
+}

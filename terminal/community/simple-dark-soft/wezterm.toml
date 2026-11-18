@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bdbdbd"
+background = "#202124"
+cursor_bg = "#bdbdbd"
+cursor_border = "#bdbdbd"
+cursor_fg = "#202124"
+selection_bg = "#444444"
+selection_fg = "#bdbdbd"
+ansi = ["#131416", "#f14c4c", "#56b97f", "#9ccbd1", "#00a1f1", "#c586c0", "#2badb8", "#bdbdbd"]
+brights = ["#424345", "#f47070", "#78c799", "#b0d5da", "#33b4f4", "#d19ecd", "#55bdc6", "#cacaca"]
+
+[metadata]
+name = "Simple Dark Soft"

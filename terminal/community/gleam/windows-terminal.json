@@ -1,0 +1,23 @@
+{
+  "name": "Gleam",
+  "background": "#292d3e",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#3a4057",
+  "black": "#000000",
+  "brightBlack": "#c4c4c4",
+  "red": "#f44747",
+  "brightRed": "#ff4a4a",
+  "green": "#aadd8b",
+  "brightGreen": "#c8ffa7",
+  "yellow": "#ffd596",
+  "brightYellow": "#fdffab",
+  "blue": "#6796e6",
+  "brightBlue": "#9ce7ff",
+  "purple": "#fe7ab2",
+  "brightPurple": "#ffaff3",
+  "cyan": "#b181ec",
+  "brightCyan": "#d9baff",
+  "white": "#f7f7f7",
+  "brightWhite": "#ffffff"
+}
