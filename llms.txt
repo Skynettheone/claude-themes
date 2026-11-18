@@ -1,15 +1,16 @@
 # Claude Themes
 
-> An open-source library of 129 color themes for the Claude desktop and mobile apps, in 46 families. Each theme is a Claude Code plugin that recolors the whole app (page, chat, menus, text, accent and status colors, git badges and code syntax highlighting). Free under the MIT license.
+> An open-source library of 129 Claude Code themes in 46 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
 
-Install any theme from the marketplace `Skynettheone/claude-themes`:
+Install any theme from the marketplace `Skynettheone/claude-themes` (marketplace name `claude-themes-library`):
 
 - Claude desktop app: click + next to the prompt box, then Plugins, Add marketplace `Skynettheone/claude-themes`, then Add plugin.
 - Shell: `claude plugin install <theme> --marketplace Skynettheone/claude-themes`
 - Claude Code prompt: `/plugin install <theme> --marketplace Skynettheone/claude-themes`
+- Every terminal theme at once: `claude plugin install terminal-themes --marketplace Skynettheone/claude-themes`, then pick one in `/theme`
 - Remove: `claude plugin uninstall <theme>`
 
-Use one theme at a time. Themes show in the Claude desktop and mobile apps, not in the terminal or editor extensions. A theme applies when a session starts.
+Use one desktop theme at a time. The desktop look applies when a session starts; in the terminal, pick the theme in /theme. Run /reload-plugins to load a new install without restarting.
 
 ## Themes
 

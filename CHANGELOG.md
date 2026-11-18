@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.5.0 - 2026-11-18
+
+- Every theme now works in the Claude Code terminal too: installing a theme adds it to the
+  `/theme` picker, mapped from the same VS Code colors with Claude Code's documented color
+  tokens and checked for readable contrast.
+- Add `terminal-themes`, one plugin with every terminal theme for browsing them all in
+  `/theme`.
+- Add matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and
+  WezTerm, so the whole terminal matches the theme.
+- Show each theme in a terminal preview next to its desktop preview.
+- Ship each theme's desktop palette precomputed, so theme plugins are a few kilobytes
+  instead of about 80.
+- Rename the marketplace to `claude-themes-library`, so it no longer shares a name with
+  another theme marketplace. Install commands that use `--marketplace
+  Skynettheone/claude-themes` keep working.
+
 ## 0.4.1 - 2026-11-17
 
 - Fix 24 themes that failed to load and left the app's own colors, among them Tokyo Night,

@@ -53,4 +53,4 @@ Each project is copyright its respective authors. Theme and product names are tr
 
 ## make-colors.js
 
-`themes/*/*/hooks/make-colors.js` and `make-colors.d.ts` are the color helper shipped with Claude Code's plugin-authoring skill, copied unchanged as that skill directs.
+Each theme's desktop palette in `themes/*/*/hooks/register.ts` is the output of `makeColors`, the color helper shipped with Claude Code's plugin-authoring skill, computed when the library is built.
