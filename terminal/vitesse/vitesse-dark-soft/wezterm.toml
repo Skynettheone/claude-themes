@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cfcbbf"
+background = "#222222"
+cursor_bg = "#cfcbbf"
+cursor_border = "#cfcbbf"
+cursor_fg = "#222222"
+selection_bg = "#353535"
+selection_fg = "#cfcbbf"
+ansi = ["#393a34", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#dbd7ca"]
+brights = ["#777777", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#ffffff"]
+
+[metadata]
+name = "Vitesse Dark Soft"

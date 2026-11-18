@@ -1,0 +1,23 @@
+{
+  "name": "Winter is Coming Dark Blue",
+  "background": "#011627",
+  "foreground": "#d6deeb",
+  "cursorColor": "#219fd5",
+  "selectionBackground": "#122d4e",
+  "black": "#011627",
+  "brightBlack": "#5f7e97",
+  "red": "#ef5350",
+  "brightRed": "#ef9a9a",
+  "green": "#22da6e",
+  "brightGreen": "#addb67",
+  "yellow": "#f7ecb5",
+  "brightYellow": "#ffcb6b",
+  "blue": "#219fd5",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#80cbc4",
+  "brightCyan": "#7fdbca",
+  "white": "#d6deeb",
+  "brightWhite": "#ffffff"
+}

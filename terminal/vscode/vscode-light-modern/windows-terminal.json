@@ -1,0 +1,23 @@
+{
+  "name": "Light Modern",
+  "background": "#ffffff",
+  "foreground": "#3b3b3b",
+  "cursorColor": "#005fb8",
+  "selectionBackground": "#cecece",
+  "black": "#2f2f2f",
+  "brightBlack": "#262626",
+  "red": "#f85149",
+  "brightRed": "#c6413a",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#005fb8",
+  "brightBlue": "#004c93",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#3a94a4",
+  "brightCyan": "#2e7683",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

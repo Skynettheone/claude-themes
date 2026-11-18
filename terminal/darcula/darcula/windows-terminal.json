@@ -1,0 +1,23 @@
+{
+  "name": "Darcula",
+  "background": "#242424",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#213b6f",
+  "black": "#161616",
+  "brightBlack": "#454545",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#007acc",
+  "brightBlue": "#3395d6",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3aa2ae",
+  "brightCyan": "#61b5be",
+  "white": "#cccccc",
+  "brightWhite": "#d6d6d6"
+}

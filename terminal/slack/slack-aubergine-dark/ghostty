@@ -1,0 +1,22 @@
+# Slack Aubergine Dark
+palette = 0=#000000
+palette = 1=#e53935
+palette = 2=#91b859
+palette = 3=#ffb62c
+palette = 4=#6182b8
+palette = 5=#7c4dff
+palette = 6=#39adb5
+palette = 7=#ffffff
+palette = 8=#90a4ae
+palette = 9=#e53935
+palette = 10=#91b859
+palette = 11=#ffb62c
+palette = 12=#6182b8
+palette = 13=#7c4dff
+palette = 14=#39adb5
+palette = 15=#ffffff
+background = #3e313c
+foreground = #f6f6f4
+cursor-color = #f6f6f4
+selection-background = #8a7a86
+selection-foreground = #f6f6f4

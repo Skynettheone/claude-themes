@@ -1,0 +1,32 @@
+# fairyfloss
+[colors.primary]
+background = "#5a5475"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#5a5475"
+
+[colors.selection]
+background = "#8077a8"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#363246"
+red = "#ff857f"
+green = "#afecad"
+yellow = "#cca700"
+blue = "#c990a5"
+magenta = "#c586c0"
+cyan = "#bcbea9"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#c2ffdf"
+red = "#ff9d99"
+green = "#bff0bd"
+yellow = "#d6b933"
+blue = "#d4a6b7"
+magenta = "#d19ecd"
+cyan = "#c9cbba"
+white = "#f9f9f5"

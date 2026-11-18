@@ -1,0 +1,23 @@
+{
+  "name": "Cobalt2",
+  "background": "#122738",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffc600",
+  "selectionBackground": "#0050a4",
+  "black": "#000000",
+  "brightBlack": "#0050a4",
+  "red": "#ff628c",
+  "brightRed": "#ff628c",
+  "green": "#3ad900",
+  "brightGreen": "#3ad900",
+  "yellow": "#ffc600",
+  "brightYellow": "#ffc600",
+  "blue": "#0088ff",
+  "brightBlue": "#0088ff",
+  "purple": "#fb94ff",
+  "brightPurple": "#fb94ff",
+  "cyan": "#80fcff",
+  "brightCyan": "#80fcff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

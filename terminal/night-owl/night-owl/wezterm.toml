@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6deeb"
+background = "#011627"
+cursor_bg = "#80a4c2"
+cursor_border = "#80a4c2"
+cursor_fg = "#011627"
+selection_bg = "#093b5e"
+selection_fg = "#d6deeb"
+ansi = ["#011627", "#ef5350", "#22da6e", "#c5e478", "#82aaff", "#c792ea", "#21c7a8", "#ffffff"]
+brights = ["#575656", "#ef5350", "#22da6e", "#ffeb95", "#82aaff", "#c792ea", "#7fdbca", "#ffffff"]
+
+[metadata]
+name = "Night Owl"

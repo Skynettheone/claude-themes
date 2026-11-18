@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai Maia",
+  "background": "#273136",
+  "foreground": "#e1e2e3",
+  "cursorColor": "#e1e2e3",
+  "selectionBackground": "#39434a",
+  "black": "#414b53",
+  "brightBlack": "#414b53",
+  "red": "#f76c7c",
+  "brightRed": "#f76c7c",
+  "green": "#9cd57b",
+  "brightGreen": "#9cd57b",
+  "yellow": "#e3d367",
+  "brightYellow": "#e3d367",
+  "blue": "#78cee9",
+  "brightBlue": "#78cee9",
+  "purple": "#baa0f8",
+  "brightPurple": "#baa0f8",
+  "cyan": "#f3a96a",
+  "brightCyan": "#f3a96a",
+  "white": "#e1e2e3",
+  "brightWhite": "#e1e2e3"
+}

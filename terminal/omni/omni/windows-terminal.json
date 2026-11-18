@@ -1,0 +1,23 @@
+{
+  "name": "Omni",
+  "background": "#191622",
+  "foreground": "#e1e1e6",
+  "cursorColor": "#e1e1e6",
+  "selectionBackground": "#2b243c",
+  "black": "#201b2d",
+  "brightBlack": "#626483",
+  "red": "#ff79c6",
+  "brightRed": "#ed4556",
+  "green": "#67e480",
+  "brightGreen": "#00f769",
+  "yellow": "#e7de79",
+  "brightYellow": "#e7de79",
+  "blue": "#78d1e1",
+  "brightBlue": "#78d1e1",
+  "purple": "#988bc7",
+  "brightPurple": "#988bc7",
+  "cyan": "#a1efe4",
+  "brightCyan": "#a4ffff",
+  "white": "#e1e1e6",
+  "brightWhite": "#f7f7fb"
+}

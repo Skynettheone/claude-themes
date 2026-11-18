@@ -1,0 +1,32 @@
+# Slack Dark Mode
+[colors.primary]
+background = "#222222"
+foreground = "#e6e6e6"
+
+[colors.cursor]
+cursor = "#e6e6e6"
+text = "#222222"
+
+[colors.selection]
+background = "#535353"
+text = "#e6e6e6"
+
+[colors.normal]
+black = "#141414"
+red = "#f14c4c"
+green = "#ecb22e"
+yellow = "#ecb22e"
+blue = "#0077b5"
+magenta = "#c586c0"
+cyan = "#769472"
+white = "#e6e6e6"
+
+[colors.bright]
+black = "#434343"
+red = "#f47070"
+green = "#f0c158"
+yellow = "#f0c158"
+blue = "#3392c4"
+magenta = "#d19ecd"
+cyan = "#91a98e"
+white = "#ebebeb"

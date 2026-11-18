@@ -1,0 +1,32 @@
+# Winter is Coming Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#403f53"
+
+[colors.cursor]
+cursor = "#219fd5"
+text = "#ffffff"
+
+[colors.selection]
+background = "#d0dcf0"
+text = "#403f53"
+
+[colors.normal]
+black = "#011627"
+red = "#de3d3b"
+green = "#08916a"
+yellow = "#c5a332"
+blue = "#236ebf"
+magenta = "#7c4dff"
+cyan = "#0097a7"
+white = "#7e8993"
+
+[colors.bright]
+black = "#403f53"
+red = "#f76c6c"
+green = "#49d0b0"
+yellow = "#e7c244"
+blue = "#4e8cdf"
+magenta = "#b15a91"
+cyan = "#00bcd4"
+white = "#403f53"

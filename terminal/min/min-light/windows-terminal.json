@@ -1,0 +1,23 @@
+{
+  "name": "Min Light",
+  "background": "#ffffff",
+  "foreground": "#212121",
+  "cursorColor": "#212121",
+  "selectionBackground": "#c8c8c8",
+  "black": "#333333",
+  "brightBlack": "#a1a1a1",
+  "red": "#d32f2f",
+  "brightRed": "#d6656a",
+  "green": "#77cc00",
+  "brightGreen": "#a3d900",
+  "yellow": "#f29718",
+  "brightYellow": "#e7c547",
+  "blue": "#e0e0e0",
+  "brightBlue": "#6871ff",
+  "purple": "#9966cc",
+  "brightPurple": "#a37acc",
+  "cyan": "#4dbf99",
+  "brightCyan": "#57d9ad",
+  "white": "#c7c7c7",
+  "brightWhite": "#7e7e7e"
+}

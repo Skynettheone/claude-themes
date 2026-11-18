@@ -1,0 +1,23 @@
+{
+  "name": "Radical",
+  "background": "#141322",
+  "foreground": "#a8d2d4",
+  "cursorColor": "#defff7",
+  "selectionBackground": "#372563",
+  "black": "#30317d",
+  "brightBlack": "#391ab5",
+  "red": "#ff5395",
+  "brightRed": "#ff427b",
+  "green": "#d8ff4e",
+  "brightGreen": "#c8ff00",
+  "yellow": "#fffc7e",
+  "brightYellow": "#f8d846",
+  "blue": "#7dd9e4",
+  "brightBlue": "#84f9fe",
+  "purple": "#fa61b8",
+  "brightPurple": "#d5358f",
+  "cyan": "#a8ffef",
+  "brightCyan": "#83fee8",
+  "white": "#cff0e8",
+  "brightWhite": "#cbfff2"
+}

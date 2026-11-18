@@ -1,0 +1,13 @@
+[colors]
+foreground = "#333333"
+background = "#f5f5f5"
+cursor_bg = "#54494b"
+cursor_border = "#54494b"
+cursor_fg = "#f5f5f5"
+selection_bg = "#c9d0d9"
+selection_fg = "#333333"
+ansi = ["#292929", "#f1897f", "#73c991", "#cca700", "#9769dc", "#c586c0", "#8599b6", "#b8b8b8"]
+brights = ["#212121", "#c16e66", "#5ca174", "#a38600", "#7954b0", "#9e6b9a", "#6a7a92", "#939393"]
+
+[metadata]
+name = "Quiet Light"

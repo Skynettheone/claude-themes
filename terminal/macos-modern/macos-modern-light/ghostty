@@ -1,0 +1,22 @@
+# macOS Modern Light
+palette = 0=#000000
+palette = 1=#ff0000
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#ffffff
+palette = 5=#c586c0
+palette = 6=#b9e4c8
+palette = 7=#bfbfbf
+palette = 8=#000000
+palette = 9=#cc0000
+palette = 10=#5ca174
+palette = 11=#a38600
+palette = 12=#cccccc
+palette = 13=#9e6b9a
+palette = 14=#94b6a0
+palette = 15=#999999
+background = #ffffff
+foreground = #000000
+cursor-color = #000000
+selection-background = #b5d5ff
+selection-foreground = #000000

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6e6e6"
+background = "#222222"
+cursor_bg = "#e6e6e6"
+cursor_border = "#e6e6e6"
+cursor_fg = "#222222"
+selection_bg = "#535353"
+selection_fg = "#e6e6e6"
+ansi = ["#141414", "#f14c4c", "#ecb22e", "#ecb22e", "#0077b5", "#c586c0", "#769472", "#e6e6e6"]
+brights = ["#434343", "#f47070", "#f0c158", "#f0c158", "#3392c4", "#d19ecd", "#91a98e", "#ebebeb"]
+
+[metadata]
+name = "Slack Dark Mode"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#262335"
+cursor_bg = "#03edf9"
+cursor_border = "#03edf9"
+cursor_fg = "#262335"
+selection_bg = "#413f4e"
+selection_fg = "#ffffff"
+ansi = ["#171520", "#fe4450", "#72f1b8", "#f3e70f", "#03edf9", "#ff7edb", "#03edf9", "#ffffff"]
+brights = ["#45444d", "#fe4450", "#72f1b8", "#fede5d", "#03edf9", "#ff7edb", "#03edf9", "#ffffff"]
+
+[metadata]
+name = "SynthWave '84"

@@ -1,0 +1,32 @@
+# Atom Material
+[colors.primary]
+background = "#273237"
+foreground = "#d4d4d4"
+
+[colors.cursor]
+cursor = "#009688"
+text = "#273237"
+
+[colors.selection]
+background = "#3b4d56"
+text = "#d4d4d4"
+
+[colors.normal]
+black = "#313131"
+red = "#ff5d4e"
+green = "#cddc39"
+yellow = "#ffcb43"
+blue = "#4fb6f7"
+magenta = "#e23673"
+cyan = "#00b9cc"
+white = "#e6e5e5"
+
+[colors.bright]
+black = "#708284"
+red = "#ff5d4e"
+green = "#cddc39"
+yellow = "#ffcb43"
+blue = "#4fb6f7"
+magenta = "#e23673"
+cyan = "#00b9cc"
+white = "#e6e5e5"

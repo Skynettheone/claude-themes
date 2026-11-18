@@ -1,0 +1,32 @@
+# Night Owl Light
+[colors.primary]
+background = "#f6f6f6"
+foreground = "#403f53"
+
+[colors.cursor]
+cursor = "#90a7b2"
+text = "#f6f6f6"
+
+[colors.selection]
+background = "#e0e0e0"
+text = "#403f53"
+
+[colors.normal]
+black = "#403f53"
+red = "#de3d3b"
+green = "#08916a"
+yellow = "#e0af02"
+blue = "#288ed7"
+magenta = "#d6438a"
+cyan = "#2aa298"
+white = "#93a1a1"
+
+[colors.bright]
+black = "#403f53"
+red = "#de3d3b"
+green = "#08916a"
+yellow = "#daaa01"
+blue = "#288ed7"
+magenta = "#d6438a"
+cyan = "#2aa298"
+white = "#93a1a1"

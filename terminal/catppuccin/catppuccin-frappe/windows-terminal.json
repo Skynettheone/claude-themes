@@ -1,0 +1,23 @@
+{
+  "name": "Catppuccin Frappé",
+  "background": "#303446",
+  "foreground": "#c6d0f5",
+  "cursorColor": "#f2d5cf",
+  "selectionBackground": "#626880",
+  "black": "#51576d",
+  "brightBlack": "#626880",
+  "red": "#e78284",
+  "brightRed": "#e67172",
+  "green": "#a6d189",
+  "brightGreen": "#8ec772",
+  "yellow": "#e5c890",
+  "brightYellow": "#d9ba73",
+  "blue": "#8caaee",
+  "brightBlue": "#7b9ef0",
+  "purple": "#f4b8e4",
+  "brightPurple": "#f2a4db",
+  "cyan": "#81c8be",
+  "brightCyan": "#5abfb5",
+  "white": "#a5adce",
+  "brightWhite": "#b5bfe2"
+}

@@ -1,0 +1,32 @@
+# Dark Modern
+[colors.primary]
+background = "#1f1f1f"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#1f1f1f"
+
+[colors.selection]
+background = "#4a4a4a"
+text = "#cccccc"
+
+[colors.normal]
+black = "#131313"
+red = "#f85149"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#4daafc"
+magenta = "#c586c0"
+cyan = "#60bac6"
+white = "#cccccc"
+
+[colors.bright]
+black = "#424242"
+red = "#f9746d"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#71bbfd"
+magenta = "#d19ecd"
+cyan = "#80c8d1"
+white = "#d6d6d6"

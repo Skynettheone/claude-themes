@@ -1,0 +1,32 @@
+# Min Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#212121"
+
+[colors.cursor]
+cursor = "#212121"
+text = "#ffffff"
+
+[colors.selection]
+background = "#c8c8c8"
+text = "#212121"
+
+[colors.normal]
+black = "#333333"
+red = "#d32f2f"
+green = "#77cc00"
+yellow = "#f29718"
+blue = "#e0e0e0"
+magenta = "#9966cc"
+cyan = "#4dbf99"
+white = "#c7c7c7"
+
+[colors.bright]
+black = "#a1a1a1"
+red = "#d6656a"
+green = "#a3d900"
+yellow = "#e7c547"
+blue = "#6871ff"
+magenta = "#a37acc"
+cyan = "#57d9ad"
+white = "#7e7e7e"

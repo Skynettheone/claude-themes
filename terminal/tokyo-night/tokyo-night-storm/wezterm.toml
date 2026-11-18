@@ -1,0 +1,13 @@
+[colors]
+foreground = "#8089b3"
+background = "#1f2335"
+cursor_bg = "#c0caf5"
+cursor_border = "#c0caf5"
+cursor_fg = "#1f2335"
+selection_bg = "#373d5a"
+selection_fg = "#8089b3"
+ansi = ["#414868", "#f7768e", "#73daca", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#8089b3"]
+brights = ["#414868", "#f7768e", "#73daca", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#a9b1d6"]
+
+[metadata]
+name = "Tokyo Night Storm"

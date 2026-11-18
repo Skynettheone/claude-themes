@@ -1,0 +1,22 @@
+# Light+
+palette = 0=#000000
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#007acc
+palette = 5=#c586c0
+palette = 6=#3aa2ae
+palette = 7=#bfbfbf
+palette = 8=#000000
+palette = 9=#c13d3d
+palette = 10=#5ca174
+palette = 11=#a38600
+palette = 12=#0062a3
+palette = 13=#9e6b9a
+palette = 14=#2e828b
+palette = 15=#999999
+background = #ffffff
+foreground = #000000
+cursor-color = #000000
+selection-background = #bfbfbf
+selection-foreground = #000000

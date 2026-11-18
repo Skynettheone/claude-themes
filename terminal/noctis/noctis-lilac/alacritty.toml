@@ -1,0 +1,32 @@
+# Noctis Lilac
+[colors.primary]
+background = "#e9e7f3"
+foreground = "#0c006b"
+
+[colors.cursor]
+cursor = "#0c006b"
+text = "#e9e7f3"
+
+[colors.selection]
+background = "#d5d1f2"
+text = "#0c006b"
+
+[colors.normal]
+black = "#0c006b"
+red = "#e34e1c"
+green = "#00b368"
+yellow = "#f49725"
+blue = "#0094f0"
+magenta = "#ff5792"
+cyan = "#00bdd6"
+white = "#8ca6a6"
+
+[colors.bright]
+black = "#0f0080"
+red = "#ff4000"
+green = "#00d17a"
+yellow = "#ff8c00"
+blue = "#0fa3ff"
+magenta = "#ff6b9f"
+cyan = "#00cbe6"
+white = "#bbc3c4"

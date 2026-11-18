@@ -1,0 +1,22 @@
+# Vesper
+palette = 0=#0a0a0a
+palette = 1=#ff8080
+palette = 2=#73c991
+palette = 3=#ffc799
+palette = 4=#ffc799
+palette = 5=#c586c0
+palette = 6=#b9c895
+palette = 7=#ffffff
+palette = 8=#3b3b3b
+palette = 9=#ff9999
+palette = 10=#8fd4a7
+palette = 11=#ffd2ad
+palette = 12=#ffd2ad
+palette = 13=#d19ecd
+palette = 14=#c7d3aa
+palette = 15=#ffffff
+background = #101010
+foreground = #ffffff
+cursor-color = #ffffff
+selection-background = #333333
+selection-foreground = #ffffff

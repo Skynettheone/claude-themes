@@ -1,0 +1,23 @@
+{
+  "name": "Atom One Dark",
+  "background": "#282c34",
+  "foreground": "#abb2bf",
+  "cursorColor": "#528bff",
+  "selectionBackground": "#3e4451",
+  "black": "#181a1f",
+  "brightBlack": "#46484c",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#528bff",
+  "brightBlue": "#75a2ff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#62aac8",
+  "brightCyan": "#81bbd3",
+  "white": "#abb2bf",
+  "brightWhite": "#bcc1cc"
+}

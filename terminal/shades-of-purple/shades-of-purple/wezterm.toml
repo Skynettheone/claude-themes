@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#1e1e3f"
+cursor_bg = "#fad000"
+cursor_border = "#fad000"
+cursor_fg = "#1e1e3f"
+selection_bg = "#7448b0"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#e53938", "#3ad900", "#fad000", "#7857fe", "#ff2c70", "#80fcff", "#ffffff"]
+brights = ["#5c5c61", "#e53938", "#3ad900", "#fad000", "#6943ff", "#fb94ff", "#80fcff", "#ffffff"]
+
+[metadata]
+name = "Shades of Purple"

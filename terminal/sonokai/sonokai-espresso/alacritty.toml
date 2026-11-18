@@ -1,0 +1,32 @@
+# Sonokai Espresso
+[colors.primary]
+background = "#312c2b"
+foreground = "#e4e3e1"
+
+[colors.cursor]
+cursor = "#e4e3e1"
+text = "#312c2b"
+
+[colors.selection]
+background = "#483f3b"
+text = "#e4e3e1"
+
+[colors.normal]
+black = "#4e433f"
+red = "#f86882"
+green = "#a6cd77"
+yellow = "#f0c66f"
+blue = "#81d0c9"
+magenta = "#9fa0e1"
+cyan = "#f08d71"
+white = "#e4e3e1"
+
+[colors.bright]
+black = "#4e433f"
+red = "#f86882"
+green = "#a6cd77"
+yellow = "#f0c66f"
+blue = "#81d0c9"
+magenta = "#9fa0e1"
+cyan = "#f08d71"
+white = "#e4e3e1"

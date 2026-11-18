@@ -1,0 +1,32 @@
+# Dark+
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#d4d4d4"
+
+[colors.cursor]
+cursor = "#d4d4d4"
+text = "#1e1e1e"
+
+[colors.selection]
+background = "#4c4c4c"
+text = "#d4d4d4"
+
+[colors.normal]
+black = "#121212"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#007acc"
+magenta = "#c586c0"
+cyan = "#3aa2ae"
+white = "#d4d4d4"
+
+[colors.bright]
+black = "#414141"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#3395d6"
+magenta = "#d19ecd"
+cyan = "#61b5be"
+white = "#dddddd"

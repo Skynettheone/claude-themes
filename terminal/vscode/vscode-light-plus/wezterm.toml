@@ -1,0 +1,13 @@
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#bfbfbf"
+selection_fg = "#000000"
+ansi = ["#000000", "#f14c4c", "#73c991", "#cca700", "#007acc", "#c586c0", "#3aa2ae", "#bfbfbf"]
+brights = ["#000000", "#c13d3d", "#5ca174", "#a38600", "#0062a3", "#9e6b9a", "#2e828b", "#999999"]
+
+[metadata]
+name = "Light+"

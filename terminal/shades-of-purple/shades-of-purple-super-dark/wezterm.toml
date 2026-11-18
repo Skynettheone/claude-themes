@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#15152b"
+cursor_bg = "#fad000"
+cursor_border = "#fad000"
+cursor_fg = "#15152b"
+selection_bg = "#3a0e6d"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#e43937", "#3ad900", "#fad000", "#7857fe", "#ff2c70", "#80fcff", "#ffffff"]
+brights = ["#5c5c61", "#e43937", "#3ad900", "#fad000", "#6943ff", "#fb94ff", "#80fcff", "#ffffff"]
+
+[metadata]
+name = "Shades of Purple Super Dark"

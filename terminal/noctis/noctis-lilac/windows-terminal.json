@@ -1,0 +1,23 @@
+{
+  "name": "Noctis Lilac",
+  "background": "#e9e7f3",
+  "foreground": "#0c006b",
+  "cursorColor": "#0c006b",
+  "selectionBackground": "#d5d1f2",
+  "black": "#0c006b",
+  "brightBlack": "#0f0080",
+  "red": "#e34e1c",
+  "brightRed": "#ff4000",
+  "green": "#00b368",
+  "brightGreen": "#00d17a",
+  "yellow": "#f49725",
+  "brightYellow": "#ff8c00",
+  "blue": "#0094f0",
+  "brightBlue": "#0fa3ff",
+  "purple": "#ff5792",
+  "brightPurple": "#ff6b9f",
+  "cyan": "#00bdd6",
+  "brightCyan": "#00cbe6",
+  "white": "#8ca6a6",
+  "brightWhite": "#bbc3c4"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5def8"
+background = "#222436"
+cursor_bg = "#7cafff"
+cursor_border = "#7cafff"
+cursor_fg = "#222436"
+selection_bg = "#4e5369"
+selection_fg = "#d5def8"
+ansi = ["#000000", "#ff757f", "#c3e88d", "#ffc777", "#7cafff", "#fca7ea", "#78dbff", "#c8d3f5"]
+brights = ["#828bb8", "#ff757f", "#c3e88d", "#ffc777", "#7cafff", "#fca7ea", "#78dbff", "#c8d3f5"]
+
+[metadata]
+name = "Moonlight II"

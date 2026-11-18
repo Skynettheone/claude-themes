@@ -1,0 +1,23 @@
+{
+  "name": "Kimbie Dark",
+  "background": "#221a0f",
+  "foreground": "#d3af86",
+  "cursorColor": "#d3af86",
+  "selectionBackground": "#63492e",
+  "black": "#141009",
+  "brightBlack": "#43403a",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#a57a4c",
+  "brightBlue": "#b79570",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#8ca26e",
+  "brightCyan": "#a3b58b",
+  "white": "#d3af86",
+  "brightWhite": "#dcbf9e"
+}

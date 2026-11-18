@@ -1,0 +1,32 @@
+# Poimandres
+[colors.primary]
+background = "#1b1e28"
+foreground = "#a6accd"
+
+[colors.cursor]
+cursor = "#a6accd"
+text = "#1b1e28"
+
+[colors.selection]
+background = "#272c3c"
+text = "#a6accd"
+
+[colors.normal]
+black = "#1b1e28"
+red = "#d0679d"
+green = "#5de4c7"
+yellow = "#fffac2"
+blue = "#89ddff"
+magenta = "#f087bd"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#a6accd"
+red = "#d0679d"
+green = "#5de4c7"
+yellow = "#fffac2"
+blue = "#add7ff"
+magenta = "#f087bd"
+cyan = "#add7ff"
+white = "#ffffff"

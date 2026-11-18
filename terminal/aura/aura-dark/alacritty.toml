@@ -1,0 +1,32 @@
+# Aura Dark
+[colors.primary]
+background = "#15141b"
+foreground = "#cdccce"
+
+[colors.cursor]
+cursor = "#adacae"
+text = "#15141b"
+
+[colors.selection]
+background = "#29253c"
+text = "#cdccce"
+
+[colors.normal]
+black = "#15141b"
+red = "#ff6767"
+green = "#61ffca"
+yellow = "#ffca85"
+blue = "#a277ff"
+magenta = "#61ffca"
+cyan = "#a277ff"
+white = "#cdccce"
+
+[colors.bright]
+black = "#2d2d2d"
+red = "#ffca85"
+green = "#a277ff"
+yellow = "#ffca85"
+blue = "#a277ff"
+magenta = "#61ffca"
+cyan = "#61ffca"
+white = "#edecee"

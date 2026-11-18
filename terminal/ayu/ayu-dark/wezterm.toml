@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfbdb6"
+background = "#0d1017"
+cursor_bg = "#e6b450"
+cursor_border = "#e6b450"
+cursor_fg = "#0d1017"
+selection_bg = "#193155"
+selection_fg = "#bfbdb6"
+ansi = ["#1b1f29", "#f06b73", "#70bf56", "#fdb04c", "#4fbfff", "#d0a1ff", "#93e2c8", "#c7c7c7"]
+brights = ["#686868", "#f07178", "#aad94c", "#ffb454", "#59c2ff", "#d2a6ff", "#95e6cb", "#ffffff"]
+
+[metadata]
+name = "Ayu Dark"

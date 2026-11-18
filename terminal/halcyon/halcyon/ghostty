@@ -1,0 +1,22 @@
+# Halcyon
+palette = 0=#2f3b54
+palette = 1=#ef6b73
+palette = 2=#bae67e
+palette = 3=#ffcc66
+palette = 4=#5ccfe6
+palette = 5=#c3a6ff
+palette = 6=#5ccfe6
+palette = 7=#a2aabc
+palette = 8=#444a5e
+palette = 9=#ef6b73
+palette = 10=#bae67e
+palette = 11=#ffcc66
+palette = 12=#5ccfe6
+palette = 13=#c3a6ff
+palette = 14=#5ccfe6
+palette = 15=#a2aabc
+background = #171c28
+foreground = #a2aabc
+cursor-color = #ffcc66
+selection-background = #353e52
+selection-foreground = #a2aabc

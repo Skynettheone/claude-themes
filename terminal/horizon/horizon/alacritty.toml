@@ -1,0 +1,32 @@
+# Horizon
+[colors.primary]
+background = "#1c1e26"
+foreground = "#d5d8da"
+
+[colors.cursor]
+cursor = "#44475d"
+text = "#1c1e26"
+
+[colors.selection]
+background = "#343647"
+text = "#d5d8da"
+
+[colors.normal]
+black = "#111217"
+red = "#e95678"
+green = "#29d398"
+yellow = "#fab795"
+blue = "#26bbd9"
+magenta = "#ee64ac"
+cyan = "#59e1e3"
+white = "#d5d8da"
+
+[colors.bright]
+black = "#414145"
+red = "#ec6a88"
+green = "#3fdaa4"
+yellow = "#fbc3a7"
+blue = "#3fc4de"
+magenta = "#f075b5"
+cyan = "#6be4e6"
+white = "#dde0e1"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4d4d4"
+background = "#1e1e1e"
+cursor_bg = "#d4d4d4"
+cursor_border = "#d4d4d4"
+cursor_fg = "#1e1e1e"
+selection_bg = "#4c4c4c"
+selection_fg = "#d4d4d4"
+ansi = ["#121212", "#f14c4c", "#73c991", "#cca700", "#007acc", "#c586c0", "#3aa2ae", "#d4d4d4"]
+brights = ["#414141", "#f47070", "#8fd4a7", "#d6b933", "#3395d6", "#d19ecd", "#61b5be", "#dddddd"]
+
+[metadata]
+name = "Dark+"

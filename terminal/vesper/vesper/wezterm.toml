@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#101010"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#101010"
+selection_bg = "#333333"
+selection_fg = "#ffffff"
+ansi = ["#0a0a0a", "#ff8080", "#73c991", "#ffc799", "#ffc799", "#c586c0", "#b9c895", "#ffffff"]
+brights = ["#3b3b3b", "#ff9999", "#8fd4a7", "#ffd2ad", "#ffd2ad", "#d19ecd", "#c7d3aa", "#ffffff"]
+
+[metadata]
+name = "Vesper"

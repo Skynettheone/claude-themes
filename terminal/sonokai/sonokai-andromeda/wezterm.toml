@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e3e4"
+background = "#2b2d3a"
+cursor_bg = "#e1e3e4"
+cursor_border = "#e1e3e4"
+cursor_fg = "#2b2d3a"
+selection_bg = "#383d52"
+selection_fg = "#e1e3e4"
+ansi = ["#3f445b", "#fb617e", "#9ed06c", "#edc763", "#6dcae8", "#bb97ee", "#f89860", "#e1e3e4"]
+brights = ["#3f445b", "#fb617e", "#9ed06c", "#edc763", "#6dcae8", "#bb97ee", "#f89860", "#e1e3e4"]
+
+[metadata]
+name = "Sonokai Andromeda"

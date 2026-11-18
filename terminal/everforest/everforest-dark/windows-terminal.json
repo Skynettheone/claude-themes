@@ -1,0 +1,23 @@
+{
+  "name": "Everforest Dark",
+  "background": "#2d353b",
+  "foreground": "#d3c6aa",
+  "cursorColor": "#d3c6aa",
+  "selectionBackground": "#414b51",
+  "black": "#343f44",
+  "brightBlack": "#859289",
+  "red": "#e67e80",
+  "brightRed": "#e67e80",
+  "green": "#a7c080",
+  "brightGreen": "#a7c080",
+  "yellow": "#dbbc7f",
+  "brightYellow": "#dbbc7f",
+  "blue": "#7fbbb3",
+  "brightBlue": "#7fbbb3",
+  "purple": "#d699b6",
+  "brightPurple": "#d699b6",
+  "cyan": "#83c092",
+  "brightCyan": "#83c092",
+  "white": "#d3c6aa",
+  "brightWhite": "#d3c6aa"
+}

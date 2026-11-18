@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai Espresso",
+  "background": "#312c2b",
+  "foreground": "#e4e3e1",
+  "cursorColor": "#e4e3e1",
+  "selectionBackground": "#483f3b",
+  "black": "#4e433f",
+  "brightBlack": "#4e433f",
+  "red": "#f86882",
+  "brightRed": "#f86882",
+  "green": "#a6cd77",
+  "brightGreen": "#a6cd77",
+  "yellow": "#f0c66f",
+  "brightYellow": "#f0c66f",
+  "blue": "#81d0c9",
+  "brightBlue": "#81d0c9",
+  "purple": "#9fa0e1",
+  "brightPurple": "#9fa0e1",
+  "cyan": "#f08d71",
+  "brightCyan": "#f08d71",
+  "white": "#e4e3e1",
+  "brightWhite": "#e4e3e1"
+}

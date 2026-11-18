@@ -1,0 +1,22 @@
+# Radical
+palette = 0=#30317d
+palette = 1=#ff5395
+palette = 2=#d8ff4e
+palette = 3=#fffc7e
+palette = 4=#7dd9e4
+palette = 5=#fa61b8
+palette = 6=#a8ffef
+palette = 7=#cff0e8
+palette = 8=#391ab5
+palette = 9=#ff427b
+palette = 10=#c8ff00
+palette = 11=#f8d846
+palette = 12=#84f9fe
+palette = 13=#d5358f
+palette = 14=#83fee8
+palette = 15=#cbfff2
+background = #141322
+foreground = #a8d2d4
+cursor-color = #defff7
+selection-background = #372563
+selection-foreground = #a8d2d4

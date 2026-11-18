@@ -1,0 +1,32 @@
+# Sonokai Maia
+[colors.primary]
+background = "#273136"
+foreground = "#e1e2e3"
+
+[colors.cursor]
+cursor = "#e1e2e3"
+text = "#273136"
+
+[colors.selection]
+background = "#39434a"
+text = "#e1e2e3"
+
+[colors.normal]
+black = "#414b53"
+red = "#f76c7c"
+green = "#9cd57b"
+yellow = "#e3d367"
+blue = "#78cee9"
+magenta = "#baa0f8"
+cyan = "#f3a96a"
+white = "#e1e2e3"
+
+[colors.bright]
+black = "#414b53"
+red = "#f76c7c"
+green = "#9cd57b"
+yellow = "#e3d367"
+blue = "#78cee9"
+magenta = "#baa0f8"
+cyan = "#f3a96a"
+white = "#e1e2e3"

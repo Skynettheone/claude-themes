@@ -1,0 +1,23 @@
+{
+  "name": "macOS Modern Dark Civic",
+  "background": "#232222",
+  "foreground": "#dddddd",
+  "cursorColor": "#dddddd",
+  "selectionBackground": "#6e6e6e",
+  "black": "#151414",
+  "brightBlack": "#444343",
+  "red": "#e21515",
+  "brightRed": "#e84444",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffc501",
+  "brightYellow": "#ffd134",
+  "blue": "#3675a2",
+  "brightBlue": "#5e91b5",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#549f9a",
+  "brightCyan": "#76b2ae",
+  "white": "#dddddd",
+  "brightWhite": "#e4e4e4"
+}

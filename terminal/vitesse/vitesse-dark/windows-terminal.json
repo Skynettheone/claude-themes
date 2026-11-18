@@ -1,0 +1,23 @@
+{
+  "name": "Vitesse Dark",
+  "background": "#121212",
+  "foreground": "#cecabe",
+  "cursorColor": "#cecabe",
+  "selectionBackground": "#272727",
+  "black": "#393a34",
+  "brightBlack": "#777777",
+  "red": "#cb7676",
+  "brightRed": "#cb7676",
+  "green": "#4d9375",
+  "brightGreen": "#4d9375",
+  "yellow": "#e6cc77",
+  "brightYellow": "#e6cc77",
+  "blue": "#6394bf",
+  "brightBlue": "#6394bf",
+  "purple": "#d9739f",
+  "brightPurple": "#d9739f",
+  "cyan": "#5eaab5",
+  "brightCyan": "#5eaab5",
+  "white": "#dbd7ca",
+  "brightWhite": "#ffffff"
+}

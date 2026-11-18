@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccac2"
+background = "#1f2430"
+cursor_bg = "#ffcc66"
+cursor_border = "#ffcc66"
+cursor_fg = "#1f2430"
+selection_bg = "#2b4768"
+selection_fg = "#cccac2"
+ansi = ["#171b24", "#f28273", "#87d96c", "#fcca60", "#6acdff", "#ddbbff", "#93e2c8", "#c7c7c7"]
+brights = ["#686868", "#f28779", "#d5ff80", "#ffcd66", "#73d0ff", "#dfbfff", "#95e6cb", "#ffffff"]
+
+[metadata]
+name = "Ayu Mirage"

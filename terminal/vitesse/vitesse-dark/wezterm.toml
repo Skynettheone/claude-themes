@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cecabe"
+background = "#121212"
+cursor_bg = "#cecabe"
+cursor_border = "#cecabe"
+cursor_fg = "#121212"
+selection_bg = "#272727"
+selection_fg = "#cecabe"
+ansi = ["#393a34", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#dbd7ca"]
+brights = ["#777777", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#ffffff"]
+
+[metadata]
+name = "Vitesse Dark"

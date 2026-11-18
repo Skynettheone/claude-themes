@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d6deeb"
+background = "#011627"
+cursor_bg = "#219fd5"
+cursor_border = "#219fd5"
+cursor_fg = "#011627"
+selection_bg = "#122d4e"
+selection_fg = "#d6deeb"
+ansi = ["#011627", "#ef5350", "#22da6e", "#f7ecb5", "#219fd5", "#c792ea", "#80cbc4", "#d6deeb"]
+brights = ["#5f7e97", "#ef9a9a", "#addb67", "#ffcb6b", "#82aaff", "#c792ea", "#7fdbca", "#ffffff"]
+
+[metadata]
+name = "Winter is Coming Dark Blue"

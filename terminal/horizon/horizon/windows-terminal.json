@@ -1,0 +1,23 @@
+{
+  "name": "Horizon",
+  "background": "#1c1e26",
+  "foreground": "#d5d8da",
+  "cursorColor": "#44475d",
+  "selectionBackground": "#343647",
+  "black": "#111217",
+  "brightBlack": "#414145",
+  "red": "#e95678",
+  "brightRed": "#ec6a88",
+  "green": "#29d398",
+  "brightGreen": "#3fdaa4",
+  "yellow": "#fab795",
+  "brightYellow": "#fbc3a7",
+  "blue": "#26bbd9",
+  "brightBlue": "#3fc4de",
+  "purple": "#ee64ac",
+  "brightPurple": "#f075b5",
+  "cyan": "#59e1e3",
+  "brightCyan": "#6be4e6",
+  "white": "#d5d8da",
+  "brightWhite": "#dde0e1"
+}

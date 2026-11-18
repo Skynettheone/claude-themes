@@ -1,0 +1,23 @@
+{
+  "name": "Light High Contrast",
+  "background": "#ffffff",
+  "foreground": "#1f1f1f",
+  "cursorColor": "#1f1f1f",
+  "selectionBackground": "#c7c7c7",
+  "black": "#191919",
+  "brightBlack": "#141414",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#3794ff",
+  "brightBlue": "#2c76cc",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#55aec8",
+  "brightCyan": "#448ba0",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

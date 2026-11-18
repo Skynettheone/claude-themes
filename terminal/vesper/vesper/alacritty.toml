@@ -1,0 +1,32 @@
+# Vesper
+[colors.primary]
+background = "#101010"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#101010"
+
+[colors.selection]
+background = "#333333"
+text = "#ffffff"
+
+[colors.normal]
+black = "#0a0a0a"
+red = "#ff8080"
+green = "#73c991"
+yellow = "#ffc799"
+blue = "#ffc799"
+magenta = "#c586c0"
+cyan = "#b9c895"
+white = "#ffffff"
+
+[colors.bright]
+black = "#3b3b3b"
+red = "#ff9999"
+green = "#8fd4a7"
+yellow = "#ffd2ad"
+blue = "#ffd2ad"
+magenta = "#d19ecd"
+cyan = "#c7d3aa"
+white = "#ffffff"

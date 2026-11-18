@@ -1,0 +1,32 @@
+# Slack Tritanopia
+[colors.primary]
+background = "#ffffff"
+foreground = "#291825"
+
+[colors.cursor]
+cursor = "#291825"
+text = "#ffffff"
+
+[colors.selection]
+background = "#aed4fb"
+text = "#291825"
+
+[colors.normal]
+black = "#000000"
+red = "#e53935"
+green = "#91b859"
+yellow = "#ffb62c"
+blue = "#6182b8"
+magenta = "#7c4dff"
+cyan = "#39adb5"
+white = "#ffffff"
+
+[colors.bright]
+black = "#90a4ae"
+red = "#e53935"
+green = "#91b859"
+yellow = "#ffb62c"
+blue = "#6182b8"
+magenta = "#7c4dff"
+cyan = "#39adb5"
+white = "#ffffff"

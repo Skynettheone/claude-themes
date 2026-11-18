@@ -1,0 +1,23 @@
+{
+  "name": "Dracula At Night",
+  "background": "#0e1419",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#2fd651",
+  "selectionBackground": "#44475a",
+  "black": "#44475a",
+  "brightBlack": "#656b84",
+  "red": "#de312b",
+  "brightRed": "#ff5555",
+  "green": "#2fd651",
+  "brightGreen": "#50fa7b",
+  "yellow": "#d0d662",
+  "brightYellow": "#f1fa8c",
+  "blue": "#9c6fcf",
+  "brightBlue": "#bd93f9",
+  "purple": "#de559c",
+  "brightPurple": "#ff79c6",
+  "cyan": "#6ac5d3",
+  "brightCyan": "#8be9fd",
+  "white": "#656b84",
+  "brightWhite": "#f8f8f2"
+}

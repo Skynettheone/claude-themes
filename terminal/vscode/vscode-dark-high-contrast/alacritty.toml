@@ -1,0 +1,32 @@
+# Dark High Contrast
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#000000"
+
+[colors.selection]
+background = "#ffffff"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#3794ff"
+magenta = "#c586c0"
+cyan = "#55aec8"
+white = "#ffffff"
+
+[colors.bright]
+black = "#333333"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#5fa9ff"
+magenta = "#d19ecd"
+cyan = "#77bed3"
+white = "#ffffff"

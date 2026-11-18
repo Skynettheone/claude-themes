@@ -1,0 +1,22 @@
+# macOS Modern Dark
+palette = 0=#151414
+palette = 1=#e21515
+palette = 2=#73c991
+palette = 3=#ffc501
+palette = 4=#3675a2
+palette = 5=#c586c0
+palette = 6=#549f9a
+palette = 7=#dddddd
+palette = 8=#444343
+palette = 9=#e84444
+palette = 10=#8fd4a7
+palette = 11=#ffd134
+palette = 12=#5e91b5
+palette = 13=#d19ecd
+palette = 14=#76b2ae
+palette = 15=#e4e4e4
+background = #232222
+foreground = #dddddd
+cursor-color = #dddddd
+selection-background = #6e6e6e
+selection-foreground = #dddddd

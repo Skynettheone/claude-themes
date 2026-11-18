@@ -1,0 +1,23 @@
+{
+  "name": "Slack Dark Mode",
+  "background": "#222222",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#e6e6e6",
+  "selectionBackground": "#535353",
+  "black": "#141414",
+  "brightBlack": "#434343",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#ecb22e",
+  "brightGreen": "#f0c158",
+  "yellow": "#ecb22e",
+  "brightYellow": "#f0c158",
+  "blue": "#0077b5",
+  "brightBlue": "#3392c4",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#769472",
+  "brightCyan": "#91a98e",
+  "white": "#e6e6e6",
+  "brightWhite": "#ebebeb"
+}

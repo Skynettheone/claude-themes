@@ -1,0 +1,23 @@
+{
+  "name": "Palenight Mild Contrast",
+  "background": "#292d3e",
+  "foreground": "#bfc7d5",
+  "cursorColor": "#7e57c2",
+  "selectionBackground": "#414764",
+  "black": "#676e95",
+  "brightBlack": "#676e95",
+  "red": "#ff5572",
+  "brightRed": "#ff5572",
+  "green": "#a9c77d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "brightYellow": "#ffcb6b",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#89ddff",
+  "brightCyan": "#89ddff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#383a42"
+background = "#fafafa"
+cursor_bg = "#526fff"
+cursor_border = "#526fff"
+cursor_fg = "#fafafa"
+selection_bg = "#e5e5e6"
+selection_fg = "#383a42"
+ansi = ["#2d2e35", "#f14c4c", "#73c991", "#cca700", "#526fff", "#c586c0", "#629cc8", "#bcbcbc"]
+brights = ["#24252a", "#c13d3d", "#5ca174", "#a38600", "#4259cc", "#9e6b9a", "#4e7da0", "#969696"]
+
+[metadata]
+name = "Atom One Light"

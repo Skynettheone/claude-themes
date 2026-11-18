@@ -1,0 +1,32 @@
+# GitHub Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#586069"
+
+[colors.cursor]
+cursor = "#005cc5"
+text = "#ffffff"
+
+[colors.selection]
+background = "#dae9f9"
+text = "#586069"
+
+[colors.normal]
+black = "#24292e"
+red = "#d73a49"
+green = "#28a745"
+yellow = "#dbab09"
+blue = "#0366d6"
+magenta = "#5a32a3"
+cyan = "#1b7c83"
+white = "#6a737d"
+
+[colors.bright]
+black = "#959da5"
+red = "#cb2431"
+green = "#22863a"
+yellow = "#b08800"
+blue = "#005cc5"
+magenta = "#5a32a3"
+cyan = "#3192aa"
+white = "#d1d5da"

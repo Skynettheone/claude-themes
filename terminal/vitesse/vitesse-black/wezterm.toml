@@ -1,0 +1,13 @@
+[colors]
+foreground = "#afaca2"
+background = "#000000"
+cursor_bg = "#afaca2"
+cursor_border = "#afaca2"
+cursor_fg = "#000000"
+selection_bg = "#161616"
+selection_fg = "#afaca2"
+ansi = ["#393a34", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#dbd7ca"]
+brights = ["#777777", "#cb7676", "#4d9375", "#e6cc77", "#6394bf", "#d9739f", "#5eaab5", "#ffffff"]
+
+[metadata]
+name = "Vitesse Black"

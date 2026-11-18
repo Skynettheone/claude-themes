@@ -1,0 +1,23 @@
+{
+  "name": "Light+",
+  "background": "#ffffff",
+  "foreground": "#000000",
+  "cursorColor": "#000000",
+  "selectionBackground": "#bfbfbf",
+  "black": "#000000",
+  "brightBlack": "#000000",
+  "red": "#f14c4c",
+  "brightRed": "#c13d3d",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#007acc",
+  "brightBlue": "#0062a3",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#3aa2ae",
+  "brightCyan": "#2e828b",
+  "white": "#bfbfbf",
+  "brightWhite": "#999999"
+}

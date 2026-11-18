@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#27212e"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#27212e"
+selection_bg = "#452b43"
+selection_fg = "#ffffff"
+ansi = ["#17141c", "#eb64b9", "#74dfc4", "#ffe261", "#40b4c4", "#b381c5", "#b4dce7", "#ffffff"]
+brights = ["#454349", "#ef83c7", "#90e5d0", "#ffe881", "#66c3d0", "#c29ad1", "#c3e3ec", "#ffffff"]
+
+[metadata]
+name = "LaserWave High Contrast"

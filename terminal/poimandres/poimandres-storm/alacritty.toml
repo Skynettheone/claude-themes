@@ -1,0 +1,32 @@
+# Poimandres Storm
+[colors.primary]
+background = "#252b37"
+foreground = "#a6accd"
+
+[colors.cursor]
+cursor = "#a6accd"
+text = "#252b37"
+
+[colors.selection]
+background = "#32394b"
+text = "#a6accd"
+
+[colors.normal]
+black = "#252b37"
+red = "#d0679d"
+green = "#5de4c7"
+yellow = "#fffac2"
+blue = "#89ddff"
+magenta = "#f087bd"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#a6accd"
+red = "#d0679d"
+green = "#5de4c7"
+yellow = "#fffac2"
+blue = "#add7ff"
+magenta = "#f087bd"
+cyan = "#add7ff"
+white = "#ffffff"

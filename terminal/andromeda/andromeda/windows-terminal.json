@@ -1,0 +1,23 @@
+{
+  "name": "Andromeda",
+  "background": "#23262e",
+  "foreground": "#d5ced9",
+  "cursorColor": "#ffe66d",
+  "selectionBackground": "#3d4352",
+  "black": "#15171c",
+  "brightBlack": "#444549",
+  "red": "#ee5d43",
+  "brightRed": "#ee5d43",
+  "green": "#96e072",
+  "brightGreen": "#96e072",
+  "yellow": "#ffe66d",
+  "brightYellow": "#ffe66d",
+  "blue": "#7cb7ff",
+  "brightBlue": "#7cb7ff",
+  "purple": "#ff00aa",
+  "brightPurple": "#ff00aa",
+  "cyan": "#00e8c6",
+  "brightCyan": "#00e8c6",
+  "white": "#d5ced9",
+  "brightWhite": "#ddd8e1"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Noctis Uva",
+  "background": "#1f1d30",
+  "foreground": "#c5c2d6",
+  "cursorColor": "#c5c2d6",
+  "selectionBackground": "#403c63",
+  "black": "#302f3d",
+  "brightBlack": "#504e65",
+  "red": "#e66533",
+  "brightRed": "#e97749",
+  "green": "#49e9a6",
+  "brightGreen": "#60ebb1",
+  "yellow": "#e4b781",
+  "brightYellow": "#e69533",
+  "blue": "#49ace9",
+  "brightBlue": "#60b6eb",
+  "purple": "#df769b",
+  "brightPurple": "#e798b3",
+  "cyan": "#49d6e9",
+  "brightCyan": "#60dbeb",
+  "white": "#b6b3cc",
+  "brightWhite": "#c5c2d6"
+}

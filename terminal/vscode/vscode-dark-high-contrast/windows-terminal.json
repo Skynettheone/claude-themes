@@ -1,0 +1,23 @@
+{
+  "name": "Dark High Contrast",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#ffffff",
+  "black": "#000000",
+  "brightBlack": "#333333",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#3794ff",
+  "brightBlue": "#5fa9ff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#55aec8",
+  "brightCyan": "#77bed3",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

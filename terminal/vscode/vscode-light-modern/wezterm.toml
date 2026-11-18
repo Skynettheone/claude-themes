@@ -1,0 +1,13 @@
+[colors]
+foreground = "#3b3b3b"
+background = "#ffffff"
+cursor_bg = "#005fb8"
+cursor_border = "#005fb8"
+cursor_fg = "#ffffff"
+selection_bg = "#cecece"
+selection_fg = "#3b3b3b"
+ansi = ["#2f2f2f", "#f85149", "#73c991", "#cca700", "#005fb8", "#c586c0", "#3a94a4", "#bfbfbf"]
+brights = ["#262626", "#c6413a", "#5ca174", "#a38600", "#004c93", "#9e6b9a", "#2e7683", "#999999"]
+
+[metadata]
+name = "Light Modern"

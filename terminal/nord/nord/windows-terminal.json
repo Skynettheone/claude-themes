@@ -1,0 +1,23 @@
+{
+  "name": "Nord",
+  "background": "#2e3440",
+  "foreground": "#d8dee9",
+  "cursorColor": "#d8dee9",
+  "selectionBackground": "#3f4758",
+  "black": "#3b4252",
+  "brightBlack": "#4c566a",
+  "red": "#bf616a",
+  "brightRed": "#bf616a",
+  "green": "#a3be8c",
+  "brightGreen": "#a3be8c",
+  "yellow": "#ebcb8b",
+  "brightYellow": "#ebcb8b",
+  "blue": "#81a1c1",
+  "brightBlue": "#81a1c1",
+  "purple": "#b48ead",
+  "brightPurple": "#b48ead",
+  "cyan": "#88c0d0",
+  "brightCyan": "#8fbcbb",
+  "white": "#e5e9f0",
+  "brightWhite": "#eceff4"
+}

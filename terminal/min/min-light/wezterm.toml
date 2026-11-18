@@ -1,0 +1,13 @@
+[colors]
+foreground = "#212121"
+background = "#ffffff"
+cursor_bg = "#212121"
+cursor_border = "#212121"
+cursor_fg = "#ffffff"
+selection_bg = "#c8c8c8"
+selection_fg = "#212121"
+ansi = ["#333333", "#d32f2f", "#77cc00", "#f29718", "#e0e0e0", "#9966cc", "#4dbf99", "#c7c7c7"]
+brights = ["#a1a1a1", "#d6656a", "#a3d900", "#e7c547", "#6871ff", "#a37acc", "#57d9ad", "#7e7e7e"]
+
+[metadata]
+name = "Min Light"

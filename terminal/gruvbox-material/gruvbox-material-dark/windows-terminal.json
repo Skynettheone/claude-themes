@@ -1,0 +1,23 @@
+{
+  "name": "Gruvbox Material Dark",
+  "background": "#292828",
+  "foreground": "#d4be98",
+  "cursorColor": "#d4be98",
+  "selectionBackground": "#443f3c",
+  "black": "#32302f",
+  "brightBlack": "#928374",
+  "red": "#ea6962",
+  "brightRed": "#ea6962",
+  "green": "#a9b665",
+  "brightGreen": "#a9b665",
+  "yellow": "#d8a657",
+  "brightYellow": "#d8a657",
+  "blue": "#7daea3",
+  "brightBlue": "#7daea3",
+  "purple": "#d3869b",
+  "brightPurple": "#d3869b",
+  "cyan": "#89b482",
+  "brightCyan": "#89b482",
+  "white": "#d4be98",
+  "brightWhite": "#ddc7a1"
+}

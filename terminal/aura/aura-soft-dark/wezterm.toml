@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdccce"
+background = "#21202e"
+cursor_bg = "#adacae"
+cursor_border = "#adacae"
+cursor_fg = "#21202e"
+selection_bg = "#2f2b46"
+selection_fg = "#cdccce"
+ansi = ["#21202e", "#ff6767", "#61ffca", "#ffca85", "#a277ff", "#61ffca", "#a277ff", "#cdccce"]
+brights = ["#444444", "#ffca85", "#a277ff", "#ffca85", "#a277ff", "#61ffca", "#61ffca", "#edecee"]
+
+[metadata]
+name = "Aura Soft Dark"

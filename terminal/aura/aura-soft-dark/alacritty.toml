@@ -1,0 +1,32 @@
+# Aura Soft Dark
+[colors.primary]
+background = "#21202e"
+foreground = "#cdccce"
+
+[colors.cursor]
+cursor = "#adacae"
+text = "#21202e"
+
+[colors.selection]
+background = "#2f2b46"
+text = "#cdccce"
+
+[colors.normal]
+black = "#21202e"
+red = "#ff6767"
+green = "#61ffca"
+yellow = "#ffca85"
+blue = "#a277ff"
+magenta = "#61ffca"
+cyan = "#a277ff"
+white = "#cdccce"
+
+[colors.bright]
+black = "#444444"
+red = "#ffca85"
+green = "#a277ff"
+yellow = "#ffca85"
+blue = "#a277ff"
+magenta = "#61ffca"
+cyan = "#61ffca"
+white = "#edecee"

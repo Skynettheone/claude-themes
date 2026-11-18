@@ -1,0 +1,32 @@
+# LaserWave
+[colors.primary]
+background = "#27212e"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#27212e"
+
+[colors.selection]
+background = "#452b43"
+text = "#ffffff"
+
+[colors.normal]
+black = "#17141c"
+red = "#eb64b9"
+green = "#74dfc4"
+yellow = "#ffe261"
+blue = "#40b4c4"
+magenta = "#b381c5"
+cyan = "#b4dce7"
+white = "#ffffff"
+
+[colors.bright]
+black = "#454349"
+red = "#ef83c7"
+green = "#90e5d0"
+yellow = "#ffe881"
+blue = "#66c3d0"
+magenta = "#c29ad1"
+cyan = "#c3e3ec"
+white = "#ffffff"

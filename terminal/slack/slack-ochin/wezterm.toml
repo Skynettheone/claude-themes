@@ -1,0 +1,13 @@
+[colors]
+foreground = "#161f26"
+background = "#ffffff"
+cursor_bg = "#161f26"
+cursor_border = "#161f26"
+cursor_fg = "#ffffff"
+selection_bg = "#999999"
+selection_fg = "#161f26"
+ansi = ["#000000", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+brights = ["#90a4ae", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+
+[metadata]
+name = "Slack Ochin"

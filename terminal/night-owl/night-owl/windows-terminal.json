@@ -1,0 +1,23 @@
+{
+  "name": "Night Owl",
+  "background": "#011627",
+  "foreground": "#d6deeb",
+  "cursorColor": "#80a4c2",
+  "selectionBackground": "#093b5e",
+  "black": "#011627",
+  "brightBlack": "#575656",
+  "red": "#ef5350",
+  "brightRed": "#ef5350",
+  "green": "#22da6e",
+  "brightGreen": "#22da6e",
+  "yellow": "#c5e478",
+  "brightYellow": "#ffeb95",
+  "blue": "#82aaff",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#21c7a8",
+  "brightCyan": "#7fdbca",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

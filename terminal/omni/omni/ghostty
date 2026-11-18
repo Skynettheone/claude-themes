@@ -1,0 +1,22 @@
+# Omni
+palette = 0=#201b2d
+palette = 1=#ff79c6
+palette = 2=#67e480
+palette = 3=#e7de79
+palette = 4=#78d1e1
+palette = 5=#988bc7
+palette = 6=#a1efe4
+palette = 7=#e1e1e6
+palette = 8=#626483
+palette = 9=#ed4556
+palette = 10=#00f769
+palette = 11=#e7de79
+palette = 12=#78d1e1
+palette = 13=#988bc7
+palette = 14=#a4ffff
+palette = 15=#f7f7fb
+background = #191622
+foreground = #e1e1e6
+cursor-color = #e1e1e6
+selection-background = #2b243c
+selection-foreground = #e1e1e6

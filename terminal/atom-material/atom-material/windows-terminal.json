@@ -1,0 +1,23 @@
+{
+  "name": "Atom Material",
+  "background": "#273237",
+  "foreground": "#d4d4d4",
+  "cursorColor": "#009688",
+  "selectionBackground": "#3b4d56",
+  "black": "#313131",
+  "brightBlack": "#708284",
+  "red": "#ff5d4e",
+  "brightRed": "#ff5d4e",
+  "green": "#cddc39",
+  "brightGreen": "#cddc39",
+  "yellow": "#ffcb43",
+  "brightYellow": "#ffcb43",
+  "blue": "#4fb6f7",
+  "brightBlue": "#4fb6f7",
+  "purple": "#e23673",
+  "brightPurple": "#e23673",
+  "cyan": "#00b9cc",
+  "brightCyan": "#00b9cc",
+  "white": "#e6e5e5",
+  "brightWhite": "#e6e5e5"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Dracula Soft",
+  "background": "#282a36",
+  "foreground": "#f6f6f4",
+  "cursorColor": "#f6f6f4",
+  "selectionBackground": "#44475a",
+  "black": "#262626",
+  "brightBlack": "#7b7f8b",
+  "red": "#ee6666",
+  "brightRed": "#f07c7c",
+  "green": "#62e884",
+  "brightGreen": "#78f09a",
+  "yellow": "#e7ee98",
+  "brightYellow": "#f6f6ae",
+  "blue": "#bf9eee",
+  "brightBlue": "#d6b4f7",
+  "purple": "#f286c4",
+  "brightPurple": "#f49dda",
+  "cyan": "#97e1f1",
+  "brightCyan": "#adf6f6",
+  "white": "#f6f6f4",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,22 @@
+# Andromeda
+palette = 0=#15171c
+palette = 1=#ee5d43
+palette = 2=#96e072
+palette = 3=#ffe66d
+palette = 4=#7cb7ff
+palette = 5=#ff00aa
+palette = 6=#00e8c6
+palette = 7=#d5ced9
+palette = 8=#444549
+palette = 9=#ee5d43
+palette = 10=#96e072
+palette = 11=#ffe66d
+palette = 12=#7cb7ff
+palette = 13=#ff00aa
+palette = 14=#00e8c6
+palette = 15=#ddd8e1
+background = #23262e
+foreground = #d5ced9
+cursor-color = #ffe66d
+selection-background = #3d4352
+selection-foreground = #d5ced9

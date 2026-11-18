@@ -1,0 +1,32 @@
+# Dracula At Night
+[colors.primary]
+background = "#0e1419"
+foreground = "#f8f8f2"
+
+[colors.cursor]
+cursor = "#2fd651"
+text = "#0e1419"
+
+[colors.selection]
+background = "#44475a"
+text = "#f8f8f2"
+
+[colors.normal]
+black = "#44475a"
+red = "#de312b"
+green = "#2fd651"
+yellow = "#d0d662"
+blue = "#9c6fcf"
+magenta = "#de559c"
+cyan = "#6ac5d3"
+white = "#656b84"
+
+[colors.bright]
+black = "#656b84"
+red = "#ff5555"
+green = "#50fa7b"
+yellow = "#f1fa8c"
+blue = "#bd93f9"
+magenta = "#ff79c6"
+cyan = "#8be9fd"
+white = "#f8f8f2"

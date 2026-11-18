@@ -1,0 +1,32 @@
+# Vue Theme
+[colors.primary]
+background = "#002b36"
+foreground = "#e6e6e6"
+
+[colors.cursor]
+cursor = "#f8f8f0"
+text = "#002b36"
+
+[colors.selection]
+background = "#253b42"
+text = "#e6e6e6"
+
+[colors.normal]
+black = "#001a20"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#009aaf"
+magenta = "#c586c0"
+cyan = "#3ab2a0"
+white = "#e6e6e6"
+
+[colors.bright]
+black = "#33484d"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#33aebf"
+magenta = "#d19ecd"
+cyan = "#61c1b3"
+white = "#ebebeb"

@@ -1,0 +1,23 @@
+{
+  "name": "Kanagawa",
+  "background": "#1f1f28",
+  "foreground": "#dcd7ba",
+  "cursorColor": "#dcd7ba",
+  "selectionBackground": "#223249",
+  "black": "#1f1f28",
+  "brightBlack": "#2a2a37",
+  "red": "#e82424",
+  "brightRed": "#ff5d62",
+  "green": "#76946a",
+  "brightGreen": "#98bb6c",
+  "yellow": "#ff9e3b",
+  "brightYellow": "#e6c384",
+  "blue": "#658594",
+  "brightBlue": "#7fb4ca",
+  "purple": "#957fb8",
+  "brightPurple": "#d27e99",
+  "cyan": "#9cabca",
+  "brightCyan": "#a3d4d5",
+  "white": "#dcd7ba",
+  "brightWhite": "#dcd7ba"
+}

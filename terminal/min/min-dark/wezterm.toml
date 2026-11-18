@@ -1,0 +1,13 @@
+[colors]
+foreground = "#888888"
+background = "#1f1f1f"
+cursor_bg = "#888888"
+cursor_border = "#888888"
+cursor_fg = "#1f1f1f"
+selection_bg = "#393939"
+selection_fg = "#888888"
+ansi = ["#131313", "#f14c4c", "#73c991", "#cca700", "#cccccc", "#c586c0", "#a0caae", "#888888"]
+brights = ["#5c5c5c", "#f47070", "#8fd4a7", "#d6b933", "#d6d6d6", "#d19ecd", "#b3d5be", "#a0a0a0"]
+
+[metadata]
+name = "Min Dark"

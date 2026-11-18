@@ -1,0 +1,23 @@
+{
+  "name": "Vitesse Light Soft",
+  "background": "#f1f0e9",
+  "foreground": "#393a34",
+  "cursorColor": "#393a34",
+  "selectionBackground": "#deddd6",
+  "black": "#121212",
+  "brightBlack": "#aaaaaa",
+  "red": "#ab5959",
+  "brightRed": "#ab5959",
+  "green": "#1e754f",
+  "brightGreen": "#1e754f",
+  "yellow": "#bda437",
+  "brightYellow": "#bda437",
+  "blue": "#296aa3",
+  "brightBlue": "#296aa3",
+  "purple": "#a13865",
+  "brightPurple": "#a13865",
+  "cyan": "#2993a3",
+  "brightCyan": "#2993a3",
+  "white": "#dbd7ca",
+  "brightWhite": "#dddddd"
+}

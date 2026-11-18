@@ -1,0 +1,23 @@
+{
+  "name": "Night Owl Light",
+  "background": "#f6f6f6",
+  "foreground": "#403f53",
+  "cursorColor": "#90a7b2",
+  "selectionBackground": "#e0e0e0",
+  "black": "#403f53",
+  "brightBlack": "#403f53",
+  "red": "#de3d3b",
+  "brightRed": "#de3d3b",
+  "green": "#08916a",
+  "brightGreen": "#08916a",
+  "yellow": "#e0af02",
+  "brightYellow": "#daaa01",
+  "blue": "#288ed7",
+  "brightBlue": "#288ed7",
+  "purple": "#d6438a",
+  "brightPurple": "#d6438a",
+  "cyan": "#2aa298",
+  "brightCyan": "#2aa298",
+  "white": "#93a1a1",
+  "brightWhite": "#93a1a1"
+}

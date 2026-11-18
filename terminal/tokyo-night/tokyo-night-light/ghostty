@@ -1,0 +1,22 @@
+# Tokyo Night Light
+palette = 0=#343b58
+palette = 1=#8c4351
+palette = 2=#33635c
+palette = 3=#8f5e15
+palette = 4=#2959aa
+palette = 5=#7b43ba
+palette = 6=#006c86
+palette = 7=#707280
+palette = 8=#343b58
+palette = 9=#8c4351
+palette = 10=#33635c
+palette = 11=#8f5e15
+palette = 12=#2959aa
+palette = 13=#7b43ba
+palette = 14=#006c86
+palette = 15=#707280
+background = #d6d8df
+foreground = #343b58
+cursor-color = #707280
+selection-background = #d7d9e1
+selection-foreground = #343b58

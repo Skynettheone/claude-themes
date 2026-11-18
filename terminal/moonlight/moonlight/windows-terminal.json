@@ -1,0 +1,23 @@
+{
+  "name": "Moonlight",
+  "background": "#222436",
+  "foreground": "#d5def8",
+  "cursorColor": "#7cafff",
+  "selectionBackground": "#4e5369",
+  "black": "#000000",
+  "brightBlack": "#828bb8",
+  "red": "#ff757f",
+  "brightRed": "#ff757f",
+  "green": "#c3e88d",
+  "brightGreen": "#c3e88d",
+  "yellow": "#ffc777",
+  "brightYellow": "#ffc777",
+  "blue": "#7cafff",
+  "brightBlue": "#7cafff",
+  "purple": "#fca7ea",
+  "brightPurple": "#fca7ea",
+  "cyan": "#78dbff",
+  "brightCyan": "#78dbff",
+  "white": "#c8d3f5",
+  "brightWhite": "#c8d3f5"
+}

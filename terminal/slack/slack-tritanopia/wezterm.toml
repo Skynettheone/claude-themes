@@ -1,0 +1,13 @@
+[colors]
+foreground = "#291825"
+background = "#ffffff"
+cursor_bg = "#291825"
+cursor_border = "#291825"
+cursor_fg = "#ffffff"
+selection_bg = "#aed4fb"
+selection_fg = "#291825"
+ansi = ["#000000", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+brights = ["#90a4ae", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+
+[metadata]
+name = "Slack Tritanopia"

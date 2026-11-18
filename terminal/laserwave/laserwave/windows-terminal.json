@@ -1,0 +1,23 @@
+{
+  "name": "LaserWave",
+  "background": "#27212e",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#452b43",
+  "black": "#17141c",
+  "brightBlack": "#454349",
+  "red": "#eb64b9",
+  "brightRed": "#ef83c7",
+  "green": "#74dfc4",
+  "brightGreen": "#90e5d0",
+  "yellow": "#ffe261",
+  "brightYellow": "#ffe881",
+  "blue": "#40b4c4",
+  "brightBlue": "#66c3d0",
+  "purple": "#b381c5",
+  "brightPurple": "#c29ad1",
+  "cyan": "#b4dce7",
+  "brightCyan": "#c3e3ec",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

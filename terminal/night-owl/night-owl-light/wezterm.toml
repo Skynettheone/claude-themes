@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403f53"
+background = "#f6f6f6"
+cursor_bg = "#90a7b2"
+cursor_border = "#90a7b2"
+cursor_fg = "#f6f6f6"
+selection_bg = "#e0e0e0"
+selection_fg = "#403f53"
+ansi = ["#403f53", "#de3d3b", "#08916a", "#e0af02", "#288ed7", "#d6438a", "#2aa298", "#93a1a1"]
+brights = ["#403f53", "#de3d3b", "#08916a", "#daaa01", "#288ed7", "#d6438a", "#2aa298", "#93a1a1"]
+
+[metadata]
+name = "Night Owl Light"

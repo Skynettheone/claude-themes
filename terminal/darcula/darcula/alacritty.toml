@@ -1,0 +1,32 @@
+# Darcula
+[colors.primary]
+background = "#242424"
+foreground = "#cccccc"
+
+[colors.cursor]
+cursor = "#cccccc"
+text = "#242424"
+
+[colors.selection]
+background = "#213b6f"
+text = "#cccccc"
+
+[colors.normal]
+black = "#161616"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#007acc"
+magenta = "#c586c0"
+cyan = "#3aa2ae"
+white = "#cccccc"
+
+[colors.bright]
+black = "#454545"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#3395d6"
+magenta = "#d19ecd"
+cyan = "#61b5be"
+white = "#d6d6d6"

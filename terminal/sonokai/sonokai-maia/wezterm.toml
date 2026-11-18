@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e2e3"
+background = "#273136"
+cursor_bg = "#e1e2e3"
+cursor_border = "#e1e2e3"
+cursor_fg = "#273136"
+selection_bg = "#39434a"
+selection_fg = "#e1e2e3"
+ansi = ["#414b53", "#f76c7c", "#9cd57b", "#e3d367", "#78cee9", "#baa0f8", "#f3a96a", "#e1e2e3"]
+brights = ["#414b53", "#f76c7c", "#9cd57b", "#e3d367", "#78cee9", "#baa0f8", "#f3a96a", "#e1e2e3"]
+
+[metadata]
+name = "Sonokai Maia"

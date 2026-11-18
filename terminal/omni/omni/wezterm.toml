@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e1e6"
+background = "#191622"
+cursor_bg = "#e1e1e6"
+cursor_border = "#e1e1e6"
+cursor_fg = "#191622"
+selection_bg = "#2b243c"
+selection_fg = "#e1e1e6"
+ansi = ["#201b2d", "#ff79c6", "#67e480", "#e7de79", "#78d1e1", "#988bc7", "#a1efe4", "#e1e1e6"]
+brights = ["#626483", "#ed4556", "#00f769", "#e7de79", "#78d1e1", "#988bc7", "#a4ffff", "#f7f7fb"]
+
+[metadata]
+name = "Omni"

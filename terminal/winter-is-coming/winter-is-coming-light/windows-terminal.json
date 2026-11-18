@@ -1,0 +1,23 @@
+{
+  "name": "Winter is Coming Light",
+  "background": "#ffffff",
+  "foreground": "#403f53",
+  "cursorColor": "#219fd5",
+  "selectionBackground": "#d0dcf0",
+  "black": "#011627",
+  "brightBlack": "#403f53",
+  "red": "#de3d3b",
+  "brightRed": "#f76c6c",
+  "green": "#08916a",
+  "brightGreen": "#49d0b0",
+  "yellow": "#c5a332",
+  "brightYellow": "#e7c244",
+  "blue": "#236ebf",
+  "brightBlue": "#4e8cdf",
+  "purple": "#7c4dff",
+  "brightPurple": "#b15a91",
+  "cyan": "#0097a7",
+  "brightCyan": "#00bcd4",
+  "white": "#7e8993",
+  "brightWhite": "#403f53"
+}

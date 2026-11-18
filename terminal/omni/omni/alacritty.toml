@@ -1,0 +1,32 @@
+# Omni
+[colors.primary]
+background = "#191622"
+foreground = "#e1e1e6"
+
+[colors.cursor]
+cursor = "#e1e1e6"
+text = "#191622"
+
+[colors.selection]
+background = "#2b243c"
+text = "#e1e1e6"
+
+[colors.normal]
+black = "#201b2d"
+red = "#ff79c6"
+green = "#67e480"
+yellow = "#e7de79"
+blue = "#78d1e1"
+magenta = "#988bc7"
+cyan = "#a1efe4"
+white = "#e1e1e6"
+
+[colors.bright]
+black = "#626483"
+red = "#ed4556"
+green = "#00f769"
+yellow = "#e7de79"
+blue = "#78d1e1"
+magenta = "#988bc7"
+cyan = "#a4ffff"
+white = "#f7f7fb"

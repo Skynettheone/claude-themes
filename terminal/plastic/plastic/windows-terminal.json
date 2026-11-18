@@ -1,0 +1,23 @@
+{
+  "name": "Plastic",
+  "background": "#21252b",
+  "foreground": "#a9b2c3",
+  "cursorColor": "#a9b2c3",
+  "selectionBackground": "#3c4149",
+  "black": "#5f6672",
+  "brightBlack": "#5f6672",
+  "red": "#e06c75",
+  "brightRed": "#e06c75",
+  "green": "#98c379",
+  "brightGreen": "#98c379",
+  "yellow": "#e5c07b",
+  "brightYellow": "#e5c07b",
+  "blue": "#61afef",
+  "brightBlue": "#61afef",
+  "purple": "#b57edc",
+  "brightPurple": "#b57edc",
+  "cyan": "#56b6c2",
+  "brightCyan": "#56b6c2",
+  "white": "#a9b2c3",
+  "brightWhite": "#a9b2c3"
+}

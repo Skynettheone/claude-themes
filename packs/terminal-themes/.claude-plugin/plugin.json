@@ -1,0 +1,21 @@
+{
+  "name": "terminal-themes",
+  "version": "0.5.0",
+  "description": "Every Claude Code Themes terminal theme in one plugin: 128 themes for the /theme picker, from Catppuccin, Dracula, Tokyo Night, GitHub, Kanagawa and more. Terminal only.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "themes",
+    "terminal",
+    "claude-code",
+    "color-scheme",
+    "dark-theme",
+    "light-theme"
+  ]
+}

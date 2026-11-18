@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e3e1e4"
+background = "#2d2a2e"
+cursor_bg = "#e3e1e4"
+cursor_border = "#e3e1e4"
+cursor_fg = "#2d2a2e"
+selection_bg = "#413e45"
+selection_fg = "#e3e1e4"
+ansi = ["#49464e", "#f85e84", "#9ecd6f", "#e5c463", "#7accd7", "#ab9df2", "#ef9062", "#e3e1e4"]
+brights = ["#49464e", "#f85e84", "#9ecd6f", "#e5c463", "#7accd7", "#ab9df2", "#ef9062", "#e3e1e4"]
+
+[metadata]
+name = "Sonokai Shusia"

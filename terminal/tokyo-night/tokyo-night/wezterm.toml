@@ -1,0 +1,13 @@
+[colors]
+foreground = "#787c99"
+background = "#16161e"
+cursor_bg = "#c0caf5"
+cursor_border = "#c0caf5"
+cursor_fg = "#16161e"
+selection_bg = "#2b2f41"
+selection_fg = "#787c99"
+ansi = ["#363b54", "#f7768e", "#73daca", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#787c99"]
+brights = ["#363b54", "#f7768e", "#73daca", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#acb0d0"]
+
+[metadata]
+name = "Tokyo Night"

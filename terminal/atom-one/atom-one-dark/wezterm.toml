@@ -1,0 +1,13 @@
+[colors]
+foreground = "#abb2bf"
+background = "#282c34"
+cursor_bg = "#528bff"
+cursor_border = "#528bff"
+cursor_fg = "#282c34"
+selection_bg = "#3e4451"
+selection_fg = "#abb2bf"
+ansi = ["#181a1f", "#f14c4c", "#73c991", "#cca700", "#528bff", "#c586c0", "#62aac8", "#abb2bf"]
+brights = ["#46484c", "#f47070", "#8fd4a7", "#d6b933", "#75a2ff", "#d19ecd", "#81bbd3", "#bcc1cc"]
+
+[metadata]
+name = "Atom One Dark"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5ced9"
+background = "#23262e"
+cursor_bg = "#ffe66d"
+cursor_border = "#ffe66d"
+cursor_fg = "#23262e"
+selection_bg = "#3d4352"
+selection_fg = "#d5ced9"
+ansi = ["#15171c", "#ee5d43", "#96e072", "#ffe66d", "#7cb7ff", "#ff00aa", "#00e8c6", "#d5ced9"]
+brights = ["#444549", "#ee5d43", "#96e072", "#ffe66d", "#7cb7ff", "#ff00aa", "#00e8c6", "#ddd8e1"]
+
+[metadata]
+name = "Andromeda"

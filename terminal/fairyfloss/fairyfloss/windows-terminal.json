@@ -1,0 +1,23 @@
+{
+  "name": "fairyfloss",
+  "background": "#5a5475",
+  "foreground": "#f8f8f2",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#8077a8",
+  "black": "#363246",
+  "brightBlack": "#c2ffdf",
+  "red": "#ff857f",
+  "brightRed": "#ff9d99",
+  "green": "#afecad",
+  "brightGreen": "#bff0bd",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#c990a5",
+  "brightBlue": "#d4a6b7",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#bcbea9",
+  "brightCyan": "#c9cbba",
+  "white": "#f8f8f2",
+  "brightWhite": "#f9f9f5"
+}

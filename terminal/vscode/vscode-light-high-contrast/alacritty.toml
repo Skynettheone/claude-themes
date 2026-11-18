@@ -1,0 +1,32 @@
+# Light High Contrast
+[colors.primary]
+background = "#ffffff"
+foreground = "#1f1f1f"
+
+[colors.cursor]
+cursor = "#1f1f1f"
+text = "#ffffff"
+
+[colors.selection]
+background = "#c7c7c7"
+text = "#1f1f1f"
+
+[colors.normal]
+black = "#191919"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#3794ff"
+magenta = "#c586c0"
+cyan = "#55aec8"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#141414"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#2c76cc"
+magenta = "#9e6b9a"
+cyan = "#448ba0"
+white = "#999999"

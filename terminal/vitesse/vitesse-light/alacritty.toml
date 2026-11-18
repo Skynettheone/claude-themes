@@ -1,0 +1,32 @@
+# Vitesse Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#393a34"
+
+[colors.cursor]
+cursor = "#393a34"
+text = "#ffffff"
+
+[colors.selection]
+background = "#eaeaea"
+text = "#393a34"
+
+[colors.normal]
+black = "#121212"
+red = "#ab5959"
+green = "#1e754f"
+yellow = "#bda437"
+blue = "#296aa3"
+magenta = "#a13865"
+cyan = "#2993a3"
+white = "#dbd7ca"
+
+[colors.bright]
+black = "#aaaaaa"
+red = "#ab5959"
+green = "#1e754f"
+yellow = "#bda437"
+blue = "#296aa3"
+magenta = "#a13865"
+cyan = "#2993a3"
+white = "#dddddd"

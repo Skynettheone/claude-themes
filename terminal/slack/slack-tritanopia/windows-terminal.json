@@ -1,0 +1,23 @@
+{
+  "name": "Slack Tritanopia",
+  "background": "#ffffff",
+  "foreground": "#291825",
+  "cursorColor": "#291825",
+  "selectionBackground": "#aed4fb",
+  "black": "#000000",
+  "brightBlack": "#90a4ae",
+  "red": "#e53935",
+  "brightRed": "#e53935",
+  "green": "#91b859",
+  "brightGreen": "#91b859",
+  "yellow": "#ffb62c",
+  "brightYellow": "#ffb62c",
+  "blue": "#6182b8",
+  "brightBlue": "#6182b8",
+  "purple": "#7c4dff",
+  "brightPurple": "#7c4dff",
+  "cyan": "#39adb5",
+  "brightCyan": "#39adb5",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

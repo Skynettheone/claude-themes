@@ -1,0 +1,22 @@
+# Tokyo Night Storm
+palette = 0=#414868
+palette = 1=#f7768e
+palette = 2=#73daca
+palette = 3=#e0af68
+palette = 4=#7aa2f7
+palette = 5=#bb9af7
+palette = 6=#7dcfff
+palette = 7=#8089b3
+palette = 8=#414868
+palette = 9=#f7768e
+palette = 10=#73daca
+palette = 11=#e0af68
+palette = 12=#7aa2f7
+palette = 13=#bb9af7
+palette = 14=#7dcfff
+palette = 15=#a9b1d6
+background = #1f2335
+foreground = #8089b3
+cursor-color = #c0caf5
+selection-background = #373d5a
+selection-foreground = #8089b3

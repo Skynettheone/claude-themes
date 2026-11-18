@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#262626"
+cursor_bg = "#f2f2f2"
+cursor_border = "#f2f2f2"
+cursor_fg = "#262626"
+selection_bg = "#3f3f3f"
+selection_fg = "#dddddd"
+ansi = ["#333333", "#c4265e", "#86b42b", "#b3b42b", "#6a7ec8", "#8c6bc8", "#56adbc", "#e3e3dd"]
+brights = ["#666666", "#f92672", "#a6e22e", "#e2e22e", "#819aff", "#ae81ff", "#66d9ef", "#f8f8f2"]
+
+[metadata]
+name = "Monokai Night"

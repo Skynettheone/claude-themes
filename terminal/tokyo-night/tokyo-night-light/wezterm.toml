@@ -1,0 +1,13 @@
+[colors]
+foreground = "#343b58"
+background = "#d6d8df"
+cursor_bg = "#707280"
+cursor_border = "#707280"
+cursor_fg = "#d6d8df"
+selection_bg = "#d7d9e1"
+selection_fg = "#343b58"
+ansi = ["#343b58", "#8c4351", "#33635c", "#8f5e15", "#2959aa", "#7b43ba", "#006c86", "#707280"]
+brights = ["#343b58", "#8c4351", "#33635c", "#8f5e15", "#2959aa", "#7b43ba", "#006c86", "#707280"]
+
+[metadata]
+name = "Tokyo Night Light"

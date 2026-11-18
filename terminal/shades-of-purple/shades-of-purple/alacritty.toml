@@ -1,0 +1,32 @@
+# Shades of Purple
+[colors.primary]
+background = "#1e1e3f"
+foreground = "#ffffff"
+
+[colors.cursor]
+cursor = "#fad000"
+text = "#1e1e3f"
+
+[colors.selection]
+background = "#7448b0"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#e53938"
+green = "#3ad900"
+yellow = "#fad000"
+blue = "#7857fe"
+magenta = "#ff2c70"
+cyan = "#80fcff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#5c5c61"
+red = "#e53938"
+green = "#3ad900"
+yellow = "#fad000"
+blue = "#6943ff"
+magenta = "#fb94ff"
+cyan = "#80fcff"
+white = "#ffffff"

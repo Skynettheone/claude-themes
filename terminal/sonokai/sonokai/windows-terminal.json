@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai",
+  "background": "#2c2e34",
+  "foreground": "#e2e2e3",
+  "cursorColor": "#e2e2e3",
+  "selectionBackground": "#3a3d47",
+  "black": "#414550",
+  "brightBlack": "#414550",
+  "red": "#fc5d7c",
+  "brightRed": "#fc5d7c",
+  "green": "#9ed072",
+  "brightGreen": "#9ed072",
+  "yellow": "#e7c664",
+  "brightYellow": "#e7c664",
+  "blue": "#76cce0",
+  "brightBlue": "#76cce0",
+  "purple": "#b39df3",
+  "brightPurple": "#b39df3",
+  "cyan": "#f39660",
+  "brightCyan": "#f39660",
+  "white": "#e2e2e3",
+  "brightWhite": "#e2e2e3"
+}

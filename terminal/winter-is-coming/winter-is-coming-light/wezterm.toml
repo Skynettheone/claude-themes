@@ -1,0 +1,13 @@
+[colors]
+foreground = "#403f53"
+background = "#ffffff"
+cursor_bg = "#219fd5"
+cursor_border = "#219fd5"
+cursor_fg = "#ffffff"
+selection_bg = "#d0dcf0"
+selection_fg = "#403f53"
+ansi = ["#011627", "#de3d3b", "#08916a", "#c5a332", "#236ebf", "#7c4dff", "#0097a7", "#7e8993"]
+brights = ["#403f53", "#f76c6c", "#49d0b0", "#e7c244", "#4e8cdf", "#b15a91", "#00bcd4", "#403f53"]
+
+[metadata]
+name = "Winter is Coming Light"

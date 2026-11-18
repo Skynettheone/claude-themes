@@ -1,0 +1,22 @@
+# Dark+
+palette = 0=#121212
+palette = 1=#f14c4c
+palette = 2=#73c991
+palette = 3=#cca700
+palette = 4=#007acc
+palette = 5=#c586c0
+palette = 6=#3aa2ae
+palette = 7=#d4d4d4
+palette = 8=#414141
+palette = 9=#f47070
+palette = 10=#8fd4a7
+palette = 11=#d6b933
+palette = 12=#3395d6
+palette = 13=#d19ecd
+palette = 14=#61b5be
+palette = 15=#dddddd
+background = #1e1e1e
+foreground = #d4d4d4
+cursor-color = #d4d4d4
+selection-background = #4c4c4c
+selection-foreground = #d4d4d4

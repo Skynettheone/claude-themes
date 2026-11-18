@@ -1,0 +1,32 @@
+# Min Dark
+[colors.primary]
+background = "#1f1f1f"
+foreground = "#888888"
+
+[colors.cursor]
+cursor = "#888888"
+text = "#1f1f1f"
+
+[colors.selection]
+background = "#393939"
+text = "#888888"
+
+[colors.normal]
+black = "#131313"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#cccccc"
+magenta = "#c586c0"
+cyan = "#a0caae"
+white = "#888888"
+
+[colors.bright]
+black = "#5c5c5c"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#d6d6d6"
+magenta = "#d19ecd"
+cyan = "#b3d5be"
+white = "#a0a0a0"

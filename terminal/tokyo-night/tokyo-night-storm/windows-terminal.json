@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo Night Storm",
+  "background": "#1f2335",
+  "foreground": "#8089b3",
+  "cursorColor": "#c0caf5",
+  "selectionBackground": "#373d5a",
+  "black": "#414868",
+  "brightBlack": "#414868",
+  "red": "#f7768e",
+  "brightRed": "#f7768e",
+  "green": "#73daca",
+  "brightGreen": "#73daca",
+  "yellow": "#e0af68",
+  "brightYellow": "#e0af68",
+  "blue": "#7aa2f7",
+  "brightBlue": "#7aa2f7",
+  "purple": "#bb9af7",
+  "brightPurple": "#bb9af7",
+  "cyan": "#7dcfff",
+  "brightCyan": "#7dcfff",
+  "white": "#8089b3",
+  "brightWhite": "#a9b1d6"
+}

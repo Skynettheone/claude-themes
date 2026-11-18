@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e4e3e1"
+background = "#312c2b"
+cursor_bg = "#e4e3e1"
+cursor_border = "#e4e3e1"
+cursor_fg = "#312c2b"
+selection_bg = "#483f3b"
+selection_fg = "#e4e3e1"
+ansi = ["#4e433f", "#f86882", "#a6cd77", "#f0c66f", "#81d0c9", "#9fa0e1", "#f08d71", "#e4e3e1"]
+brights = ["#4e433f", "#f86882", "#a6cd77", "#f0c66f", "#81d0c9", "#9fa0e1", "#f08d71", "#e4e3e1"]
+
+[metadata]
+name = "Sonokai Espresso"

@@ -1,0 +1,23 @@
+{
+  "name": "Houston",
+  "background": "#17191e",
+  "foreground": "#cccccc",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#515356",
+  "black": "#17191e",
+  "brightBlack": "#545864",
+  "red": "#dc3657",
+  "brightRed": "#f4587e",
+  "green": "#23d18b",
+  "brightGreen": "#4bf3c8",
+  "yellow": "#ffc368",
+  "brightYellow": "#ffd493",
+  "blue": "#2b7eca",
+  "brightBlue": "#54b9ff",
+  "purple": "#ad5dca",
+  "brightPurple": "#cc75f4",
+  "cyan": "#24c0cf",
+  "brightCyan": "#00daef",
+  "white": "#eef0f9",
+  "brightWhite": "#fafafa"
+}

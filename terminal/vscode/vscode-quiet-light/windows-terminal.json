@@ -1,0 +1,23 @@
+{
+  "name": "Quiet Light",
+  "background": "#f5f5f5",
+  "foreground": "#333333",
+  "cursorColor": "#54494b",
+  "selectionBackground": "#c9d0d9",
+  "black": "#292929",
+  "brightBlack": "#212121",
+  "red": "#f1897f",
+  "brightRed": "#c16e66",
+  "green": "#73c991",
+  "brightGreen": "#5ca174",
+  "yellow": "#cca700",
+  "brightYellow": "#a38600",
+  "blue": "#9769dc",
+  "brightBlue": "#7954b0",
+  "purple": "#c586c0",
+  "brightPurple": "#9e6b9a",
+  "cyan": "#8599b6",
+  "brightCyan": "#6a7a92",
+  "white": "#b8b8b8",
+  "brightWhite": "#939393"
+}

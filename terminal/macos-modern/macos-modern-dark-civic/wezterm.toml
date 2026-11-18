@@ -1,0 +1,13 @@
+[colors]
+foreground = "#dddddd"
+background = "#232222"
+cursor_bg = "#dddddd"
+cursor_border = "#dddddd"
+cursor_fg = "#232222"
+selection_bg = "#6e6e6e"
+selection_fg = "#dddddd"
+ansi = ["#151414", "#e21515", "#73c991", "#ffc501", "#3675a2", "#c586c0", "#549f9a", "#dddddd"]
+brights = ["#444343", "#e84444", "#8fd4a7", "#ffd134", "#5e91b5", "#d19ecd", "#76b2ae", "#e4e4e4"]
+
+[metadata]
+name = "macOS Modern Dark Civic"

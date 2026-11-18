@@ -1,0 +1,23 @@
+{
+  "name": "Aura Dark",
+  "background": "#15141b",
+  "foreground": "#cdccce",
+  "cursorColor": "#adacae",
+  "selectionBackground": "#29253c",
+  "black": "#15141b",
+  "brightBlack": "#2d2d2d",
+  "red": "#ff6767",
+  "brightRed": "#ffca85",
+  "green": "#61ffca",
+  "brightGreen": "#a277ff",
+  "yellow": "#ffca85",
+  "brightYellow": "#ffca85",
+  "blue": "#a277ff",
+  "brightBlue": "#a277ff",
+  "purple": "#61ffca",
+  "brightPurple": "#61ffca",
+  "cyan": "#a277ff",
+  "brightCyan": "#61ffca",
+  "white": "#cdccce",
+  "brightWhite": "#edecee"
+}

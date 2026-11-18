@@ -1,0 +1,23 @@
+{
+  "name": "Vue Theme",
+  "background": "#002b36",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#f8f8f0",
+  "selectionBackground": "#253b42",
+  "black": "#001a20",
+  "brightBlack": "#33484d",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#009aaf",
+  "brightBlue": "#33aebf",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3ab2a0",
+  "brightCyan": "#61c1b3",
+  "white": "#e6e6e6",
+  "brightWhite": "#ebebeb"
+}

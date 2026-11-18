@@ -1,0 +1,32 @@
+# Radical
+[colors.primary]
+background = "#141322"
+foreground = "#a8d2d4"
+
+[colors.cursor]
+cursor = "#defff7"
+text = "#141322"
+
+[colors.selection]
+background = "#372563"
+text = "#a8d2d4"
+
+[colors.normal]
+black = "#30317d"
+red = "#ff5395"
+green = "#d8ff4e"
+yellow = "#fffc7e"
+blue = "#7dd9e4"
+magenta = "#fa61b8"
+cyan = "#a8ffef"
+white = "#cff0e8"
+
+[colors.bright]
+black = "#391ab5"
+red = "#ff427b"
+green = "#c8ff00"
+yellow = "#f8d846"
+blue = "#84f9fe"
+magenta = "#d5358f"
+cyan = "#83fee8"
+white = "#cbfff2"

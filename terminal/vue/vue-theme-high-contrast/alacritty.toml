@@ -1,0 +1,32 @@
+# Vue Theme High Contrast
+[colors.primary]
+background = "#002933"
+foreground = "#e6e6e6"
+
+[colors.cursor]
+cursor = "#ffffff"
+text = "#002933"
+
+[colors.selection]
+background = "#000000"
+text = "#e6e6e6"
+
+[colors.normal]
+black = "#00191f"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#00b7ff"
+magenta = "#c586c0"
+cyan = "#3ac0c8"
+white = "#e6e6e6"
+
+[colors.bright]
+black = "#33474c"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#33c5ff"
+magenta = "#d19ecd"
+cyan = "#61cdd3"
+white = "#ebebeb"

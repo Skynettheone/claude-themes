@@ -1,0 +1,32 @@
+# Palenight
+[colors.primary]
+background = "#292d3e"
+foreground = "#bfc7d5"
+
+[colors.cursor]
+cursor = "#7e57c2"
+text = "#292d3e"
+
+[colors.selection]
+background = "#414764"
+text = "#bfc7d5"
+
+[colors.normal]
+black = "#676e95"
+red = "#ff5572"
+green = "#a9c77d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"
+
+[colors.bright]
+black = "#676e95"
+red = "#ff5572"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Winter is Coming Dark Black
+[colors.primary]
+background = "#282822"
+foreground = "#d6deeb"
+
+[colors.cursor]
+cursor = "#219fd5"
+text = "#282822"
+
+[colors.selection]
+background = "#2f3b4a"
+text = "#d6deeb"
+
+[colors.normal]
+black = "#282822"
+red = "#ef5350"
+green = "#22da6e"
+yellow = "#f7ecb5"
+blue = "#219fd5"
+magenta = "#c792ea"
+cyan = "#80cbc4"
+white = "#d6deeb"
+
+[colors.bright]
+black = "#5f7e97"
+red = "#ef9a9a"
+green = "#addb67"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#7fdbca"
+white = "#ffffff"

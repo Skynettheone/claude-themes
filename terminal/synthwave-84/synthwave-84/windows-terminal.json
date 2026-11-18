@@ -1,0 +1,23 @@
+{
+  "name": "SynthWave '84",
+  "background": "#262335",
+  "foreground": "#ffffff",
+  "cursorColor": "#03edf9",
+  "selectionBackground": "#413f4e",
+  "black": "#171520",
+  "brightBlack": "#45444d",
+  "red": "#fe4450",
+  "brightRed": "#fe4450",
+  "green": "#72f1b8",
+  "brightGreen": "#72f1b8",
+  "yellow": "#f3e70f",
+  "brightYellow": "#fede5d",
+  "blue": "#03edf9",
+  "brightBlue": "#03edf9",
+  "purple": "#ff7edb",
+  "brightPurple": "#ff7edb",
+  "cyan": "#03edf9",
+  "brightCyan": "#03edf9",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,32 @@
+# Moonlight II
+[colors.primary]
+background = "#222436"
+foreground = "#d5def8"
+
+[colors.cursor]
+cursor = "#7cafff"
+text = "#222436"
+
+[colors.selection]
+background = "#4e5369"
+text = "#d5def8"
+
+[colors.normal]
+black = "#000000"
+red = "#ff757f"
+green = "#c3e88d"
+yellow = "#ffc777"
+blue = "#7cafff"
+magenta = "#fca7ea"
+cyan = "#78dbff"
+white = "#c8d3f5"
+
+[colors.bright]
+black = "#828bb8"
+red = "#ff757f"
+green = "#c3e88d"
+yellow = "#ffc777"
+blue = "#7cafff"
+magenta = "#fca7ea"
+cyan = "#78dbff"
+white = "#c8d3f5"

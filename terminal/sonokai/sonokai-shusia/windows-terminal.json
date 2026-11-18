@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai Shusia",
+  "background": "#2d2a2e",
+  "foreground": "#e3e1e4",
+  "cursorColor": "#e3e1e4",
+  "selectionBackground": "#413e45",
+  "black": "#49464e",
+  "brightBlack": "#49464e",
+  "red": "#f85e84",
+  "brightRed": "#f85e84",
+  "green": "#9ecd6f",
+  "brightGreen": "#9ecd6f",
+  "yellow": "#e5c463",
+  "brightYellow": "#e5c463",
+  "blue": "#7accd7",
+  "brightBlue": "#7accd7",
+  "purple": "#ab9df2",
+  "brightPurple": "#ab9df2",
+  "cyan": "#ef9062",
+  "brightCyan": "#ef9062",
+  "white": "#e3e1e4",
+  "brightWhite": "#e3e1e4"
+}

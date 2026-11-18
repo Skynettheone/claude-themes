@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a9b2c3"
+background = "#21252b"
+cursor_bg = "#a9b2c3"
+cursor_border = "#a9b2c3"
+cursor_fg = "#21252b"
+selection_bg = "#3c4149"
+selection_fg = "#a9b2c3"
+ansi = ["#5f6672", "#e06c75", "#98c379", "#e5c07b", "#61afef", "#b57edc", "#56b6c2", "#a9b2c3"]
+brights = ["#5f6672", "#e06c75", "#98c379", "#e5c07b", "#61afef", "#b57edc", "#56b6c2", "#a9b2c3"]
+
+[metadata]
+name = "Plastic"

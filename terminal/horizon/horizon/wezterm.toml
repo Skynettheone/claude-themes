@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d5d8da"
+background = "#1c1e26"
+cursor_bg = "#44475d"
+cursor_border = "#44475d"
+cursor_fg = "#1c1e26"
+selection_bg = "#343647"
+selection_fg = "#d5d8da"
+ansi = ["#111217", "#e95678", "#29d398", "#fab795", "#26bbd9", "#ee64ac", "#59e1e3", "#d5d8da"]
+brights = ["#414145", "#ec6a88", "#3fdaa4", "#fbc3a7", "#3fc4de", "#f075b5", "#6be4e6", "#dde0e1"]
+
+[metadata]
+name = "Horizon"

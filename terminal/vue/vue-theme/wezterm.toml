@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e6e6e6"
+background = "#002b36"
+cursor_bg = "#f8f8f0"
+cursor_border = "#f8f8f0"
+cursor_fg = "#002b36"
+selection_bg = "#253b42"
+selection_fg = "#e6e6e6"
+ansi = ["#001a20", "#f14c4c", "#73c991", "#cca700", "#009aaf", "#c586c0", "#3ab2a0", "#e6e6e6"]
+brights = ["#33484d", "#f47070", "#8fd4a7", "#d6b933", "#33aebf", "#d19ecd", "#61c1b3", "#ebebeb"]
+
+[metadata]
+name = "Vue Theme"

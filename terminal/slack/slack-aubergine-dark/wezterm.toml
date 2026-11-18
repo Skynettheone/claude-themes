@@ -1,0 +1,13 @@
+[colors]
+foreground = "#f6f6f4"
+background = "#3e313c"
+cursor_bg = "#f6f6f4"
+cursor_border = "#f6f6f4"
+cursor_fg = "#3e313c"
+selection_bg = "#8a7a86"
+selection_fg = "#f6f6f4"
+ansi = ["#000000", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+brights = ["#90a4ae", "#e53935", "#91b859", "#ffb62c", "#6182b8", "#7c4dff", "#39adb5", "#ffffff"]
+
+[metadata]
+name = "Slack Aubergine Dark"

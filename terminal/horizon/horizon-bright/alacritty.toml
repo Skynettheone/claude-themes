@@ -1,0 +1,32 @@
+# Horizon Bright
+[colors.primary]
+background = "#fdf0ed"
+foreground = "#06060c"
+
+[colors.cursor]
+cursor = "#fad8d0"
+text = "#fdf0ed"
+
+[colors.selection]
+background = "#fbdfd8"
+text = "#06060c"
+
+[colors.normal]
+black = "#05050a"
+red = "#e95678"
+green = "#29d398"
+yellow = "#fab795"
+blue = "#26bbd9"
+magenta = "#ee64ac"
+cyan = "#59e1e3"
+white = "#beb4b2"
+
+[colors.bright]
+black = "#040408"
+red = "#ec6a88"
+green = "#3fdaa4"
+yellow = "#fbc3a7"
+blue = "#3fc4de"
+magenta = "#f075b5"
+cyan = "#6be4e6"
+white = "#98908e"

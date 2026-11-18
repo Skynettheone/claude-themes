@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1e3e4"
+background = "#2a2f38"
+cursor_bg = "#e1e3e4"
+cursor_border = "#e1e3e4"
+cursor_fg = "#2a2f38"
+selection_bg = "#3c4353"
+selection_fg = "#e1e3e4"
+ansi = ["#424b5b", "#ff6578", "#9dd274", "#eacb64", "#72cce8", "#ba9cf3", "#f69c5e", "#e1e3e4"]
+brights = ["#424b5b", "#ff6578", "#9dd274", "#eacb64", "#72cce8", "#ba9cf3", "#f69c5e", "#e1e3e4"]
+
+[metadata]
+name = "Sonokai Atlantis"

@@ -1,0 +1,23 @@
+{
+  "name": "Vue Theme High Contrast",
+  "background": "#002933",
+  "foreground": "#e6e6e6",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#000000",
+  "black": "#00191f",
+  "brightBlack": "#33474c",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#00b7ff",
+  "brightBlue": "#33c5ff",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#3ac0c8",
+  "brightCyan": "#61cdd3",
+  "white": "#e6e6e6",
+  "brightWhite": "#ebebeb"
+}

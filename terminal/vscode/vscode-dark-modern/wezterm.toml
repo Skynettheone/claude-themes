@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#1f1f1f"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#1f1f1f"
+selection_bg = "#4a4a4a"
+selection_fg = "#cccccc"
+ansi = ["#131313", "#f85149", "#73c991", "#cca700", "#4daafc", "#c586c0", "#60bac6", "#cccccc"]
+brights = ["#424242", "#f9746d", "#8fd4a7", "#d6b933", "#71bbfd", "#d19ecd", "#80c8d1", "#d6d6d6"]
+
+[metadata]
+name = "Dark Modern"

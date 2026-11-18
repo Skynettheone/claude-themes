@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cdccce"
+background = "#15141b"
+cursor_bg = "#adacae"
+cursor_border = "#adacae"
+cursor_fg = "#15141b"
+selection_bg = "#29253c"
+selection_fg = "#cdccce"
+ansi = ["#15141b", "#ff6767", "#61ffca", "#ffca85", "#a277ff", "#61ffca", "#a277ff", "#cdccce"]
+brights = ["#2d2d2d", "#ffca85", "#a277ff", "#ffca85", "#a277ff", "#61ffca", "#61ffca", "#edecee"]
+
+[metadata]
+name = "Aura Dark"

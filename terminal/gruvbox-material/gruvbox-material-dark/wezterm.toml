@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d4be98"
+background = "#292828"
+cursor_bg = "#d4be98"
+cursor_border = "#d4be98"
+cursor_fg = "#292828"
+selection_bg = "#443f3c"
+selection_fg = "#d4be98"
+ansi = ["#32302f", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98"]
+brights = ["#928374", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#ddc7a1"]
+
+[metadata]
+name = "Gruvbox Material Dark"

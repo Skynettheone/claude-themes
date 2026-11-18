@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai Andromeda",
+  "background": "#2b2d3a",
+  "foreground": "#e1e3e4",
+  "cursorColor": "#e1e3e4",
+  "selectionBackground": "#383d52",
+  "black": "#3f445b",
+  "brightBlack": "#3f445b",
+  "red": "#fb617e",
+  "brightRed": "#fb617e",
+  "green": "#9ed06c",
+  "brightGreen": "#9ed06c",
+  "yellow": "#edc763",
+  "brightYellow": "#edc763",
+  "blue": "#6dcae8",
+  "brightBlue": "#6dcae8",
+  "purple": "#bb97ee",
+  "brightPurple": "#bb97ee",
+  "cyan": "#f89860",
+  "brightCyan": "#f89860",
+  "white": "#e1e3e4",
+  "brightWhite": "#e1e3e4"
+}

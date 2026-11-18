@@ -1,0 +1,23 @@
+{
+  "name": "Noctis",
+  "background": "#03191b",
+  "foreground": "#b2cacd",
+  "cursorColor": "#b2cacd",
+  "selectionBackground": "#0a464d",
+  "black": "#324a4d",
+  "brightBlack": "#47686c",
+  "red": "#e66533",
+  "brightRed": "#e97749",
+  "green": "#49e9a6",
+  "brightGreen": "#60ebb1",
+  "yellow": "#e4b781",
+  "brightYellow": "#e69533",
+  "blue": "#49ace9",
+  "brightBlue": "#60b6eb",
+  "purple": "#df769b",
+  "brightPurple": "#e798b3",
+  "cyan": "#49d6e9",
+  "brightCyan": "#60dbeb",
+  "white": "#b2cacd",
+  "brightWhite": "#c1d4d7"
+}

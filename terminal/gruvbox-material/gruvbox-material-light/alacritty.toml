@@ -1,0 +1,32 @@
+# Gruvbox Material Light
+[colors.primary]
+background = "#fbf1c7"
+foreground = "#654735"
+
+[colors.cursor]
+cursor = "#654735"
+text = "#fbf1c7"
+
+[colors.selection]
+background = "#e6d8b2"
+text = "#654735"
+
+[colors.normal]
+black = "#4f3829"
+red = "#c14a4a"
+green = "#6c782e"
+yellow = "#b47109"
+blue = "#45707a"
+magenta = "#945e80"
+cyan = "#4c7a5d"
+white = "#928374"
+
+[colors.bright]
+black = "#654735"
+red = "#c14a4a"
+green = "#6c782e"
+yellow = "#b47109"
+blue = "#45707a"
+magenta = "#945e80"
+cyan = "#4c7a5d"
+white = "#f2e5bc"

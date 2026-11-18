@@ -1,0 +1,32 @@
+# Plastic
+[colors.primary]
+background = "#21252b"
+foreground = "#a9b2c3"
+
+[colors.cursor]
+cursor = "#a9b2c3"
+text = "#21252b"
+
+[colors.selection]
+background = "#3c4149"
+text = "#a9b2c3"
+
+[colors.normal]
+black = "#5f6672"
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#b57edc"
+cyan = "#56b6c2"
+white = "#a9b2c3"
+
+[colors.bright]
+black = "#5f6672"
+red = "#e06c75"
+green = "#98c379"
+yellow = "#e5c07b"
+blue = "#61afef"
+magenta = "#b57edc"
+cyan = "#56b6c2"
+white = "#a9b2c3"

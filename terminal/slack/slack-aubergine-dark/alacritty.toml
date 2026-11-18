@@ -1,0 +1,32 @@
+# Slack Aubergine Dark
+[colors.primary]
+background = "#3e313c"
+foreground = "#f6f6f4"
+
+[colors.cursor]
+cursor = "#f6f6f4"
+text = "#3e313c"
+
+[colors.selection]
+background = "#8a7a86"
+text = "#f6f6f4"
+
+[colors.normal]
+black = "#000000"
+red = "#e53935"
+green = "#91b859"
+yellow = "#ffb62c"
+blue = "#6182b8"
+magenta = "#7c4dff"
+cyan = "#39adb5"
+white = "#ffffff"
+
+[colors.bright]
+black = "#90a4ae"
+red = "#e53935"
+green = "#91b859"
+yellow = "#ffb62c"
+blue = "#6182b8"
+magenta = "#7c4dff"
+cyan = "#39adb5"
+white = "#ffffff"

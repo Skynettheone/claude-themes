@@ -1,0 +1,32 @@
+# Halcyon
+[colors.primary]
+background = "#171c28"
+foreground = "#a2aabc"
+
+[colors.cursor]
+cursor = "#ffcc66"
+text = "#171c28"
+
+[colors.selection]
+background = "#353e52"
+text = "#a2aabc"
+
+[colors.normal]
+black = "#2f3b54"
+red = "#ef6b73"
+green = "#bae67e"
+yellow = "#ffcc66"
+blue = "#5ccfe6"
+magenta = "#c3a6ff"
+cyan = "#5ccfe6"
+white = "#a2aabc"
+
+[colors.bright]
+black = "#444a5e"
+red = "#ef6b73"
+green = "#bae67e"
+yellow = "#ffcc66"
+blue = "#5ccfe6"
+magenta = "#c3a6ff"
+cyan = "#5ccfe6"
+white = "#a2aabc"

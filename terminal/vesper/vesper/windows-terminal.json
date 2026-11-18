@@ -1,0 +1,23 @@
+{
+  "name": "Vesper",
+  "background": "#101010",
+  "foreground": "#ffffff",
+  "cursorColor": "#ffffff",
+  "selectionBackground": "#333333",
+  "black": "#0a0a0a",
+  "brightBlack": "#3b3b3b",
+  "red": "#ff8080",
+  "brightRed": "#ff9999",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#ffc799",
+  "brightYellow": "#ffd2ad",
+  "blue": "#ffc799",
+  "brightBlue": "#ffd2ad",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#b9c895",
+  "brightCyan": "#c7d3aa",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

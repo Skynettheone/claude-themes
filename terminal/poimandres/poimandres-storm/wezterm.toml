@@ -1,0 +1,13 @@
+[colors]
+foreground = "#a6accd"
+background = "#252b37"
+cursor_bg = "#a6accd"
+cursor_border = "#a6accd"
+cursor_fg = "#252b37"
+selection_bg = "#32394b"
+selection_fg = "#a6accd"
+ansi = ["#252b37", "#d0679d", "#5de4c7", "#fffac2", "#89ddff", "#f087bd", "#89ddff", "#ffffff"]
+brights = ["#a6accd", "#d0679d", "#5de4c7", "#fffac2", "#add7ff", "#f087bd", "#add7ff", "#ffffff"]
+
+[metadata]
+name = "Poimandres Storm"

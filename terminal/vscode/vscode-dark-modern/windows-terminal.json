@@ -1,0 +1,23 @@
+{
+  "name": "Dark Modern",
+  "background": "#1f1f1f",
+  "foreground": "#cccccc",
+  "cursorColor": "#cccccc",
+  "selectionBackground": "#4a4a4a",
+  "black": "#131313",
+  "brightBlack": "#424242",
+  "red": "#f85149",
+  "brightRed": "#f9746d",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#4daafc",
+  "brightBlue": "#71bbfd",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#60bac6",
+  "brightCyan": "#80c8d1",
+  "white": "#cccccc",
+  "brightWhite": "#d6d6d6"
+}

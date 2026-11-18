@@ -1,0 +1,23 @@
+{
+  "name": "Halcyon",
+  "background": "#171c28",
+  "foreground": "#a2aabc",
+  "cursorColor": "#ffcc66",
+  "selectionBackground": "#353e52",
+  "black": "#2f3b54",
+  "brightBlack": "#444a5e",
+  "red": "#ef6b73",
+  "brightRed": "#ef6b73",
+  "green": "#bae67e",
+  "brightGreen": "#bae67e",
+  "yellow": "#ffcc66",
+  "brightYellow": "#ffcc66",
+  "blue": "#5ccfe6",
+  "brightBlue": "#5ccfe6",
+  "purple": "#c3a6ff",
+  "brightPurple": "#c3a6ff",
+  "cyan": "#5ccfe6",
+  "brightCyan": "#5ccfe6",
+  "white": "#a2aabc",
+  "brightWhite": "#a2aabc"
+}

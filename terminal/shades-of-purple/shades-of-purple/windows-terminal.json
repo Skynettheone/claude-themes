@@ -1,0 +1,23 @@
+{
+  "name": "Shades of Purple",
+  "background": "#1e1e3f",
+  "foreground": "#ffffff",
+  "cursorColor": "#fad000",
+  "selectionBackground": "#7448b0",
+  "black": "#000000",
+  "brightBlack": "#5c5c61",
+  "red": "#e53938",
+  "brightRed": "#e53938",
+  "green": "#3ad900",
+  "brightGreen": "#3ad900",
+  "yellow": "#fad000",
+  "brightYellow": "#fad000",
+  "blue": "#7857fe",
+  "brightBlue": "#6943ff",
+  "purple": "#ff2c70",
+  "brightPurple": "#fb94ff",
+  "cyan": "#80fcff",
+  "brightCyan": "#80fcff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Abyss",
+  "background": "#000c18",
+  "foreground": "#6688cc",
+  "cursorColor": "#ddbb88",
+  "selectionBackground": "#770811",
+  "black": "#111111",
+  "brightBlack": "#333333",
+  "red": "#ff9da4",
+  "brightRed": "#ff7882",
+  "green": "#d1f1a9",
+  "brightGreen": "#b8f171",
+  "yellow": "#ffeead",
+  "brightYellow": "#ffe580",
+  "blue": "#bbdaff",
+  "brightBlue": "#80baff",
+  "purple": "#ebbbff",
+  "brightPurple": "#d778ff",
+  "cyan": "#99ffff",
+  "brightCyan": "#78ffff",
+  "white": "#cccccc",
+  "brightWhite": "#ffffff"
+}

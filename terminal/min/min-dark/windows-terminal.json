@@ -1,0 +1,23 @@
+{
+  "name": "Min Dark",
+  "background": "#1f1f1f",
+  "foreground": "#888888",
+  "cursorColor": "#888888",
+  "selectionBackground": "#393939",
+  "black": "#131313",
+  "brightBlack": "#5c5c5c",
+  "red": "#f14c4c",
+  "brightRed": "#f47070",
+  "green": "#73c991",
+  "brightGreen": "#8fd4a7",
+  "yellow": "#cca700",
+  "brightYellow": "#d6b933",
+  "blue": "#cccccc",
+  "brightBlue": "#d6d6d6",
+  "purple": "#c586c0",
+  "brightPurple": "#d19ecd",
+  "cyan": "#a0caae",
+  "brightCyan": "#b3d5be",
+  "white": "#888888",
+  "brightWhite": "#a0a0a0"
+}

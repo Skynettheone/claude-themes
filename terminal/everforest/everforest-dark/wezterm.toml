@@ -1,0 +1,13 @@
+[colors]
+foreground = "#d3c6aa"
+background = "#2d353b"
+cursor_bg = "#d3c6aa"
+cursor_border = "#d3c6aa"
+cursor_fg = "#2d353b"
+selection_bg = "#414b51"
+selection_fg = "#d3c6aa"
+ansi = ["#343f44", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa"]
+brights = ["#859289", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa"]
+
+[metadata]
+name = "Everforest Dark"

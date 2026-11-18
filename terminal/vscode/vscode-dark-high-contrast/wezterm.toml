@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#000000"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#000000"
+selection_bg = "#ffffff"
+selection_fg = "#ffffff"
+ansi = ["#000000", "#f14c4c", "#73c991", "#cca700", "#3794ff", "#c586c0", "#55aec8", "#ffffff"]
+brights = ["#333333", "#f47070", "#8fd4a7", "#d6b933", "#5fa9ff", "#d19ecd", "#77bed3", "#ffffff"]
+
+[metadata]
+name = "Dark High Contrast"

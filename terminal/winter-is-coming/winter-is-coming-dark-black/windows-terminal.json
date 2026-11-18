@@ -1,0 +1,23 @@
+{
+  "name": "Winter is Coming Dark Black",
+  "background": "#282822",
+  "foreground": "#d6deeb",
+  "cursorColor": "#219fd5",
+  "selectionBackground": "#2f3b4a",
+  "black": "#282822",
+  "brightBlack": "#5f7e97",
+  "red": "#ef5350",
+  "brightRed": "#ef9a9a",
+  "green": "#22da6e",
+  "brightGreen": "#addb67",
+  "yellow": "#f7ecb5",
+  "brightYellow": "#ffcb6b",
+  "blue": "#219fd5",
+  "brightBlue": "#82aaff",
+  "purple": "#c792ea",
+  "brightPurple": "#c792ea",
+  "cyan": "#80cbc4",
+  "brightCyan": "#7fdbca",
+  "white": "#d6deeb",
+  "brightWhite": "#ffffff"
+}

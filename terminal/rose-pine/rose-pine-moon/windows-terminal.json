@@ -1,0 +1,23 @@
+{
+  "name": "Rosé Pine Moon",
+  "background": "#232136",
+  "foreground": "#e0def4",
+  "cursorColor": "#6e6a86",
+  "selectionBackground": "#312f45",
+  "black": "#393552",
+  "brightBlack": "#908caa",
+  "red": "#eb6f92",
+  "brightRed": "#eb6f92",
+  "green": "#3e8fb0",
+  "brightGreen": "#3e8fb0",
+  "yellow": "#f6c177",
+  "brightYellow": "#f6c177",
+  "blue": "#9ccfd8",
+  "brightBlue": "#9ccfd8",
+  "purple": "#c4a7e7",
+  "brightPurple": "#c4a7e7",
+  "cyan": "#ea9a97",
+  "brightCyan": "#ea9a97",
+  "white": "#e0def4",
+  "brightWhite": "#e0def4"
+}

@@ -1,0 +1,32 @@
+# Sonokai Atlantis
+[colors.primary]
+background = "#2a2f38"
+foreground = "#e1e3e4"
+
+[colors.cursor]
+cursor = "#e1e3e4"
+text = "#2a2f38"
+
+[colors.selection]
+background = "#3c4353"
+text = "#e1e3e4"
+
+[colors.normal]
+black = "#424b5b"
+red = "#ff6578"
+green = "#9dd274"
+yellow = "#eacb64"
+blue = "#72cce8"
+magenta = "#ba9cf3"
+cyan = "#f69c5e"
+white = "#e1e3e4"
+
+[colors.bright]
+black = "#424b5b"
+red = "#ff6578"
+green = "#9dd274"
+yellow = "#eacb64"
+blue = "#72cce8"
+magenta = "#ba9cf3"
+cyan = "#f69c5e"
+white = "#e1e3e4"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#242424"
+cursor_bg = "#cccccc"
+cursor_border = "#cccccc"
+cursor_fg = "#242424"
+selection_bg = "#213b6f"
+selection_fg = "#cccccc"
+ansi = ["#161616", "#f14c4c", "#73c991", "#cca700", "#007acc", "#c586c0", "#3aa2ae", "#cccccc"]
+brights = ["#454545", "#f47070", "#8fd4a7", "#d6b933", "#3395d6", "#d19ecd", "#61b5be", "#d6d6d6"]
+
+[metadata]
+name = "Darcula"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#ffffff"
+background = "#002451"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#002451"
+selection_bg = "#003f8e"
+selection_fg = "#ffffff"
+ansi = ["#111111", "#ff9da4", "#d1f1a9", "#ffeead", "#bbdaff", "#ebbbff", "#99ffff", "#cccccc"]
+brights = ["#333333", "#ff7882", "#b8f171", "#ffe580", "#80baff", "#d778ff", "#78ffff", "#ffffff"]
+
+[metadata]
+name = "Tomorrow Night Blue"

@@ -1,0 +1,13 @@
+[colors]
+foreground = "#bfc7d5"
+background = "#292d3e"
+cursor_bg = "#7e57c2"
+cursor_border = "#7e57c2"
+cursor_fg = "#292d3e"
+selection_bg = "#414764"
+selection_fg = "#bfc7d5"
+ansi = ["#676e95", "#ff5572", "#a9c77d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#ffffff"]
+brights = ["#676e95", "#ff5572", "#c3e88d", "#ffcb6b", "#82aaff", "#c792ea", "#89ddff", "#ffffff"]
+
+[metadata]
+name = "Palenight Mild Contrast"

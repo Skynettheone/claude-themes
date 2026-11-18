@@ -1,0 +1,13 @@
+[colors]
+foreground = "#586069"
+background = "#ffffff"
+cursor_bg = "#005cc5"
+cursor_border = "#005cc5"
+cursor_fg = "#ffffff"
+selection_bg = "#dae9f9"
+selection_fg = "#586069"
+ansi = ["#24292e", "#d73a49", "#28a745", "#dbab09", "#0366d6", "#5a32a3", "#1b7c83", "#6a737d"]
+brights = ["#959da5", "#cb2431", "#22863a", "#b08800", "#005cc5", "#5a32a3", "#3192aa", "#d1d5da"]
+
+[metadata]
+name = "GitHub Light"

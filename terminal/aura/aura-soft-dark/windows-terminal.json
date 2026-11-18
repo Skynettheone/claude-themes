@@ -1,0 +1,23 @@
+{
+  "name": "Aura Soft Dark",
+  "background": "#21202e",
+  "foreground": "#cdccce",
+  "cursorColor": "#adacae",
+  "selectionBackground": "#2f2b46",
+  "black": "#21202e",
+  "brightBlack": "#444444",
+  "red": "#ff6767",
+  "brightRed": "#ffca85",
+  "green": "#61ffca",
+  "brightGreen": "#a277ff",
+  "yellow": "#ffca85",
+  "brightYellow": "#ffca85",
+  "blue": "#a277ff",
+  "brightBlue": "#a277ff",
+  "purple": "#61ffca",
+  "brightPurple": "#61ffca",
+  "cyan": "#a277ff",
+  "brightCyan": "#61ffca",
+  "white": "#cdccce",
+  "brightWhite": "#edecee"
+}

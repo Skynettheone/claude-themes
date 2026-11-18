@@ -1,0 +1,23 @@
+{
+  "name": "Poimandres Storm",
+  "background": "#252b37",
+  "foreground": "#a6accd",
+  "cursorColor": "#a6accd",
+  "selectionBackground": "#32394b",
+  "black": "#252b37",
+  "brightBlack": "#a6accd",
+  "red": "#d0679d",
+  "brightRed": "#d0679d",
+  "green": "#5de4c7",
+  "brightGreen": "#5de4c7",
+  "yellow": "#fffac2",
+  "brightYellow": "#fffac2",
+  "blue": "#89ddff",
+  "brightBlue": "#add7ff",
+  "purple": "#f087bd",
+  "brightPurple": "#f087bd",
+  "cyan": "#89ddff",
+  "brightCyan": "#add7ff",
+  "white": "#ffffff",
+  "brightWhite": "#ffffff"
+}

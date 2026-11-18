@@ -1,0 +1,32 @@
+# Light Modern
+[colors.primary]
+background = "#ffffff"
+foreground = "#3b3b3b"
+
+[colors.cursor]
+cursor = "#005fb8"
+text = "#ffffff"
+
+[colors.selection]
+background = "#cecece"
+text = "#3b3b3b"
+
+[colors.normal]
+black = "#2f2f2f"
+red = "#f85149"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#005fb8"
+magenta = "#c586c0"
+cyan = "#3a94a4"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#262626"
+red = "#c6413a"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#004c93"
+magenta = "#9e6b9a"
+cyan = "#2e7683"
+white = "#999999"

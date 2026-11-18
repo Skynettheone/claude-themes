@@ -1,0 +1,32 @@
+# macOS Modern Light
+[colors.primary]
+background = "#ffffff"
+foreground = "#000000"
+
+[colors.cursor]
+cursor = "#000000"
+text = "#ffffff"
+
+[colors.selection]
+background = "#b5d5ff"
+text = "#000000"
+
+[colors.normal]
+black = "#000000"
+red = "#ff0000"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#ffffff"
+magenta = "#c586c0"
+cyan = "#b9e4c8"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#000000"
+red = "#cc0000"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#cccccc"
+magenta = "#9e6b9a"
+cyan = "#94b6a0"
+white = "#999999"

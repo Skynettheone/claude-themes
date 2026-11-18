@@ -1,0 +1,22 @@
+# Slack Dark Mode
+palette = 0=#141414
+palette = 1=#f14c4c
+palette = 2=#ecb22e
+palette = 3=#ecb22e
+palette = 4=#0077b5
+palette = 5=#c586c0
+palette = 6=#769472
+palette = 7=#e6e6e6
+palette = 8=#434343
+palette = 9=#f47070
+palette = 10=#f0c158
+palette = 11=#f0c158
+palette = 12=#3392c4
+palette = 13=#d19ecd
+palette = 14=#91a98e
+palette = 15=#ebebeb
+background = #222222
+foreground = #e6e6e6
+cursor-color = #e6e6e6
+selection-background = #535353
+selection-foreground = #e6e6e6

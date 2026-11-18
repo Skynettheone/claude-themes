@@ -1,0 +1,23 @@
+{
+  "name": "Sonokai Atlantis",
+  "background": "#2a2f38",
+  "foreground": "#e1e3e4",
+  "cursorColor": "#e1e3e4",
+  "selectionBackground": "#3c4353",
+  "black": "#424b5b",
+  "brightBlack": "#424b5b",
+  "red": "#ff6578",
+  "brightRed": "#ff6578",
+  "green": "#9dd274",
+  "brightGreen": "#9dd274",
+  "yellow": "#eacb64",
+  "brightYellow": "#eacb64",
+  "blue": "#72cce8",
+  "brightBlue": "#72cce8",
+  "purple": "#ba9cf3",
+  "brightPurple": "#ba9cf3",
+  "cyan": "#f69c5e",
+  "brightCyan": "#f69c5e",
+  "white": "#e1e3e4",
+  "brightWhite": "#e1e3e4"
+}

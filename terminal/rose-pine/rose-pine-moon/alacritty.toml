@@ -1,0 +1,32 @@
+# Rosé Pine Moon
+[colors.primary]
+background = "#232136"
+foreground = "#e0def4"
+
+[colors.cursor]
+cursor = "#6e6a86"
+text = "#232136"
+
+[colors.selection]
+background = "#312f45"
+text = "#e0def4"
+
+[colors.normal]
+black = "#393552"
+red = "#eb6f92"
+green = "#3e8fb0"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#ea9a97"
+white = "#e0def4"
+
+[colors.bright]
+black = "#908caa"
+red = "#eb6f92"
+green = "#3e8fb0"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#ea9a97"
+white = "#e0def4"

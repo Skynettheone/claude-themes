@@ -1,0 +1,23 @@
+{
+  "name": "Tokyo Night Light",
+  "background": "#d6d8df",
+  "foreground": "#343b58",
+  "cursorColor": "#707280",
+  "selectionBackground": "#d7d9e1",
+  "black": "#343b58",
+  "brightBlack": "#343b58",
+  "red": "#8c4351",
+  "brightRed": "#8c4351",
+  "green": "#33635c",
+  "brightGreen": "#33635c",
+  "yellow": "#8f5e15",
+  "brightYellow": "#8f5e15",
+  "blue": "#2959aa",
+  "brightBlue": "#2959aa",
+  "purple": "#7b43ba",
+  "brightPurple": "#7b43ba",
+  "cyan": "#006c86",
+  "brightCyan": "#006c86",
+  "white": "#707280",
+  "brightWhite": "#707280"
+}

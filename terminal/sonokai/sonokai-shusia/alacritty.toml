@@ -1,0 +1,32 @@
+# Sonokai Shusia
+[colors.primary]
+background = "#2d2a2e"
+foreground = "#e3e1e4"
+
+[colors.cursor]
+cursor = "#e3e1e4"
+text = "#2d2a2e"
+
+[colors.selection]
+background = "#413e45"
+text = "#e3e1e4"
+
+[colors.normal]
+black = "#49464e"
+red = "#f85e84"
+green = "#9ecd6f"
+yellow = "#e5c463"
+blue = "#7accd7"
+magenta = "#ab9df2"
+cyan = "#ef9062"
+white = "#e3e1e4"
+
+[colors.bright]
+black = "#49464e"
+red = "#f85e84"
+green = "#9ecd6f"
+yellow = "#e5c463"
+blue = "#7accd7"
+magenta = "#ab9df2"
+cyan = "#ef9062"
+white = "#e3e1e4"

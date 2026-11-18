@@ -1,0 +1,23 @@
+{
+  "name": "Rosé Pine Dawn",
+  "background": "#faf4ed",
+  "foreground": "#575279",
+  "cursorColor": "#9893a5",
+  "selectionBackground": "#efe9e5",
+  "black": "#f2e9e1",
+  "brightBlack": "#797593",
+  "red": "#b4637a",
+  "brightRed": "#b4637a",
+  "green": "#286983",
+  "brightGreen": "#286983",
+  "yellow": "#ea9d34",
+  "brightYellow": "#ea9d34",
+  "blue": "#56949f",
+  "brightBlue": "#56949f",
+  "purple": "#907aa9",
+  "brightPurple": "#907aa9",
+  "cyan": "#d7827e",
+  "brightCyan": "#d7827e",
+  "white": "#575279",
+  "brightWhite": "#575279"
+}

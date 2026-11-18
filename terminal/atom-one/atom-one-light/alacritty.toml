@@ -1,0 +1,32 @@
+# Atom One Light
+[colors.primary]
+background = "#fafafa"
+foreground = "#383a42"
+
+[colors.cursor]
+cursor = "#526fff"
+text = "#fafafa"
+
+[colors.selection]
+background = "#e5e5e6"
+text = "#383a42"
+
+[colors.normal]
+black = "#2d2e35"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#526fff"
+magenta = "#c586c0"
+cyan = "#629cc8"
+white = "#bcbcbc"
+
+[colors.bright]
+black = "#24252a"
+red = "#c13d3d"
+green = "#5ca174"
+yellow = "#a38600"
+blue = "#4259cc"
+magenta = "#9e6b9a"
+cyan = "#4e7da0"
+white = "#969696"

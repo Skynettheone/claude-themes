@@ -1,0 +1,13 @@
+[colors]
+foreground = "#cccccc"
+background = "#17191e"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#17191e"
+selection_bg = "#515356"
+selection_fg = "#cccccc"
+ansi = ["#17191e", "#dc3657", "#23d18b", "#ffc368", "#2b7eca", "#ad5dca", "#24c0cf", "#eef0f9"]
+brights = ["#545864", "#f4587e", "#4bf3c8", "#ffd493", "#54b9ff", "#cc75f4", "#00daef", "#fafafa"]
+
+[metadata]
+name = "Houston"

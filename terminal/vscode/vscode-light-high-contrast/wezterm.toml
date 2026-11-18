@@ -1,0 +1,13 @@
+[colors]
+foreground = "#1f1f1f"
+background = "#ffffff"
+cursor_bg = "#1f1f1f"
+cursor_border = "#1f1f1f"
+cursor_fg = "#ffffff"
+selection_bg = "#c7c7c7"
+selection_fg = "#1f1f1f"
+ansi = ["#191919", "#f14c4c", "#73c991", "#cca700", "#3794ff", "#c586c0", "#55aec8", "#bfbfbf"]
+brights = ["#141414", "#c13d3d", "#5ca174", "#a38600", "#2c76cc", "#9e6b9a", "#448ba0", "#999999"]
+
+[metadata]
+name = "Light High Contrast"

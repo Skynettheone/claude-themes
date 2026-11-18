@@ -1,0 +1,32 @@
+# Kimbie Dark
+[colors.primary]
+background = "#221a0f"
+foreground = "#d3af86"
+
+[colors.cursor]
+cursor = "#d3af86"
+text = "#221a0f"
+
+[colors.selection]
+background = "#63492e"
+text = "#d3af86"
+
+[colors.normal]
+black = "#141009"
+red = "#f14c4c"
+green = "#73c991"
+yellow = "#cca700"
+blue = "#a57a4c"
+magenta = "#c586c0"
+cyan = "#8ca26e"
+white = "#d3af86"
+
+[colors.bright]
+black = "#43403a"
+red = "#f47070"
+green = "#8fd4a7"
+yellow = "#d6b933"
+blue = "#b79570"
+magenta = "#d19ecd"
+cyan = "#a3b58b"
+white = "#dcbf9e"
