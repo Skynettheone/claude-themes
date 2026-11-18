@@ -5,7 +5,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 const LOOK: ThemeSetArgs = { colors: {
   "v": 1,
   "id": "rose-pine-moon",
-  "label": "RosÃ© Pine Moon",
+  "label": "Rosé Pine Moon",
   "inputs": {
     "dark": {
       "gray-0": "#eeedff",

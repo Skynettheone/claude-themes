@@ -1,6 +1,6 @@
 {
   "name": "github-auto",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "GitHub Auto for the Claude desktop and mobile apps. GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting.",
   "author": {
     "name": "Skynettheone",

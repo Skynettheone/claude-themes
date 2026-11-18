@@ -5,7 +5,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 const LOOK: ThemeSetArgs = { colors: {
   "v": 1,
   "id": "pastelon-de-amarillos",
-  "label": "PastelÃ³n de Amarillos",
+  "label": "Pastelón de Amarillos",
   "inputs": {
     "light": {
       "gray-0": "#fff4d6",

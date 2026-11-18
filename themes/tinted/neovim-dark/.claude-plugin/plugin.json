@@ -1,6 +1,6 @@
 {
   "name": "neovim-dark",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Neovim Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base16 palette by https://github.com/neovim/neovim/blob/master/src/nvim/highlight_group.c.",
   "author": {
     "name": "Skynettheone",

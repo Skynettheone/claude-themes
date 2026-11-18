@@ -5,7 +5,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 const LOOK: ThemeSetArgs = { colors: {
   "v": 1,
   "id": "catppuccin-frappe",
-  "label": "Catppuccin FrappÃ©",
+  "label": "Catppuccin Frappé",
   "inputs": {
     "dark": {
       "gray-0": "#c6d0f5",
