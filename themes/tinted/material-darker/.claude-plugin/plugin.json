@@ -1,0 +1,20 @@
+{
+  "name": "material-darker",
+  "version": "0.6.0",
+  "description": "Material Darker for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base16 palette by Nate Peterson.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "tinted",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "dark"
+  ]
+}

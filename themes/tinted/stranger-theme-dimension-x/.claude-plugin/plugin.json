@@ -1,0 +1,20 @@
+{
+  "name": "stranger-theme-dimension-x",
+  "version": "0.6.0",
+  "description": "Stranger Theme Dimension X for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base24 palette by Stranger Theme.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "tinted",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "dark"
+  ]
+}

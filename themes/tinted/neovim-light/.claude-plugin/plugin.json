@@ -1,0 +1,20 @@
+{
+  "name": "neovim-light",
+  "version": "0.6.0",
+  "description": "Neovim Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A light base16 palette by https://github.com/neovim/neovim/blob/master/src/nvim/highlight_group.c.",
+  "author": {
+    "name": "Skynettheone",
+    "url": "https://github.com/Skynettheone"
+  },
+  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "repository": "https://github.com/Skynettheone/claude-themes",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "tinted",
+    "claude-code",
+    "desktop",
+    "terminal",
+    "light"
+  ]
+}
