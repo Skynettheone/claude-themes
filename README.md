@@ -1,5 +1,5 @@
 <h1 align="center">Claude Themes</h1>
-<p align="center"><b>A library of color themes for Claude.</b><br>Restyle the Claude desktop and mobile apps with one command.</p>
+<p align="center"><b>Claude Code themes for the desktop and mobile apps.</b><br><!-- count -->129<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark, each installed with one command.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/version-0.4.1-blue" alt="Version 0.4.1">
@@ -12,7 +12,20 @@
   <img src="themes/catppuccin/catppuccin-mocha/preview.svg" alt="Catppuccin Mocha theme for Claude: the desktop app with a session list, a conversation, a code block and the prompt box" width="880">
 </p>
 
-**Claude Themes** is an open-source library of <!-- count -->129<!-- /count --> color themes for the
+## Quick start
+
+```bash
+claude plugin install github-dark-default --marketplace Skynettheone/claude-themes
+```
+
+Swap `github-dark-default` for any theme in the [library](#browse-the-library), then open a
+new session. In the desktop app you can also add the `Skynettheone/claude-themes`
+marketplace from **+** → **Plugins** next to the prompt box.
+
+## About
+
+**Claude Themes** is an open-source collection of **Claude Code themes**:
+<!-- count -->129<!-- /count --> color themes for the
 **Claude desktop app** and the **Claude mobile apps**, including Catppuccin, Tokyo Night,
 Dracula, One Dark Pro, GitHub, Kanagawa, Poimandres, Gruvbox, Nord, Rosé Pine, Vesper and
 more. Each theme is a small
@@ -24,6 +37,8 @@ free under the MIT license.
 
 ## Contents
 
+- [Quick start](#quick-start)
+- [About](#about)
 - [Browse the library](#browse-the-library)
 <!-- families:start -->
   - [GitHub](#github)
