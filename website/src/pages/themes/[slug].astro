@@ -1,0 +1,125 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Platform from "../../components/Platform.astro";
+import Ribbon from "../../components/Ribbon.astro";
+import { themes } from "../../lib/catalog";
+import { installCommand, previewPath, repo } from "../../lib/model";
+import { execFileSync } from "node:child_process";
+export function getStaticPaths() {
+  const revision =
+    process.env.CF_PAGES_COMMIT_SHA ||
+    execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+  return themes.map((theme) => ({
+    params: { slug: theme.slug },
+    props: { theme, revision },
+  }));
+}
+const { theme, revision } = Astro.props;
+const desktop = previewPath(theme);
+const directory = theme.family + "/" + theme.slug;
+---
+
+<Layout
+  title={theme.name + " | Claude Themes"}
+  description={theme.description}
+  image={"/social/" + theme.slug + ".png"}
+>
+  <article class="detail" data-pagefind-body>
+    <nav class="detail-nav" aria-label="Breadcrumb" data-pagefind-ignore>
+      <a href="/#archive">← All themes</a>
+      <a href={repo + "/tree/main/themes/" + directory}>Plugin source ↗</a>
+    </nav>
+    <h1 data-pagefind-meta="title">{theme.name}</h1>
+    <p class="theme-description">{theme.description}</p>
+    <dl class="theme-facts">
+      <div>
+        <dt>Family</dt>
+        <dd data-pagefind-filter="family">
+          <a href={"/families/" + theme.family + "/"}>{theme.familyName}</a>
+        </dd>
+      </div>
+      <div>
+        <dt>Appearance</dt>
+        <dd data-pagefind-filter="appearance">{theme.mode}</dd>
+      </div>
+      <div>
+        <dt>Platforms</dt>
+        <dd>
+          {theme.terminal
+            ? "Desktop, mobile, and terminal"
+            : "Desktop and mobile"}
+        </dd>
+      </div>
+    </dl>
+    <div class="detail-body">
+      <figure>
+        <img
+          id="preview"
+          src={desktop}
+          data-desktop={desktop}
+          data-terminal={theme.terminal ? previewPath(theme, "terminal") : undefined}
+          data-name={theme.name}
+          width="960"
+          height={theme.mode === "System" ? 1228 : 600}
+          alt={theme.name + " in Claude desktop"}
+        />
+        <figcaption>
+          <p class="palette-label">Palette</p>
+          <Ribbon colors={theme.colors} />
+          <small>{theme.colors.join(", ")}</small>
+        </figcaption>
+      </figure>
+      <div class="install" data-pagefind-ignore>
+        <h2>Install</h2>
+        {theme.terminal && <Platform />}
+        <code class="command" id="cmd">
+          {installCommand(theme.slug)}
+        </code>
+        <button id="copy" aria-live="polite">
+          Copy command
+        </button>
+        <p class="activation-desktop">
+          Open a new session in the Claude desktop app to apply the palette.
+        </p>
+        {theme.terminal && (
+          <p class="activation-terminal">
+            Open a new Claude Code session, run <code>/theme</code>, and select{" "}
+            {theme.name}.
+          </p>
+        )}
+        <p>
+          <a href="/install/">Installation guide</a>
+        </p>
+        {theme.terminal && (
+          <p>
+            <a href={repo + "/tree/" + revision + "/terminal/" + directory}>
+              Terminal color schemes ↗
+            </a>
+          </p>
+        )}
+        <p>
+          <a href={repo + "/blob/main/THIRD_PARTY_NOTICES.md"}>
+            Palette credits ↗
+          </a>
+        </p>
+      </div>
+    </div>
+  </article>
+</Layout>
+<script>
+  const button = document.querySelector<HTMLButtonElement>("#copy")!;
+  button.onclick = async () => {
+    const command = document.querySelector("#cmd")!;
+    try {
+      await navigator.clipboard.writeText(command.textContent!);
+      button.textContent = "Copied";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(command);
+      const selection = getSelection();
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      button.textContent = "Command selected";
+    }
+  };
+</script>

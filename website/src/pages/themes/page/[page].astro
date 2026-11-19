@@ -1,0 +1,20 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Gallery from "../../../components/Gallery.astro";
+import { themes } from "../../../lib/catalog";
+import { pageSize } from "../../../lib/model";
+export function getStaticPaths() {
+  return Array.from(
+    { length: Math.ceil(themes.length / pageSize) - 1 },
+    (_, i) => ({ params: { page: String(i + 2) } }),
+  );
+}
+const page = Number(Astro.params.page);
+---
+
+<Layout
+  title={`All themes, page ${page} | Claude Themes`}
+  description={`Explore page ${page} of open-source Claude themes with desktop and terminal previews.`}
+>
+  <Gallery page={page} home={false} />
+</Layout>

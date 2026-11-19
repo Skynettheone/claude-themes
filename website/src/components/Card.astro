@@ -1,0 +1,47 @@
+---
+import { themePath, previewPath, type Theme } from "../lib/model";
+import Ribbon from "./Ribbon.astro";
+interface Props {
+  theme: Theme;
+  art?: { mat: string; letter: string; ink: string };
+}
+const { theme, art } = Astro.props;
+const desktop = previewPath(theme);
+---
+
+<a
+  class:list={["theme-cell", art ? "print" : "row"]}
+  href={themePath(theme.slug)}
+  style={
+    art && { "--mat": art.mat, "--letter": art.letter, "--ink-color": art.ink }
+  }
+>
+  <span class="preview-frame">
+    {art && (
+      <span class="print-heading">
+        <strong>{theme.name}</strong>
+        <small class="mode">{theme.mode}</small>
+      </span>
+    )}
+    <img
+      class="card-image"
+      src={desktop}
+      data-desktop={desktop}
+      data-terminal={theme.terminal ? previewPath(theme, "terminal") : undefined}
+      width="960"
+      height="600"
+      alt=""
+      loading={art ? "eager" : "lazy"}
+    />
+  </span>
+  {!art && (
+    <span class="cell-caption">
+      <strong title={theme.name}>{theme.name}</strong>
+      <small class="mode" data-desktop-only={!theme.terminal || undefined}>
+        <span>{theme.mode}</span>
+        <span class="desktop-fallback">Desktop only</span>
+      </small>
+      <Ribbon colors={theme.colors} />
+    </span>
+  )}
+</a>
