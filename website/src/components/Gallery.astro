@@ -1,0 +1,108 @@
+---
+import Search from "@lucide/astro/icons/search";
+import { families, themes } from "../lib/catalog";
+import { listingPath, pageSize } from "../lib/model";
+import Card from "./Card.astro";
+import Platform from "./Platform.astro";
+interface Props {
+  page?: number;
+  family?: string;
+  home?: boolean;
+}
+const { page = 1, family, home = true } = Astro.props;
+const group = families.find((f) => f.id === family);
+const items = group?.themes ?? themes;
+const total = Math.ceil(items.length / pageSize);
+const Heading = home ? "h2" : "h1";
+---
+
+<section
+  id="archive"
+  data-family={family}
+  data-page={page}
+  aria-labelledby="library-title"
+>
+  <div class="section-title">
+    <Heading id="library-title">
+      {group ? group.name + " themes" : "All themes"}
+    </Heading>
+    <span id="results" aria-live="polite">
+      {items.length} themes
+    </span>
+    <div class="view-controls" role="group" aria-label="Browse layout">
+      <button id="gallery-view" aria-pressed="true">
+        Gallery
+      </button>
+      <button id="list-view" aria-pressed="false">
+        List
+      </button>
+    </div>
+  </div>
+  <div class="toolbar">
+    <div class="search-field">
+      <label class="sr" for="query">
+        Find a theme
+      </label>
+      <Search aria-hidden="true" />
+      <input type="search" id="query" placeholder="Find a theme or family…" />
+      <button class="quick-trigger" aria-label="Open quick search">
+        <kbd data-shortcut>Ctrl K</kbd>
+      </button>
+    </div>
+    {!group && (
+      <label class="filter">
+        <span>Family</span>
+        <select id="family">
+          <option value="">All families</option>
+          {families.map((f) => (
+            <option value={f.id}>{f.name}</option>
+          ))}
+        </select>
+      </label>
+    )}
+    <label class="filter">
+      <span>Appearance</span>
+      <select id="mode">
+        <option value="">All appearances</option>
+        <option>Dark</option>
+        <option>Light</option>
+        <option>System</option>
+      </select>
+    </label>
+    {!home && <Platform />}
+  </div>
+  <div id="rows">
+    {items.slice((page - 1) * pageSize, page * pageSize).map((theme) => (
+      <Card theme={theme} />
+    ))}
+  </div>
+  <div id="empty" class="empty" hidden>
+    No themes match these filters. <button id="clear">Clear filters</button>
+  </div>
+  <nav class="pager" aria-label="Theme pages">
+    <a
+      id="prev"
+      rel="prev"
+      href={page > 1 ? listingPath(page - 1, family) + "#archive" : undefined}
+      aria-disabled={page <= 1}
+    >
+      ← Previous
+    </a>
+    <output id="page">
+      Page {page} of {total}
+    </output>
+    <a
+      id="next"
+      rel="next"
+      href={
+        page < total ? listingPath(page + 1, family) + "#archive" : undefined
+      }
+      aria-disabled={page >= total}
+    >
+      Next →
+    </a>
+  </nav>
+</section>
+<script>
+  import "../scripts/gallery";
+</script>

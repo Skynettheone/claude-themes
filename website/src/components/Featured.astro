@@ -1,0 +1,72 @@
+---
+import ArrowLeft from "@lucide/astro/icons/arrow-left";
+import ArrowRight from "@lucide/astro/icons/arrow-right";
+import { themes } from "../lib/catalog";
+import Platform from "./Platform.astro";
+import Card from "./Card.astro";
+const featured = [
+  ["rose-pine-dawn", "#efd8c8", "#653c45", "#bc8483"],
+  ["catppuccin-mocha", "#3a314a", "#f3dcf2", "#8c779d"],
+  ["nord", "#bfd1d2", "#243c48", "#82a4ab"],
+  ["dracula", "#51405e", "#f8e9fb", "#a77dba"],
+  ["github-light-default", "#d9e3ee", "#263b4b", "#abc1d3"],
+  ["tokyo-night-storm", "#35435f", "#e3e7fe", "#637798"],
+];
+---
+
+<section
+  class="featured"
+  aria-labelledby="featured-heading"
+  aria-roledescription="carousel"
+>
+  <div class="shelf-bar">
+    <h2 id="featured-heading">Featured themes</h2>
+    <Platform />
+    <div class="arrows">
+      <button
+        id="feature-prev"
+        aria-label="Previous featured themes"
+        aria-controls="feature-viewport"
+        disabled
+      >
+        <ArrowLeft aria-hidden="true" />
+      </button>
+      <button
+        id="feature-next"
+        aria-label="Next featured themes"
+        aria-controls="feature-viewport"
+      >
+        <ArrowRight aria-hidden="true" />
+      </button>
+    </div>
+  </div>
+  <div id="feature-viewport" class="feature-viewport">
+    <div class="edition">
+      {featured.map(([slug, mat, letter, ink]) => (
+        <Card
+          theme={themes.find((t) => t.slug === slug)!}
+          art={{ mat, letter, ink }}
+        />
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  import EmblaCarousel from "embla-carousel";
+  const viewport = document.querySelector<HTMLElement>("#feature-viewport")!;
+  const carousel = EmblaCarousel(viewport, {
+    align: "start",
+    slidesToScroll: "auto",
+    breakpoints: { "(prefers-reduced-motion: reduce)": { duration: 0 } },
+  });
+  const prev = document.querySelector<HTMLButtonElement>("#feature-prev")!;
+  const next = document.querySelector<HTMLButtonElement>("#feature-next")!;
+  function refresh() {
+    prev.disabled = !carousel.canScrollPrev();
+    next.disabled = !carousel.canScrollNext();
+  }
+  prev.onclick = () => carousel.scrollPrev();
+  next.onclick = () => carousel.scrollNext();
+  carousel.on("select", refresh).on("reInit", refresh);
+  refresh();
+</script>

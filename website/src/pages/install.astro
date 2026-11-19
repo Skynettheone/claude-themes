@@ -1,0 +1,38 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { installCommand } from "../lib/model";
+---
+
+<Layout
+  title="Install a Claude theme | Claude Themes"
+  description="Install a theme plugin, choose a terminal palette, and switch or remove a Claude Code theme."
+>
+  <article class="guide">
+    <h1>Install a theme</h1>
+    <p>
+      Choose a palette from <a href="/#archive">the library</a> and copy its
+      install command. For example, to install Nord, run this in your terminal.
+    </p>
+    <code class="command">{installCommand("nord")}</code>
+    <h2>Desktop and mobile</h2>
+    <p>
+      Open a new session to apply the installed theme. In the desktop app, you
+      can also add the <code>Skynettheone/claude-themes</code> marketplace under{" "}
+      <strong>Plugins</strong> next to the prompt box.
+    </p>
+    <h2>Terminal</h2>
+    <p>
+      Start a new Claude Code session and run <code>/theme</code> to select the
+      palette. To add the full terminal collection in one installation, use the
+      terminal themes pack.
+    </p>
+    <code class="command">{installCommand("terminal-themes")}</code>
+    <h2>Switch or remove a theme</h2>
+    <p>
+      On desktop, remove the current theme before installing another. In the
+      terminal, switch palettes in <code>/theme</code>. To remove Nord, run the
+      command below, then open a new session.
+    </p>
+    <code class="command">claude plugin uninstall nord</code>
+  </article>
+</Layout>

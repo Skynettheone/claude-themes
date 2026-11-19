@@ -1,0 +1,31 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { repo } from "../lib/model";
+---
+
+<Layout
+  title="Contribute a theme | Claude Themes"
+  description="Request a palette or contribute a new theme to the Claude Themes open-source library."
+>
+  <article class="guide">
+    <h1>Contribute a theme</h1>
+    <p>
+      Have a palette you want to use in Claude? Open an issue with the upstream
+      theme link, the variants you want, and its license.
+    </p>
+    <p>
+      <a href={repo + "/issues/new"}>Request a theme on GitHub ↗</a>
+    </p>
+    <h2>Add a theme</h2>
+    <p>
+      Follow the repository’s contribution guide to prepare the plugin, its
+      marketplace entry, previews, and credits. The website reads these files
+      when it builds, so a merged theme gets its own page and joins the library.
+    </p>
+    <p>
+      <a href={repo + "/blob/main/CONTRIBUTING.md"}>
+        Read the contribution guide ↗
+      </a>
+    </p>
+  </article>
+</Layout>

@@ -1,0 +1,27 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import Gallery from "../../../components/Gallery.astro";
+import { families } from "../../../lib/catalog";
+import { pageSize } from "../../../lib/model";
+export function getStaticPaths() {
+  return families.flatMap((f) =>
+    Array.from({ length: Math.ceil(f.themes.length / pageSize) }, (_, i) => ({
+      params: { family: f.id, listing: i ? "page/" + (i + 1) : undefined },
+      props: { name: f.name, page: i + 1 },
+    })),
+  );
+}
+const { name, page } = Astro.props;
+---
+
+<Layout
+  title={
+    name + " themes" + (page > 1 ? ", page " + page : "") + " | Claude Themes"
+  }
+  description={`Browse ${name} color themes for Claude Code, page ${page}. Compare previews and find the install command for each palette.`}
+>
+  <nav class="detail-nav">
+    <a href="/families/">← Theme families</a>
+  </nav>
+  <Gallery family={Astro.params.family} page={page} home={false} />
+</Layout>

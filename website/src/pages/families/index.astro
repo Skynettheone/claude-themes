@@ -1,0 +1,23 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { families } from "../../lib/catalog";
+---
+
+<Layout
+  title="Theme families | Claude Themes"
+  description="Browse Claude Code themes by family and compare color variants."
+>
+  <div class="guide">
+    <h1>Theme families</h1>
+    <ul class="family-list">
+      {families.map((f) => (
+        <li>
+          <a href={"/families/" + f.id + "/"}>
+            {f.name}
+            <small>{f.themes.length}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Layout>
