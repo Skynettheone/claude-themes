@@ -2,11 +2,12 @@
 import Layout from "../layouts/Layout.astro";
 import Featured from "../components/Featured.astro";
 import Gallery from "../components/Gallery.astro";
-import { themes } from "../lib/catalog";
+import { families, themes } from "../lib/catalog";
 ---
 
 <Layout
-  title="Claude Themes | Theme library"
+  collection
+  title="Claude Themes | Open-source themes for Claude Code"
   description={`Browse ${themes.length} open-source Claude Code themes. Preview colors for desktop and terminal and install your favorite from GitHub.`}
 >
   <section class="cover">
@@ -15,8 +16,9 @@ import { themes } from "../lib/catalog";
         Claude <em>Themes</em>
       </h1>
       <p class="lead">
-        One of the largest open-source theme libraries for Claude Code. Find
-        your palette for terminal, desktop, or mobile.
+        Explore {themes.length} open-source Claude Code themes across{" "}
+        <a href="/families/">{families.length} families</a>. Find your palette
+        for <a href="/terminal-themes/">terminal</a>, desktop, or mobile.
       </p>
       <div class="actions">
         <a class="action" href="#archive">

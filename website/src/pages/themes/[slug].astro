@@ -17,20 +17,36 @@ export function getStaticPaths() {
 const { theme, revision } = Astro.props;
 const desktop = previewPath(theme);
 const directory = theme.family + "/" + theme.slug;
+const prefix =
+  theme.name +
+  " for Claude Code: the desktop and mobile apps, and the terminal /theme picker. ";
+const paletteNote = theme.description.startsWith(prefix)
+  ? theme.description.slice(prefix.length)
+  : "";
+const description = paletteNote
+  ? `${paletteNote} Preview ${theme.name} on desktop and terminal and copy its Claude Code install command.`
+  : theme.description;
 ---
 
 <Layout
-  title={theme.name + " | Claude Themes"}
-  description={theme.description}
+  title={theme.name + " for Claude Code | Claude Themes"}
+  subject={{
+    name: theme.name,
+    source: repo + "/tree/main/themes/" + directory,
+  }}
+  trail={[
+    {
+      name: theme.familyName + " themes",
+      path: "/families/" + theme.family + "/",
+    },
+    { name: theme.name, path: "/themes/" + theme.slug + "/" },
+  ]}
+  description={description}
   image={"/social/" + theme.slug + ".png"}
 >
   <article class="detail" data-pagefind-body>
-    <nav class="detail-nav" aria-label="Breadcrumb" data-pagefind-ignore>
-      <a href="/#archive">← All themes</a>
-      <a href={repo + "/tree/main/themes/" + directory}>Plugin source ↗</a>
-    </nav>
     <h1 data-pagefind-meta="title">{theme.name}</h1>
-    <p class="theme-description">{theme.description}</p>
+    <p class="theme-description">{paletteNote || theme.description}</p>
     <dl class="theme-facts">
       <div>
         <dt>Family</dt>
@@ -57,7 +73,9 @@ const directory = theme.family + "/" + theme.slug;
           id="preview"
           src={desktop}
           data-desktop={desktop}
-          data-terminal={theme.terminal ? previewPath(theme, "terminal") : undefined}
+          data-terminal={
+            theme.terminal ? previewPath(theme, "terminal") : undefined
+          }
           data-name={theme.name}
           width="960"
           height={theme.mode === "System" ? 1228 : 600}
@@ -67,7 +85,23 @@ const directory = theme.family + "/" + theme.slug;
           <p class="palette-label">Palette</p>
           <Ribbon colors={theme.colors} />
           <small>{theme.colors.join(", ")}</small>
+          {theme.terminal && (
+            <p class="palette-label">
+              Terminal background <code>{theme.colors[0]}</code>, foreground{" "}
+              <code>{theme.colors[1]}</code>, Claude accent{" "}
+              <code>{theme.colors[2]}</code>.
+            </p>
+          )}
         </figcaption>
+        {theme.terminal && (
+          <noscript>
+            <p>
+              <a href={previewPath(theme, "terminal")}>
+                View {theme.name} in the Claude Code terminal
+              </a>
+            </p>
+          </noscript>
+        )}
       </figure>
       <div class="install" data-pagefind-ignore>
         <h2>Install</h2>
@@ -89,6 +123,9 @@ const directory = theme.family + "/" + theme.slug;
         )}
         <p>
           <a href="/install/">Installation guide</a>
+        </p>
+        <p>
+          <a href={repo + "/tree/main/themes/" + directory}>Plugin source ↗</a>
         </p>
         {theme.terminal && (
           <p>

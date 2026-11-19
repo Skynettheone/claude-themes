@@ -929,6 +929,68 @@ main {
 .guide h1 {
   font-size: clamp(36px, 4vw, 52px);
 }
+.breadcrumbs {
+  padding: 10px var(--inset);
+  border-bottom: 1px solid var(--line);
+  color: var(--quiet);
+  font-size: 13px;
+}
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.breadcrumbs li + li::before {
+  content: "/";
+  margin-right: 6px;
+  color: var(--quiet);
+}
+.terminal-guide {
+  max-width: 92ch;
+}
+.terminal-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  border: 1px solid var(--line);
+  margin-block: 14px;
+}
+.terminal-picks figure {
+  padding: 10px;
+  border: 1px solid var(--line);
+}
+.terminal-picks img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+.terminal-picks figcaption {
+  font-size: 13px;
+  color: var(--quiet);
+  margin-top: 3px;
+}
+.terminal-family {
+  border-bottom: 1px solid var(--line);
+  padding-block: 8px;
+}
+.terminal-family summary {
+  cursor: pointer;
+}
+.terminal-family small {
+  color: var(--quiet);
+  margin-left: 5px;
+}
+.terminal-family ul {
+  columns: 2 210px;
+  padding-left: 22px;
+}
+.terminal-family li {
+  break-inside: avoid;
+}
 .guide h2 {
   margin-top: 1em;
 }

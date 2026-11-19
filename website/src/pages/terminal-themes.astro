@@ -1,0 +1,96 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { families, themes } from "../lib/catalog";
+import { installCommand, previewPath, themePath } from "../lib/model";
+
+const groups = families
+  .map((f) => ({ ...f, themes: f.themes.filter((t) => t.terminal) }))
+  .filter((f) => f.themes.length);
+const total = groups.reduce((sum, f) => sum + f.themes.length, 0);
+const picks = [
+  ["nord", "A dark blue-gray background with frost-blue accents."],
+  [
+    "rose-pine-dawn",
+    "A warm, light background with muted rose and violet accents.",
+  ],
+  [
+    "github-dark-colorblind",
+    "Blue additions and orange deletions make diffs easier to distinguish.",
+  ],
+].flatMap(([slug, note]) => {
+  const theme = themes.find((t) => t.slug === slug && t.terminal);
+  return theme ? [{ theme, note }] : [];
+});
+const path = "/terminal-themes/";
+---
+
+<Layout
+  collection
+  title="Claude terminal themes | Claude Themes"
+  description={`Compare ${total} Claude Code terminal themes. Preview dark and light palettes, install one theme or the entire pack, and match your terminal app's colors.`}
+  trail={[{ name: "Terminal themes", path }]}
+>
+  <article class="guide terminal-guide">
+    <h1>Claude terminal themes</h1>
+    <p>
+      Choose from {total} themes for the Claude Code terminal. Each plugin adds
+      a palette to the <code>/theme</code> picker and includes matching colors
+      for your terminal app.
+    </p>
+    <p>
+      <a href="#families">Browse by family</a> or{" "}
+      <a href="#install">install the terminal theme pack</a>.
+    </p>
+    <h2>Compare terminal palettes</h2>
+    <div class="terminal-picks">
+      {picks.map(({ theme, note }) => (
+        <figure>
+          <a href={themePath(theme.slug) + "?preview=terminal"}>
+            <img
+              src={previewPath(theme, "terminal")}
+              width="960"
+              height="560"
+              alt={theme.name + " preview in the Claude Code terminal"}
+            />
+            <strong>{theme.name}</strong>
+          </a>
+          <figcaption>{note}</figcaption>
+        </figure>
+      ))}
+    </div>
+    <h2 id="install">How do I change my Claude Code terminal theme?</h2>
+    <p>
+      Install a theme plugin, run <code>/reload-plugins</code> in Claude Code,
+      then open <code>/theme</code> and select its name. Claude Code remembers
+      your choice for later sessions. For Nord, run this command in your shell.
+    </p>
+    <code class="command">{installCommand("nord")}</code>
+    <p>
+      To make all {total} palettes available in the picker, install the terminal
+      theme pack.
+    </p>
+    <code class="command">{installCommand("terminal-themes")}</code>
+    <h2>Why does my terminal background look different?</h2>
+    <p>
+      Claude Code controls the colors of diffs, status messages, and prompts.
+      Your terminal app sets the window background and default text. Open a
+      theme page and follow <strong>Terminal color schemes</strong> for its
+      Windows Terminal, iTerm2, Ghostty, kitty, Alacritty, or WezTerm file.
+    </p>
+    <h2 id="families">Browse terminal themes by family</h2>
+    {groups.map((group) => (
+      <details class="terminal-family">
+        <summary>
+          {group.name} <small>{group.themes.length}</small>
+        </summary>
+        <ul>
+          {group.themes.map((t) => (
+            <li>
+              <a href={themePath(t.slug) + "?preview=terminal"}>{t.name}</a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </article>
+</Layout>
