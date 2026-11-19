@@ -2,11 +2,16 @@ import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import tailwind from "@tailwindcss/vite";
+import { productionOrigin } from "./site.mjs";
 
-const site =
-  process.env.SITE_URL || process.env.CF_PAGES_URL || "http://localhost:4321";
 export default defineConfig({
-  site,
-  integrations: [react(), sitemap()],
+  site: productionOrigin,
+  integrations: [
+    react(),
+    sitemap({
+      filter: (url) => !/\/404(?:\.html|\/)?$/.test(url),
+      customSitemaps: [productionOrigin + "/theme-images.xml"],
+    }),
+  ],
   vite: { plugins: [tailwind()] },
 });

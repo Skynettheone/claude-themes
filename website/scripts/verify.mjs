@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { productionOrigin } from "../site.mjs";
 
 const read = (path) => readFileSync(join("dist", path), "utf8");
 const catalog = JSON.parse(read("catalog.json"));
@@ -19,6 +20,24 @@ const pages = new Set(["/"]);
 const titles = new Set();
 for (const url of pages) {
   const html = read(url + "index.html");
+  assert.equal(
+    [...html.matchAll(/<h1\b/g)].length,
+    1,
+    "Expected one main heading at " + url,
+  );
+  assert.match(
+    html,
+    /<meta name="description" content="[^"]+"/,
+    "Missing description at " + url,
+  );
+  const branchPreview = Boolean(
+    process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== "main",
+  );
+  assert.equal(
+    html.includes('name="robots" content="noindex"'),
+    branchPreview,
+    "Incorrect indexing policy at " + url,
+  );
   const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
   assert.ok(
     title && !titles.has(title),
@@ -26,6 +45,32 @@ for (const url of pages) {
   );
   titles.add(title);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  assert.equal(
+    canonical,
+    new URL(url, productionOrigin).href,
+    "Incorrect canonical origin at " + url,
+  );
+  const data = html.match(
+    /<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s,
+  )?.[1];
+  assert.ok(data, "Missing structured data at " + url);
+  const graph = JSON.parse(data)["@graph"];
+  assert.ok(
+    graph.some(
+      (node) => node.url === canonical && node["@id"] === canonical + "#page",
+    ),
+    "Missing page identity at " + url,
+  );
+  if (url === "/")
+    assert.ok(
+      graph.some(
+        (node) => node["@type"] === "WebSite" && node.name === "Claude Themes",
+      ),
+    );
+  if (/^\/themes\/[^/]+\/$/.test(url)) {
+    const trail = graph.find((node) => node["@type"] === "BreadcrumbList");
+    assert.equal(trail?.itemListElement.at(-1)?.item, canonical);
+  }
   assert.equal(
     new URL(canonical).pathname,
     url,
@@ -57,7 +102,54 @@ for (const { name, source } of expected) {
   assert.ok(existsSync(join("dist/social", name + ".png")));
 }
 assert.ok(existsSync("dist/pagefind/pagefind.js"));
-assert.ok(existsSync("dist/sitemap-index.xml"));
+const locations = (xml) =>
+  [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1]));
+const sitemapUrls = new Set();
+assert.ok(
+  read("sitemap-index.xml").includes(productionOrigin + "/theme-images.xml"),
+);
+const images = [
+  ...read("theme-images.xml").matchAll(/<image:loc>([^<]+)<\/image:loc>/g),
+].map((match) => match[1]);
+const expectedImages = catalog.flatMap((t) =>
+  (t.terminal ? ["desktop", "terminal"] : ["desktop"]).map(
+    (view) =>
+      productionOrigin +
+      "/previews/" +
+      t.family +
+      "/" +
+      t.slug +
+      "-" +
+      view +
+      ".svg",
+  ),
+);
+assert.deepEqual(new Set(images), new Set(expectedImages));
+for (const sitemap of locations(read("sitemap-index.xml"))) {
+  assert.equal(sitemap.origin, productionOrigin);
+  for (const url of locations(read(sitemap.pathname)))
+    sitemapUrls.add(url.href);
+}
+assert.deepEqual(
+  sitemapUrls,
+  new Set([...pages].map((path) => new URL(path, productionOrigin).href)),
+);
+assert.ok(read("404.html").includes('name="robots" content="noindex"'));
+assert.ok(
+  read("robots.txt").includes(
+    "Sitemap: " + productionOrigin + "/sitemap-index.xml",
+  ),
+);
+assert.ok(read("llms.txt").includes(productionOrigin + "/terminal-themes/"));
+const linkedTerminalSlugs = [
+  ...read("terminal-themes/index.html").matchAll(
+    /href="\/themes\/([^/]+)\/\?preview=terminal"/g,
+  ),
+].map((m) => m[1]);
+assert.deepEqual(
+  new Set(linkedTerminalSlugs),
+  new Set(catalog.filter((t) => t.terminal).map((t) => t.slug)),
+);
 const files = readdirSync("dist", {
   recursive: true,
   withFileTypes: true,

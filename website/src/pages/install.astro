@@ -4,11 +4,11 @@ import { installCommand } from "../lib/model";
 ---
 
 <Layout
-  title="Install a Claude theme | Claude Themes"
+  title="How to install and switch Claude Code themes | Claude Themes"
   description="Install a theme plugin, choose a terminal palette, and switch or remove a Claude Code theme."
 >
   <article class="guide">
-    <h1>Install a theme</h1>
+    <h1>How to install a Claude Code theme</h1>
     <p>
       Choose a palette from <a href="/#archive">the library</a> and copy its
       install command. For example, to install Nord, run this in your terminal.
@@ -24,7 +24,7 @@ import { installCommand } from "../lib/model";
     <p>
       Start a new Claude Code session and run <code>/theme</code> to select the
       palette. To add the full terminal collection in one installation, use the
-      terminal themes pack.
+      <a href="/terminal-themes/">terminal themes pack</a>.
     </p>
     <code class="command">{installCommand("terminal-themes")}</code>
     <h2>Switch or remove a theme</h2>
@@ -34,5 +34,12 @@ import { installCommand } from "../lib/model";
       command below, then open a new session.
     </p>
     <code class="command">claude plugin uninstall nord</code>
+    <h2>Which parts of Claude change color?</h2>
+    <p>
+      Desktop and mobile themes recolor the app interface, including the
+      sidebar, chat, and syntax highlighting. Permission prompts keep their
+      built-in appearance. VS Code and JetBrains use the color theme selected in
+      the editor.
+    </p>
   </article>
 </Layout>

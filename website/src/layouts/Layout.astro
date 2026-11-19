@@ -7,11 +7,58 @@ interface Props {
   title: string;
   description: string;
   image?: string;
+  collection?: boolean;
+  noindex?: boolean;
+  trail?: { name: string; path: string }[];
+  subject?: { name: string; source: string };
 }
-const { title, description, image } = Astro.props;
+const { title, description, image, collection, noindex, trail, subject } =
+  Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const preview =
   process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== "main";
+const home = Astro.site!.href;
+const website = { "@id": home + "#website" };
+const breadcrumbs = trail && [{ name: "Claude Themes", path: "/" }, ...trail];
+const graph = [
+  ...(canonical.pathname === "/"
+    ? [{ "@type": "WebSite", ...website, name: "Claude Themes", url: home }]
+    : []),
+  {
+    "@type": collection ? "CollectionPage" : "WebPage",
+    "@id": canonical.href + "#page",
+    url: canonical.href,
+    name: title,
+    description,
+    inLanguage: "en",
+    isPartOf: website,
+    ...(breadcrumbs && {
+      breadcrumb: { "@id": canonical.href + "#breadcrumbs" },
+    }),
+    ...(subject && {
+      mainEntity: {
+        "@type": "SoftwareSourceCode",
+        name: subject.name,
+        codeRepository: repo,
+        url: subject.source,
+      },
+    }),
+  },
+  ...(breadcrumbs
+    ? [
+        {
+          "@type": "BreadcrumbList",
+          "@id": canonical.href + "#breadcrumbs",
+          itemListElement: breadcrumbs.map(({ name, path }, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name,
+            item: new URL(path, home).href,
+          })),
+        },
+      ]
+    : []),
+];
 ---
 
 <!doctype html>
@@ -21,8 +68,21 @@ const preview =
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    {preview && <meta name="robots" content="noindex" />}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <meta
+      name="robots"
+      content={preview || noindex ? "noindex" : "max-image-preview:large"}
+    />
+    {!noindex && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": graph,
+        }).replace(/</g, "\\u003c")}
+      />
+    )}
+    <meta property="og:site_name" content="Claude Themes" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -33,6 +93,8 @@ const preview =
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap"
@@ -79,12 +141,28 @@ const preview =
       </div>
     </header>
     <main id="top">
+      {breadcrumbs && (
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            {breadcrumbs.map((crumb, i) => (
+              <li>
+                {i === breadcrumbs.length - 1 ? (
+                  <span aria-current="page">{crumb.name}</span>
+                ) : (
+                  <a href={crumb.path}>{crumb.name}</a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
       <slot />
     </main>
     <footer>
       <span>Claude Themes</span>
       <nav class="links" aria-label="Project resources">
         <a href="/families/">Families</a>
+        <a href="/terminal-themes/">Terminal themes</a>
         <a href="/install/">Install</a>
         <a href={repo + "/blob/main/THIRD_PARTY_NOTICES.md"}>Credits</a>
         <a href="/contribute/">Contribute</a>

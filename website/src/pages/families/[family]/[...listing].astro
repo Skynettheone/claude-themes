@@ -7,18 +7,36 @@ export function getStaticPaths() {
   return families.flatMap((f) =>
     Array.from({ length: Math.ceil(f.themes.length / pageSize) }, (_, i) => ({
       params: { family: f.id, listing: i ? "page/" + (i + 1) : undefined },
-      props: { name: f.name, page: i + 1 },
+      props: {
+        name: f.name,
+        page: i + 1,
+        count: f.themes.length,
+        examples: f.themes
+          .slice(i * pageSize, (i + 1) * pageSize)
+          .slice(0, 3)
+          .map((t) => t.name),
+      },
     })),
   );
 }
-const { name, page } = Astro.props;
+const { name, page, count, examples } = Astro.props;
+const intro =
+  page === 1
+    ? `${count} ${count === 1 ? "palette" : "palettes"} in the ${name} family for Claude Code.`
+    : `More ${name} palettes for Claude Code, page ${page}.`;
 ---
 
 <Layout
   title={
     name + " themes" + (page > 1 ? ", page " + page : "") + " | Claude Themes"
   }
-  description={`Browse ${name} color themes for Claude Code, page ${page}. Compare previews and find the install command for each palette.`}
+  collection
+  description={
+    intro +
+    " Preview " +
+    new Intl.ListFormat("en").format(examples) +
+    " and get installation commands."
+  }
 >
   <nav class="detail-nav">
     <a href="/families/">← Theme families</a>
