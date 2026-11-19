@@ -35,8 +35,9 @@ claude plugin install terminal-themes --marketplace Skynettheone/claude-themes
 ## About
 
 **Claude Themes** is an open-source collection of **Claude Code themes**:
-<!-- count -->908<!-- /count --> color themes for the **Claude Code terminal**, the
-**Claude desktop app** and the **Claude mobile apps**, including Catppuccin, Tokyo Night,
+<!-- count -->908<!-- /count --> color themes in <!-- families-count -->48<!-- /families-count --> families
+for the **Claude Code terminal**, the **Claude desktop app** and the **Claude mobile apps**,
+including Catppuccin, Tokyo Night,
 Dracula, One Dark Pro, GitHub, Kanagawa, Poimandres, Gruvbox, Nord, Rosé Pine, Vesper and
 hundreds of base16 and base24 palettes from Tinted Theming and hundreds more popular VS Code
 themes from Open VSX. Each theme is a small
@@ -118,58 +119,61 @@ free under the MIT license.
 ## Browse the library
 
 <!-- library:start -->
+**908 themes in 48 families**: 665 dark, 242 light and 1 that follows your system, with 907 terminal themes and matching colors for six terminal apps. 129 come from official VS Code theme packages, 337 from Tinted Theming and 442 from popular VS Code themes on Open VSX.
+
 Themes are grouped into families. Open a family's theme to see it in the app and copy its install command.
 
 | Family | Themes | Dark | Light | Follows system |
 | --- | :---: | :---: | :---: | :---: |
 | [GitHub](#github) | 10 | 5 | 4 | 1 |
-| [Catppuccin](#catppuccin) | 4 | 3 | 1 |  |
-| [Tokyo Night](#tokyo-night) | 3 | 2 | 1 |  |
-| [Dracula](#dracula) | 2 | 2 | 0 |  |
-| [One Dark Pro](#one-dark-pro) | 5 | 5 | 0 |  |
-| [Atom One](#atom-one) | 2 | 1 | 1 |  |
-| [Ayu](#ayu) | 3 | 2 | 1 |  |
-| [Night Owl](#night-owl) | 2 | 1 | 1 |  |
-| [Winter is Coming](#winter-is-coming) | 3 | 2 | 1 |  |
-| [SynthWave '84](#synthwave-84) | 1 | 1 | 0 |  |
-| [Shades of Purple](#shades-of-purple) | 2 | 2 | 0 |  |
-| [Cobalt2](#cobalt2) | 1 | 1 | 0 |  |
-| [Nord](#nord) | 1 | 1 | 0 |  |
-| [Gruvbox](#gruvbox) | 6 | 3 | 3 |  |
-| [Rosé Pine](#rosé-pine) | 3 | 2 | 1 |  |
-| [Everforest](#everforest) | 2 | 1 | 1 |  |
-| [Noctis](#noctis) | 11 | 8 | 3 |  |
-| [Vitesse](#vitesse) | 5 | 3 | 2 |  |
-| [Palenight](#palenight) | 2 | 2 | 0 |  |
-| [One Monokai](#one-monokai) | 1 | 1 | 0 |  |
-| [Andromeda](#andromeda) | 1 | 1 | 0 |  |
-| [Houston](#houston) | 1 | 1 | 0 |  |
-| [Darcula](#darcula) | 1 | 1 | 0 |  |
-| [Min](#min) | 2 | 1 | 1 |  |
-| [VS Code](#vs-code) | 13 | 8 | 5 |  |
-| [Kanagawa](#kanagawa) | 1 | 1 | 0 |  |
-| [Poimandres](#poimandres) | 2 | 2 | 0 |  |
-| [Sonokai](#sonokai) | 6 | 6 | 0 |  |
-| [Gruvbox Material](#gruvbox-material) | 2 | 1 | 1 |  |
-| [Slack](#slack) | 6 | 2 | 4 |  |
-| [Cobalt Next](#cobalt-next) | 3 | 3 | 0 |  |
-| [macOS Modern](#macos-modern) | 3 | 2 | 1 |  |
-| [Aura](#aura) | 2 | 2 | 0 |  |
-| [Horizon](#horizon) | 2 | 1 | 1 |  |
-| [Moonlight](#moonlight) | 2 | 2 | 0 |  |
-| [Vue Theme](#vue-theme) | 2 | 2 | 0 |  |
-| [LaserWave](#laserwave) | 2 | 2 | 0 |  |
-| [Monokai Night](#monokai-night) | 1 | 1 | 0 |  |
-| [Vesper](#vesper) | 1 | 1 | 0 |  |
-| [Dracula At Night](#dracula-at-night) | 1 | 1 | 0 |  |
-| [Atom Material](#atom-material) | 1 | 1 | 0 |  |
-| [Halcyon](#halcyon) | 1 | 1 | 0 |  |
-| [fairyfloss](#fairyfloss) | 1 | 1 | 0 |  |
-| [Plastic](#plastic) | 1 | 1 | 0 |  |
-| [Radical](#radical) | 1 | 1 | 0 |  |
-| [Omni](#omni) | 1 | 1 | 0 |  |
-| [Tinted Theming](#tinted-theming) | 337 | 240 | 97 |  |
-| [More VS Code themes](#more-vs-code-themes) | 442 | 330 | 112 |  |
+| [Catppuccin](#catppuccin) | 4 | 3 | 1 | 0 |
+| [Tokyo Night](#tokyo-night) | 3 | 2 | 1 | 0 |
+| [Dracula](#dracula) | 2 | 2 | 0 | 0 |
+| [One Dark Pro](#one-dark-pro) | 5 | 5 | 0 | 0 |
+| [Atom One](#atom-one) | 2 | 1 | 1 | 0 |
+| [Ayu](#ayu) | 3 | 2 | 1 | 0 |
+| [Night Owl](#night-owl) | 2 | 1 | 1 | 0 |
+| [Winter is Coming](#winter-is-coming) | 3 | 2 | 1 | 0 |
+| [SynthWave '84](#synthwave-84) | 1 | 1 | 0 | 0 |
+| [Shades of Purple](#shades-of-purple) | 2 | 2 | 0 | 0 |
+| [Cobalt2](#cobalt2) | 1 | 1 | 0 | 0 |
+| [Nord](#nord) | 1 | 1 | 0 | 0 |
+| [Gruvbox](#gruvbox) | 6 | 3 | 3 | 0 |
+| [Rosé Pine](#rosé-pine) | 3 | 2 | 1 | 0 |
+| [Everforest](#everforest) | 2 | 1 | 1 | 0 |
+| [Noctis](#noctis) | 11 | 8 | 3 | 0 |
+| [Vitesse](#vitesse) | 5 | 3 | 2 | 0 |
+| [Palenight](#palenight) | 2 | 2 | 0 | 0 |
+| [One Monokai](#one-monokai) | 1 | 1 | 0 | 0 |
+| [Andromeda](#andromeda) | 1 | 1 | 0 | 0 |
+| [Houston](#houston) | 1 | 1 | 0 | 0 |
+| [Darcula](#darcula) | 1 | 1 | 0 | 0 |
+| [Min](#min) | 2 | 1 | 1 | 0 |
+| [VS Code](#vs-code) | 13 | 8 | 5 | 0 |
+| [Kanagawa](#kanagawa) | 1 | 1 | 0 | 0 |
+| [Poimandres](#poimandres) | 2 | 2 | 0 | 0 |
+| [Sonokai](#sonokai) | 6 | 6 | 0 | 0 |
+| [Gruvbox Material](#gruvbox-material) | 2 | 1 | 1 | 0 |
+| [Slack](#slack) | 6 | 2 | 4 | 0 |
+| [Cobalt Next](#cobalt-next) | 3 | 3 | 0 | 0 |
+| [macOS Modern](#macos-modern) | 3 | 2 | 1 | 0 |
+| [Aura](#aura) | 2 | 2 | 0 | 0 |
+| [Horizon](#horizon) | 2 | 1 | 1 | 0 |
+| [Moonlight](#moonlight) | 2 | 2 | 0 | 0 |
+| [Vue Theme](#vue-theme) | 2 | 2 | 0 | 0 |
+| [LaserWave](#laserwave) | 2 | 2 | 0 | 0 |
+| [Monokai Night](#monokai-night) | 1 | 1 | 0 | 0 |
+| [Vesper](#vesper) | 1 | 1 | 0 | 0 |
+| [Dracula At Night](#dracula-at-night) | 1 | 1 | 0 | 0 |
+| [Atom Material](#atom-material) | 1 | 1 | 0 | 0 |
+| [Halcyon](#halcyon) | 1 | 1 | 0 | 0 |
+| [fairyfloss](#fairyfloss) | 1 | 1 | 0 | 0 |
+| [Plastic](#plastic) | 1 | 1 | 0 | 0 |
+| [Radical](#radical) | 1 | 1 | 0 | 0 |
+| [Omni](#omni) | 1 | 1 | 0 | 0 |
+| [Tinted Theming](#tinted-theming) | 337 | 240 | 97 | 0 |
+| [More VS Code themes](#more-vs-code-themes) | 442 | 330 | 112 | 0 |
+| **Total** | **908** | **665** | **242** | **1** |
 
 ### GitHub
 
@@ -4071,7 +4075,7 @@ session starts: it reads nothing, sends nothing and needs no account.
 
 ## Add a theme
 
-The library grows one family at a time. To ask for a theme, open an issue with its VS Code
+The library keeps growing from official theme packages and shared palettes. To ask for a theme, open an issue with its VS Code
 Marketplace or Open VSX link. [CONTRIBUTING.md](CONTRIBUTING.md) explains which themes can
 be added and how each one is made.
 
