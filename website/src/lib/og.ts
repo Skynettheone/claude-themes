@@ -1,5 +1,6 @@
-// Open Graph images: 1200×630 cards drawn as SVG and rendered with sharp. The text uses the
-// build machine's sans-serif and serif fonts, as the preview SVGs already do.
+// Open Graph images: 1200×630 cards drawn as SVG and rendered with sharp. Text is set in Arial,
+// which Linux build machines draw with the metric-compatible Liberation Sans, so the widths
+// below wrap each line the same way on every machine.
 import sharp, { type OverlayOptions } from "sharp";
 import { join } from "node:path";
 import { groupOf, root } from "@/lib/catalog";
@@ -9,7 +10,7 @@ import { previewPath, type Theme } from "@/lib/model";
 export const ogWidth = 1200;
 export const ogHeight = 630;
 
-const sans = "DM Sans, Inter, Segoe UI, Helvetica, Arial, sans-serif";
+const sans = "Arial, Liberation Sans, Helvetica, sans-serif";
 const serif = "Lora, Georgia, Times New Roman, serif";
 const brand = {
   background: "#24221f",
@@ -23,27 +24,238 @@ const escape = (text: string) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-/** Breaks text into lines that fit `width`, estimating glyph width from the font size.
- * The estimate is generous because the build machine's fonts may run wider than ours. */
-function wrap(text: string, size: number, width: number, bold = false) {
-  const perLine = Math.floor(width / (size * (bold ? 0.62 : 0.56)));
+// Advance widths of Arial's printable ASCII, from space to "~", in thousandths of an em.
+const digits = Array(10).fill(556);
+const regular = [
+  278,
+  278,
+  355,
+  556,
+  556,
+  889,
+  667,
+  191,
+  333,
+  333,
+  389,
+  584,
+  278,
+  333,
+  278,
+  278,
+  ...digits,
+  278,
+  278,
+  584,
+  584,
+  584,
+  556,
+  1015,
+  667,
+  667,
+  722,
+  722,
+  667,
+  611,
+  778,
+  722,
+  278,
+  500,
+  667,
+  556,
+  833,
+  722,
+  778,
+  667,
+  778,
+  722,
+  667,
+  611,
+  722,
+  667,
+  944,
+  667,
+  667,
+  611,
+  278,
+  278,
+  278,
+  469,
+  556,
+  333,
+  556,
+  556,
+  500,
+  556,
+  556,
+  278,
+  556,
+  556,
+  222,
+  222,
+  500,
+  222,
+  833,
+  556,
+  556,
+  556,
+  556,
+  333,
+  500,
+  278,
+  556,
+  500,
+  722,
+  500,
+  500,
+  500,
+  334,
+  260,
+  334,
+  584,
+];
+const bold = [
+  278,
+  333,
+  474,
+  556,
+  556,
+  889,
+  722,
+  238,
+  333,
+  333,
+  389,
+  584,
+  278,
+  333,
+  278,
+  278,
+  ...digits,
+  333,
+  333,
+  584,
+  584,
+  584,
+  611,
+  975,
+  722,
+  722,
+  722,
+  722,
+  667,
+  611,
+  778,
+  722,
+  278,
+  556,
+  722,
+  611,
+  833,
+  722,
+  778,
+  667,
+  778,
+  722,
+  667,
+  611,
+  722,
+  667,
+  944,
+  667,
+  667,
+  611,
+  333,
+  278,
+  333,
+  584,
+  556,
+  333,
+  556,
+  611,
+  556,
+  611,
+  556,
+  333,
+  611,
+  611,
+  278,
+  278,
+  556,
+  278,
+  889,
+  611,
+  611,
+  611,
+  611,
+  389,
+  556,
+  333,
+  611,
+  556,
+  778,
+  556,
+  556,
+  500,
+  389,
+  280,
+  389,
+  584,
+];
+const wide: Record<string, number> = { "…": 1000, "—": 1000, "·": 278 };
+
+/** The width of `text` in pixels at `size`. Letters outside ASCII count as a lowercase "e". */
+function measure(text: string, size: number, isBold = false) {
+  const table = isBold ? bold : regular;
+  let units = 0;
+  for (const c of text) {
+    const code = c.charCodeAt(0);
+    units += wide[c] ?? (code >= 32 && code <= 126 ? table[code - 32] : 556);
+  }
+  return (units / 1000) * size;
+}
+
+/** Breaks text into lines no wider than `width`, keeping a small margin for rounding. */
+function wrap(text: string, size: number, width: number, isBold = false) {
+  const room = width * 0.97;
   const lines: string[] = [];
   for (const word of text.split(" ")) {
     const last = lines.at(-1);
-    if (last !== undefined && (last + " " + word).length <= perLine)
+    if (last !== undefined && measure(last + " " + word, size, isBold) <= room)
       lines[lines.length - 1] = last + " " + word;
     else lines.push(word);
   }
-  return { lines, fits: lines.every((line) => line.length <= perLine) };
+  return {
+    lines,
+    fits: lines.every((line) => measure(line, size, isBold) <= room),
+  };
 }
 
-/** The largest title size, from 68px down, that fits the width in `maxLines` lines. */
-function fitTitle(text: string, width: number, maxLines = 3) {
-  for (const size of [68, 60, 52, 46, 40, 34]) {
-    const { lines, fits } = wrap(text, size, width, true);
-    if (fits && lines.length <= maxLines) return { size, lines };
-  }
-  return { size: 30, lines: wrap(text, 30, width, true).lines.slice(0, 4) };
+/** Cuts `lines` to `count`, ending the last one with an ellipsis that fits. */
+function clip(lines: string[], count: number, size: number, width: number) {
+  if (lines.length <= count) return lines;
+  const kept = lines.slice(0, count);
+  let last = kept[count - 1].split(" ");
+  while (last.length > 1 && measure(last.join(" ") + "…", size) > width * 0.97)
+    last = last.slice(0, -1);
+  kept[count - 1] = last.join(" ").replace(/[,;:]$/, "") + "…";
+  return kept;
+}
+
+/** The title's size and lines: two lines in the largest size that fits, then three. */
+function fitTitle(text: string, width: number) {
+  for (const [sizes, maxLines] of [
+    [[68, 60, 54, 48, 44], 2],
+    [[54, 48, 42, 36], 3],
+  ] as const)
+    for (const size of sizes) {
+      const { lines, fits } = wrap(text, size, width, true);
+      if (fits && lines.length <= maxLines) return { size, lines };
+    }
+  return {
+    size: 32,
+    lines: clip(wrap(text, 32, width, true).lines, 3, 32, width),
+  };
 }
 
 interface Card {
@@ -104,13 +316,26 @@ export async function renderCard(card: Card) {
   const left = 72;
   const side = card.preview || card.tiles ? 456 : ogWidth - left * 2;
   const title = fitTitle(card.title, side);
-  // Three subtitle lines fit when no swatch row sits below them.
-  const subtitle = card.subtitle
-    .flatMap((text) => wrap(text, 26, side).lines)
-    .slice(0, card.colors || card.row ? 2 : 3);
   const titleTop = 150 + title.size * 0.82;
   const subtitleTop =
     titleTop + (title.lines.length - 1) * title.size * 1.1 + 52;
+  // Text stops above the wordmark: by y 505 alone, or by y 436 when a swatch row follows.
+  const hasRow = Boolean(card.colors?.length || card.row?.length);
+  const room = Math.max(
+    1,
+    Math.min(3, Math.floor(((hasRow ? 436 : 505) - subtitleTop) / 34) + 1),
+  );
+  // Several subtitle entries get one line each; a single entry wraps.
+  const subtitle = clip(
+    card.subtitle.length > 1
+      ? card.subtitle.map(
+          (text) => clip(wrap(text, 26, side).lines, 1, 26, side)[0],
+        )
+      : wrap(card.subtitle[0], 26, side).lines,
+    room,
+    26,
+    side,
+  );
   const swatchTop = subtitleTop + (subtitle.length - 1) * 34 + 40;
   const parts = [
     `<rect width="${ogWidth}" height="${ogHeight}" fill="${background}"/>`,
@@ -191,10 +416,10 @@ export const themeCard = (theme: Theme) =>
     eyebrow: "Claude Code theme",
     title: theme.name,
     subtitle: [
-      (theme.family === "community" ? groupOf(theme).name : theme.familyName) +
+      theme.family === "community" ? groupOf(theme).name : theme.familyName,
+      appearance[theme.mode] +
         "  ·  " +
-        appearance[theme.mode],
-      theme.terminal ? "Desktop app and terminal" : "Desktop app",
+        (theme.terminal ? "Desktop app and terminal" : "Desktop app"),
     ],
     colors: theme.colors,
     preview: previewPath(theme),

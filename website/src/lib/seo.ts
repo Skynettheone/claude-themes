@@ -224,15 +224,13 @@ export const socialPages: Record<
   home: {
     eyebrow: "Open-source theme library",
     title: `${themes.length} Claude Code themes`,
-    subtitle:
-      "Catppuccin, Dracula, Tokyo Night, Nord and hundreds more for the Claude desktop app and terminal",
+    subtitle: "Catppuccin, Dracula, Tokyo Night, Nord and hundreds more",
     tiles: sampler(themes),
   },
   "terminal-themes": {
     eyebrow: "Claude Code terminal themes",
     title: `${terminalCount} terminal themes for Claude Code`,
-    subtitle:
-      "Palettes for the /theme picker, with matching colors for your terminal app",
+    subtitle: "Palettes for /theme, with matching terminal app colors",
     preview: find("nord"),
     terminal: true,
   },
@@ -265,8 +263,7 @@ export const socialPages: Record<
   guide: {
     eyebrow: "Guide",
     title: "How to change your Claude Code theme",
-    subtitle:
-      "Built-in themes, custom themes and theme plugins, in the terminal and the desktop app",
+    subtitle: "Built-in, custom and plugin themes for the terminal and desktop",
     preview: find("tokyo-night"),
     terminal: true,
   },
@@ -295,7 +292,7 @@ export const socialPages: Record<
       {
         eyebrow: palette.themes.length + " Claude Code themes",
         title: `${palette.name} themes for Claude Code`,
-        subtitle: `Every ${palette.name} palette in the library, for the desktop app and terminal`,
+        subtitle: `Every ${palette.name} palette, for the desktop app and terminal`,
         tiles: palette.themes,
       },
     ]),
