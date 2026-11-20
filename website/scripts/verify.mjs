@@ -204,6 +204,7 @@ assert.deepEqual(
   "The custom domain must match the production origin",
 );
 assert.equal(wrangler.workers_dev, false, "Serve production on one host only");
+assert.ok(wrangler.previews, "Pull request preview builds need a previews block");
 assert.match(
   read("_headers"),
   /^\/_astro\/\*\r?\n\s+Cache-Control: public, max-age=31536000, immutable/m,
