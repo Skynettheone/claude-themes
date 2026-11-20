@@ -1,6 +1,4 @@
 ---
-import Pause from "@lucide/astro/icons/pause";
-import Play from "@lucide/astro/icons/play";
 import Layout from "@/layouts/Layout.astro";
 import CommandBlock from "@/components/site/CommandBlock.astro";
 import DocsLinks from "@/components/site/DocsLinks.astro";
@@ -163,15 +161,6 @@ const questions: Question[] = [
                     loading="lazy"
                     decoding="async"
                   />
-                  <button
-                    type="button"
-                    class="scene-play"
-                    aria-pressed="false"
-                    aria-label={"Play the " + scene.title + " animation"}
-                  >
-                    <Play class="icon-play" aria-hidden="true" />
-                    <Pause class="icon-pause" aria-hidden="true" />
-                  </button>
                 </div>
                 <div class="scene-text">
                   <strong>{scene.title}</strong>
@@ -185,7 +174,7 @@ const questions: Question[] = [
         </div>
       ))}
       <p class="prose-note">
-        Hover over a scene, or press its play button, to see it move. The
+        Hover over a scene, or tap it on a touch screen, to see it move. The
         previews are the plugin's own scenes, rendered unchanged from its{" "}
         <a href={source}>source</a> by Anthropic under the{" "}
         <a href="/theme-examples/LICENSE.txt">Apache License 2.0</a>. In the
@@ -257,16 +246,14 @@ const questions: Question[] = [
 </Layout>
 
 <script>
-  // Stills by default; one scene animates at a time, while hovered or after pressing play.
-  // Twenty animated SVGs at once made the page lag.
+  // Stills by default. A scene animates while the pointer is over it, or after a tap on a
+  // touch screen, and only one scene moves at a time: twenty at once made the page lag.
   const cards = [...document.querySelectorAll<HTMLElement>(".scene-card")];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
   let playing: HTMLElement | undefined;
   function set(card: HTMLElement, on: boolean) {
     const image = card.querySelector("img")!;
-    const button = card.querySelector("button")!;
     image.src = (on ? image.dataset.animated : image.dataset.still)!;
-    button.setAttribute("aria-pressed", String(on));
     card.toggleAttribute("data-playing", on);
     if (on) {
       if (playing && playing !== card) set(playing, false);
@@ -274,15 +261,17 @@ const questions: Question[] = [
     } else if (playing === card) playing = undefined;
   }
   for (const card of cards) {
-    const button = card.querySelector("button")!;
-    button.addEventListener("click", () =>
-      set(card, !card.hasAttribute("data-playing")),
-    );
+    const media = card.querySelector<HTMLElement>(".scene-media")!;
     card.addEventListener("pointerenter", (event) => {
       if (event.pointerType === "mouse" && !reduce.matches) set(card, true);
     });
     card.addEventListener("pointerleave", (event) => {
       if (event.pointerType === "mouse") set(card, false);
+    });
+    // Touch screens have no hover, so a tap on the image starts or stops it.
+    media.addEventListener("pointerup", (event) => {
+      if (event.pointerType !== "mouse")
+        set(card, !card.hasAttribute("data-playing"));
     });
   }
 </script>
@@ -324,35 +313,6 @@ const questions: Question[] = [
     aspect-ratio: 16 / 10;
     object-fit: cover;
     background: var(--muted);
-  }
-  .scene-play {
-    position: absolute;
-    right: 0.6rem;
-    bottom: 0.6rem;
-    display: grid;
-    place-items: center;
-    width: 2.25rem;
-    height: 2.25rem;
-    border: 1px solid color-mix(in srgb, #fff 35%, transparent);
-    border-radius: 999px;
-    background: color-mix(in srgb, #000 55%, transparent);
-    color: #fff;
-    cursor: pointer;
-  }
-  .scene-play:focus-visible {
-    outline: 2px solid var(--ring);
-    outline-offset: 2px;
-  }
-  .scene-play svg {
-    width: 1rem;
-    height: 1rem;
-  }
-  .scene-card .icon-pause,
-  .scene-card[data-playing] .icon-play {
-    display: none;
-  }
-  .scene-card[data-playing] .icon-pause {
-    display: block;
   }
   .scene-text {
     display: grid;
