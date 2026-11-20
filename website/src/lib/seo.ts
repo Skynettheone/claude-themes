@@ -219,6 +219,7 @@ export const socialPages: Record<
     tiles?: Theme[];
     preview?: Theme;
     terminal?: boolean;
+    image?: string;
   }
 > = {
   home: {
@@ -272,6 +273,7 @@ export const socialPages: Record<
     title: "The theme-examples plugin for Claude Code",
     subtitle:
       "Twenty animated backdrops behind the chat in the Claude desktop app",
+    image: "/website/public/theme-examples/honu-lagoon.svg",
   },
   families: {
     eyebrow: "Theme families",
