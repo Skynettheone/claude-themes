@@ -1,12 +1,12 @@
 {
   "name": "the-best-theme",
   "version": "0.7.0",
-  "description": "The Best Theme for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From The Best Theme (theo-coder.the-best-theme).",
+  "description": "The Best Theme for Claude Code: the desktop app and the terminal /theme picker. From The Best Theme (theo-coder.the-best-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/the-best-theme/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

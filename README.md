@@ -1,11 +1,12 @@
 <h1 align="center">Claude Themes</h1>
-<p align="center"><b>Claude Code themes for the terminal, the desktop app and mobile.</b><br><!-- count -->908<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark, each installed with one command.</p>
+<p align="center"><b>Claude Code themes for the terminal and the Claude desktop app.</b><br><!-- count -->908<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark, each installed with one command.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/version-0.7.0-blue" alt="Version 0.7.0">
   <img src="https://img.shields.io/badge/themes-908-238636" alt="908 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>
+<p align="center"><b><a href="https://claude-themes.skynettheone.me">Browse every theme with previews at claude-themes.skynettheone.me</a></b></p>
 <p align="center"><a href="#browse-the-library">Browse</a> · <a href="#install-a-theme">Install</a> · <a href="#use-in-the-terminal">Terminal</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="CONTRIBUTING.md">Add a theme</a></p>
 
 <p align="center">
@@ -36,14 +37,14 @@ claude plugin install terminal-themes --marketplace Skynettheone/claude-themes
 
 **Claude Themes** is an open-source collection of **Claude Code themes**:
 <!-- count -->908<!-- /count --> color themes in <!-- families-count -->48<!-- /families-count --> families
-for the **Claude Code terminal**, the **Claude desktop app** and the **Claude mobile apps**,
+for the **Claude Code terminal** and the **Claude desktop app**,
 including Catppuccin, Tokyo Night,
 Dracula, One Dark Pro, GitHub, Kanagawa, Poimandres, Gruvbox, Nord, Rosé Pine, Vesper and
 hundreds of base16 and base24 palettes from Tinted Theming and hundreds more popular VS Code
 themes from Open VSX. Each theme is a small
 **Claude Code plugin** that works in both places:
 
-- **Desktop and mobile:** it recolors the whole app, including the sidebar, chat, menus,
+- **Desktop app:** it recolors the whole app, including the sidebar, chat, menus,
   text, accent and status colors, git badges and **code syntax highlighting**. Dark themes
   are layered the way VS Code draws them, with darker chrome around the chat.
 - **Terminal:** it adds the theme to Claude Code's `/theme` picker, coloring the accent,
@@ -203,7 +204,7 @@ GitHub Light Default by day and GitHub Dark Default by night, following your sys
   <img src="previews/github/github-auto-desktop.svg" alt="GitHub Auto Claude Code theme in the Claude desktop app" width="880">
 </p>
 
-Works in the Claude desktop and mobile apps.
+Works in the Claude desktop app.
 
 ```bash
 claude plugin install github-auto --marketplace Skynettheone/claude-themes
@@ -3946,7 +3947,6 @@ claude plugin update <theme>
 | Surface | Themes |
 | --- | --- |
 | Claude desktop app | Yes |
-| Claude mobile apps | Yes |
 | Claude Code in a terminal | Yes, in the `/theme` picker, with matching terminal app colors |
 | Editor extensions (VS Code, JetBrains) | No, the editor keeps its own colors |
 

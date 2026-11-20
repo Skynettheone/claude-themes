@@ -1,12 +1,12 @@
 {
   "name": "geode-amethyst",
   "version": "0.7.0",
-  "description": "Geode Amethyst for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Geode Amethyst (tettetrouse0t.geode-amethyst-theme).",
+  "description": "Geode Amethyst for Claude Code: the desktop app and the terminal /theme picker. From Geode Amethyst (tettetrouse0t.geode-amethyst-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/geode-amethyst/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

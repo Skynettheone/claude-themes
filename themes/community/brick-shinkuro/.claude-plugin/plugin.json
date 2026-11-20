@@ -1,12 +1,12 @@
 {
   "name": "brick-shinkuro",
   "version": "0.7.0",
-  "description": "Brick Shinkuro for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Brick Shinkuro (Hachidaime.brick-shinkuro).",
+  "description": "Brick Shinkuro for Claude Code: the desktop app and the terminal /theme picker. From Brick Shinkuro (Hachidaime.brick-shinkuro).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/brick-shinkuro/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

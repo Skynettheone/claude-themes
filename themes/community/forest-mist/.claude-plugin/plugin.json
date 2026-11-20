@@ -1,12 +1,12 @@
 {
   "name": "forest-mist",
   "version": "0.7.0",
-  "description": "Forest Mist for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Forest Mist Theme (TheMistProject.theme-forest-mist).",
+  "description": "Forest Mist for Claude Code: the desktop app and the terminal /theme picker. From Forest Mist Theme (TheMistProject.theme-forest-mist).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/forest-mist/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

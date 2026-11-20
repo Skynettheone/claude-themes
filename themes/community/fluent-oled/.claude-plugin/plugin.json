@@ -1,12 +1,12 @@
 {
   "name": "fluent-oled",
   "version": "0.7.0",
-  "description": "Fluent Oled for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Fluent OLED (fermeridamagni.fluent-oled).",
+  "description": "Fluent Oled for Claude Code: the desktop app and the terminal /theme picker. From Fluent OLED (fermeridamagni.fluent-oled).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/fluent-oled/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

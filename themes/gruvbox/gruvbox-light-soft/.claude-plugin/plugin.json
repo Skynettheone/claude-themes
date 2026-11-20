@@ -1,12 +1,12 @@
 {
   "name": "gruvbox-light-soft",
   "version": "0.7.0",
-  "description": "Gruvbox Light Soft for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Light Gruvbox with a softer, darker base.",
+  "description": "Gruvbox Light Soft for Claude Code: the desktop app and the terminal /theme picker. Light Gruvbox with a softer, darker base.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/gruvbox-light-soft/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

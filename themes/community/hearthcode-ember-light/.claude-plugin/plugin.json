@@ -1,12 +1,12 @@
 {
   "name": "hearthcode-ember-light",
   "version": "0.7.0",
-  "description": "HearthCode Ember Light for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From HearthCode Theme (hearth-code.hearth-theme).",
+  "description": "HearthCode Ember Light for Claude Code: the desktop app and the terminal /theme picker. From HearthCode Theme (hearth-code.hearth-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/hearthcode-ember-light/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

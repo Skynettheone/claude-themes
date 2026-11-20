@@ -1,12 +1,12 @@
 {
   "name": "paper",
   "version": "0.7.0",
-  "description": "Paper for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Paper (a5hk.paper).",
+  "description": "Paper for Claude Code: the desktop app and the terminal /theme picker. From Paper (a5hk.paper).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/paper/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

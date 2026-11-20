@@ -1,12 +1,12 @@
 {
   "name": "slack-aubergine-dark",
   "version": "0.7.0",
-  "description": "Slack Aubergine Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Slack's classic aubergine, dark.",
+  "description": "Slack Aubergine Dark for Claude Code: the desktop app and the terminal /theme picker. Slack's classic aubergine, dark.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/slack-aubergine-dark/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

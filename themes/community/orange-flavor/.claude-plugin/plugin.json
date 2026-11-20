@@ -1,12 +1,12 @@
 {
   "name": "orange-flavor",
   "version": "0.7.0",
-  "description": "Orange Flavor for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Orange Flavor Theme (enBonnet.orange-flavor-theme).",
+  "description": "Orange Flavor for Claude Code: the desktop app and the terminal /theme picker. From Orange Flavor Theme (enBonnet.orange-flavor-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/orange-flavor/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

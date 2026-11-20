@@ -1,12 +1,12 @@
 {
   "name": "runic-minimal",
   "version": "0.7.0",
-  "description": "Runic Minimal for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Runic Theme (pyxel.runic-theme).",
+  "description": "Runic Minimal for Claude Code: the desktop app and the terminal /theme picker. From Runic Theme (pyxel.runic-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/runic-minimal/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

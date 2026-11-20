@@ -1,12 +1,12 @@
 {
   "name": "poimandres-storm",
   "version": "0.7.0",
-  "description": "Poimandres Storm for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A lighter, stormier Poimandres.",
+  "description": "Poimandres Storm for Claude Code: the desktop app and the terminal /theme picker. A lighter, stormier Poimandres.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/poimandres-storm/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

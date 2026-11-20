@@ -1,12 +1,12 @@
 {
   "name": "github-auto",
   "version": "0.7.0",
-  "description": "GitHub Auto for the Claude desktop and mobile apps. GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting.",
+  "description": "GitHub Auto for the Claude desktop app. GitHub Light Default by day and GitHub Dark Default by night, following your system's light or dark setting.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/github-auto/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

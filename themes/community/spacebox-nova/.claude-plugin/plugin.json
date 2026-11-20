@@ -1,12 +1,12 @@
 {
   "name": "spacebox-nova",
   "version": "0.7.0",
-  "description": "SpaceBox Nova for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From SpaceBox (SpaceBox.spacebox-theme).",
+  "description": "SpaceBox Nova for Claude Code: the desktop app and the terminal /theme picker. From SpaceBox (SpaceBox.spacebox-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/spacebox-nova/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

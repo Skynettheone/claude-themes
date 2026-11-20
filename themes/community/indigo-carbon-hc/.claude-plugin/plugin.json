@@ -1,12 +1,12 @@
 {
   "name": "indigo-carbon-hc",
   "version": "0.7.0",
-  "description": "Indigo Carbon HC for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Tua (SolenodonteLabs.tua).",
+  "description": "Indigo Carbon HC for Claude Code: the desktop app and the terminal /theme picker. From Tua (SolenodonteLabs.tua).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/indigo-carbon-hc/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

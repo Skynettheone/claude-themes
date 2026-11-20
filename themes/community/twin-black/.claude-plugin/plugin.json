@@ -1,12 +1,12 @@
 {
   "name": "twin-black",
   "version": "0.7.0",
-  "description": "Twin Black for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Twin Themes (twin-themes.twin-vsc).",
+  "description": "Twin Black for Claude Code: the desktop app and the terminal /theme picker. From Twin Themes (twin-themes.twin-vsc).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/twin-black/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

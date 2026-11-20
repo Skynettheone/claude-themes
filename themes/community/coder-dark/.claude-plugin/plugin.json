@@ -1,12 +1,12 @@
 {
   "name": "coder-dark",
   "version": "0.7.0",
-  "description": "Coder Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Coder Theme (Mosaulse.coder-theme).",
+  "description": "Coder Dark for Claude Code: the desktop app and the terminal /theme picker. From Coder Theme (Mosaulse.coder-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/coder-dark/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

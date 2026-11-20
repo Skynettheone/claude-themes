@@ -92,7 +92,7 @@ open `/theme` and pick the theme.
 
 ## Report a problem
 
-Open an issue with the theme's plugin name, whether you use the desktop app, the mobile app
+Open an issue with the theme's plugin name, whether you use the desktop app
 or the terminal (and which terminal app), and a screenshot of what looks wrong.
 
 ## Commits
