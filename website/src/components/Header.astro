@@ -88,18 +88,59 @@ const here = (id: Section) => (id === current ? "page" : undefined);
 </header>
 
 <script>
-  // Close the phone menu after choosing a link, on Escape, or on a tap outside it.
+  // The phone menu slides open and closed. Choosing a link, Escape, or a tap outside it
+  // closes it, and the header turns solid while it is open (see .menu-active).
   const menu = document.querySelector<HTMLDetailsElement>(".menu")!;
-  menu.addEventListener("click", (event) => {
-    if ((event.target as Element).closest("a")) menu.open = false;
+  const header = menu.closest<HTMLElement>(".site-header")!;
+  const panel = menu.querySelector<HTMLElement>(".menu-panel")!;
+  const summary = menu.querySelector("summary")!;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  const shut = "inset(0 0 100% 0 round 0 0 18px 18px)";
+  const shown = "inset(0 0 0 0 round 0 0 18px 18px)";
+  let animation: Animation | undefined;
+  let closing = false;
+  function open() {
+    animation?.cancel();
+    closing = false;
+    menu.open = true;
+    header.classList.add("menu-active");
+    if (reduce.matches) return;
+    animation = panel.animate(
+      { clipPath: [shut, shown], opacity: [0.4, 1] },
+      { duration: 260, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" },
+    );
+  }
+  function close() {
+    if (!menu.open || closing) return;
+    animation?.cancel();
+    const done = () => {
+      closing = false;
+      menu.open = false;
+      header.classList.remove("menu-active");
+    };
+    if (reduce.matches) return done();
+    closing = true;
+    animation = panel.animate(
+      { clipPath: [shown, shut], opacity: [1, 0.4] },
+      { duration: 200, easing: "cubic-bezier(0.4, 0, 1, 1)" },
+    );
+    animation.onfinish = done;
+  }
+  summary.addEventListener("click", (event) => {
+    event.preventDefault();
+    if (menu.open && !closing) close();
+    else open();
+  });
+  panel.addEventListener("click", (event) => {
+    if ((event.target as Element).closest("a")) close();
   });
   document.addEventListener("click", (event) => {
-    if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
+    if (menu.open && !menu.contains(event.target as Node)) close();
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && menu.open) {
-      menu.open = false;
-      menu.querySelector("summary")!.focus();
+      close();
+      summary.focus();
     }
   });
 </script>
