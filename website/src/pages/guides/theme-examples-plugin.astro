@@ -1,4 +1,6 @@
 ---
+import Pause from "@lucide/astro/icons/pause";
+import Play from "@lucide/astro/icons/play";
 import Layout from "@/layouts/Layout.astro";
 import CommandBlock from "@/components/site/CommandBlock.astro";
 import DocsLinks from "@/components/site/DocsLinks.astro";
@@ -9,155 +11,13 @@ import Section from "@/components/site/Section.astro";
 import { themes } from "@/lib/catalog";
 import { installCommand } from "@/lib/model";
 import { docs, type Question } from "@/lib/seo";
+import { scenes } from "@/data/theme-examples";
 // Anthropic's theme-examples plugin (Apache-2.0), in the claude-plugins-official marketplace.
 // The scene names and descriptions come from its hooks/themes.ts.
 const source =
   "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples";
 const announcement = "https://x.com/ClaudeDevs/status/2121392666244186327";
 const install = "claude plugin install theme-examples@claude-plugins-official";
-const scenes: {
-  id: string;
-  title: string;
-  about: string;
-  window: "light" | "dark";
-  twin?: string;
-}[] = [
-  {
-    id: "honu-lagoon",
-    title: "Honu Lagoon",
-    about:
-      "A live ASCII lagoon from above, where a tile turtle swims by a sand island.",
-    window: "light",
-  },
-  {
-    id: "koi-mosaic",
-    title: "Koi Mosaic",
-    about: "A tiled koi pond from above: two koi, lily pads and slow ripples.",
-    window: "light",
-  },
-  {
-    id: "halftone-dawn",
-    title: "Halftone Dawn",
-    about: "A two-ink riso sunrise in halftone dots that breathe outward.",
-    window: "light",
-    twin: "Halftone Dusk",
-  },
-  {
-    id: "plotter-tide",
-    title: "Plotter Tide",
-    about: "Pen-plotter tide lines drawing themselves on warm paper.",
-    window: "light",
-    twin: "Plotter Tide, Night",
-  },
-  {
-    id: "dither-dunes",
-    title: "Dither Dunes",
-    about:
-      "One-bit dunes on sand paper, shaded in dots, under a terracotta sun.",
-    window: "light",
-    twin: "Dither Dunes Night",
-  },
-  {
-    id: "paper-garden",
-    title: "Paper Garden",
-    about:
-      "Cut-paper leaves at the edges of a warm white sheet, with one coral bloom.",
-    window: "light",
-    twin: "Paper Garden, Kraft",
-  },
-  {
-    id: "halftone-dusk",
-    title: "Halftone Dusk",
-    about:
-      "The riso sunrise on night-blue stock: an ember sun in breathing dots.",
-    window: "dark",
-    twin: "Halftone Dawn",
-  },
-  {
-    id: "plotter-tide-night",
-    title: "Plotter Tide, Night",
-    about: "The plotter's tide chart in pale ink on blue-black night paper.",
-    window: "dark",
-    twin: "Plotter Tide",
-  },
-  {
-    id: "dither-dunes-night",
-    title: "Dither Dunes Night",
-    about: "The same dunes after dark: pale dots on umber and an ember sun.",
-    window: "dark",
-    twin: "Dither Dunes",
-  },
-  {
-    id: "paper-garden-kraft",
-    title: "Paper Garden, Kraft",
-    about:
-      "Cut-paper leaves at the edges of dark kraft paper, with one coral bloom.",
-    window: "dark",
-    twin: "Paper Garden",
-  },
-  {
-    id: "night-reef",
-    title: "Night Reef",
-    about: "The lagoon after dark: a turtle and a ray that glow as they swim.",
-    window: "dark",
-  },
-  {
-    id: "snow-pines",
-    title: "Snow Pines",
-    about:
-      "An ASCII pine forest at dusk, with snow drifting down through the trees.",
-    window: "dark",
-  },
-  {
-    id: "braille-stars",
-    title: "Braille Stars",
-    about: "A slow night sky drawn dot by dot on a braille grid.",
-    window: "dark",
-  },
-  {
-    id: "teletext-clouds",
-    title: "Block Clouds",
-    about: "Night clouds built from blocks on a teletext grid, drifting in.",
-    window: "dark",
-  },
-  {
-    id: "vector-range",
-    title: "Vector Range",
-    about: "Phosphor mountains on black, retraced by an amber beam.",
-    window: "dark",
-  },
-  {
-    id: "departure-board",
-    title: "Departure Board",
-    about: "An amber LED board re-lettering itself, row by row.",
-    window: "dark",
-  },
-  {
-    id: "blueprint",
-    title: "Blueprint",
-    about:
-      "A cyanotype sheet, with a comet going round its plotted orbit in the corner.",
-    window: "dark",
-  },
-  {
-    id: "deep-water",
-    title: "Deep Water",
-    about: "Light falling through deep water, and one quiet turtle.",
-    window: "dark",
-  },
-  {
-    id: "aurora",
-    title: "Aurora",
-    about: "Northern lights swaying over a dark ridge.",
-    window: "dark",
-  },
-  {
-    id: "ember",
-    title: "Ember",
-    about: "A warm glow in the corners and a few embers rising.",
-    window: "dark",
-  },
-];
 const groups = [
   {
     title: "For a light window",
@@ -291,17 +151,28 @@ const questions: Question[] = [
           </h3>
           <ul class="scene-grid">
             {group.list.map((scene) => (
-              <li>
-                <img
-                  src={"/theme-examples/" + scene.id + ".svg"}
-                  alt={
-                    scene.title + ", an animated backdrop from theme-examples"
-                  }
-                  width="1600"
-                  height="1000"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <li class="scene-card">
+                <div class="scene-media">
+                  <img
+                    src={"/theme-examples/" + scene.id + ".webp"}
+                    data-still={"/theme-examples/" + scene.id + ".webp"}
+                    data-animated={"/theme-examples/" + scene.id + ".svg"}
+                    alt={scene.title + ", a backdrop from theme-examples"}
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <button
+                    type="button"
+                    class="scene-play"
+                    aria-pressed="false"
+                    aria-label={"Play the " + scene.title + " animation"}
+                  >
+                    <Play class="icon-play" aria-hidden="true" />
+                    <Pause class="icon-pause" aria-hidden="true" />
+                  </button>
+                </div>
                 <div class="scene-text">
                   <strong>{scene.title}</strong>
                   <code>/custom-theme {scene.id}</code>
@@ -314,7 +185,8 @@ const questions: Question[] = [
         </div>
       ))}
       <p class="prose-note">
-        The previews are the plugin's own scenes, rendered unchanged from its{" "}
+        Hover over a scene, or press its play button, to see it move. The
+        previews are the plugin's own scenes, rendered unchanged from its{" "}
         <a href={source}>source</a> by Anthropic under the{" "}
         <a href="/theme-examples/LICENSE.txt">Apache License 2.0</a>. In the
         app, frosted-glass panels sit over them.
@@ -384,6 +256,37 @@ const questions: Question[] = [
   </Guide>
 </Layout>
 
+<script>
+  // Stills by default; one scene animates at a time, while hovered or after pressing play.
+  // Twenty animated SVGs at once made the page lag.
+  const cards = [...document.querySelectorAll<HTMLElement>(".scene-card")];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  let playing: HTMLElement | undefined;
+  function set(card: HTMLElement, on: boolean) {
+    const image = card.querySelector("img")!;
+    const button = card.querySelector("button")!;
+    image.src = (on ? image.dataset.animated : image.dataset.still)!;
+    button.setAttribute("aria-pressed", String(on));
+    card.toggleAttribute("data-playing", on);
+    if (on) {
+      if (playing && playing !== card) set(playing, false);
+      playing = card;
+    } else if (playing === card) playing = undefined;
+  }
+  for (const card of cards) {
+    const button = card.querySelector("button")!;
+    button.addEventListener("click", () =>
+      set(card, !card.hasAttribute("data-playing")),
+    );
+    card.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse" && !reduce.matches) set(card, true);
+    });
+    card.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse") set(card, false);
+    });
+  }
+</script>
+
 <style>
   .scene-group + .scene-group {
     margin-top: 1.75rem;
@@ -410,14 +313,46 @@ const questions: Question[] = [
     background: var(--card);
     overflow: hidden;
   }
+  .scene-media {
+    position: relative;
+    border-bottom: 1px solid var(--border);
+  }
   .scene-grid img {
     display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 10;
     object-fit: cover;
-    border-bottom: 1px solid var(--border);
     background: var(--muted);
+  }
+  .scene-play {
+    position: absolute;
+    right: 0.6rem;
+    bottom: 0.6rem;
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid color-mix(in srgb, #fff 35%, transparent);
+    border-radius: 999px;
+    background: color-mix(in srgb, #000 55%, transparent);
+    color: #fff;
+    cursor: pointer;
+  }
+  .scene-play:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  .scene-play svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .scene-card .icon-pause,
+  .scene-card[data-playing] .icon-play {
+    display: none;
+  }
+  .scene-card[data-playing] .icon-pause {
+    display: block;
   }
   .scene-text {
     display: grid;
