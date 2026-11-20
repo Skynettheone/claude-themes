@@ -150,11 +150,42 @@ assert.deepEqual(
   new Set(linkedTerminalSlugs),
   new Set(catalog.filter((t) => t.terminal).map((t) => t.slug)),
 );
+// Deployment: static assets only, so every request stays free and unlimited.
+const wrangler = JSON.parse(
+  readFileSync("wrangler.jsonc", "utf8")
+    .replace(/^\s*\/\/.*$/gm, "")
+    .replace(/,(\s*[}\]])/g, "$1"),
+);
+assert.equal(
+  wrangler.main,
+  undefined,
+  "A Worker script makes requests billable",
+);
+assert.equal(wrangler.assets?.directory, "./dist", "Assets must be the build");
+assert.ok(!wrangler.assets.run_worker_first, "run_worker_first is billable");
+assert.ok(!wrangler.cache?.enabled, "Workers Caching is billable");
+assert.equal(
+  wrangler.assets.not_found_handling,
+  "404-page",
+  "Unknown URLs must return the 404 page",
+);
+assert.ok(existsSync(join("dist", "404.html")), "Missing 404 page");
+assert.deepEqual(
+  wrangler.routes,
+  [{ pattern: new URL(productionOrigin).host, custom_domain: true }],
+  "The custom domain must match the production origin",
+);
+assert.equal(wrangler.workers_dev, false, "Serve production on one host only");
+assert.match(
+  read("_headers"),
+  /^\/_astro\/\*\r?\n\s+Cache-Control: public, max-age=31536000, immutable/m,
+  "Missing long-lived caching for hashed assets",
+);
 const files = readdirSync("dist", {
   recursive: true,
   withFileTypes: true,
 }).filter((entry) => entry.isFile()).length;
-assert.ok(files <= 20000, "Cloudflare Pages Free file limit exceeded");
+assert.ok(files <= 20000, "Workers Free static asset file limit exceeded");
 console.log(
   `Verified ${catalog.length} themes, ${pages.size} reachable pages, and ${files} published files.`,
 );
