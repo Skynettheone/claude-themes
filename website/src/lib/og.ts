@@ -318,14 +318,16 @@ export async function renderCard(card: Card) {
   const left = 72;
   const side = card.preview || card.tiles ? 456 : ogWidth - left * 2;
   const title = fitTitle(card.title, side);
-  const titleTop = 150 + title.size * 0.82;
+  // Every card keeps a 72px margin on the top, bottom and left: the eyebrow's capitals start
+  // 72px from the top, and the address ends 72px from the bottom.
+  const titleTop = 128 + title.size * 0.82;
   const subtitleTop =
     titleTop + (title.lines.length - 1) * title.size * 1.1 + 52;
   // Text stops above the wordmark: by y 505 alone, or by y 436 when a swatch row follows.
   const hasRow = Boolean(card.colors?.length || card.row?.length);
   const room = Math.max(
     1,
-    Math.min(3, Math.floor(((hasRow ? 436 : 505) - subtitleTop) / 34) + 1),
+    Math.min(3, Math.floor(((hasRow ? 392 : 461) - subtitleTop) / 34) + 1),
   );
   // Several subtitle entries get one line each; a single entry wraps.
   const subtitle = clip(
@@ -341,7 +343,7 @@ export async function renderCard(card: Card) {
   const swatchTop = subtitleTop + (subtitle.length - 1) * 34 + 40;
   const parts = [
     `<rect width="${ogWidth}" height="${ogHeight}" fill="${background}"/>`,
-    `<text x="${left}" y="110" font-family="${sans}" font-size="22" font-weight="700" letter-spacing="2.5" fill="${accent}">${escape(card.eyebrow.toUpperCase())}</text>`,
+    `<text x="${left}" y="88" font-family="${sans}" font-size="22" font-weight="700" letter-spacing="2.5" fill="${accent}">${escape(card.eyebrow.toUpperCase())}</text>`,
     ...title.lines.map(
       (text, i) =>
         `<text x="${left}" y="${titleTop + i * title.size * 1.1}" font-family="${sans}" font-size="${title.size}" font-weight="700" fill="${foreground}">${escape(text)}</text>`,
@@ -357,10 +359,10 @@ export async function renderCard(card: Card) {
     ...(card.row ?? [])
       .slice(0, 8)
       .map((theme, i) => tile(theme, left + i * 54, swatchTop, 44, line)),
-    `<text x="${left}" y="566" font-family="${serif}" font-size="32" font-weight="600" fill="${foreground}">Claude <tspan font-style="italic">Themes</tspan></text>`,
-    `<text x="${left}" y="598" font-family="${sans}" font-size="19" fill="${muted}">claude-themes.skynettheone.me</text>`,
+    `<text x="${left}" y="522" font-family="${serif}" font-size="32" font-weight="600" fill="${foreground}">Claude <tspan font-style="italic">Themes</tspan></text>`,
+    `<text x="${left}" y="554" font-family="${sans}" font-size="19" fill="${muted}">claude-themes.skynettheone.me</text>`,
   ];
-  const frame = { x: 576, y: 128, width: 576, height: 360 };
+  const frame = { x: 576, y: 135, width: 576, height: 360 };
   if (card.preview)
     parts.push(
       `<rect x="${frame.x - 3}" y="${frame.y - 3}" width="${frame.width + 6}" height="${frame.height + 6}" rx="17" fill="${line}"/>`,
@@ -369,7 +371,7 @@ export async function renderCard(card: Card) {
     // A mosaic of up to 24 themes, six across.
     card.tiles.slice(0, 24).forEach((theme, i) => {
       parts.push(
-        tile(theme, 600 + (i % 6) * 90, 118 + Math.floor(i / 6) * 90, 76, line),
+        tile(theme, 600 + (i % 6) * 90, 142 + Math.floor(i / 6) * 90, 76, line),
       );
     });
   }
@@ -378,7 +380,10 @@ export async function renderCard(card: Card) {
     // Previews are 960 wide at 72 dpi; drawing them at the frame's width is faster and
     // sharper than drawing them full size and scaling down.
     const image = await sharp(join(root, "." + card.preview), {
-      density: (72 * frame.width) / 960,
+      // Theme previews are 960 wide; theme-examples scenes are 1600 wide.
+      density:
+        (72 * frame.width) /
+        (card.preview.includes("/theme-examples/") ? 1600 : 960),
     })
       .resize(frame.width, frame.height, {
         fit: "contain",
@@ -472,6 +477,8 @@ export const pageCard = (page: {
   tiles?: Theme[];
   preview?: Theme;
   terminal?: boolean;
+  /** Any other SVG in the repository to show on the right, such as a backdrop scene. */
+  image?: string;
 }) =>
   renderCard({
     ...(page.preview ? cardColors(page.preview) : brand),
@@ -480,6 +487,7 @@ export const pageCard = (page: {
     subtitle: [page.subtitle],
     tiles: page.tiles,
     preview:
-      page.preview &&
-      previewPath(page.preview, page.terminal ? "terminal" : "desktop"),
+      page.image ??
+      (page.preview &&
+        previewPath(page.preview, page.terminal ? "terminal" : "desktop")),
   });
