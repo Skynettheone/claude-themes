@@ -88,12 +88,8 @@ const here = (id: Section) => (id === current ? "page" : undefined);
 </header>
 
 <script>
-  // Close the phone menu after choosing a link, on Escape, or on a tap outside it. While it
-  // is open the page behind it doesn't scroll.
+  // Close the phone menu after choosing a link, on Escape, or on a tap outside it.
   const menu = document.querySelector<HTMLDetailsElement>(".menu")!;
-  menu.addEventListener("toggle", () =>
-    document.documentElement.classList.toggle("menu-open", menu.open),
-  );
   menu.addEventListener("click", (event) => {
     if ((event.target as Element).closest("a")) menu.open = false;
   });
