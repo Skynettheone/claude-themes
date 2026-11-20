@@ -725,6 +725,13 @@
     color: var(--muted-foreground);
     font-size: var(--text-xs);
   }
+  /* On phones the note and the light and dark switch stack, centred. */
+  @media (max-width: 640px) {
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
 
   /* ---------- Home cover ---------- */
 
