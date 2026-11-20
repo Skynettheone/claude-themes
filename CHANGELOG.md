@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- Launch the website at https://claude-themes.skynettheone.me. It previews every theme on
+  desktop and in the terminal with its colors and install command, and has guides to
+  changing the Claude Code theme and to Anthropic's theme-examples plugin.
+- Describe where each theme works accurately in its plugin description: the Claude desktop
+  app and, for themes with a terminal palette, the `/theme` picker. Descriptions no longer
+  mention the mobile apps.
+- Point each plugin's homepage to its page on the website.
+
 ## 0.7.0 - 2026-11-19
 
 - Grow the library to 908 themes in 48 families with 442 popular VS Code themes from Open
