@@ -1,12 +1,12 @@
 {
   "name": "hopscotch-mono",
   "version": "0.7.0",
-  "description": "Hopscotch Mono for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Hopscotch (idleberg.hopscotch).",
+  "description": "Hopscotch Mono for Claude Code: the desktop app and the terminal /theme picker. From Hopscotch (idleberg.hopscotch).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/hopscotch-mono/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

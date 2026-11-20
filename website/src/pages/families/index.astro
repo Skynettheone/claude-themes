@@ -1,23 +1,72 @@
 ---
-import Layout from "../../layouts/Layout.astro";
-import { families } from "../../lib/catalog";
+import Layout from "@/layouts/Layout.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { families, themes } from "@/lib/catalog";
+import { themeChip } from "@/lib/model";
+import { collections, palettes } from "@/lib/seo";
+const link = (f: (typeof families)[number]) => ({
+  ...f,
+  href: "/families/" + f.id + "/",
+});
+const groups = [
+  {
+    title: "Families",
+    id: "official",
+    note: undefined,
+    items: families.filter((f) => !collections.includes(f.id)).map(link),
+  },
+  {
+    title: "Collections",
+    id: "collections",
+    note: "Large sets of community palettes, gathered from Open VSX and Tinted Theming.",
+    items: families.filter((f) => collections.includes(f.id)).map(link),
+  },
+  {
+    title: "Palettes across collections",
+    id: "palettes",
+    note: "Palettes with variants in several families and collections, gathered on one page.",
+    items: palettes.map((p) => ({ ...p, href: "/palettes/" + p.id + "/" })),
+  },
+];
 ---
 
 <Layout
-  title="Theme families | Claude Themes"
-  description="Browse Claude Code themes by family and compare color variants."
+  section="families"
+  title="Claude Code theme families | Claude Themes"
+  description={`Browse ${themes.length} Claude Code themes in ${families.length} families, from Catppuccin and Dracula to Tokyo Night and Nord, and compare each family's variants.`}
+  image="/social/pages/families.png"
+  imageAlt={`${families.length} Claude Code theme families`}
+  trail={[{ name: "Families", path: "/families/" }]}
 >
-  <div class="guide">
-    <h1>Theme families</h1>
-    <ul class="family-list">
-      {families.map((f) => (
-        <li>
-          <a href={"/families/" + f.id + "/"}>
-            {f.name}
-            <small>{f.themes.length}</small>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </div>
+  <PageHeader
+    title="Claude Code theme families"
+    lead={`${themes.length} themes in ${families.length} families. Each family page shows every variant side by side.`}
+  />
+  {groups.map((group) => (
+    <Section
+      title={group.title}
+      headingId={group.id + "-title"}
+      count={String(group.items.length)}
+    >
+      {group.note && <p class="band-body lead">{group.note}</p>}
+      <ul class="family-grid">
+        {group.items.map((f) => (
+          <li>
+            <a class="family-card" href={f.href}>
+              <span class="family-head">
+                <strong>{f.name}</strong>
+                <small class="count">{f.themes.length}</small>
+              </span>
+              <span class="family-swatches" aria-hidden="true">
+                {f.themes.slice(0, 6).map((t) => (
+                  <i style={{ background: themeChip(t) }} />
+                ))}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  ))}
 </Layout>

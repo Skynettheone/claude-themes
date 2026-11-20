@@ -1,0 +1,65 @@
+---
+import Search from "@lucide/astro/icons/search";
+import Button from "@/components/site/Button.astro";
+import Kbd from "@/components/site/Kbd.astro";
+interface Props {
+  /** Section heading ids and their labels. */
+  toc: { id: string; label: string }[];
+}
+const { toc } = Astro.props;
+---
+
+<div class="guide">
+  <div class="guide-main">
+    <slot />
+  </div>
+  <aside class="guide-aside" aria-label="On this page">
+    <div class="guide-sticky">
+      <p class="toc-title">On this page</p>
+      <ul class="toc">
+        {toc.map((item) => (
+          <li>
+            <a class="toc-link" href={"#" + item.id}>
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="guide-help">
+        <p>Looking for a palette?</p>
+        <button type="button" class="quick-trigger nav-search">
+          <Search aria-hidden="true" />
+          <span class="search-label">Search themes…</span>
+          <Kbd data-shortcut>Ctrl K</Kbd>
+        </button>
+        <Button size="sm" href="/#archive" class="h-8 w-full">
+          Browse all themes
+        </Button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script>
+  // The current section is the last heading above the top third of the viewport.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>(".toc-link")];
+  const headings = links
+    .map((link) => document.getElementById(link.hash.slice(1)))
+    .filter((heading): heading is HTMLElement => !!heading);
+  function mark() {
+    const line = innerHeight / 3;
+    let current = headings[0];
+    for (const heading of headings)
+      if (heading.getBoundingClientRect().top <= line) current = heading;
+    // At the very bottom, the last section is the one being read.
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2)
+      current = headings.at(-1)!;
+    for (const link of links)
+      link.toggleAttribute("aria-current", link.hash.slice(1) === current?.id);
+  }
+  if (headings.length) {
+    mark();
+    addEventListener("scroll", mark, { passive: true });
+    addEventListener("resize", mark);
+  }
+</script>

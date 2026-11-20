@@ -1,0 +1,127 @@
+---
+import ChevronRight from "@lucide/astro/icons/chevron-right";
+import type { Question } from "@/lib/seo";
+interface Props {
+  questions: Question[];
+  /** Opens the first answer, so the page shows one answer without a click. */
+  openFirst?: boolean;
+}
+const { questions, openFirst = false } = Astro.props;
+// Answers mark commands with backticks; odd segments render as code.
+const segments = (text: string) => text.split("`");
+---
+
+<div class="faq">
+  {questions.map(({ question, answer }, i) => (
+    <details class="faq-item" open={openFirst && i === 0}>
+      <summary>
+        <ChevronRight aria-hidden="true" />
+        <h3>{question}</h3>
+      </summary>
+      <div class="faq-answer">
+        <p>
+          {segments(answer).map((part, i) =>
+            i % 2 ? <code>{part}</code> : part,
+          )}
+        </p>
+      </div>
+    </details>
+  ))}
+</div>
+
+<script>
+  // Answers slide open and closed. Without JavaScript, or with reduced motion, the
+  // native <details> toggle still works and simply skips the animation.
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  for (const details of document.querySelectorAll<HTMLDetailsElement>(
+    ".faq-item",
+  )) {
+    const summary = details.querySelector("summary")!;
+    const answer = details.querySelector<HTMLElement>(".faq-answer")!;
+    let animation: Animation | undefined;
+    summary.addEventListener("click", (event) => {
+      if (reduce.matches) return;
+      event.preventDefault();
+      // Start from the current height, so a second click mid-animation reverses it.
+      const from = details.open ? answer.getBoundingClientRect().height : 0;
+      const opening = !details.open || details.dataset.state === "closing";
+      animation?.cancel();
+      details.open = true;
+      details.dataset.state = opening ? "opening" : "closing";
+      const to = opening ? answer.scrollHeight : 0;
+      animation = answer.animate(
+        {
+          height: [from + "px", to + "px"],
+          opacity: opening ? [0, 1] : [1, 0],
+        },
+        { duration: 260, easing: "cubic-bezier(0.2, 0.7, 0.3, 1)" },
+      );
+      animation.onfinish = () => {
+        if (!opening) details.open = false;
+        delete details.dataset.state;
+        animation = undefined;
+      };
+    });
+  }
+</script>
+
+<style>
+  .faq {
+    border-top: 1px solid var(--border);
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+  }
+  .faq-item summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.9rem 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-item summary svg {
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    color: var(--muted-foreground);
+    transition: rotate 0.26s cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  .faq-item[open] summary svg {
+    rotate: 90deg;
+  }
+  .faq-item[data-state="closing"] summary svg {
+    rotate: 0deg;
+  }
+  .faq-item summary:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 0.25rem;
+  }
+  .faq-item h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .faq-answer {
+    overflow: hidden;
+  }
+  .faq-answer p {
+    margin: 0;
+    padding: 0 0 1rem 1.6rem;
+    color: var(--muted-foreground);
+    line-height: 1.6;
+  }
+  .faq-item code {
+    overflow-wrap: anywhere;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .faq-item summary svg {
+      transition: none;
+    }
+  }
+</style>

@@ -1,12 +1,12 @@
 {
   "name": "atom-one-dark",
   "version": "0.7.0",
-  "description": "Atom One Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Atom's One Dark, exactly as it was.",
+  "description": "Atom One Dark for Claude Code: the desktop app and the terminal /theme picker. Atom's One Dark, exactly as it was.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/atom-one-dark/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

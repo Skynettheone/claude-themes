@@ -1,12 +1,12 @@
 {
   "name": "hyper-is-theme",
   "version": "0.7.0",
-  "description": "Hyper.is Theme for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Hyper.is Theme (haudraufhaun.hyper-is-theme).",
+  "description": "Hyper.is Theme for Claude Code: the desktop app and the terminal /theme picker. From Hyper.is Theme (haudraufhaun.hyper-is-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/hyper-is-theme/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

@@ -1,12 +1,12 @@
 {
   "name": "jungle-pup-field",
   "version": "0.7.0",
-  "description": "Jungle Pup Field for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Jungle Pup (keller00.junglepup).",
+  "description": "Jungle Pup Field for Claude Code: the desktop app and the terminal /theme picker. From Jungle Pup (keller00.junglepup).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/jungle-pup-field/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

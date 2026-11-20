@@ -1,12 +1,12 @@
 {
   "name": "lukin-theme",
   "version": "0.7.0",
-  "description": "Lukin Theme for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Lukin Theme (lukinco.lukin-vscode-theme).",
+  "description": "Lukin Theme for Claude Code: the desktop app and the terminal /theme picker. From Lukin Theme (lukinco.lukin-vscode-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/lukin-theme/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

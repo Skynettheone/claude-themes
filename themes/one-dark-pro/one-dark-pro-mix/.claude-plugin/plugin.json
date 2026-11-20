@@ -1,12 +1,12 @@
 {
   "name": "one-dark-pro-mix",
   "version": "0.7.0",
-  "description": "One Dark Pro Mix for Claude Code: the desktop and mobile apps, and the terminal /theme picker. One Dark Pro with darker chrome around a classic editor.",
+  "description": "One Dark Pro Mix for Claude Code: the desktop app and the terminal /theme picker. One Dark Pro with darker chrome around a classic editor.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/one-dark-pro-mix/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

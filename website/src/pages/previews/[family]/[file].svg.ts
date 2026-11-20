@@ -1,17 +1,15 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import type { APIRoute } from "astro";
-import { themes, root } from "../../../lib/catalog";
+import type { APIRoute, GetStaticPaths } from "astro";
+import { themes, root } from "@/lib/catalog";
+import { platformsOf } from "@/lib/model";
 
-export function getStaticPaths() {
-  return themes.flatMap((theme) =>
-    (theme.terminal ? ["desktop", "terminal"] : ["desktop"]).map(
-      (platform) => ({
-        params: { family: theme.family, file: theme.slug + "-" + platform },
-      }),
-    ),
-  );
-}
+export const getStaticPaths = (() =>
+  themes.flatMap((theme) =>
+    platformsOf(theme).map((platform) => ({
+      params: { family: theme.family, file: theme.slug + "-" + platform },
+    })),
+  )) satisfies GetStaticPaths;
 export const GET: APIRoute = async ({ params }) =>
   new Response(
     await readFile(

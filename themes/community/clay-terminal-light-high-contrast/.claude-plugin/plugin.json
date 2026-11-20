@@ -1,12 +1,12 @@
 {
   "name": "clay-terminal-light-high-contrast",
   "version": "0.7.0",
-  "description": "Clay Terminal Light High Contrast for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Clay Terminal (astechlabs.cc-theme).",
+  "description": "Clay Terminal Light High Contrast for Claude Code: the desktop app and the terminal /theme picker. From Clay Terminal (astechlabs.cc-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/clay-terminal-light-high-contrast/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

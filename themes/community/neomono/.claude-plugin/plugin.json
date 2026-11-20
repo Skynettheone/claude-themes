@@ -1,12 +1,12 @@
 {
   "name": "neomono",
   "version": "0.7.0",
-  "description": "Neomono for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Neomono (Monosen.neomono).",
+  "description": "Neomono for Claude Code: the desktop app and the terminal /theme picker. From Neomono (Monosen.neomono).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/neomono/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

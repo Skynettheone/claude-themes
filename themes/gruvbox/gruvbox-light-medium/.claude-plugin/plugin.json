@@ -1,12 +1,12 @@
 {
   "name": "gruvbox-light-medium",
   "version": "0.7.0",
-  "description": "Gruvbox Light Medium for Claude Code: the desktop and mobile apps, and the terminal /theme picker. The classic light Gruvbox, on warm parchment.",
+  "description": "Gruvbox Light Medium for Claude Code: the desktop app and the terminal /theme picker. The classic light Gruvbox, on warm parchment.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/gruvbox-light-medium/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

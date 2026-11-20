@@ -1,12 +1,12 @@
 {
   "name": "github-dark-default",
   "version": "0.7.0",
-  "description": "GitHub Dark Default for Claude Code: the desktop and mobile apps, and the terminal /theme picker. GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.",
+  "description": "GitHub Dark Default for Claude Code: the desktop app and the terminal /theme picker. GitHub's current dark theme: near-black canvas, crisp white text and bright blue accents.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/github-dark-default/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

@@ -1,0 +1,51 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+type Props = HTMLAttributes<"section"> & {
+  title?: string;
+  headingId?: string;
+  count?: string;
+  countId?: string;
+  /** Pads the content like running text; card grids leave it off to run edge to edge. */
+  body?: boolean;
+};
+const {
+  title,
+  headingId,
+  count,
+  countId,
+  body = false,
+  class: className,
+  ...rest
+} = Astro.props;
+const actions = Astro.slots.has("actions");
+---
+
+<section
+  class:list={["band", className]}
+  aria-labelledby={title ? headingId : undefined}
+  {...rest}
+>
+  {(title || count || actions) && (
+    <div class="band-head">
+      {title && <h2 id={headingId}>{title}</h2>}
+      {count && (
+        <span class="count" id={countId} aria-live="polite">
+          {count}
+        </span>
+      )}
+      {actions && (
+        <div class="band-actions">
+          <slot name="actions" />
+        </div>
+      )}
+    </div>
+  )}
+  {body ? (
+    <div class="band-body">
+      <slot />
+    </div>
+  ) : (
+    <slot />
+  )}
+</section>

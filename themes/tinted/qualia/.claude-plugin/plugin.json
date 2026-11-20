@@ -1,12 +1,12 @@
 {
   "name": "qualia",
   "version": "0.7.0",
-  "description": "Qualia for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base16 palette by isaacwhanson.",
+  "description": "Qualia for Claude Code: the desktop app and the terminal /theme picker. A dark base16 palette by isaacwhanson.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/qualia/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

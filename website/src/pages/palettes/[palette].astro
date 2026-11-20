@@ -1,0 +1,72 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import Layout from "@/layouts/Layout.astro";
+import Card from "@/components/Card.astro";
+import Faq from "@/components/site/Faq.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { installCommand, themePath } from "@/lib/model";
+import { fit, pageTitle, palettes, type Question } from "@/lib/seo";
+export const getStaticPaths = (() =>
+  palettes.map((palette) => ({
+    params: { palette: palette.id },
+    props: { palette },
+  }))) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { palette } = Astro.props;
+const heading = `${palette.name} themes for Claude Code`;
+const list = (mode: string) =>
+  new Intl.ListFormat("en").format(
+    palette.themes.filter((t) => t.mode === mode).map((t) => t.name),
+  );
+const first = palette.themes[0];
+const questions: Question[] = [
+  {
+    question: `How do I install a ${palette.name} theme in Claude Code?`,
+    answer: `Open the theme's page and run its install command, for example \`${installCommand(first.slug)}\` for ${first.name}. Then pick it in /theme in the terminal, or start a new session in the Claude desktop app.`,
+  },
+  {
+    question: `Which ${palette.name} themes are dark and which are light?`,
+    answer: [
+      list("Dark") && `Dark: ${list("Dark")}.`,
+      list("Light") && `Light: ${list("Light")}.`,
+    ]
+      .filter(Boolean)
+      .join(" "),
+  },
+];
+---
+
+<Layout
+  collection
+  section="families"
+  title={pageTitle(heading)}
+  description={fit([
+    `${palette.themes.length} ${palette.name} themes for Claude Code, from several collections.`,
+    palette.intro,
+    "Preview each and install it with one command.",
+  ])}
+  image={`/social/pages/palette-${palette.id}.png`}
+  imageAlt={`${palette.themes.length} ${palette.name} themes for Claude Code`}
+  items={palette.themes.map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  faq={questions}
+  trail={[
+    { name: "Families", path: "/families/" },
+    { name: palette.name, path: `/palettes/${palette.id}/` },
+  ]}
+>
+  <PageHeader
+    title={heading}
+    lead={`${palette.intro} The library has ${palette.themes.length} ${palette.name} themes for the Claude desktop app and the Claude Code terminal, gathered from several families and collections.`}
+  />
+  <Section title={`All ${palette.name} themes`} headingId="themes-title">
+    <div class="card-grid">
+      {palette.themes.map((t) => (
+        <Card theme={t} />
+      ))}
+    </div>
+  </Section>
+  <Section title="Questions" headingId="faq-title" body>
+    <Faq questions={questions} />
+  </Section>
+</Layout>

@@ -1,12 +1,12 @@
 {
   "name": "kissa-macchiato",
   "version": "0.7.0",
-  "description": "Kissa Macchiato for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base16 palette by rwendell.",
+  "description": "Kissa Macchiato for Claude Code: the desktop app and the terminal /theme picker. A dark base16 palette by rwendell.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/kissa-macchiato/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

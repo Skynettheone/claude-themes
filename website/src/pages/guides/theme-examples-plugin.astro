@@ -1,0 +1,439 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import Faq from "@/components/site/Faq.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { themes } from "@/lib/catalog";
+import { installCommand } from "@/lib/model";
+import { docs, type Question } from "@/lib/seo";
+// Anthropic's theme-examples plugin (Apache-2.0), in the claude-plugins-official marketplace.
+// The scene names and descriptions come from its hooks/themes.ts.
+const source =
+  "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples";
+const announcement = "https://x.com/ClaudeDevs/status/2121392666244186327";
+const install = "claude plugin install theme-examples@claude-plugins-official";
+const scenes: {
+  id: string;
+  title: string;
+  about: string;
+  window: "light" | "dark";
+  twin?: string;
+}[] = [
+  {
+    id: "honu-lagoon",
+    title: "Honu Lagoon",
+    about:
+      "A live ASCII lagoon from above, where a tile turtle swims by a sand island.",
+    window: "light",
+  },
+  {
+    id: "koi-mosaic",
+    title: "Koi Mosaic",
+    about: "A tiled koi pond from above: two koi, lily pads and slow ripples.",
+    window: "light",
+  },
+  {
+    id: "halftone-dawn",
+    title: "Halftone Dawn",
+    about: "A two-ink riso sunrise in halftone dots that breathe outward.",
+    window: "light",
+    twin: "Halftone Dusk",
+  },
+  {
+    id: "plotter-tide",
+    title: "Plotter Tide",
+    about: "Pen-plotter tide lines drawing themselves on warm paper.",
+    window: "light",
+    twin: "Plotter Tide, Night",
+  },
+  {
+    id: "dither-dunes",
+    title: "Dither Dunes",
+    about:
+      "One-bit dunes on sand paper, shaded in dots, under a terracotta sun.",
+    window: "light",
+    twin: "Dither Dunes Night",
+  },
+  {
+    id: "paper-garden",
+    title: "Paper Garden",
+    about:
+      "Cut-paper leaves at the edges of a warm white sheet, with one coral bloom.",
+    window: "light",
+    twin: "Paper Garden, Kraft",
+  },
+  {
+    id: "halftone-dusk",
+    title: "Halftone Dusk",
+    about:
+      "The riso sunrise on night-blue stock: an ember sun in breathing dots.",
+    window: "dark",
+    twin: "Halftone Dawn",
+  },
+  {
+    id: "plotter-tide-night",
+    title: "Plotter Tide, Night",
+    about: "The plotter's tide chart in pale ink on blue-black night paper.",
+    window: "dark",
+    twin: "Plotter Tide",
+  },
+  {
+    id: "dither-dunes-night",
+    title: "Dither Dunes Night",
+    about: "The same dunes after dark: pale dots on umber and an ember sun.",
+    window: "dark",
+    twin: "Dither Dunes",
+  },
+  {
+    id: "paper-garden-kraft",
+    title: "Paper Garden, Kraft",
+    about:
+      "Cut-paper leaves at the edges of dark kraft paper, with one coral bloom.",
+    window: "dark",
+    twin: "Paper Garden",
+  },
+  {
+    id: "night-reef",
+    title: "Night Reef",
+    about: "The lagoon after dark: a turtle and a ray that glow as they swim.",
+    window: "dark",
+  },
+  {
+    id: "snow-pines",
+    title: "Snow Pines",
+    about:
+      "An ASCII pine forest at dusk, with snow drifting down through the trees.",
+    window: "dark",
+  },
+  {
+    id: "braille-stars",
+    title: "Braille Stars",
+    about: "A slow night sky drawn dot by dot on a braille grid.",
+    window: "dark",
+  },
+  {
+    id: "teletext-clouds",
+    title: "Block Clouds",
+    about: "Night clouds built from blocks on a teletext grid, drifting in.",
+    window: "dark",
+  },
+  {
+    id: "vector-range",
+    title: "Vector Range",
+    about: "Phosphor mountains on black, retraced by an amber beam.",
+    window: "dark",
+  },
+  {
+    id: "departure-board",
+    title: "Departure Board",
+    about: "An amber LED board re-lettering itself, row by row.",
+    window: "dark",
+  },
+  {
+    id: "blueprint",
+    title: "Blueprint",
+    about:
+      "A cyanotype sheet, with a comet going round its plotted orbit in the corner.",
+    window: "dark",
+  },
+  {
+    id: "deep-water",
+    title: "Deep Water",
+    about: "Light falling through deep water, and one quiet turtle.",
+    window: "dark",
+  },
+  {
+    id: "aurora",
+    title: "Aurora",
+    about: "Northern lights swaying over a dark ridge.",
+    window: "dark",
+  },
+  {
+    id: "ember",
+    title: "Ember",
+    about: "A warm glow in the corners and a few embers rising.",
+    window: "dark",
+  },
+];
+const groups = [
+  {
+    title: "For a light window",
+    list: scenes.filter((s) => s.window === "light"),
+  },
+  {
+    title: "For a dark window",
+    list: scenes.filter((s) => s.window === "dark"),
+  },
+];
+const commands = [
+  ["/custom-theme", "Shows a card with every scene and a preview button."],
+  [
+    "/custom-theme list",
+    "Names all twenty, grouped by the kind of window each is made for.",
+  ],
+  [
+    "/custom-theme <name>",
+    "Applies a scene to this project. Other open sessions of the project pick it up at their next turn.",
+  ],
+  ["/custom-theme <name> session", "Applies a scene to this session only."],
+  [
+    "/custom-theme off",
+    "Clears the project's scene. Add session to clear only this session.",
+  ],
+  [
+    "/fireworks",
+    'Sets off a short fireworks show over the scene. One also goes off when Claude says "merged"; /fireworks auto off turns that off.',
+  ],
+];
+const questions: Question[] = [
+  {
+    question: "What is the theme-examples plugin?",
+    answer:
+      "An example plugin from Anthropic that paints one of twenty animated scenes behind the chat in the Claude desktop app, with frosted-glass panels over it. It is meant to be read, copied and changed, and it's licensed under Apache-2.0.",
+  },
+  {
+    question: "How do I install theme-examples?",
+    answer: `Run \`${install}\` in a terminal, or /plugin install theme-examples@claude-plugins-official in a Claude Code session. Then run /custom-theme in the desktop app to pick a scene.`,
+  },
+  {
+    question: "Can I use it together with a Claude Themes color theme?",
+    answer:
+      "Use one at a time. A session has one theme: when a plugin sets a backdrop or colors, it replaces the backdrop and colors set before it. Run /custom-theme off or uninstall one plugin before using the other.",
+  },
+  {
+    question: "Does theme-examples work in the terminal?",
+    answer:
+      "No. The terminal draws no backdrop. In the terminal, change Claude Code's colors with /theme and a color theme instead.",
+  },
+  {
+    question: "How do I turn a scene off?",
+    answer:
+      "Run /custom-theme off to clear the project's scene, or /custom-theme off session to clear only the current session.",
+  },
+];
+---
+
+<Layout
+  section="install"
+  title="The theme-examples plugin for Claude Code | Claude Themes"
+  description="Anthropic's theme-examples plugin paints 20 animated scenes behind the chat in the Claude desktop app. Here is how to install it, and every scene it includes."
+  image="/social/pages/theme-examples.png"
+  imageAlt="The theme-examples plugin for Claude Code: twenty animated desktop backdrops"
+  faq={questions}
+  trail={[
+    { name: "Install", path: "/install/" },
+    { name: "Theme examples plugin", path: "/guides/theme-examples-plugin/" },
+  ]}
+>
+  <PageHeader title="The theme-examples plugin for Claude Code">
+    <p class="lead">
+      <code>theme-examples</code> is Anthropic's example plugin for desktop
+      themes: twenty animated scenes painted behind the chat in the Claude
+      desktop app, with frosted-glass panels, chosen per project or per session.
+      Anthropic <a href={announcement}>introduced it on November 13, 2026</a>,
+      when Claude Code gained custom desktop themes through mods.
+    </p>
+    <p class="prose-note">
+      This page describes Anthropic's plugin. Claude Themes is a separate
+      community project, not affiliated with Anthropic.
+    </p>
+  </PageHeader>
+  <Guide
+    toc={[
+      { id: "install", label: "Install it" },
+      { id: "use", label: "Pick a scene" },
+      { id: "scenes", label: "All twenty scenes" },
+      { id: "colors", label: "Backdrops and color themes" },
+      { id: "make", label: "Make your own" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Sources and documentation" },
+    ]}
+  >
+    <Section title="Install it" headingId="install" body>
+      <div class="prose">
+        <p>
+          The plugin is in Anthropic's official marketplace,{" "}
+          <code>claude-plugins-official</code>, which Claude Code adds for you
+          the first time you start an interactive session. Run this in a
+          terminal:
+        </p>
+        <CommandBlock command={install} />
+        <p>
+          It needs a version of the Claude desktop app that draws a plugin's
+          backdrop behind the chat. In an older app, the commands still answer
+          and say that the window may not draw themes yet.
+        </p>
+      </div>
+    </Section>
+    <Section title="Pick a scene" headingId="use" body>
+      <div class="prose">
+        <ul>
+          {commands.map(([command, use]) => (
+            <li>
+              <code>{command}</code>: {use}
+            </li>
+          ))}
+        </ul>
+        <p>
+          Every scene is animated, and rests in a still picture when your system
+          asks for reduced motion.
+        </p>
+      </div>
+    </Section>
+    <Section title="All twenty scenes" headingId="scenes" body>
+      {groups.map((group) => (
+        <div class="scene-group">
+          <h3>
+            {group.title} <span class="count">{group.list.length}</span>
+          </h3>
+          <ul class="scene-grid">
+            {group.list.map((scene) => (
+              <li>
+                <img
+                  src={"/theme-examples/" + scene.id + ".svg"}
+                  alt={
+                    scene.title + ", an animated backdrop from theme-examples"
+                  }
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="scene-text">
+                  <strong>{scene.title}</strong>
+                  <code>/custom-theme {scene.id}</code>
+                  <p>{scene.about}</p>
+                  {scene.twin && <small>Twin: {scene.twin}</small>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      <p class="prose-note">
+        The previews are the plugin's own scenes, rendered unchanged from its{" "}
+        <a href={source}>source</a> by Anthropic under the{" "}
+        <a href="/theme-examples/LICENSE.txt">Apache License 2.0</a>. In the
+        app, frosted-glass panels sit over them.
+      </p>
+    </Section>
+    <Section title="Backdrops and color themes" headingId="colors" body>
+      <div class="prose">
+        <p>
+          theme-examples paints a scene behind the chat. The {themes.length}{" "}
+          themes in this library change the app's colors instead, and the
+          terminal ones also add a palette to <code>/theme</code>. A session has
+          one theme: when a plugin sets a backdrop or colors, it replaces
+          whatever an earlier plugin set. So use one of them at a time, and run{" "}
+          <code>/custom-theme off</code> or uninstall a color theme before
+          switching (<a href={docs.backdrop.url}>backdrops in the docs</a>).
+        </p>
+        <p>
+          For colors, start with a theme such as{" "}
+          <a href="/themes/catppuccin-mocha/">Catppuccin Mocha</a>:
+        </p>
+        <CommandBlock command={installCommand("catppuccin-mocha")} />
+        <p>
+          Browse every <a href="/desktop-themes/">desktop theme</a>, or read{" "}
+          <a href="/guides/change-claude-code-theme/">
+            how to change your Claude Code theme
+          </a>
+          .
+        </p>
+      </div>
+    </Section>
+    <Section title="Make your own" headingId="make" body>
+      <div class="prose">
+        <p>
+          Tell Claude how you want the app to look and it writes a mod for you,
+          or copy theme-examples and change its scenes. A mod sets a backdrop
+          with <code>$.theme.set</code> and draws it at the{" "}
+          <code>Backdrop</code> render site; colors come from the{" "}
+          <code>makeColors</code> helper. Backdrops need Claude Code v2.1.319 or
+          later, and desktop colors v2.1.324 or later. See{" "}
+          <a href={docs.desktopColors.url}>desktop colors in the docs</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} />
+    </Section>
+    <Section title="Sources and documentation" headingId="docs" body>
+      <div class="prose">
+        <ul>
+          <li>
+            <a href={source}>theme-examples source on GitHub</a>
+          </li>
+          <li>
+            <a href={announcement}>Anthropic's announcement on X</a>
+          </li>
+        </ul>
+      </div>
+      <DocsLinks
+        links={[
+          docs.backdrop,
+          docs.desktopColors,
+          docs.removeColors,
+          docs.installPlugins,
+        ]}
+      />
+    </Section>
+  </Guide>
+</Layout>
+
+<style>
+  .scene-group + .scene-group {
+    margin-top: 1.75rem;
+  }
+  .scene-group h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .scene-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .scene-grid li {
+    border: 1px solid var(--border);
+    border-radius: 0.6rem;
+    background: var(--card);
+    overflow: hidden;
+  }
+  .scene-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
+    background: var(--muted);
+  }
+  .scene-text {
+    display: grid;
+    gap: 0.3rem;
+    padding: 0.75rem 1rem 0.9rem;
+  }
+  .scene-grid code {
+    justify-self: start;
+    font-size: 0.78rem;
+  }
+  .scene-grid p {
+    margin: 0;
+    color: var(--muted-foreground);
+    font-size: 0.9rem;
+  }
+  .scene-grid small {
+    color: var(--muted-foreground);
+  }
+</style>

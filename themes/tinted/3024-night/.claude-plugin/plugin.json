@@ -1,12 +1,12 @@
 {
   "name": "3024-night",
   "version": "0.7.0",
-  "description": "3024 Night for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base24 palette by FredHappyface.",
+  "description": "3024 Night for Claude Code: the desktop app and the terminal /theme picker. A dark base24 palette by FredHappyface.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/3024-night/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

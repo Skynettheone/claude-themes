@@ -1,0 +1,69 @@
+---
+interface Props {
+  name: string;
+  swatches: { role: string; color: string }[];
+}
+const { name, swatches } = Astro.props;
+---
+
+<table class="palette-table">
+  <caption class="sr-only">{`${name} palette colors`}</caption>
+  <thead>
+    <tr>
+      <th scope="col">Color</th>
+      <th scope="col">Role</th>
+      <th scope="col">Hex</th>
+    </tr>
+  </thead>
+  <tbody>
+    {swatches.map(({ role, color }) => (
+      <tr>
+        <td>
+          <i style={{ background: color }} aria-hidden="true" />
+        </td>
+        <th scope="row">{role}</th>
+        <td>
+          <code>{color}</code>
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<style>
+  .palette-table {
+    width: 100%;
+    max-width: 32rem;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .palette-table th,
+  .palette-table td {
+    padding: 0.4rem 0.75rem 0.4rem 0;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  .palette-table thead th {
+    font-weight: 500;
+    color: var(--muted-foreground);
+  }
+  .palette-table tbody th {
+    font-weight: 500;
+  }
+  .palette-table i {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0.35rem;
+    box-shadow: inset 0 0 0 1px
+      color-mix(in srgb, var(--foreground) 18%, transparent);
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

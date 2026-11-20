@@ -1,0 +1,35 @@
+---
+import Button from "@/components/site/Button.astro";
+import GithubMark from "@/components/site/GithubMark.astro";
+import { themes } from "@/lib/catalog";
+import { repo } from "@/lib/model";
+// The border is a gradient of the featured themes' accents (see .star-button in site.css).
+interface Props {
+  size?: "sm" | "md" | "lg";
+}
+const { size = "md" } = Astro.props;
+const featured = [
+  "rose-pine-dawn",
+  "catppuccin-mocha",
+  "nord",
+  "dracula",
+  "github-dark-default",
+  "tokyo-night-storm",
+];
+const accents = featured.flatMap((slug) => {
+  const theme = themes.find((t) => t.slug === slug);
+  return theme ? [theme.colors[2]] : [];
+});
+// Ending on the first color lets the animated gradient loop without a seam.
+const gradient = `linear-gradient(90deg, ${[...accents, accents[0]].join(", ")})`;
+---
+
+<Button
+  href={repo}
+  size={size}
+  class="star-button"
+  style={`--theme-gradient: ${gradient}`}
+>
+  <GithubMark />
+  Star on GitHub
+</Button>

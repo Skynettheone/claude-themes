@@ -1,12 +1,12 @@
 {
   "name": "cursor-dark",
   "version": "0.7.0",
-  "description": "Cursor Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Cursor Dark (cedricverlinden.cursor-dark).",
+  "description": "Cursor Dark for Claude Code: the desktop app and the terminal /theme picker. From Cursor Dark (cedricverlinden.cursor-dark).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/cursor-dark/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

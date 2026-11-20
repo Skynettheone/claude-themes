@@ -1,10 +1,27 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import { families, themes } from "../lib/catalog";
-import { installCommand, previewPath, themePath } from "../lib/model";
+import ArrowDown from "@lucide/astro/icons/arrow-down";
+import ChevronRight from "@lucide/astro/icons/chevron-right";
+import Layout from "@/layouts/Layout.astro";
+import Card from "@/components/Card.astro";
+import Button from "@/components/site/Button.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Guide from "@/components/site/Guide.astro";
+import Section from "@/components/site/Section.astro";
+import Faq from "@/components/site/Faq.astro";
+import { families, themes } from "@/lib/catalog";
+import { installCommand, themeChip, themePath } from "@/lib/model";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import { docs, pageTitle, type Question } from "@/lib/seo";
 
 const groups = families
-  .map((f) => ({ ...f, themes: f.themes.filter((t) => t.terminal) }))
+  // Long lists scan best alphabetically.
+  .map((f) => ({
+    ...f,
+    themes: f.themes
+      .filter((t) => t.terminal)
+      .toSorted((a, b) => a.name.localeCompare(b.name, "en")),
+  }))
   .filter((f) => f.themes.length);
 const total = groups.reduce((sum, f) => sum + f.themes.length, 0);
 const picks = [
@@ -22,75 +39,252 @@ const picks = [
   return theme ? [{ theme, note }] : [];
 });
 const path = "/terminal-themes/";
+// Steps checked against each app's documentation. The repository names every file the
+// same way, so each step renames it after the theme (here Catppuccin Mocha).
+const apps = [
+  {
+    name: "Ghostty",
+    file: "ghostty",
+    steps: [
+      "Copy the file to `~/.config/ghostty/themes/catppuccin-mocha`.",
+      "Add `theme = catppuccin-mocha` to your Ghostty config file.",
+      "Reload the config with Cmd+Shift+, on macOS or Ctrl+Shift+, on Linux.",
+    ],
+  },
+  {
+    name: "iTerm2",
+    file: "iterm2.itermcolors",
+    steps: [
+      "Rename the file to `Catppuccin Mocha.itermcolors`. iTerm2 names the preset after the file.",
+      "Open Settings > Profiles > Colors > Color Presets and import the file.",
+      "Choose Catppuccin Mocha from the same menu.",
+    ],
+  },
+  {
+    name: "Kitty",
+    file: "kitty.conf",
+    steps: [
+      "Copy the file to `~/.config/kitty/catppuccin-mocha.conf`. Don't replace your own kitty.conf.",
+      "Add `include catppuccin-mocha.conf` to `~/.config/kitty/kitty.conf`.",
+      "Reload the config with Ctrl+Shift+F5 on Linux or Ctrl+Cmd+, on macOS.",
+    ],
+  },
+  {
+    name: "WezTerm",
+    file: "wezterm.toml",
+    steps: [
+      "Copy the file to `~/.config/wezterm/colors/catppuccin-mocha.toml`.",
+      "Add `config.color_scheme = 'Catppuccin Mocha'` to your wezterm.lua. The name comes from the file's metadata.",
+      "WezTerm reloads the config automatically.",
+    ],
+  },
+  {
+    name: "Alacritty",
+    file: "alacritty.toml",
+    steps: [
+      "Copy the file to `~/.config/alacritty/themes/catppuccin-mocha.toml`. Don't replace your own alacritty.toml.",
+      'Add `import = ["~/.config/alacritty/themes/catppuccin-mocha.toml"]` under `[general]` in alacritty.toml (Alacritty 0.14 or later).',
+      "Alacritty applies the change live.",
+    ],
+  },
+  {
+    name: "Windows Terminal",
+    file: "windows-terminal.json",
+    steps: [
+      "Hold Shift and choose Settings from the dropdown menu to open settings.json.",
+      'Paste the file\'s contents into the `"schemes"` list.',
+      'Set `"colorScheme": "Catppuccin Mocha"` on a profile, or under `profiles.defaults` for every profile.',
+    ],
+  },
+];
+const code = (text: string) => text.split("`");
+const questions: Question[] = [
+  {
+    question: "How do I change my Claude Code terminal theme?",
+    answer: `Install a theme plugin, for example \`${installCommand("nord")}\`. Run /reload-plugins or start a new Claude Code session, then open /theme and select it. Claude Code remembers your choice.`,
+  },
+  {
+    question: "What are Claude Code's built-in terminal themes?",
+    answer:
+      "The /theme picker includes dark, light, dark-daltonized, light-daltonized, dark-ansi and light-ansi, plus auto, which matches your terminal's light or dark background. Installed palettes appear alongside them.",
+  },
+  {
+    question: "Why does my terminal background look different?",
+    answer:
+      "Claude Code colors its own interface, such as diffs, status messages and prompts. Your terminal app sets the window background and default text, so apply the matching color scheme in your terminal app too.",
+  },
+  {
+    question: "Can I install every terminal theme at once?",
+    answer: `Yes. Run \`${installCommand("terminal-themes")}\` to add all ${total} palettes to the /theme picker.`,
+  },
+];
 ---
 
 <Layout
   collection
-  title="Claude terminal themes | Claude Themes"
-  description={`Compare ${total} Claude Code terminal themes. Preview dark and light palettes, install one theme or the entire pack, and match your terminal app's colors.`}
+  section="terminal"
+  title={pageTitle(`${total} Claude Code terminal themes`)}
+  description={`Compare ${total} Claude Code terminal themes for the /theme picker. Preview dark and light palettes, install one or the whole pack, and match your terminal app.`}
+  image="/social/pages/terminal-themes.png"
+  imageAlt={`${total} Claude Code terminal themes, shown in the Claude Code terminal`}
+  faq={questions}
   trail={[{ name: "Terminal themes", path }]}
 >
-  <article class="guide terminal-guide">
-    <h1>Claude terminal themes</h1>
-    <p>
+  <PageHeader title="Claude Code terminal themes">
+    <p class="lead">
       Choose from {total} themes for the Claude Code terminal. Each plugin adds
       a palette to the <code>/theme</code> picker and includes matching colors
       for your terminal app.
     </p>
-    <p>
-      <a href="#families">Browse by family</a> or{" "}
-      <a href="#install">install the terminal theme pack</a>.
-    </p>
-    <h2>Compare terminal palettes</h2>
-    <div class="terminal-picks">
-      {picks.map(({ theme, note }) => (
-        <figure>
-          <a href={themePath(theme.slug) + "?preview=terminal"}>
-            <img
-              src={previewPath(theme, "terminal")}
-              width="960"
-              height="560"
-              alt={theme.name + " preview in the Claude Code terminal"}
-            />
-            <strong>{theme.name}</strong>
-          </a>
-          <figcaption>{note}</figcaption>
-        </figure>
-      ))}
+    <div class="page-actions">
+      <Button variant="primary" href="#install">
+        Install the theme pack
+        <ArrowDown aria-hidden="true" />
+      </Button>
+      <Button href="#families">Browse by family</Button>
     </div>
-    <h2 id="install">How do I change my Claude Code terminal theme?</h2>
-    <p>
-      Install a theme plugin, run <code>/reload-plugins</code> in Claude Code,
-      then open <code>/theme</code> and select its name. Claude Code remembers
-      your choice for later sessions. For Nord, run this command in your shell.
-    </p>
-    <code class="command">{installCommand("nord")}</code>
-    <p>
-      To make all {total} palettes available in the picker, install the terminal
-      theme pack.
-    </p>
-    <code class="command">{installCommand("terminal-themes")}</code>
-    <h2>Why does my terminal background look different?</h2>
-    <p>
-      Claude Code controls the colors of diffs, status messages, and prompts.
-      Your terminal app sets the window background and default text. Open a
-      theme page and follow <strong>Terminal color schemes</strong> for its
-      Windows Terminal, iTerm2, Ghostty, kitty, Alacritty, or WezTerm file.
-    </p>
-    <h2 id="families">Browse terminal themes by family</h2>
-    {groups.map((group) => (
-      <details class="terminal-family">
-        <summary>
-          {group.name} <small>{group.themes.length}</small>
-        </summary>
-        <ul>
-          {group.themes.map((t) => (
-            <li>
-              <a href={themePath(t.slug) + "?preview=terminal"}>{t.name}</a>
-            </li>
-          ))}
-        </ul>
-      </details>
-    ))}
-  </article>
+  </PageHeader>
+  <Guide
+    toc={[
+      { id: "compare", label: "Compare terminal palettes" },
+      { id: "install-title", label: "Change your terminal theme" },
+      { id: "background", label: "Terminal background colors" },
+      { id: "terminal-apps", label: "Use the colors in your terminal app" },
+      { id: "families-title", label: "Browse by family" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    <Section title="Compare terminal palettes" headingId="compare">
+      <div class="card-grid cols-3">
+        {picks.map(({ theme, note }) => (
+          <Card theme={theme} terminal note={note} />
+        ))}
+      </div>
+    </Section>
+    <Section
+      id="install"
+      title="How do I change my Claude Code terminal theme?"
+      headingId="install-title"
+      body
+    >
+      <div class="prose">
+        <p>
+          Install a theme plugin, run <code>/reload-plugins</code> or start a
+          new Claude Code session, then open <code>/theme</code> and select its
+          name. Claude Code remembers your choice for later sessions. For Nord,
+          run this command in your shell.
+        </p>
+        <CommandBlock command={installCommand("nord")} />
+        <p>
+          To make all {total} palettes available in the picker, install the
+          terminal theme pack.
+        </p>
+        <CommandBlock command={installCommand("terminal-themes")} />
+      </div>
+    </Section>
+    <Section
+      title="Why does my terminal background look different?"
+      headingId="background"
+      body
+    >
+      <div class="prose">
+        <p>
+          Claude Code controls the colors of diffs, status messages, and
+          prompts. Your terminal app sets the window background and default
+          text. Open a theme page and follow{" "}
+          <strong>Terminal app color schemes</strong> for its Windows Terminal,
+          iTerm2, Ghostty, kitty, Alacritty, or WezTerm file.
+        </p>
+      </div>
+    </Section>
+    <Section
+      title="Use the colors in your terminal app"
+      headingId="terminal-apps"
+      body
+    >
+      <div class="prose">
+        <p>
+          Every terminal theme ships a color scheme for six terminal apps, in
+          the repository folder{" "}
+          <code>terminal/&lt;family&gt;/&lt;theme&gt;/</code>. The steps use
+          Catppuccin Mocha; replace the name with your theme's.
+        </p>
+        {apps.map((app) => (
+          <>
+            <h3>
+              {app.name} (<code>{app.file}</code>)
+            </h3>
+            <ol>
+              {app.steps.map((step) => (
+                <li>
+                  {code(step).map((part, i) =>
+                    i % 2 ? <code>{part}</code> : part,
+                  )}
+                </li>
+              ))}
+            </ol>
+          </>
+        ))}
+      </div>
+    </Section>
+    <Section
+      id="families"
+      title="Browse terminal themes by family"
+      headingId="families-title"
+      body
+    >
+      <p class="prose-note">
+        Open a family to see its palettes. Each one opens on its terminal
+        preview.
+      </p>
+      <div class="disclosure-list">
+        {groups.map((group) => (
+          <details class="disclosure">
+            <summary>
+              <ChevronRight aria-hidden="true" />
+              <span class="disclosure-name">{group.name}</span>
+              <span class="count">{group.themes.length}</span>
+              <span class="disclosure-swatches" aria-hidden="true">
+                {group.themes.slice(0, 6).map((t) => (
+                  <i style={{ background: themeChip(t) }} />
+                ))}
+              </span>
+            </summary>
+            <ul class="chip-grid">
+              {group.themes.map((t) => (
+                <li>
+                  <a
+                    class="theme-chip"
+                    href={themePath(t.slug) + "?preview=terminal"}
+                  >
+                    <i
+                      class="match-chip"
+                      style={{ background: themeChip(t) }}
+                    />
+                    <span>{t.name}</span>
+                    <small>{t.mode}</small>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} />
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks
+        links={[
+          docs.theme,
+          docs.customTheme,
+          docs.pluginThemes,
+          docs.commands,
+          docs.installPlugins,
+        ]}
+      />
+    </Section>
+  </Guide>
 </Layout>

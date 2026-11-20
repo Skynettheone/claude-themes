@@ -1,12 +1,12 @@
 {
   "name": "kanagawa",
   "version": "0.7.0",
-  "description": "Kanagawa for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Ink-blue night with faded wave, sakura and autumn tones.",
+  "description": "Kanagawa for Claude Code: the desktop app and the terminal /theme picker. Ink-blue night with faded wave, sakura and autumn tones.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/kanagawa/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

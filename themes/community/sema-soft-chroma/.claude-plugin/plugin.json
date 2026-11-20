@@ -1,12 +1,12 @@
 {
   "name": "sema-soft-chroma",
   "version": "0.7.0",
-  "description": "sema soft chroma for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From sema (arzg.sema).",
+  "description": "sema soft chroma for Claude Code: the desktop app and the terminal /theme picker. From sema (arzg.sema).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/sema-soft-chroma/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

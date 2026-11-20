@@ -1,6 +1,8 @@
 # Claude Themes
 
-> An open-source library of 908 Claude Code themes in 48 families, for the Claude desktop and mobile apps and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
+> An open-source library of 908 Claude Code themes in 48 families, for the Claude desktop app and the Claude Code terminal. Each theme is a Claude Code plugin: in the desktop app it recolors the whole app (sidebar, chat, menus, text, accent and status colors, git badges and code syntax highlighting); in the terminal it adds the theme to the /theme picker. Matching color schemes for Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm are included. Free under the MIT license.
+
+Website with previews of every theme: https://claude-themes.skynettheone.me (full reference for AI assistants: https://claude-themes.skynettheone.me/llms-full.txt)
 
 Install any theme from the marketplace `Skynettheone/claude-themes` (marketplace name `claude-themes-library`):
 

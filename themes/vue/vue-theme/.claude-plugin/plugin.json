@@ -1,12 +1,12 @@
 {
   "name": "vue-theme",
   "version": "0.7.0",
-  "description": "Vue Theme for Claude Code: the desktop and mobile apps, and the terminal /theme picker. Vue's green on a deep blue-gray.",
+  "description": "Vue Theme for Claude Code: the desktop app and the terminal /theme picker. Vue's green on a deep blue-gray.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/vue-theme/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

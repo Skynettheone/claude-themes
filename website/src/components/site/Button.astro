@@ -1,0 +1,43 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { buttonClass } from "@/lib/ui";
+
+// Renders a link when href is set, otherwise a button, so it accepts both sets of attributes.
+type Props = Omit<HTMLAttributes<"a"> & HTMLAttributes<"button">, "class"> & {
+  variant?: "primary" | "secondary" | "ghost";
+  size?: "sm" | "md" | "lg";
+  icon?: boolean;
+  class?: string;
+};
+const {
+  variant = "secondary",
+  size = "md",
+  icon = false,
+  href,
+  class: className,
+  ...rest
+} = Astro.props;
+const variants = {
+  primary: "default",
+  secondary: "outline",
+  ghost: "ghost",
+} as const;
+const sizes = icon
+  ? ({ sm: "icon-sm", md: "icon", lg: "icon-lg" } as const)
+  : ({ sm: "sm", md: "default", lg: "lg" } as const);
+const classes = buttonClass({
+  variant: variants[variant],
+  size: sizes[size],
+  className,
+});
+---
+
+{href ? (
+  <a href={href} class={classes} {...rest}>
+    <slot />
+  </a>
+) : (
+  <button type="button" class={classes} {...(rest as HTMLAttributes<"button">)}>
+    <slot />
+  </button>
+)}

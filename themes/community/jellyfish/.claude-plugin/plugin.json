@@ -1,12 +1,12 @@
 {
   "name": "jellyfish",
   "version": "0.7.0",
-  "description": "JellyFish for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From JellyFish Theme (PawelBorkar.jellyfish).",
+  "description": "JellyFish for Claude Code: the desktop app and the terminal /theme picker. From JellyFish Theme (PawelBorkar.jellyfish).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/jellyfish/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

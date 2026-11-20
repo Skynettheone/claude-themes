@@ -1,12 +1,12 @@
 {
   "name": "synth-midnight-dark",
   "version": "0.7.0",
-  "description": "Synth Midnight Terminal Dark for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base16 palette by Michaël Ball.",
+  "description": "Synth Midnight Terminal Dark for Claude Code: the desktop app and the terminal /theme picker. A dark base16 palette by Michaël Ball.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/synth-midnight-dark/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

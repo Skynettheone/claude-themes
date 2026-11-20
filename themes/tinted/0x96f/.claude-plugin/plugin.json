@@ -1,12 +1,12 @@
 {
   "name": "0x96f",
   "version": "0.7.0",
-  "description": "0x96f for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base24 palette by Filip Janevski.",
+  "description": "0x96f for Claude Code: the desktop app and the terminal /theme picker. A dark base24 palette by Filip Janevski.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/0x96f/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

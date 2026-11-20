@@ -1,12 +1,12 @@
 {
   "name": "gleam-classic",
   "version": "0.7.0",
-  "description": "Gleam Classic for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Gleam Theme (trag1c.gleam-theme).",
+  "description": "Gleam Classic for Claude Code: the desktop app and the terminal /theme picker. From Gleam Theme (trag1c.gleam-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/gleam-classic/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

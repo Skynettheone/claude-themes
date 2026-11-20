@@ -1,12 +1,12 @@
 {
   "name": "supergreatmonokai",
   "version": "0.7.0",
-  "description": "SuperGreatMonokai for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From SuperGreatMonokai (SuperGregM.supergreatmonokai).",
+  "description": "SuperGreatMonokai for Claude Code: the desktop app and the terminal /theme picker. From SuperGreatMonokai (SuperGregM.supergreatmonokai).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/supergreatmonokai/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

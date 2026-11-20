@@ -1,12 +1,12 @@
 {
   "name": "embarcadero",
   "version": "0.7.0",
-  "description": "Embarcadero for Claude Code: the desktop and mobile apps, and the terminal /theme picker. A dark base24 palette by Thomas Leon Highbaugh.",
+  "description": "Embarcadero for Claude Code: the desktop app and the terminal /theme picker. A dark base24 palette by Thomas Leon Highbaugh.",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/embarcadero/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [

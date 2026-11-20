@@ -1,39 +1,123 @@
 ---
-import Layout from "../../layouts/Layout.astro";
-import Platform from "../../components/Platform.astro";
-import Ribbon from "../../components/Ribbon.astro";
-import { themes } from "../../lib/catalog";
-import { installCommand, previewPath, repo } from "../../lib/model";
-import { execFileSync } from "node:child_process";
-export function getStaticPaths() {
-  const revision =
-    process.env.CF_PAGES_COMMIT_SHA ||
-    execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import ArrowRight from "@lucide/astro/icons/arrow-right";
+import BookOpen from "@lucide/astro/icons/book-open";
+import ExternalLink from "@lucide/astro/icons/external-link";
+import PaletteIcon from "@lucide/astro/icons/palette";
+import SquareTerminal from "@lucide/astro/icons/square-terminal";
+import Layout from "@/layouts/Layout.astro";
+import PlatformToggle from "@/components/islands/PlatformToggle";
+import ChevronLeft from "@lucide/astro/icons/chevron-left";
+import ChevronRight from "@lucide/astro/icons/chevron-right";
+import Card from "@/components/Card.astro";
+import Button from "@/components/site/Button.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import GithubMark from "@/components/site/GithubMark.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import Faq from "@/components/site/Faq.astro";
+import PaletteTable from "@/components/site/PaletteTable.astro";
+import ThemeJson from "@/components/site/ThemeJson.astro";
+import { groupOf, similarTo, themes, variantsOf } from "@/lib/catalog";
+import { contrast, contrastLevel } from "@/lib/color";
+import { installCommand, previewPath, repo } from "@/lib/model";
+import { revision as buildRevision } from "@/lib/revision";
+import {
+  appearanceWord,
+  docs,
+  authorOf,
+  creditOf,
+  fit,
+  paletteNote as noteOf,
+  platformsText,
+  themeFileOf,
+  themeQuestions,
+  themeTitle,
+} from "@/lib/seo";
+export const getStaticPaths = (() => {
+  const revision = buildRevision();
   return themes.map((theme) => ({
     params: { slug: theme.slug },
     props: { theme, revision },
   }));
-}
+}) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { theme, revision } = Astro.props;
 const desktop = previewPath(theme);
+const variants = variantsOf(theme);
+const similar = similarTo(theme);
 const directory = theme.family + "/" + theme.slug;
-const prefix =
-  theme.name +
-  " for Claude Code: the desktop and mobile apps, and the terminal /theme picker. ";
-const paletteNote = theme.description.startsWith(prefix)
-  ? theme.description.slice(prefix.length)
-  : "";
-const description = paletteNote
-  ? `${paletteNote} Preview ${theme.name} on desktop and terminal and copy its Claude Code install command.`
-  : theme.description;
+const paletteNote = noteOf(theme);
+const summary = `${theme.name} is a ${appearanceWord(theme)} Claude Code theme for ${platformsText(theme)}.`;
+const description = fit([
+  summary,
+  paletteNote,
+  "Preview it and install it with one command.",
+]);
+const credit = creditOf(theme);
+const author = authorOf(theme);
+const textContrast = theme.terminal
+  ? contrast(theme.colors[0], theme.colors[1])
+  : undefined;
+const questions = themeQuestions(theme);
+const themeFile = themeFileOf(theme);
+// Roles name each color in the palette's accessible label.
+const roles = theme.terminal
+  ? [
+      "Background",
+      "Foreground",
+      "Claude accent",
+      "Red",
+      "Yellow",
+      "Green",
+      "Cyan",
+      "Purple",
+    ]
+  : theme.slug === "github-auto"
+    ? [
+        "Light background",
+        "Dark background",
+        "Light blue",
+        "Dark blue",
+        "Light green",
+        "Dark green",
+        "Light red",
+        "Dark red",
+      ]
+    : [];
+const swatches = theme.colors.map((color, i) => ({
+  color,
+  role: roles[i] ?? "Color " + (i + 1),
+}));
+const source = repo + "/tree/main/themes/" + directory;
+// Header aside: a variant switch for up to four themes, a stepper beyond that.
+const group = groupOf(theme);
+const position = group.themes.indexOf(theme);
+const previous = group.themes[position - 1];
+const next = group.themes[position + 1];
+// "Ayu Mirage" -> "Mirage" inside the Ayu switch.
+const short = (name: string) =>
+  name.startsWith(group.name + " ") ? name.slice(group.name.length + 1) : name;
 ---
 
 <Layout
-  title={theme.name + " for Claude Code | Claude Themes"}
+  section="themes"
+  title={themeTitle(theme.name)}
   subject={{
     name: theme.name,
-    source: repo + "/tree/main/themes/" + directory,
+    source,
+    description: summary + (paletteNote ? " " + paletteNote : ""),
+    keywords: [
+      theme.name,
+      theme.familyName,
+      "Claude Code theme",
+      appearanceWord(theme) + " theme",
+      ...(theme.terminal ? ["terminal theme"] : []),
+      "Claude desktop theme",
+    ],
   }}
+  imageAlt={`${theme.name}, a ${appearanceWord(theme)} Claude Code theme, in the Claude desktop app`}
+  faq={questions}
   trail={[
     {
       name: theme.familyName + " themes",
@@ -44,31 +128,80 @@ const description = paletteNote
   description={description}
   image={"/social/" + theme.slug + ".png"}
 >
-  <article class="detail" data-pagefind-body>
-    <h1 data-pagefind-meta="title">{theme.name}</h1>
-    <p class="theme-description">{paletteNote || theme.description}</p>
-    <dl class="theme-facts">
-      <div>
-        <dt>Family</dt>
-        <dd data-pagefind-filter="family">
-          <a href={"/families/" + theme.family + "/"}>{theme.familyName}</a>
-        </dd>
-      </div>
-      <div>
-        <dt>Appearance</dt>
-        <dd data-pagefind-filter="appearance">{theme.mode}</dd>
-      </div>
-      <div>
-        <dt>Platforms</dt>
-        <dd>
-          {theme.terminal
-            ? "Desktop, mobile, and terminal"
-            : "Desktop and mobile"}
-        </dd>
-      </div>
-    </dl>
-    <div class="detail-body">
-      <figure>
+  <article data-pagefind-body>
+    <PageHeader
+      title={theme.name}
+      lead={summary + (paletteNote ? " " + paletteNote : "")}
+    >
+      <dl class="facts">
+        <div>
+          <dt>Family</dt>
+          <dd data-pagefind-filter="family">
+            <a href={"/families/" + theme.family + "/"}>{theme.familyName}</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Appearance</dt>
+          <dd data-pagefind-filter="appearance">{theme.mode}</dd>
+        </div>
+        <div>
+          <dt>Platforms</dt>
+          <dd>{theme.terminal ? "Desktop app and terminal" : "Desktop app"}</dd>
+        </div>
+      </dl>
+      {group.themes.length > 1 && group.themes.length <= 4 && (
+        <nav
+          slot="aside"
+          class="variant-switch"
+          aria-label={group.name + " variants"}
+        >
+          {group.themes.map((t) => (
+            <a
+              class="variant-link"
+              href={"/themes/" + t.slug + "/"}
+              aria-current={t === theme ? "page" : undefined}
+            >
+              {short(t.name)}
+            </a>
+          ))}
+        </nav>
+      )}
+      {group.themes.length > 4 && (
+        <nav
+          slot="aside"
+          class="sibling-nav"
+          aria-label={group.name + " themes"}
+        >
+          <Button
+            icon
+            size="sm"
+            href={previous && "/themes/" + previous.slug + "/"}
+            aria-disabled={!previous}
+            aria-label={
+              previous ? "Previous: " + previous.name : "No previous theme"
+            }
+            title={previous?.name}
+          >
+            <ChevronLeft aria-hidden="true" />
+          </Button>
+          <span>
+            {`${position + 1} of ${group.themes.length} in ${group.name}`}
+          </span>
+          <Button
+            icon
+            size="sm"
+            href={next && "/themes/" + next.slug + "/"}
+            aria-disabled={!next}
+            aria-label={next ? "Next: " + next.name : "No next theme"}
+            title={next?.name}
+          >
+            <ChevronRight aria-hidden="true" />
+          </Button>
+        </nav>
+      )}
+    </PageHeader>
+    <div class="band detail-body">
+      <figure class="preview-card">
         <img
           id="preview"
           src={desktop}
@@ -82,20 +215,27 @@ const description = paletteNote
           alt={theme.name + " in Claude desktop"}
         />
         <figcaption>
-          <p class="palette-label">Palette</p>
-          <Ribbon colors={theme.colors} />
-          <small>{theme.colors.join(", ")}</small>
-          {theme.terminal && (
-            <p class="palette-label">
-              Terminal background <code>{theme.colors[0]}</code>, foreground{" "}
-              <code>{theme.colors[1]}</code>, Claude accent{" "}
-              <code>{theme.colors[2]}</code>.
+          <div
+            class="palette-bar"
+            role="img"
+            aria-label={
+              "Palette: " +
+              swatches.map(({ role, color }) => role + " " + color).join(", ")
+            }
+          >
+            {swatches.map(({ color }) => (
+              <i style={{ background: color }} />
+            ))}
+          </div>
+          {theme.mode === "System" && (
+            <p class="preview-note">
+              Follows your system's light or dark setting.
             </p>
           )}
         </figcaption>
         {theme.terminal && (
           <noscript>
-            <p>
+            <p class="preview-note">
               <a href={previewPath(theme, "terminal")}>
                 View {theme.name} in the Claude Code terminal
               </a>
@@ -103,60 +243,172 @@ const description = paletteNote
           </noscript>
         )}
       </figure>
-      <div class="install" data-pagefind-ignore>
-        <h2>Install</h2>
-        {theme.terminal && <Platform />}
-        <code class="command" id="cmd">
-          {installCommand(theme.slug)}
-        </code>
-        <button id="copy" aria-live="polite">
-          Copy command
-        </button>
-        <p class="activation-desktop">
-          Open a new session in the Claude desktop app to apply the palette.
-        </p>
-        {theme.terminal && (
-          <p class="activation-terminal">
-            Open a new Claude Code session, run <code>/theme</code>, and select{" "}
-            {theme.name}.
-          </p>
-        )}
-        <p>
-          <a href="/install/">Installation guide</a>
-        </p>
-        <p>
-          <a href={repo + "/tree/main/themes/" + directory}>Plugin source ↗</a>
-        </p>
-        {theme.terminal && (
-          <p>
-            <a href={repo + "/tree/" + revision + "/terminal/" + directory}>
-              Terminal color schemes ↗
+      <div class="install-panel" data-pagefind-ignore>
+        <div class="install-head">
+          <h2 id="install">Install</h2>
+          {theme.terminal && <PlatformToggle client:load />}
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Install the plugin</h3>
+            <CommandBlock command={installCommand(theme.slug)} />
+          </li>
+          <li>
+            <h3>Apply it</h3>
+            <p class="activation-desktop">
+              Start a new session in the Claude desktop app to apply the
+              palette.
+            </p>
+            {theme.terminal && (
+              <p class="activation-terminal">
+                Run <code>/reload-plugins</code> or start a new Claude Code
+                session, then open <code>/theme</code> and select {theme.name}.
+              </p>
+            )}
+          </li>
+        </ol>
+        <ul class="resource-list">
+          <li>
+            <a href="/install/">
+              <BookOpen aria-hidden="true" />
+              Installation guide
+              <ArrowRight aria-hidden="true" />
             </a>
-          </p>
-        )}
-        <p>
-          <a href={repo + "/blob/main/THIRD_PARTY_NOTICES.md"}>
-            Palette credits ↗
-          </a>
-        </p>
+          </li>
+          <li>
+            <a href={source}>
+              <GithubMark />
+              Plugin source
+              <ExternalLink aria-hidden="true" />
+            </a>
+          </li>
+          {theme.terminal && (
+            <li>
+              <a href={repo + "/tree/" + revision + "/terminal/" + directory}>
+                <SquareTerminal aria-hidden="true" />
+                Terminal app color schemes
+                <ExternalLink aria-hidden="true" />
+              </a>
+            </li>
+          )}
+          <li>
+            <a href={repo + "/blob/main/THIRD_PARTY_NOTICES.md"}>
+              <PaletteIcon aria-hidden="true" />
+              Palette credits
+              <ExternalLink aria-hidden="true" />
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
   </article>
+  <Section title={theme.name + " colors"} headingId="colors-title" body>
+    <div class="panel-grid">
+      <PaletteTable name={theme.name} swatches={swatches} />
+      <div class="prose">
+        <ul>
+          {textContrast && (
+            <li>
+              Text contrast is <strong>{textContrast.toFixed(1)}:1</strong>,
+              which {textContrast >= 4.5 ? "meets" : "falls"} WCAG{" "}
+              {contrastLevel(textContrast)}
+              {textContrast >= 4.5 ? " for normal text" : ""}.
+            </li>
+          )}
+          {credit && (
+            <li>
+              Palette from <a href={credit.url}>{credit.name}</a>
+              {author && ` by ${author}`}, under the {credit.license}.
+            </li>
+          )}
+          <li>
+            The install command needs Claude Code v2.1.292 or later.
+            {theme.terminal &&
+              " The terminal palette needs v2.1.118 or later, and the desktop app"}
+            {!theme.terminal && " The desktop app"} needs v2.1.324 or later.
+          </li>
+          {theme.terminal && (
+            <li>
+              Includes color schemes for Alacritty, Ghostty, iTerm2, Kitty,
+              WezTerm and Windows Terminal.{" "}
+              <a href="/terminal-themes/#terminal-apps">How to use them</a>
+            </li>
+          )}
+          <li>
+            How themes work in Claude Code:{" "}
+            <a href={docs.pluginThemes.url}>official documentation</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    {themeFile && (
+      <details class="theme-file">
+        <summary>
+          Show the full Claude Code theme file:{" "}
+          {Object.keys(themeFile.overrides).length} colors
+        </summary>
+        <ThemeJson theme={themeFile} file={"themes/" + theme.slug + ".json"} />
+        <p class="prose-note">
+          The plugin installs this file. To change it, save a copy in{" "}
+          <code>~/.claude/themes/</code> under a new name; see{" "}
+          <a href="/guides/change-claude-code-theme/#custom">
+            create a custom theme
+          </a>
+          .
+        </p>
+      </details>
+    )}
+  </Section>
+  {variants.themes.length > 0 && (
+    <Section
+      title={
+        variants.family
+          ? "Other " + variants.name + " themes"
+          : "More from " + variants.name
+      }
+      headingId="variants-title"
+    >
+      {variants.family && (
+        <Button
+          slot="actions"
+          size="sm"
+          href={"/families/" + variants.family + "/"}
+        >
+          {`All ${variants.themes.length + 1} ${variants.name} themes`}
+          <ArrowRight aria-hidden="true" />
+        </Button>
+      )}
+      <div class="card-grid">
+        {variants.themes.slice(0, 8).map((t) => (
+          <Card theme={t} />
+        ))}
+      </div>
+    </Section>
+  )}
+  {similar.length > 0 && (
+    <Section title="Similar palettes" headingId="similar-title">
+      <div class="card-grid">
+        {similar.map((t) => (
+          <Card theme={t} />
+        ))}
+      </div>
+    </Section>
+  )}
+  <Section title={"Questions about " + theme.name} headingId="faq-title" body>
+    <Faq questions={questions} />
+  </Section>
 </Layout>
-<script>
-  const button = document.querySelector<HTMLButtonElement>("#copy")!;
-  button.onclick = async () => {
-    const command = document.querySelector("#cmd")!;
-    try {
-      await navigator.clipboard.writeText(command.textContent!);
-      button.textContent = "Copied";
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(command);
-      const selection = getSelection();
-      selection?.removeAllRanges();
-      selection?.addRange(range);
-      button.textContent = "Command selected";
-    }
-  };
-</script>
+
+<style>
+  .theme-file {
+    margin-top: 1.5rem;
+  }
+  .theme-file summary {
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+  .theme-file .prose-note {
+    margin-top: 0.75rem;
+  }
+</style>

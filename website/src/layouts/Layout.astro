@@ -1,28 +1,80 @@
 ---
-import Search from "@lucide/astro/icons/search";
-import Finder from "../components/Finder";
-import "../styles/site.css";
-import { repo } from "../lib/model";
+import { Font } from "astro:assets";
+import SearchDialog from "@/components/islands/SearchDialog";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import "@/styles/site.css";
+import { repo, type Section } from "@/lib/model";
+import { ogHeight, ogWidth } from "@/lib/og";
+import type { Question } from "@/lib/seo";
 interface Props {
   title: string;
   description: string;
+  /** The Open Graph image, 1200×630; the site card when omitted. */
   image?: string;
+  imageAlt?: string;
   collection?: boolean;
   noindex?: boolean;
   trail?: { name: string; path: string }[];
-  subject?: { name: string; source: string };
+  /** The theme a page is about. */
+  subject?: {
+    name: string;
+    source: string;
+    description: string;
+    keywords: string[];
+  };
+  /** The themes a collection page lists, in order. */
+  items?: { name: string; path: string }[];
+  /** Questions answered on the page, for FAQ structured data. */
+  faq?: Question[];
+  /** The main navigation item this page belongs to. */
+  section?: Section;
 }
-const { title, description, image, collection, noindex, trail, subject } =
-  Astro.props;
+const {
+  title,
+  description,
+  image = "/social/pages/home.png",
+  imageAlt = "Claude Themes: open-source color themes for Claude Code",
+  collection,
+  noindex,
+  trail,
+  subject,
+  items,
+  faq,
+  section,
+} = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const preview =
   process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== "main";
 const home = Astro.site!.href;
+const imageUrl = new URL(image, Astro.site).href;
 const website = { "@id": home + "#website" };
+const publisher = { "@id": home + "#organization" };
 const breadcrumbs = trail && [{ name: "Claude Themes", path: "/" }, ...trail];
+// Structured data shows answers as plain text, so inline code loses its backticks.
+const plain = (text: string) => text.replace(/`/g, "");
 const graph = [
   ...(canonical.pathname === "/"
-    ? [{ "@type": "WebSite", ...website, name: "Claude Themes", url: home }]
+    ? [
+        {
+          "@type": "WebSite",
+          ...website,
+          name: "Claude Themes",
+          alternateName: "Claude Code Themes",
+          url: home,
+          description,
+          inLanguage: "en",
+          publisher,
+        },
+        {
+          "@type": "Organization",
+          ...publisher,
+          name: "Claude Themes",
+          url: home,
+          logo: new URL("/favicon.png", home).href,
+          sameAs: [repo],
+        },
+      ]
     : []),
   {
     "@type": collection ? "CollectionPage" : "WebPage",
@@ -32,6 +84,14 @@ const graph = [
     description,
     inLanguage: "en",
     isPartOf: website,
+    publisher,
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: imageUrl,
+      width: ogWidth,
+      height: ogHeight,
+      caption: imageAlt,
+    },
     ...(breadcrumbs && {
       breadcrumb: { "@id": canonical.href + "#breadcrumbs" },
     }),
@@ -39,11 +99,44 @@ const graph = [
       mainEntity: {
         "@type": "SoftwareSourceCode",
         name: subject.name,
+        description: subject.description,
+        keywords: subject.keywords.join(", "),
         codeRepository: repo,
         url: subject.source,
+        image: imageUrl,
+        runtimePlatform: "Claude Code",
+        isAccessibleForFree: true,
+        publisher,
+      },
+    }),
+    ...(items && {
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: items.length,
+        itemListElement: items.map(({ name, path }, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name,
+          url: new URL(path, home).href,
+        })),
       },
     }),
   },
+  ...(faq?.length
+    ? [
+        {
+          "@type": "FAQPage",
+          "@id": canonical.href + "#faq",
+          url: canonical.href,
+          isPartOf: { "@id": canonical.href + "#page" },
+          mainEntity: faq.map(({ question, answer }) => ({
+            "@type": "Question",
+            name: question,
+            acceptedAnswer: { "@type": "Answer", text: plain(answer) },
+          })),
+        },
+      ]
+    : []),
   ...(breadcrumbs
     ? [
         {
@@ -84,29 +177,54 @@ const graph = [
     )}
     <meta property="og:site_name" content="Claude Themes" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta
-      property="og:image"
-      content={new URL(image || "/social/catppuccin-mocha.png", Astro.site)}
-    />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={String(ogWidth)} />
+    <meta property="og:image:height" content={String(ogHeight)} />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="Claude Themes for AI assistants"
     />
+    <link rel="icon" href="/favicon.png" />
+    <Font cssVariable="--font-dm-sans" preload />
+    <Font cssVariable="--font-lora" />
+    <script is:inline>
+      // Apply the saved light or dark choice before first paint (see lib/theme.ts).
+      (() => {
+        const media = matchMedia("(prefers-color-scheme: dark)");
+        const apply = () => {
+          let saved = null;
+          try {
+            saved = localStorage.getItem("theme");
+          } catch {}
+          const dark = saved ? saved === "dark" : media.matches;
+          const root = document.documentElement;
+          root.classList.toggle("dark", dark);
+          root.style.colorScheme = dark ? "dark" : "light";
+          root.dataset.theme = dark ? "dark" : "light";
+        };
+        apply();
+        media.addEventListener("change", apply);
+      })();
+    </script>
     <noscript>
       <style>
         .quick-trigger,
         .toolbar,
-        .view-controls,
-        .platform-switch,
-        .arrows,
-        #copy {
+        .band-actions,
+        [data-copy] {
           display: none !important;
         }
         .feature-viewport {
@@ -119,30 +237,10 @@ const graph = [
     <a class="skip" href="#top">
       Skip to content
     </a>
-    <header>
-      <div class="nav-inner">
-        <a class="project" href="/">
-          <img src="/favicon.png" alt="" />
-          <span>Skynettheone /</span>
-          <b>claude-themes</b>
-        </a>
-        <nav class="links" aria-label="Project">
-          <a href="/#archive">Themes</a>
-          <button
-            class="quick-trigger nav-search"
-            aria-label="Search all themes"
-          >
-            <Search size={17} aria-hidden="true" />
-            <span class="search-label">Search themes</span>
-            <kbd data-shortcut>Ctrl K</kbd>
-          </button>
-          <a href="/contribute/">Add a theme</a>
-        </nav>
-      </div>
-    </header>
-    <main id="top">
+    <Header current={section} />
+    <main id="top" class="rail">
       {breadcrumbs && (
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <nav class="crumbs" aria-label="Breadcrumb">
           <ol>
             {breadcrumbs.map((crumb, i) => (
               <li>
@@ -158,16 +256,7 @@ const graph = [
       )}
       <slot />
     </main>
-    <footer>
-      <span>Claude Themes</span>
-      <nav class="links" aria-label="Project resources">
-        <a href="/families/">Families</a>
-        <a href="/terminal-themes/">Terminal themes</a>
-        <a href="/install/">Install</a>
-        <a href={repo + "/blob/main/THIRD_PARTY_NOTICES.md"}>Credits</a>
-        <a href="/contribute/">Contribute</a>
-      </nav>
-    </footer>
-    <Finder client:idle />
+    <Footer />
+    <SearchDialog client:load />
   </body>
 </html>

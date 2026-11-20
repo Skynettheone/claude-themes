@@ -1,12 +1,12 @@
 {
   "name": "codigrate-everest",
   "version": "0.7.0",
-  "description": "Codigrate Everest for Claude Code: the desktop and mobile apps, and the terminal /theme picker. From Codigrate Everest Theme (codigrate.cod-everest-theme).",
+  "description": "Codigrate Everest for Claude Code: the desktop app and the terminal /theme picker. From Codigrate Everest Theme (codigrate.cod-everest-theme).",
   "author": {
     "name": "Skynettheone",
     "url": "https://github.com/Skynettheone"
   },
-  "homepage": "https://github.com/Skynettheone/claude-themes",
+  "homepage": "https://claude-themes.skynettheone.me/themes/codigrate-everest/",
   "repository": "https://github.com/Skynettheone/claude-themes",
   "license": "MIT",
   "keywords": [
