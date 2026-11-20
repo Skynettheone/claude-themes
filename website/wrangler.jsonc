@@ -1,0 +1,19 @@
+// The site is fully prerendered, so Cloudflare serves dist/ as static assets with no
+// Worker script. Requests to static assets are free and unlimited; adding "main",
+// assets.run_worker_first or cache.enabled would make requests count as Worker
+// invocations. scripts/verify.mjs checks this.
+{
+  "name": "claude-themes",
+  "compatibility_date": "2026-11-20",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+  },
+  "routes": [
+    { "pattern": "claude-themes.skynettheone.me", "custom_domain": true },
+  ],
+  // Serve production only on the custom domain. Branch previews still get
+  // workers.dev Preview URLs, which Cloudflare marks noindex.
+  "workers_dev": false,
+  "preview_urls": true,
+}
