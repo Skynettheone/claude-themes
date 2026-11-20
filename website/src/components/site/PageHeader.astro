@@ -1,0 +1,21 @@
+---
+interface Props {
+  title: string;
+  lead?: string;
+}
+const { title, lead } = Astro.props;
+const aside = Astro.slots.has("aside");
+---
+
+<header class:list={["page-head", aside && "has-aside"]}>
+  <div class="page-head-main">
+    <h1 data-pagefind-meta="title">{title}</h1>
+    {lead && <p class="lead">{lead}</p>}
+    <slot />
+  </div>
+  {aside && (
+    <div class="page-head-aside">
+      <slot name="aside" />
+    </div>
+  )}
+</header>

@@ -1,0 +1,98 @@
+---
+import ExternalLink from "@lucide/astro/icons/external-link";
+import ThemeSwitch from "@/components/islands/ThemeSwitch";
+import StarButton from "@/components/site/StarButton.astro";
+import { families, themes } from "@/lib/catalog";
+import { repo } from "@/lib/model";
+const columns = [
+  {
+    title: "Browse",
+    links: [
+      { label: "All themes", href: "/#archive" },
+      { label: "Theme families", href: "/families/" },
+      { label: "Terminal themes", href: "/terminal-themes/" },
+      { label: "Desktop themes", href: "/desktop-themes/" },
+      { label: "Dark themes", href: "/dark-themes/" },
+      { label: "Light themes", href: "/light-themes/" },
+    ],
+  },
+  {
+    title: "Get started",
+    links: [
+      { label: "Install a theme", href: "/install/" },
+      {
+        label: "Change your Claude Code theme",
+        href: "/guides/change-claude-code-theme/",
+      },
+      {
+        label: "Theme examples plugin",
+        href: "/guides/theme-examples-plugin/",
+      },
+      { label: "Contribute a theme", href: "/contribute/" },
+      { label: "Request a theme", href: repo + "/issues/new", external: true },
+    ],
+  },
+  {
+    title: "Project",
+    links: [
+      { label: "Source code", href: repo, external: true },
+      {
+        label: "Palette credits",
+        href: repo + "/blob/main/THIRD_PARTY_NOTICES.md",
+        external: true,
+      },
+      {
+        label: "MIT license",
+        href: repo + "/blob/main/LICENSE",
+        external: true,
+      },
+      { label: "llms.txt", href: "/llms.txt" },
+    ],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="rail">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img src="/favicon.png" alt="" width="24" height="24" />
+          <span>Claude Themes</span>
+        </a>
+        <p>
+          {themes.length} open-source themes in {families.length} families for
+          Claude Code, in the desktop app and the terminal.
+        </p>
+        <StarButton />
+      </div>
+      {columns.map((column) => (
+        <nav class="footer-col" aria-label={column.title}>
+          <h2>{column.title}</h2>
+          <ul>
+            {column.links.map((link) => (
+              <li>
+                <a href={link.href}>
+                  {link.label}
+                  {link.external && (
+                    <>
+                      <ExternalLink aria-hidden="true" />
+                      <span class="sr">(GitHub)</span>
+                    </>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))}
+    </div>
+    <div class="footer-bottom">
+      <p>
+        MIT licensed. Each palette belongs to its original authors. A community
+        project, not affiliated with Anthropic.
+      </p>
+      <ThemeSwitch client:idle />
+    </div>
+  </div>
+</footer>

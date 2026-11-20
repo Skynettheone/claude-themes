@@ -1,4 +1,4 @@
-import type { Theme } from "./model";
+import type { Theme } from "@/lib/model";
 let request: Promise<Theme[]> | undefined;
 export function loadCatalog() {
   return (request ??= fetch("/catalog.json")

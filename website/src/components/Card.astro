@@ -1,19 +1,28 @@
 ---
-import { themePath, previewPath, type Theme } from "../lib/model";
-import Ribbon from "./Ribbon.astro";
+import { themePath, previewPath, type Theme } from "@/lib/model";
 interface Props {
   theme: Theme;
+  /** Featured specimens: a colored mat with the name set inside the artwork. */
   art?: { mat: string; letter: string; ink: string };
+  /** Always show the terminal preview instead of following the platform switch. */
+  terminal?: boolean;
+  /** A short line under the name. */
+  note?: string;
 }
-const { theme, art } = Astro.props;
+const { theme, art, terminal = false, note } = Astro.props;
 const desktop = previewPath(theme);
+const fixed = terminal && theme.terminal;
 ---
 
 <a
   class:list={["theme-cell", art ? "print" : "row"]}
-  href={themePath(theme.slug)}
+  href={themePath(theme.slug) + (fixed ? "?preview=terminal" : "")}
   style={
-    art && { "--mat": art.mat, "--letter": art.letter, "--ink-color": art.ink }
+    art && {
+      "--mat": art.mat,
+      "--letter": art.letter,
+      "--ink-color": art.ink,
+    }
   }
 >
   <span class="preview-frame">
@@ -25,9 +34,11 @@ const desktop = previewPath(theme);
     )}
     <img
       class="card-image"
-      src={desktop}
-      data-desktop={desktop}
-      data-terminal={theme.terminal ? previewPath(theme, "terminal") : undefined}
+      src={fixed ? previewPath(theme, "terminal") : desktop}
+      data-desktop={fixed ? undefined : desktop}
+      data-terminal={
+        !fixed && theme.terminal ? previewPath(theme, "terminal") : undefined
+      }
       width="960"
       height="600"
       alt=""
@@ -39,9 +50,14 @@ const desktop = previewPath(theme);
       <strong title={theme.name}>{theme.name}</strong>
       <small class="mode" data-desktop-only={!theme.terminal || undefined}>
         <span>{theme.mode}</span>
-        <span class="desktop-fallback">Desktop only</span>
+        {!theme.terminal && <span class="desktop-fallback">Desktop only</span>}
       </small>
-      <Ribbon colors={theme.colors} />
+      <span class="ribbon" aria-hidden="true">
+        {theme.colors.map((color) => (
+          <i style={{ background: color }} />
+        ))}
+      </span>
+      {note && <span class="note">{note}</span>}
     </span>
   )}
 </a>

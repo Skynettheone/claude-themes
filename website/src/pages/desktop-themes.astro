@@ -1,0 +1,128 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Card from "@/components/Card.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import Faq from "@/components/site/Faq.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { families, themes } from "@/lib/catalog";
+import { installCommand, themeChip, themePath } from "@/lib/model";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import { docs, pageTitle, type Question } from "@/lib/seo";
+const picks = [
+  "catppuccin-mocha",
+  "rose-pine-dawn",
+  "tokyo-night",
+  "github-light-default",
+  "dracula",
+  "nord",
+].flatMap((slug) => themes.filter((t) => t.slug === slug));
+const questions: Question[] = [
+  {
+    question: "How do I change the theme of the Claude desktop app?",
+    answer: `Install a theme plugin, for example \`${installCommand("catppuccin-mocha")}\`, then start a new session in the desktop app. Desktop colors need Claude Code v2.1.324 or later.`,
+  },
+  {
+    question: "Which parts of the desktop app change color?",
+    answer:
+      "A theme recolors the desktop app's interface, including the sidebar, chat and syntax highlighting. Permission prompts keep their built-in appearance.",
+  },
+  {
+    question: "Can I use more than one desktop theme?",
+    answer:
+      "One theme colors the desktop app at a time. Uninstall the current theme before installing another, then start a new session.",
+  },
+  {
+    question: "How do I remove a desktop theme?",
+    answer:
+      "Run `claude plugin uninstall <theme>` and start a new session. If the colors remain, open Settings from the Code tab, search for code appearance and select Remove colors.",
+  },
+];
+---
+
+<Layout
+  collection
+  section="themes"
+  title={pageTitle(`${themes.length} Claude desktop themes`)}
+  description={`Recolor the Claude desktop app with ${themes.length} open-source themes, from Catppuccin and Rosé Pine to GitHub and Nord. Install one with a single command.`}
+  image="/social/pages/desktop-themes.png"
+  imageAlt={`${themes.length} themes for the Claude desktop app`}
+  items={picks.map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  faq={questions}
+  trail={[{ name: "Desktop themes", path: "/desktop-themes/" }]}
+>
+  <PageHeader
+    title="Claude desktop themes"
+    lead={`Recolor the Claude desktop app with any of ${themes.length} themes. Each one is a Claude Code plugin: install it with one command, then start a new session.`}
+  />
+  <Guide
+    toc={[
+      { id: "picks", label: "Desktop themes to try" },
+      { id: "apply", label: "Apply a desktop theme" },
+      { id: "families-title", label: "Browse by family" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    <Section title="Desktop themes to try" headingId="picks">
+      <div class="card-grid cols-3">
+        {picks.map((t) => (
+          <Card theme={t} />
+        ))}
+      </div>
+    </Section>
+    <Section title="Apply a desktop theme" headingId="apply" body>
+      <div class="prose">
+        <p>
+          Run the theme's install command in a terminal. For Catppuccin Mocha:
+        </p>
+        <CommandBlock command={installCommand("catppuccin-mocha")} />
+        <p>
+          Then start a new session in the Claude desktop app. Desktop colors
+          need Claude Code v2.1.324 or later. Every theme that has a terminal
+          palette also adds it to the <code>/theme</code> picker; see{" "}
+          <a href="/terminal-themes/">terminal themes</a>.
+        </p>
+        <p>
+          Want an animated scene behind the chat instead? Anthropic's{" "}
+          <a href="/guides/theme-examples-plugin/">theme-examples plugin</a> has
+          twenty. A session uses one theme at a time, so pick a backdrop or a
+          color theme.
+        </p>
+      </div>
+    </Section>
+    <Section title="Browse by family" headingId="families-title">
+      <ul class="family-grid">
+        {families.map((f) => (
+          <li>
+            <a class="family-card" href={"/families/" + f.id + "/"}>
+              <span class="family-head">
+                <strong>{f.name}</strong>
+                <small class="count">{f.themes.length}</small>
+              </span>
+              <span class="family-swatches" aria-hidden="true">
+                {f.themes.slice(0, 6).map((t) => (
+                  <i style={{ background: themeChip(t) }} />
+                ))}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} />
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks
+        links={[
+          docs.desktopColors,
+          docs.removeColors,
+          docs.installPlugins,
+          docs.pluginThemes,
+        ]}
+      />
+    </Section>
+  </Guide>
+</Layout>

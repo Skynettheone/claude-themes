@@ -1,0 +1,8 @@
+The scene images in this folder are the unmodified output of the scene functions in
+Anthropic's theme-examples plugin for Claude Code, rendered to SVG files for previews:
+
+https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples
+(commit 098f248576bd9ef0b8da1a5c70c390ea9efa9023)
+
+They are licensed under the Apache License 2.0; see LICENSE.txt in this folder.
+Claude Themes is a community project, not affiliated with Anthropic.

@@ -1,8 +1,9 @@
 ---
-import Layout from "../../../layouts/Layout.astro";
-import Gallery from "../../../components/Gallery.astro";
-import { themes } from "../../../lib/catalog";
-import { pageSize } from "../../../lib/model";
+import Layout from "@/layouts/Layout.astro";
+import Gallery from "@/components/Gallery.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import { themes } from "@/lib/catalog";
+import { pageSize, themePath } from "@/lib/model";
 export function getStaticPaths() {
   return Array.from(
     { length: Math.ceil(themes.length / pageSize) - 1 },
@@ -10,11 +11,22 @@ export function getStaticPaths() {
   );
 }
 const page = Number(Astro.params.page);
+const total = Math.ceil(themes.length / pageSize);
 ---
 
 <Layout
-  title={`All themes, page ${page} | Claude Themes`}
-  description={`Explore page ${page} of open-source Claude themes with desktop and terminal previews.`}
+  collection
+  section="themes"
+  title={`All Claude Code themes, page ${page} | Claude Themes`}
+  description={`Page ${page} of ${total} in the library of ${themes.length} open-source Claude Code themes, with desktop and terminal previews and install commands.`}
+  items={themes
+    .slice((page - 1) * pageSize, page * pageSize)
+    .map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  trail={[{ name: `All themes, page ${page}`, path: `/themes/page/${page}/` }]}
 >
-  <Gallery page={page} home={false} />
+  <PageHeader
+    title="All themes"
+    lead={`Page ${page} of ${total}. Well-known families come first; sort by name to browse alphabetically.`}
+  />
+  <Gallery page={page} />
 </Layout>

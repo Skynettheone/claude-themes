@@ -1,12 +1,11 @@
 import type { APIRoute } from "astro";
-import { themes } from "../lib/catalog";
-import { previewPath, themePath } from "../lib/model";
+import { themes } from "@/lib/catalog";
+import { platformsOf, previewPath, themePath } from "@/lib/model";
 
 export const GET: APIRoute = ({ site }) => {
-  // Theme paths contain only validated slugs and the configured site origin.
+  // Slugs are validated in lib/catalog.ts, so they need no XML escaping here.
   const urls = themes.map((theme) => {
-    const platforms = theme.terminal ? ["desktop", "terminal"] : ["desktop"];
-    const images = platforms.map(
+    const images = platformsOf(theme).map(
       (platform) =>
         `<image:image><image:loc>${new URL(previewPath(theme, platform), site)}</image:loc></image:image>`,
     );

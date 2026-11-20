@@ -1,0 +1,465 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import ThemeJson from "@/components/site/ThemeJson.astro";
+import Faq from "@/components/site/Faq.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { themes } from "@/lib/catalog";
+import { installCommand } from "@/lib/model";
+import { darkThemes, docs, lightThemes, type Question } from "@/lib/seo";
+// Facts on this page follow Anthropic's Claude Code documentation (see `docs` in lib/seo.ts).
+const updated = "November 20, 2026";
+const presets = [
+  ["dark", "A dark theme for dark terminal backgrounds."],
+  ["light", "A light theme for light terminal backgrounds."],
+  ["dark-daltonized", "A dark theme with colorblind-accessible colors."],
+  ["light-daltonized", "A light theme with colorblind-accessible colors."],
+  ["dark-ansi", "A dark theme that uses your terminal's own color palette."],
+  ["light-ansi", "A light theme that uses your terminal's own color palette."],
+  [
+    "auto",
+    "Detects your terminal's light or dark background, so the theme follows your system's appearance whenever your terminal does.",
+  ],
+];
+// Override tokens from the documentation's reference, grouped as it groups them.
+const tokens = [
+  {
+    group: "Text and accent",
+    items: [
+      ["claude", "The main accent: the spinner and the assistant label"],
+      ["text", "Default text"],
+      ["inverseText", "Text on colored backgrounds, such as status badges"],
+      ["inactive", "Secondary text such as hints and timestamps"],
+      ["subtle", "Faint borders, dividers and symbols"],
+      ["suggestion", "Autocomplete suggestions and picker highlights"],
+      ["permission", "Dialog borders, including permission prompts"],
+      ["remember", "Memory and CLAUDE.md indicators"],
+    ],
+  },
+  {
+    group: "Status",
+    items: [
+      ["success", "Success messages and passing checks"],
+      ["error", "Errors and failures"],
+      ["warning", "Warnings and the auto mode indicator"],
+      ["merged", "Merged pull request status"],
+    ],
+  },
+  {
+    group: "Input box and modes",
+    items: [
+      ["promptBorder", "The input box border"],
+      ["planMode", "Plan mode accent and plan messages"],
+      ["autoAccept", "The accept-edits mode accent"],
+      ["bashBorder", "The input box border for ! shell commands"],
+      ["ide", "The IDE connection indicator"],
+      ["fastMode", "The fast mode indicator"],
+    ],
+  },
+  {
+    group: "Diffs",
+    items: [
+      ["diffAdded", "Background of added lines"],
+      ["diffRemoved", "Background of removed lines"],
+      ["diffAddedWord", "Word highlight in an added line"],
+      ["diffRemovedWord", "Word highlight in a removed line"],
+      ["diffAddedDimmed", "Added lines in a rejected edit"],
+      ["diffRemovedDimmed", "Removed lines in a rejected edit"],
+    ],
+  },
+  {
+    group: "Backgrounds and labels",
+    items: [
+      ["userMessageBackground", "Behind your messages in the transcript"],
+      ["bashMessageBackgroundColor", "Behind ! shell command entries"],
+      ["memoryBackgroundColor", "Behind # memory entries"],
+      ["selectionBg", "Mouse-selected text, in fullscreen mode"],
+      ["rate_limit_fill", "The filled part of the /usage meter"],
+      ["briefLabelYou", "The You label on your messages"],
+      ["briefLabelClaude", "The Claude label on Claude's messages"],
+    ],
+  },
+];
+const examples: {
+  title: string;
+  file: string;
+  note: string;
+  theme: { name: string; base: string; overrides: Record<string, string> };
+}[] = [
+  {
+    title: "Dracula, from the Claude Code documentation",
+    file: "~/.claude/themes/dracula.json",
+    note: "From the Claude Code documentation: the dark preset with a purple accent and Dracula's red and green for errors and success.",
+    theme: {
+      name: "Dracula",
+      base: "dark",
+      overrides: {
+        claude: "#bd93f9",
+        error: "#ff5555",
+        success: "#50fa7b",
+      },
+    },
+  },
+  {
+    title: "Midnight, from the Claude Code documentation",
+    file: "~/.claude/themes/midnight.json",
+    note: "Also from the documentation: it changes the accent, the plan mode color, the diff backgrounds and the background behind your messages.",
+    theme: {
+      name: "Midnight",
+      base: "dark",
+      overrides: {
+        claude: "#a78bfa",
+        planMode: "#38bdf8",
+        diffAdded: "#14532d",
+        diffRemoved: "#7f1d1d",
+        userMessageBackground: "#1e1b4b",
+      },
+    },
+  },
+  {
+    title: "Catppuccin Mocha, from this library",
+    file: "themes/catppuccin-mocha.json",
+    note: "Part of the Catppuccin Mocha theme in this library, which sets 47 tokens. Every theme page links its full file as the plugin source.",
+    theme: {
+      name: "Catppuccin Mocha",
+      base: "dark",
+      overrides: {
+        claude: "#89b4fa",
+        text: "#cdd6f4",
+        success: "#a6e3a1",
+        error: "#f38ba8",
+        warning: "#f9e2af",
+        promptBorder: "#cba6f7",
+      },
+    },
+  },
+];
+const questions: Question[] = [
+  {
+    question: "How do I change the theme in Claude Code?",
+    answer:
+      "Run /theme and choose a theme from the picker, or open the picker from /config. You can also set it directly, for example `/config theme=dark`. Claude Code remembers your choice for later sessions.",
+  },
+  {
+    question: "How do I turn on dark mode or light mode in Claude Code?",
+    answer:
+      "Run /theme and choose dark or light, or auto to follow your terminal's light or dark background. For more dark and light palettes, install a theme plugin and pick it in /theme.",
+  },
+  {
+    question: "How do I make my own Claude Code theme?",
+    answer:
+      "Run /theme and select New custom theme… at the end of the list, then name the theme and pick colors to override. Or save a JSON file with name, base and overrides fields in ~/.claude/themes/.",
+  },
+  {
+    question: "Where does Claude Code store custom themes?",
+    answer:
+      "Each custom theme is a JSON file in ~/.claude/themes/. The file name, without .json, is the theme's slug, and selecting the theme stores custom:<slug> as your theme preference.",
+  },
+  {
+    question: "Why didn't my terminal background change?",
+    answer:
+      "Claude Code doesn't control your terminal app's own color scheme. It colors its own interface, such as text, diffs and prompts, so apply a matching color scheme in your terminal app.",
+  },
+  {
+    question: "How do I change the theme of the Claude desktop app?",
+    answer: `Install a theme plugin, for example \`${installCommand("nord")}\`, then start a new local session. Desktop colors need Claude Code v2.1.324 or later in the Code tab, and one theme colors the app at a time.`,
+  },
+  {
+    question: "How do I go back to the default theme?",
+    answer:
+      "In the terminal, run /theme and choose a built-in theme. In the desktop app, uninstall or disable the theme plugin and start a new session; if the colors stay, open Settings from the Code tab, search for code appearance and select Remove colors.",
+  },
+];
+---
+
+<Layout
+  section="install"
+  title="How to change your Claude Code theme | Claude Themes"
+  description="Change your Claude Code theme with /theme: built-in themes, custom themes in ~/.claude/themes, and theme plugins for the terminal and the Claude desktop app."
+  image="/social/pages/guide.png"
+  imageAlt="How to change your Claude Code theme"
+  faq={questions}
+  trail={[
+    { name: "Install", path: "/install/" },
+    {
+      name: "Change your Claude Code theme",
+      path: "/guides/change-claude-code-theme/",
+    },
+  ]}
+>
+  <PageHeader title="How to change your Claude Code theme">
+    <p class="lead">
+      Run <code>/theme</code> in Claude Code and pick a theme. Claude Code
+      includes dark, light, colorblind-accessible and ANSI themes, plus
+      <code>auto</code>. For more palettes, install a theme plugin, run{" "}
+      <code>/reload-plugins</code> and pick it in <code>/theme</code>, or create
+      your own in <code>~/.claude/themes/</code>. In the Claude desktop app, a
+      theme plugin recolors the app when you start a new session.
+    </p>
+    <p class="prose-note">
+      Updated {updated}. Based on the{" "}
+      <a href={docs.theme.url}>Claude Code documentation</a>.
+    </p>
+  </PageHeader>
+  <Guide
+    toc={[
+      { id: "terminal", label: "Change the theme in the terminal" },
+      { id: "built-in", label: "Built-in themes" },
+      { id: "plugins", label: "Install a theme plugin" },
+      { id: "custom", label: "Create a custom theme" },
+      { id: "examples", label: "Custom theme examples" },
+      { id: "tokens", label: "Colors you can change" },
+      { id: "desktop", label: "Change the desktop app theme" },
+      { id: "terminal-app", label: "Match your terminal app" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    <Section title="Change the theme in the terminal" headingId="terminal" body>
+      <div class="prose">
+        <p>
+          Run <code>/theme</code> to open the theme picker, or open it from{" "}
+          <code>/config</code>, and select a theme. To set it in one step, pass
+          the setting to <code>/config</code>:
+        </p>
+        <CommandBlock command="/config theme=dark" />
+        <p>
+          Claude Code saves your choice, so later sessions use the same theme.
+          The picker lists the built-in themes, your custom themes and any
+          themes from installed plugins. See the{" "}
+          <a href={docs.commands.url}>commands reference</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Built-in themes" headingId="built-in" body>
+      <div class="prose">
+        <p>
+          The <code>/theme</code> picker always includes these themes.
+        </p>
+        <ul>
+          {presets.map(([name, note]) => (
+            <li>
+              <code>{name}</code>: {note}
+            </li>
+          ))}
+        </ul>
+        <p>
+          The ANSI themes follow your terminal's color palette. The others set
+          their own colors, and a custom theme can start from any of the six
+          presets (<a href={docs.theme.url}>match the color theme</a>).
+        </p>
+      </div>
+    </Section>
+    <Section title="Install a theme plugin" headingId="plugins" body>
+      <div class="prose">
+        <p>
+          A plugin can add color themes to the <code>/theme</code> picker. This
+          library has {themes.length} of them, including{" "}
+          <a href="/families/catppuccin/">Catppuccin</a>,{" "}
+          <a href="/families/dracula/">Dracula</a>,{" "}
+          <a href="/families/tokyo-night/">Tokyo Night</a> and{" "}
+          <a href="/families/nord/">Nord</a>. To install Nord, run this in a
+          terminal.
+        </p>
+        <CommandBlock command={installCommand("nord")} />
+        <p>
+          Then run <code>/reload-plugins</code> or start a new session, open{" "}
+          <code>/theme</code> and select Nord. The command needs Claude Code
+          v2.1.292 or later; the <a href="/install/">installation guide</a>{" "}
+          covers older versions. Themes from plugins are read-only: if you edit
+          one in <code>/theme</code>, Claude Code saves your edit as a copy in
+          your own themes folder. See{" "}
+          <a href={docs.pluginThemes.url}>themes in plugins</a>.
+        </p>
+        <p>
+          To add all {themes.filter((t) => t.terminal).length} terminal palettes
+          at once, install the{" "}
+          <a href="/terminal-themes/">terminal themes pack</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Create a custom theme" headingId="custom" body>
+      <div class="prose">
+        <p>
+          The quickest way is in Claude Code itself: run <code>/theme</code>,
+          select <strong>New custom theme…</strong> at the end of the list, name
+          the theme and pick the colors to override. Press <kbd>Ctrl+E</kbd>{" "}
+          while a custom theme is highlighted to edit it.
+        </p>
+        <p>
+          Each custom theme is a JSON file in <code>~/.claude/themes/</code>.
+          The file name, without <code>.json</code>, is the theme's slug, and
+          selecting the theme stores <code>custom:&lt;slug&gt;</code> as your
+          preference. All three fields are optional:
+        </p>
+        <ul>
+          <li>
+            <code>name</code>: the name shown in <code>/theme</code>. It
+            defaults to the file name.
+          </li>
+          <li>
+            <code>base</code>: the built-in theme to start from:{" "}
+            <code>dark</code>, <code>light</code>, <code>dark-daltonized</code>,{" "}
+            <code>light-daltonized</code>, <code>dark-ansi</code> or{" "}
+            <code>light-ansi</code>. It defaults to <code>dark</code>.
+          </li>
+          <li>
+            <code>overrides</code>: the colors to change, by token name. Tokens
+            you leave out keep the base theme's colors.
+          </li>
+        </ul>
+        <p>
+          Colors can be <code>#rrggbb</code>, <code>#rgb</code>,{" "}
+          <code>rgb(r,g,b)</code>, <code>ansi256(n)</code> or{" "}
+          <code>ansi:&lt;name&gt;</code> with one of the 16 standard ANSI color
+          names, such as <code>red</code> or <code>cyanBright</code>. Claude
+          Code ignores unknown tokens and invalid colors, so a typo can't break
+          the display. It watches the folder and applies changes to a running
+          session; if the folder didn't exist when Claude Code started, restart
+          once after creating your first theme. Custom themes need Claude Code
+          v2.1.118 or later. See{" "}
+          <a href={docs.customTheme.url}>create a custom theme</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Custom theme examples" headingId="examples" body>
+      <div class="prose">
+        {examples.map((example) => (
+          <>
+            <h3>{example.title}</h3>
+            <p>{example.note}</p>
+            <ThemeJson theme={example.theme} file={example.file} />
+          </>
+        ))}
+        <p>
+          Prefer a ready-made palette? Every theme in this library is a complete
+          theme file you can install, or copy into{" "}
+          <code>~/.claude/themes/</code> and change.
+        </p>
+      </div>
+    </Section>
+    <Section title="Colors you can change" headingId="tokens" body>
+      <div class="prose">
+        <p>
+          These are the main tokens a theme can override. The editor in{" "}
+          <code>/theme</code> shows them with a live preview, and the{" "}
+          <a href={docs.customTheme.url}>token reference</a> lists every one,
+          including shimmer variants, subagent colors and the ultrathink
+          rainbow.
+        </p>
+      </div>
+      <div class="token-groups">
+        {tokens.map(({ group, items }) => (
+          <div>
+            <h3>{group}</h3>
+            <dl>
+              {items.map(([token, use]) => (
+                <div>
+                  <dt>
+                    <code>{token}</code>
+                  </dt>
+                  <dd>{use}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        ))}
+      </div>
+    </Section>
+    <Section
+      title="Change the Claude desktop app theme"
+      headingId="desktop"
+      body
+    >
+      <div class="prose">
+        <p>
+          Theme plugins in this library also recolor the Claude desktop app.
+          Install one, then start a new local session. Desktop colors need
+          Claude Code v2.1.324 or later in the Code tab, so update the desktop
+          app first if nothing changes. One theme colors the app at a time: when
+          two plugins set colors, the later one replaces the earlier, so remove
+          the current theme before installing another. Browse{" "}
+          <a href="/desktop-themes/">desktop themes</a>.
+        </p>
+        <p>
+          To remove the colors, uninstall or disable the plugin, from{" "}
+          <strong>Manage plugins</strong> in the desktop app or with{" "}
+          <code>claude plugin uninstall</code>, and start a new session. If the
+          colors stay, open <strong>Settings</strong> from the Code tab, search
+          for <em>code appearance</em> and select <strong>Remove colors</strong>{" "}
+          (<a href={docs.removeColors.url}>remove colors</a>).
+        </p>
+        <p>
+          You can also make your own desktop colors with a mod, written by
+          Claude or by hand with the <code>makeColors</code> helper. See{" "}
+          <a href={docs.desktopColors.url}>
+            change the colors of the desktop app
+          </a>
+          and, for animated backdrops, Anthropic's{" "}
+          <a href="/guides/theme-examples-plugin/">theme-examples plugin</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Match your terminal app" headingId="terminal-app" body>
+      <div class="prose">
+        <p>
+          Claude Code doesn't control your terminal app's own color scheme, so
+          the window background stays the same when you change the theme. Every
+          terminal theme in this library includes matching color schemes for
+          Alacritty, Ghostty, iTerm2, Kitty, WezTerm and Windows Terminal. See{" "}
+          <a href="/terminal-themes/#terminal-apps">how to apply them</a>.
+        </p>
+        <p>
+          Prefer a particular look? Browse{" "}
+          <a href="/dark-themes/">{darkThemes.length} dark themes</a> or{" "}
+          <a href="/light-themes/">{lightThemes.length} light themes</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} />
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks links={Object.values(docs)} />
+    </Section>
+  </Guide>
+</Layout>
+
+<style>
+  .code-sample {
+    overflow-x: auto;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  .token-groups {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    margin-top: 1.25rem;
+  }
+  .token-groups h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .token-groups dl {
+    margin: 0;
+    display: grid;
+    gap: 0.4rem;
+  }
+  .token-groups dt {
+    font-size: 0.85rem;
+  }
+  .token-groups dd {
+    margin: 0 0 0.25rem;
+    color: var(--muted-foreground);
+    font-size: 0.9rem;
+  }
+</style>

@@ -1,0 +1,123 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import ChevronRight from "@lucide/astro/icons/chevron-right";
+import Layout from "@/layouts/Layout.astro";
+import Card from "@/components/Card.astro";
+import Faq from "@/components/site/Faq.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { families } from "@/lib/catalog";
+import { installCommand, pageSize, themeChip, themePath } from "@/lib/model";
+import {
+  darkThemes,
+  lightThemes,
+  pageTitle,
+  sampler,
+  type Question,
+} from "@/lib/seo";
+export const getStaticPaths = (() =>
+  [
+    { appearance: "dark", list: darkThemes, other: "light" },
+    { appearance: "light", list: lightThemes, other: "dark" },
+  ].map(({ appearance, list, other }) => ({
+    params: { appearance },
+    props: { appearance, list, other },
+  }))) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { appearance, list, other } = Astro.props;
+const Mode = appearance === "dark" ? "Dark" : "Light";
+// One theme from each family first, so the first screen spans many palettes.
+const shown = [...new Set([...sampler(list), ...list])].slice(0, pageSize);
+const groups = families
+  .map((f) => ({
+    ...f,
+    themes: f.themes
+      .filter((t) => t.mode === Mode)
+      .toSorted((a, b) => a.name.localeCompare(b.name, "en")),
+  }))
+  .filter((f) => f.themes.length);
+const example = shown[0];
+const questions: Question[] = [
+  {
+    question: `How do I turn on ${appearance} mode in Claude Code?`,
+    answer: `Run /theme and choose ${appearance}, or auto to match your terminal's light or dark background. For a ${appearance} palette such as ${example.name}, run \`${installCommand(example.slug)}\` and pick it in /theme, or start a new session in the desktop app.`,
+  },
+  {
+    question: `Does a ${appearance} theme change my terminal background?`,
+    answer:
+      "No. Claude Code colors its own interface, and your terminal app sets the window background. Each terminal theme here includes a matching color scheme for your terminal app.",
+  },
+];
+const path = `/${appearance}-themes/`;
+---
+
+<Layout
+  collection
+  section="themes"
+  title={pageTitle(`${list.length} ${appearance} themes for Claude Code`)}
+  description={`Browse ${list.length} ${appearance} themes for Claude Code, from ${new Intl.ListFormat(
+    "en",
+  ).format(
+    sampler(list)
+      .slice(0, 3)
+      .map((t) => t.name),
+  )} and more. Preview each and install it with one command.`}
+  image={`/social/pages/${appearance}-themes.png`}
+  imageAlt={`${list.length} ${appearance} themes for Claude Code`}
+  items={shown.map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  faq={questions}
+  trail={[{ name: `${Mode} themes`, path }]}
+>
+  <PageHeader
+    title={`${Mode} themes for Claude Code`}
+    lead={`${list.length} ${appearance} palettes for the Claude desktop app and the Claude Code terminal. Prefer the other look? See ${other} themes.`}
+  >
+    <p>
+      <a href={`/${other}-themes/`}>
+        {other === "dark" ? "Dark" : "Light"} themes for Claude Code
+      </a>
+    </p>
+  </PageHeader>
+  <Section title={`${Mode} themes to try`} headingId="picks-title">
+    <div class="card-grid">
+      {shown.map((t) => (
+        <Card theme={t} />
+      ))}
+    </div>
+  </Section>
+  <Section
+    title={`Every ${appearance} theme, by family`}
+    headingId="families-title"
+    body
+  >
+    <div class="disclosure-list">
+      {groups.map((group) => (
+        <details class="disclosure">
+          <summary>
+            <ChevronRight aria-hidden="true" />
+            <span class="disclosure-name">{group.name}</span>
+            <span class="count">{group.themes.length}</span>
+            <span class="disclosure-swatches" aria-hidden="true">
+              {group.themes.slice(0, 6).map((t) => (
+                <i style={{ background: themeChip(t) }} />
+              ))}
+            </span>
+          </summary>
+          <ul class="chip-grid">
+            {group.themes.map((t) => (
+              <li>
+                <a class="theme-chip" href={themePath(t.slug)}>
+                  <i class="match-chip" style={{ background: themeChip(t) }} />
+                  <span>{t.name}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+  </Section>
+  <Section title="Questions" headingId="faq-title" body>
+    <Faq questions={questions} />
+  </Section>
+</Layout>

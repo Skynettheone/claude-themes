@@ -1,108 +1,92 @@
 ---
-import Search from "@lucide/astro/icons/search";
-import { families, themes } from "../lib/catalog";
-import { listingPath, pageSize } from "../lib/model";
-import Card from "./Card.astro";
-import Platform from "./Platform.astro";
+import ArrowLeft from "@lucide/astro/icons/arrow-left";
+import ArrowRight from "@lucide/astro/icons/arrow-right";
+import { buttonClass } from "@/lib/ui";
+import { families, themes } from "@/lib/catalog";
+import { listingPath, pageSize } from "@/lib/model";
+import Card from "@/components/Card.astro";
+import GalleryFilters from "@/components/islands/GalleryFilters";
+import LayoutToggle from "@/components/islands/LayoutToggle";
+import PlatformToggle from "@/components/islands/PlatformToggle";
+import Button from "@/components/site/Button.astro";
+import Section from "@/components/site/Section.astro";
 interface Props {
   page?: number;
   family?: string;
-  home?: boolean;
+  /** Shown as the section heading when the page has no title of its own. */
+  heading?: string;
 }
-const { page = 1, family, home = true } = Astro.props;
+const { page = 1, family, heading } = Astro.props;
 const group = families.find((f) => f.id === family);
 const items = group?.themes ?? themes;
 const total = Math.ceil(items.length / pageSize);
-const Heading = home ? "h2" : "h1";
+const count = (n: number) => n + (n === 1 ? " theme" : " themes");
+const pagerLink = buttonClass({ variant: "outline", size: "sm" });
 ---
 
-<section
+<Section
   id="archive"
+  title={heading}
+  headingId="library-title"
+  count={count(items.length)}
+  countId="results"
+  aria-label={heading ? undefined : "Themes"}
   data-family={family}
   data-page={page}
-  aria-labelledby="library-title"
 >
-  <div class="section-title">
-    <Heading id="library-title">
-      {group ? group.name + " themes" : "All themes"}
-    </Heading>
-    <span id="results" aria-live="polite">
-      {items.length} themes
-    </span>
-    <div class="view-controls" role="group" aria-label="Browse layout">
-      <button id="gallery-view" aria-pressed="true">
-        Gallery
-      </button>
-      <button id="list-view" aria-pressed="false">
-        List
-      </button>
-    </div>
-  </div>
-  <div class="toolbar">
-    <div class="search-field">
-      <label class="sr" for="query">
-        Find a theme
-      </label>
-      <Search aria-hidden="true" />
-      <input type="search" id="query" placeholder="Find a theme or family…" />
-      <button class="quick-trigger" aria-label="Open quick search">
-        <kbd data-shortcut>Ctrl K</kbd>
-      </button>
-    </div>
-    {!group && (
-      <label class="filter">
-        <span>Family</span>
-        <select id="family">
-          <option value="">All families</option>
-          {families.map((f) => (
-            <option value={f.id}>{f.name}</option>
-          ))}
-        </select>
-      </label>
-    )}
-    <label class="filter">
-      <span>Appearance</span>
-      <select id="mode">
-        <option value="">All appearances</option>
-        <option>Dark</option>
-        <option>Light</option>
-        <option>System</option>
-      </select>
-    </label>
-    {!home && <Platform />}
-  </div>
-  <div id="rows">
+  <Fragment slot="actions">
+    <PlatformToggle client:load />
+    <LayoutToggle client:load />
+  </Fragment>
+  <GalleryFilters
+    client:load
+    placeholder={
+      group ? "Search " + group.name + " themes…" : "Search by name or family…"
+    }
+    families={
+      group ? undefined : families.map((f) => ({ value: f.id, label: f.name }))
+    }
+  />
+  <div id="rows" class="card-grid">
     {items.slice((page - 1) * pageSize, page * pageSize).map((theme) => (
       <Card theme={theme} />
     ))}
   </div>
   <div id="empty" class="empty" hidden>
-    No themes match these filters. <button id="clear">Clear filters</button>
+    <p>No themes match these filters.</p>
+    <Button size="sm" id="clear">
+      Clear filters
+    </Button>
   </div>
-  <nav class="pager" aria-label="Theme pages">
+  <nav class="pager" id="pager" aria-label="Theme pages" hidden={total <= 1}>
     <a
       id="prev"
+      class={pagerLink}
       rel="prev"
       href={page > 1 ? listingPath(page - 1, family) + "#archive" : undefined}
       aria-disabled={page <= 1}
     >
-      ← Previous
+      <ArrowLeft aria-hidden="true" />
+      Previous
     </a>
     <output id="page">
       Page {page} of {total}
     </output>
     <a
       id="next"
+      class={pagerLink}
       rel="next"
       href={
         page < total ? listingPath(page + 1, family) + "#archive" : undefined
       }
       aria-disabled={page >= total}
     >
-      Next →
+      Next
+      <ArrowRight aria-hidden="true" />
     </a>
   </nav>
-</section>
+</Section>
+
 <script>
-  import "../scripts/gallery";
+  import "@/scripts/gallery";
 </script>

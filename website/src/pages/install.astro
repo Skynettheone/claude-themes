@@ -1,45 +1,161 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import { installCommand } from "../lib/model";
+import Monitor from "@lucide/astro/icons/monitor";
+import SquareTerminal from "@lucide/astro/icons/square-terminal";
+import Layout from "@/layouts/Layout.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import Faq from "@/components/site/Faq.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Guide from "@/components/site/Guide.astro";
+import Section from "@/components/site/Section.astro";
+import { installCommand } from "@/lib/model";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import { docs, type Question } from "@/lib/seo";
+const questions: Question[] = [
+  {
+    question: "How do I install a Claude Code theme?",
+    answer: `Run \`${installCommand("nord")}\` in a terminal, replacing nord with the theme you want. Then pick it in /theme in the terminal, or start a new session in the Claude desktop app.`,
+  },
+  {
+    question: "Which version of Claude Code do I need?",
+    answer:
+      "The one-step install command needs v2.1.292 or later. Terminal themes need v2.1.118 or later, and desktop colors need v2.1.324 or later.",
+  },
+  {
+    question: "How do I remove a theme?",
+    answer:
+      "Run `claude plugin uninstall nord`, replacing nord with the theme's name, then start a new session. In the terminal, you can also pick another theme in /theme.",
+  },
+];
 ---
 
 <Layout
+  section="install"
   title="How to install and switch Claude Code themes | Claude Themes"
-  description="Install a theme plugin, choose a terminal palette, and switch or remove a Claude Code theme."
+  description="Install a Claude Code theme plugin with one command, apply it in the terminal or desktop app, and switch or remove it. Includes version requirements."
+  image="/social/pages/install.png"
+  imageAlt="How to install a Claude Code theme"
+  faq={questions}
+  trail={[{ name: "Install", path: "/install/" }]}
 >
-  <article class="guide">
-    <h1>How to install a Claude Code theme</h1>
-    <p>
-      Choose a palette from <a href="/#archive">the library</a> and copy its
-      install command. For example, to install Nord, run this in your terminal.
-    </p>
-    <code class="command">{installCommand("nord")}</code>
-    <h2>Desktop and mobile</h2>
-    <p>
-      Open a new session to apply the installed theme. In the desktop app, you
-      can also add the <code>Skynettheone/claude-themes</code> marketplace under{" "}
-      <strong>Plugins</strong> next to the prompt box.
-    </p>
-    <h2>Terminal</h2>
-    <p>
-      Start a new Claude Code session and run <code>/theme</code> to select the
-      palette. To add the full terminal collection in one installation, use the
-      <a href="/terminal-themes/">terminal themes pack</a>.
-    </p>
-    <code class="command">{installCommand("terminal-themes")}</code>
-    <h2>Switch or remove a theme</h2>
-    <p>
-      On desktop, remove the current theme before installing another. In the
-      terminal, switch palettes in <code>/theme</code>. To remove Nord, run the
-      command below, then open a new session.
-    </p>
-    <code class="command">claude plugin uninstall nord</code>
-    <h2>Which parts of Claude change color?</h2>
-    <p>
-      Desktop and mobile themes recolor the app interface, including the
-      sidebar, chat, and syntax highlighting. Permission prompts keep their
-      built-in appearance. VS Code and JetBrains use the color theme selected in
-      the editor.
-    </p>
-  </article>
+  <PageHeader
+    title="Install a Claude Code theme"
+    lead="Every theme is a Claude Code plugin. Install it with one command, then apply it in the Claude desktop app or the terminal."
+  />
+  <Guide
+    toc={[
+      { id: "step-install", label: "Install the plugin" },
+      { id: "step-apply", label: "Apply it" },
+      { id: "switch", label: "Switch or remove a theme" },
+      { id: "coverage", label: "Which parts change color" },
+      { id: "requirements", label: "Requirements" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    <Section title="1. Install the plugin" headingId="step-install" body>
+      <div class="prose">
+        <p>
+          Choose a palette from <a href="/#archive">the library</a> and copy the
+          install command from its page. For example, to install Nord, run this
+          in your terminal.
+        </p>
+        <CommandBlock command={installCommand("nord")} />
+        <p>
+          This command needs Claude Code v2.1.292 or later. On an older version,
+          add the marketplace first, then install the theme by name.
+        </p>
+        <CommandBlock command="claude plugin marketplace add Skynettheone/claude-themes" />
+        <CommandBlock command="claude plugin install nord@claude-themes-library" />
+        <p>
+          In the desktop app, you can also add the{" "}
+          <code>Skynettheone/claude-themes</code> marketplace under{" "}
+          <strong>Plugins</strong> next to the prompt box.
+        </p>
+      </div>
+    </Section>
+    <Section title="2. Apply it" headingId="step-apply" body>
+      <div class="panel-grid">
+        <div class="panel">
+          <h3>
+            <Monitor aria-hidden="true" /> Desktop app
+          </h3>
+          <p>
+            Start a new session in the Claude desktop app to apply the palette.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>
+            <SquareTerminal aria-hidden="true" /> Terminal
+          </h3>
+          <p>
+            Run <code>/reload-plugins</code> or start a new Claude Code session,
+            then open <code>/theme</code> and select the palette.
+          </p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>
+          To add every terminal palette in one installation, use the{" "}
+          <a href="/terminal-themes/">terminal themes pack</a>.
+        </p>
+        <CommandBlock command={installCommand("terminal-themes")} />
+      </div>
+    </Section>
+    <Section title="Switch or remove a theme" headingId="switch" body>
+      <div class="prose">
+        <p>
+          One theme colors the desktop app at a time, so remove the current
+          theme before installing another. In the terminal, switch palettes in{" "}
+          <code>/theme</code>. To remove Nord, run the command below, then start
+          a new session.
+        </p>
+        <CommandBlock command="claude plugin uninstall nord" />
+        <p>
+          If the desktop app keeps the old colors, open{" "}
+          <strong>Settings</strong> from the Code tab, search for{" "}
+          <em>code appearance</em> and select <strong>Remove colors</strong>.
+        </p>
+      </div>
+    </Section>
+    <Section
+      title="Which parts of Claude change color?"
+      headingId="coverage"
+      body
+    >
+      <div class="prose">
+        <p>
+          In the desktop app, a theme recolors the interface, including the
+          sidebar, chat and syntax highlighting. Permission prompts keep their
+          built-in appearance. In the terminal, the theme colors Claude Code's
+          own interface; your terminal app still sets the window background, so
+          use the theme's{" "}
+          <a href="/terminal-themes/#terminal-apps">
+            terminal app color scheme
+          </a>{" "}
+          to match it.
+        </p>
+      </div>
+    </Section>
+    <Section title="Requirements" headingId="requirements" body>
+      <Faq questions={questions} />
+      <p class="prose-note">
+        New to themes? Read{" "}
+        <a href="/guides/change-claude-code-theme/">
+          how to change your Claude Code theme
+        </a>
+        .
+      </p>
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks
+        links={[
+          docs.installPlugins,
+          docs.pluginCli,
+          docs.pluginThemes,
+          docs.theme,
+          docs.desktopColors,
+          docs.removeColors,
+        ]}
+      />
+    </Section>
+  </Guide>
 </Layout>

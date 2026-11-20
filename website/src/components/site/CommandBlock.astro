@@ -1,0 +1,51 @@
+---
+import Check from "@lucide/astro/icons/check";
+import Copy from "@lucide/astro/icons/copy";
+import { buttonClass } from "@/lib/ui";
+interface Props {
+  command: string;
+  label?: string;
+}
+const { command, label = "Copy command" } = Astro.props;
+---
+
+<div class="command" data-command>
+  <code>{command}</code>
+  <button
+    type="button"
+    class={buttonClass({ variant: "ghost", size: "icon-sm" })}
+    data-copy
+    aria-label={label}
+    title={label}
+  >
+    <Copy class="idle" aria-hidden="true" />
+    <Check class="done" aria-hidden="true" />
+  </button>
+  <span class="sr" role="status" data-copy-status></span>
+</div>
+
+<script>
+  document.addEventListener("click", async (event) => {
+    const button = (event.target as Element).closest("[data-copy]");
+    if (!button) return;
+    const box = button.closest<HTMLElement>("[data-command]")!;
+    const code = box.querySelector("code")!;
+    const status = box.querySelector("[data-copy-status]")!;
+    try {
+      await navigator.clipboard.writeText(code.textContent!.trim());
+      box.dataset.copied = "";
+      status.textContent = "Copied to clipboard";
+      setTimeout(() => {
+        delete box.dataset.copied;
+        status.textContent = "";
+      }, 2000);
+    } catch {
+      // No clipboard access: select the text so it can be copied by hand.
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      getSelection()?.removeAllRanges();
+      getSelection()?.addRange(range);
+      status.textContent = "Command selected. Press Ctrl+C to copy.";
+    }
+  });
+</script>

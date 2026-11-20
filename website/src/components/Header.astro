@@ -1,0 +1,87 @@
+---
+import Menu from "@lucide/astro/icons/menu";
+import Search from "@lucide/astro/icons/search";
+import { buttonClass } from "@/lib/ui";
+import ThemeToggle from "@/components/islands/ThemeToggle";
+import Button from "@/components/site/Button.astro";
+import Kbd from "@/components/site/Kbd.astro";
+import { navigation, repo, type Section } from "@/lib/model";
+interface Props {
+  current?: Section;
+}
+const { current } = Astro.props;
+const here = (id: Section) => (id === current ? "page" : undefined);
+---
+
+<header class="site-header">
+  <div class="rail">
+    <a class="brand" href="/">
+      <img src="/favicon.png" alt="" width="24" height="24" />
+      <span>Claude Themes</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      {navigation.map((item) => (
+        <a href={item.href} aria-current={here(item.id)}>
+          {item.label}
+        </a>
+      ))}
+    </nav>
+    <div class="nav-tools">
+      <button
+        type="button"
+        class="quick-trigger nav-search"
+        aria-label="Search themes"
+      >
+        <Search aria-hidden="true" />
+        <span class="search-label">Search themes…</span>
+        <Kbd data-shortcut>Ctrl K</Kbd>
+      </button>
+      <ThemeToggle client:load />
+      <Button
+        variant="primary"
+        href="/contribute/"
+        class="nav-cta"
+        aria-current={here("contribute")}
+      >
+        Add a theme
+      </Button>
+      <details class="menu">
+        <summary
+          class={buttonClass({ variant: "outline", size: "icon" })}
+          aria-label="Menu"
+        >
+          <Menu aria-hidden="true" />
+        </summary>
+        <nav class="menu-panel" aria-label="Main">
+          {navigation.map((item) => (
+            <a href={item.href} aria-current={here(item.id)}>
+              {item.label}
+            </a>
+          ))}
+          <hr />
+          <a href="/contribute/" aria-current={here("contribute")}>
+            Add a theme
+          </a>
+          <a href={repo}>GitHub</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Close the phone menu after choosing a link, on Escape, or on a tap outside it.
+  const menu = document.querySelector<HTMLDetailsElement>(".menu")!;
+  menu.addEventListener("click", (event) => {
+    if ((event.target as Element).closest("a")) menu.open = false;
+  });
+  document.addEventListener("click", (event) => {
+    if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary")!.focus();
+    }
+  });
+</script>

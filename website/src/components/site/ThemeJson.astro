@@ -1,0 +1,92 @@
+---
+// A Claude Code theme file, syntax-colored, with a swatch beside every color value.
+interface Props {
+  theme: { name?: string; base?: string; overrides: Record<string, string> };
+  /** The file's path, shown above the code. */
+  file?: string;
+}
+const { theme, file } = Astro.props;
+const fields = [
+  ...(theme.name !== undefined ? [["name", theme.name] as const] : []),
+  ...(theme.base !== undefined ? [["base", theme.base] as const] : []),
+];
+const tokens = Object.entries(theme.overrides);
+// Hex and rgb() values can be drawn; ansi values follow the terminal's palette.
+const drawable = (value: string) =>
+  /^(#[\da-f]{3,8}|rgb\([^)]*\))$/i.test(value);
+const count = tokens.filter(([, value]) => drawable(value)).length;
+---
+
+<figure class="theme-json">
+  {file && (
+    <figcaption>
+      <code>{file}</code>
+      <span>
+        {count} {count === 1 ? "color" : "colors"}
+      </span>
+    </figcaption>
+  )}
+  <pre><code><span class="p">{"{"}</span>
+{fields.map(([key, value]) => (
+  <>{"  "}<span class="k">"{key}"</span><span class="p">: </span><span class="s">"{value}"</span><span class="p">,</span>
+</>
+))}{"  "}<span class="k">"overrides"</span><span class="p">: {"{"}</span>
+{tokens.map(([key, value], i) => (
+  <>{"    "}<span class="k">"{key}"</span><span class="p">: </span>{drawable(value) && <i class="swatch" style={{ background: value }} aria-hidden="true" />}<span class="s">"{value}"</span><span class="p">{i < tokens.length - 1 ? "," : ""}</span>
+</>
+))}{"  "}<span class="p">{"}"}</span>
+<span class="p">{"}"}</span></code></pre>
+</figure>
+
+<style>
+  .theme-json {
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--muted);
+    overflow: hidden;
+  }
+  figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.55rem 1rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted-foreground);
+  }
+  figcaption code {
+    background: none;
+    padding: 0;
+  }
+  pre {
+    margin: 0;
+    padding: 1rem;
+    overflow-x: auto;
+    font-size: 0.85rem;
+    line-height: 1.65;
+  }
+  pre code {
+    background: none;
+    padding: 0;
+  }
+  .k {
+    color: var(--brand);
+  }
+  .s {
+    color: var(--foreground);
+  }
+  .p {
+    color: var(--muted-foreground);
+  }
+  .swatch {
+    display: inline-block;
+    width: 0.85em;
+    height: 0.85em;
+    margin-right: 0.4em;
+    vertical-align: -0.08em;
+    border-radius: 0.2em;
+    box-shadow: inset 0 0 0 1px
+      color-mix(in srgb, var(--foreground) 25%, transparent);
+  }
+</style>

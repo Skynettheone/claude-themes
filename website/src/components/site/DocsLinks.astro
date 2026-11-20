@@ -1,0 +1,47 @@
+---
+import ExternalLink from "@lucide/astro/icons/external-link";
+import type { Doc } from "@/lib/seo";
+interface Props {
+  links: Doc[];
+}
+const { links } = Astro.props;
+---
+
+<div class="docs-links prose">
+  <p>
+    Anthropic's Claude Code documentation covers these topics in full. Claude
+    Themes is a community project, not affiliated with Anthropic.
+  </p>
+  <ul>
+    {links.map(({ label, url }) => (
+      <li>
+        <a href={url}>
+          {label}
+          <ExternalLink aria-hidden="true" />
+          <span class="sr-only">(code.claude.com)</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .docs-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .docs-links a svg {
+    width: 0.9rem;
+    height: 0.9rem;
+    flex: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

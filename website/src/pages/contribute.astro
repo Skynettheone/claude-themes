@@ -1,31 +1,122 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import { repo } from "../lib/model";
+import BookOpen from "@lucide/astro/icons/book-open";
+import ExternalLink from "@lucide/astro/icons/external-link";
+import GitPullRequest from "@lucide/astro/icons/git-pull-request";
+import MessageSquarePlus from "@lucide/astro/icons/message-square-plus";
+import Layout from "@/layouts/Layout.astro";
+import Button from "@/components/site/Button.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { repo } from "@/lib/model";
+// Keep this wording in step with CONTRIBUTING.md.
 ---
 
 <Layout
+  section="contribute"
   title="Contribute a theme | Claude Themes"
-  description="Request a palette or contribute a new theme to the Claude Themes open-source library."
+  description="Request a palette or contribute a new theme to the Claude Themes open-source library. Only themes under permissive licenses can be added."
+  image="/social/pages/contribute.png"
+  imageAlt="Add a theme to Claude Themes"
+  trail={[{ name: "Contribute", path: "/contribute/" }]}
 >
-  <article class="guide">
-    <h1>Contribute a theme</h1>
-    <p>
-      Have a palette you want to use in Claude? Open an issue with the upstream
-      theme link, the variants you want, and its license.
-    </p>
-    <p>
-      <a href={repo + "/issues/new"}>Request a theme on GitHub ↗</a>
-    </p>
-    <h2>Add a theme</h2>
-    <p>
-      Follow the repository’s contribution guide to prepare the plugin, its
-      marketplace entry, previews, and credits. The website reads these files
-      when it builds, so a merged theme gets its own page and joins the library.
-    </p>
-    <p>
-      <a href={repo + "/blob/main/CONTRIBUTING.md"}>
-        Read the contribution guide ↗
-      </a>
-    </p>
-  </article>
+  <PageHeader
+    title="Contribute a theme"
+    lead="Have a palette you want to use in Claude? Ask for it, or add it yourself. The library only includes themes under licenses that allow reuse."
+  />
+  <Guide
+    toc={[
+      { id: "ways", label: "Two ways to help" },
+      { id: "request", label: "What to include in a request" },
+      { id: "licenses", label: "Which themes can be added" },
+      { id: "try", label: "Try a theme locally" },
+      { id: "report", label: "Report a problem" },
+    ]}
+  >
+    <Section title="Two ways to help" headingId="ways" body>
+      <div class="panel-grid">
+        <div class="panel">
+          <h3>
+            <MessageSquarePlus aria-hidden="true" /> Request a theme
+          </h3>
+          <p>
+            Open an issue with a link to the upstream theme, the variants you
+            want, and its license.
+          </p>
+          <Button variant="primary" href={repo + "/issues/new"}>
+            Request a theme
+            <ExternalLink aria-hidden="true" />
+          </Button>
+        </div>
+        <div class="panel">
+          <h3>
+            <GitPullRequest aria-hidden="true" /> Add it yourself
+          </h3>
+          <p>
+            Prepare the plugin, its marketplace entry, previews and credits,
+            then open a pull request. A merged theme gets its own page here.
+          </p>
+          <Button href={repo + "/blob/main/CONTRIBUTING.md"}>
+            <BookOpen aria-hidden="true" />
+            Read the contribution guide
+          </Button>
+        </div>
+      </div>
+    </Section>
+    <Section title="What to include in a request" headingId="request" body>
+      <div class="prose">
+        <p>A request is ready to work on when its issue has:</p>
+        <ul>
+          <li>
+            the theme's name and its VS Code Marketplace or Open VSX link,
+          </li>
+          <li>which variants you'd like, for example dark and light,</li>
+          <li>the theme's license.</li>
+        </ul>
+      </div>
+    </Section>
+    <Section title="Which themes can be added" headingId="licenses" body>
+      <div class="prose">
+        <p>
+          Themes need a license that allows reuse, such as MIT. Themes under
+          GPL, commercial or missing licenses can't be added. Variants that only
+          change italics or borders aren't added separately, since their colors
+          are the same.
+        </p>
+        <p>
+          base16 and base24 palettes are welcome too: add them to{" "}
+          <a href="https://github.com/tinted-theming/schemes">
+            Tinted Theming's schemes
+          </a>{" "}
+          and they join the library on its next update.
+        </p>
+      </div>
+    </Section>
+    <Section title="Try a theme locally" headingId="try" body>
+      <div class="prose">
+        <p>Load a theme from a copy of the repository without installing it.</p>
+        <CommandBlock command="claude --plugin-dir themes/<family>/<theme>" />
+        <p>
+          Then look at it in a new desktop session, with a long code block and
+          at a larger text size. In a terminal, switch your terminal app to the
+          theme's matching color scheme, open <code>/theme</code> and pick the
+          theme.
+        </p>
+      </div>
+    </Section>
+    <Section title="Report a problem" headingId="report" body>
+      <div class="prose">
+        <p>
+          Open an issue with the theme's plugin name, whether you use the
+          desktop app or the terminal (and which terminal app),
+          and a screenshot of what looks wrong.
+        </p>
+        <Button href={repo + "/issues/new"}>
+          Open an issue
+          <ExternalLink aria-hidden="true" />
+        </Button>
+      </div>
+    </Section>
+  </Guide>
 </Layout>

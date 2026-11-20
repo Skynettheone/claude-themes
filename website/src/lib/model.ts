@@ -10,6 +10,20 @@ export interface Theme {
 }
 export const pageSize = 24;
 export const repo = "https://github.com/Skynettheone/claude-themes";
+export type Section =
+  "themes" | "families" | "terminal" | "install" | "contribute";
+export const navigation: { id: Section; label: string; href: string }[] = [
+  { id: "themes", label: "Themes", href: "/#archive" },
+  { id: "families", label: "Families", href: "/families/" },
+  { id: "terminal", label: "Terminal", href: "/terminal-themes/" },
+  { id: "install", label: "Install", href: "/install/" },
+];
+/** The previews a theme has: always the desktop app, and the terminal when it ships one. */
+export const platformsOf = (theme: Pick<Theme, "terminal">) =>
+  theme.terminal ? (["desktop", "terminal"] as const) : (["desktop"] as const);
+/** A theme's background and Claude accent, split corner to corner: its swatch in lists. */
+export const themeChip = ({ colors }: Pick<Theme, "colors">) =>
+  `linear-gradient(135deg, ${colors[0]} 50%, ${colors[2]} 50%)`;
 export const themePath = (slug: string) => "/themes/" + slug + "/";
 export const previewPath = (theme: Theme, platform = "desktop") =>
   "/previews/" + theme.family + "/" + theme.slug + "-" + platform + ".svg";

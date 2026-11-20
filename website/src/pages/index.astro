@@ -1,41 +1,135 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import Featured from "../components/Featured.astro";
-import Gallery from "../components/Gallery.astro";
-import { families, themes } from "../lib/catalog";
+import ArrowDown from "@lucide/astro/icons/arrow-down";
+import ArrowRight from "@lucide/astro/icons/arrow-right";
+import Layout from "@/layouts/Layout.astro";
+import Featured from "@/components/Featured.astro";
+import Gallery from "@/components/Gallery.astro";
+import Button from "@/components/site/Button.astro";
+import Faq from "@/components/site/Faq.astro";
+import Section from "@/components/site/Section.astro";
+import StarButton from "@/components/site/StarButton.astro";
+import { families, themes } from "@/lib/catalog";
+import { installCommand, pageSize, themeChip, themePath } from "@/lib/model";
+import { palettes, type Question } from "@/lib/seo";
+const terminal = themes.filter((t) => t.terminal).length;
+const count = (id: string) => themes.filter((t) => t.family === id).length;
+// Well-known palettes people search for by name, each linking to its family or palette page.
+const shelf = [
+  ...[
+    "catppuccin",
+    "dracula",
+    "tokyo-night",
+    "nord",
+    "gruvbox",
+    "rose-pine",
+    "one-dark-pro",
+    "github",
+    "kanagawa",
+    "everforest",
+    "ayu",
+    "night-owl",
+  ].flatMap((id) => {
+    const family = families.find((f) => f.id === id);
+    return family
+      ? [
+          {
+            name: family.name,
+            href: "/families/" + id + "/",
+            themes: family.themes,
+          },
+        ]
+      : [];
+  }),
+  ...palettes.map((p) => ({
+    name: p.name,
+    href: "/palettes/" + p.id + "/",
+    themes: p.themes,
+  })),
+];
+const questions: Question[] = [
+  {
+    question: "What is Claude Themes?",
+    answer: `Claude Themes is a free, open-source library of ${themes.length} color themes for Claude Code in ${families.length} families. Each theme is a Claude Code plugin that recolors the Claude desktop app and adds a palette to the /theme picker in the terminal. It is a community project, not affiliated with Anthropic.`,
+  },
+  {
+    question: "How do I change the Claude Code theme?",
+    answer: `Run /theme in Claude Code and choose a theme. To add one from this library, run \`${installCommand("<theme>")}\`, then run /reload-plugins and pick it in /theme. In the desktop app, start a new session.`,
+  },
+  {
+    question: "Do the themes work in the Claude desktop app?",
+    answer:
+      "Yes. Every theme recolors the Claude desktop app after you start a new session. Desktop colors need Claude Code v2.1.324 or later, and one theme colors the app at a time.",
+  },
+  {
+    question: "Which themes are included?",
+    answer: `Catppuccin, Dracula, Tokyo Night, GitHub, Nord, Rosé Pine, Kanagawa, Gruvbox and more established families, plus ${count("community")} popular VS Code themes from Open VSX and ${count("tinted")} base16 and base24 palettes from Tinted Theming.`,
+  },
+  {
+    question: "Are the themes free?",
+    answer:
+      "Yes. The library is MIT licensed and only includes palettes under permissive licenses: MIT, Apache-2.0, ISC, BSD, CC0 or Unlicense.",
+  },
+  {
+    question: "Can I use the same colors in my terminal app?",
+    answer: `Yes. ${terminal} themes include matching color schemes for Alacritty, Ghostty, iTerm2, Kitty, WezTerm and Windows Terminal.`,
+  },
+];
 ---
 
 <Layout
   collection
-  title="Claude Themes | Open-source themes for Claude Code"
-  description={`Browse ${themes.length} open-source Claude Code themes. Preview colors for desktop and terminal and install your favorite from GitHub.`}
+  section="themes"
+  title={`Claude Themes: ${themes.length} Claude Code themes for desktop & terminal`}
+  description={`Browse ${themes.length} free, open-source Claude Code themes like Catppuccin, Dracula, Tokyo Night and Nord. Preview each on desktop and terminal, then install it.`}
+  items={themes
+    .slice(0, pageSize)
+    .map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  faq={questions}
 >
   <section class="cover">
-    <div>
-      <h1>
-        Claude <em>Themes</em>
-      </h1>
-      <p class="lead">
-        Explore {themes.length} open-source Claude Code themes across{" "}
-        <a href="/families/">{families.length} families</a>. Find your palette
-        for <a href="/terminal-themes/">terminal</a>, desktop, or mobile.
-      </p>
-      <div class="actions">
-        <a class="action" href="#archive">
-          Explore {themes.length} themes ↓
-        </a>
-        <a
-          class="github-link"
-          href="https://github.com/Skynettheone/claude-themes"
-        >
-          <svg aria-hidden="true" viewBox="0 0 16 16">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-          </svg>
-          Star us on GitHub
-        </a>
-      </div>
+    <h1>
+      Claude <em>Themes</em>
+    </h1>
+    <p class="lead">
+      Explore {themes.length} open-source Claude Code themes across{" "}
+      <a href="/families/">{families.length} families</a>. Find your palette for
+      the <a href="/desktop-themes/">Claude desktop app</a> and the{" "}
+      <a href="/terminal-themes/">terminal</a>.
+    </p>
+    <div class="page-actions">
+      <Button variant="primary" href="#archive">
+        Browse {themes.length} themes
+        <ArrowDown aria-hidden="true" />
+      </Button>
+      <StarButton />
     </div>
   </section>
   <Featured />
-  <Gallery />
+  <Gallery heading="All themes" />
+  <Section title="Find a palette" headingId="palettes-title">
+    <ul class="family-grid">
+      {shelf.map((item) => (
+        <li>
+          <a class="family-card" href={item.href}>
+            <span class="family-head">
+              <strong>{item.name}</strong>
+              <small class="count">{item.themes.length}</small>
+            </span>
+            <span class="family-swatches" aria-hidden="true">
+              {item.themes.slice(0, 6).map((t) => (
+                <i style={{ background: themeChip(t) }} />
+              ))}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+  <Section title="Questions" headingId="faq-title" body>
+    <Button slot="actions" size="sm" href="/guides/change-claude-code-theme/">
+      How to change your Claude Code theme
+      <ArrowRight aria-hidden="true" />
+    </Button>
+    <Faq questions={questions} openFirst />
+  </Section>
 </Layout>

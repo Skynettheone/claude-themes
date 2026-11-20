@@ -4,6 +4,16 @@ import { join } from "node:path";
 import { productionOrigin } from "../site.mjs";
 
 const read = (path) => readFileSync(join("dist", path), "utf8");
+const decode = (html) =>
+  html
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([\da-f]+);/gi, (_, n) =>
+      String.fromCodePoint(parseInt(n, 16)),
+    )
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
 const catalog = JSON.parse(read("catalog.json"));
 const marketplace = JSON.parse(
   readFileSync("../.claude-plugin/marketplace.json", "utf8"),
@@ -44,6 +54,35 @@ for (const url of pages) {
     "Missing or duplicate title at " + url,
   );
   titles.add(title);
+  // Search results show about 60 characters of a title and 160 of a description.
+  assert.ok(
+    decode(title).length <= 60,
+    `Title over 60 characters at ${url}: ${decode(title)}`,
+  );
+  const description = decode(
+    html.match(/<meta name="description" content="([^"]+)"/)[1],
+  );
+  assert.ok(
+    description.length >= 70 && description.length <= 160,
+    `Description of ${description.length} characters at ${url}`,
+  );
+  // Every page shares a 1200×630 card, with the same image for X.
+  const image = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+  assert.ok(
+    image?.startsWith(productionOrigin + "/social/"),
+    "Missing Open Graph image at " + url,
+  );
+  const png = readFileSync(join("dist", new URL(image).pathname));
+  assert.deepEqual(
+    [png.readUInt32BE(16), png.readUInt32BE(20)],
+    [1200, 630],
+    "Open Graph image isn't 1200×630 at " + url,
+  );
+  assert.match(html, /<meta property="og:image:alt" content="[^"]+"/);
+  assert.ok(
+    html.includes(`<meta name="twitter:image" content="${image}"`),
+    "Missing X image at " + url,
+  );
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   assert.equal(
     canonical,
@@ -70,7 +109,25 @@ for (const url of pages) {
   if (/^\/themes\/[^/]+\/$/.test(url)) {
     const trail = graph.find((node) => node["@type"] === "BreadcrumbList");
     assert.equal(trail?.itemListElement.at(-1)?.item, canonical);
+    assert.ok(
+      graph.some((node) => node["@type"] === "FAQPage"),
+      "Missing FAQ at " + url,
+    );
   }
+  // FAQ structured data must match questions shown on the page.
+  const text = decode(html);
+  for (const node of graph.filter((node) => node["@type"] === "FAQPage"))
+    for (const { name } of node.mainEntity)
+      assert.ok(
+        text.includes(">" + name + "<"),
+        `FAQ question not shown at ${url}: ${name}`,
+      );
+  const list = graph.find((node) => node.mainEntity?.["@type"] === "ItemList");
+  for (const item of list?.mainEntity.itemListElement ?? [])
+    assert.ok(
+      existsSync(join("dist", new URL(item.url).pathname, "index.html")),
+      `Listed item ${item.url} doesn't exist at ${url}`,
+    );
   assert.equal(
     new URL(canonical).pathname,
     url,

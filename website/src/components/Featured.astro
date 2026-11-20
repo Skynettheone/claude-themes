@@ -1,9 +1,10 @@
 ---
 import ArrowLeft from "@lucide/astro/icons/arrow-left";
 import ArrowRight from "@lucide/astro/icons/arrow-right";
-import { themes } from "../lib/catalog";
-import Platform from "./Platform.astro";
-import Card from "./Card.astro";
+import { themes } from "@/lib/catalog";
+import Card from "@/components/Card.astro";
+import Button from "@/components/site/Button.astro";
+import Section from "@/components/site/Section.astro";
 const featured = [
   ["rose-pine-dawn", "#efd8c8", "#653c45", "#bc8483"],
   ["catppuccin-mocha", "#3a314a", "#f3dcf2", "#8c779d"],
@@ -14,32 +15,31 @@ const featured = [
 ];
 ---
 
-<section
+<Section
   class="featured"
-  aria-labelledby="featured-heading"
+  title="Featured themes"
+  headingId="featured-heading"
   aria-roledescription="carousel"
 >
-  <div class="shelf-bar">
-    <h2 id="featured-heading">Featured themes</h2>
-    <Platform />
-    <div class="arrows">
-      <button
-        id="feature-prev"
-        aria-label="Previous featured themes"
-        aria-controls="feature-viewport"
-        disabled
-      >
-        <ArrowLeft aria-hidden="true" />
-      </button>
-      <button
-        id="feature-next"
-        aria-label="Next featured themes"
-        aria-controls="feature-viewport"
-      >
-        <ArrowRight aria-hidden="true" />
-      </button>
-    </div>
-  </div>
+  <Fragment slot="actions">
+    <Button
+      icon
+      id="feature-prev"
+      aria-label="Previous featured themes"
+      aria-controls="feature-viewport"
+      disabled
+    >
+      <ArrowLeft aria-hidden="true" />
+    </Button>
+    <Button
+      icon
+      id="feature-next"
+      aria-label="Next featured themes"
+      aria-controls="feature-viewport"
+    >
+      <ArrowRight aria-hidden="true" />
+    </Button>
+  </Fragment>
   <div id="feature-viewport" class="feature-viewport">
     <div class="edition">
       {featured.map(([slug, mat, letter, ink]) => (
@@ -50,7 +50,7 @@ const featured = [
       ))}
     </div>
   </div>
-</section>
+</Section>
 <script>
   import EmblaCarousel from "embla-carousel";
   const viewport = document.querySelector<HTMLElement>("#feature-viewport")!;

@@ -1,45 +1,165 @@
 ---
-import Layout from "../../../layouts/Layout.astro";
-import Gallery from "../../../components/Gallery.astro";
-import { families } from "../../../lib/catalog";
-import { pageSize } from "../../../lib/model";
-export function getStaticPaths() {
-  return families.flatMap((f) =>
-    Array.from({ length: Math.ceil(f.themes.length / pageSize) }, (_, i) => ({
-      params: { family: f.id, listing: i ? "page/" + (i + 1) : undefined },
-      props: {
-        name: f.name,
-        page: i + 1,
-        count: f.themes.length,
-        examples: f.themes
-          .slice(i * pageSize, (i + 1) * pageSize)
-          .slice(0, 3)
-          .map((t) => t.name),
-      },
-    })),
-  );
-}
-const { name, page, count, examples } = Astro.props;
-const intro =
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import Layout from "@/layouts/Layout.astro";
+import Card from "@/components/Card.astro";
+import Gallery from "@/components/Gallery.astro";
+import Faq from "@/components/site/Faq.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import intros from "@/data/families.json";
+import { families } from "@/lib/catalog";
+import { installCommand, pageSize, themeChip, themePath } from "@/lib/model";
+import {
+  familyCredit,
+  familyHeading,
+  fit,
+  pageTitle,
+  relatedTo,
+  type Question,
+} from "@/lib/seo";
+export const getStaticPaths = (() =>
+  families.flatMap((family) =>
+    Array.from(
+      { length: Math.ceil(family.themes.length / pageSize) },
+      (_, i) => ({
+        params: {
+          family: family.id,
+          listing: i ? "page/" + (i + 1) : undefined,
+        },
+        props: { family, page: i + 1 },
+      }),
+    ),
+  )) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { family, page } = Astro.props;
+const count = family.themes.length;
+const shown = family.themes.slice((page - 1) * pageSize, page * pageSize);
+const heading = familyHeading(family);
+const about = (intros as Record<string, { intro: string } | undefined>)[
+  family.id
+]?.intro;
+const credit = familyCredit(family.id);
+const related = page === 1 ? relatedTo(family.id) : [];
+const dark = family.themes.filter((t) => t.mode === "Dark");
+const light = family.themes.filter((t) => t.mode === "Light");
+const names = (list: typeof family.themes) =>
+  new Intl.ListFormat("en").format(list.map((t) => t.name));
+const lead =
   page === 1
-    ? `${count} ${count === 1 ? "palette" : "palettes"} in the ${name} family for Claude Code.`
-    : `More ${name} palettes for Claude Code, page ${page}.`;
+    ? `${count} ${family.name} ${count === 1 ? "theme" : "themes"} for the Claude desktop app and the Claude Code terminal.`
+    : `${family.name} themes for Claude Code, page ${page}.`;
+const description = fit([
+  `${count} ${family.name} ${count === 1 ? "theme" : "themes"} for Claude Code${
+    count <= 6 ? ": " + names(family.themes) : ""
+  }.`,
+  ...(about ? [about] : []),
+  "Preview each in the desktop app and terminal and install it with one command.",
+]);
+const firstTheme = family.themes[0];
+const questions: Question[] = [
+  {
+    question: `How do I install a ${family.name} theme in Claude Code?`,
+    answer: `Open the theme's page and run its install command, for example \`${installCommand(firstTheme.slug)}\` for ${firstTheme.name}. Then pick it in /theme in the terminal, or start a new session in the Claude desktop app.`,
+  },
+  ...(count > 1 && (dark.length || light.length)
+    ? [
+        {
+          question: `Which ${family.name} themes are dark and which are light?`,
+          answer: [
+            dark.length &&
+              `Dark: ${dark.length > 8 ? dark.length + " themes, including " + names(dark.slice(0, 4)) : names(dark)}.`,
+            light.length &&
+              `Light: ${light.length > 8 ? light.length + " themes, including " + names(light.slice(0, 4)) : names(light)}.`,
+          ]
+            .filter(Boolean)
+            .join(" "),
+        },
+      ]
+    : []),
+  ...(credit
+    ? [
+        {
+          question: `Where do the ${family.name} colors come from?`,
+          answer: `They are ported from ${credit.url}, which is under the ${credit.license}.`,
+        },
+      ]
+    : []),
+];
+const base = "/families/" + family.id + "/";
 ---
 
 <Layout
-  title={
-    name + " themes" + (page > 1 ? ", page " + page : "") + " | Claude Themes"
-  }
   collection
-  description={
-    intro +
-    " Preview " +
-    new Intl.ListFormat("en").format(examples) +
-    " and get installation commands."
-  }
+  section="families"
+  title={pageTitle(heading + (page > 1 ? ", page " + page : ""))}
+  description={description}
+  image={"/social/families/" + family.id + ".png"}
+  imageAlt={`${heading}: ${count} ${count === 1 ? "theme" : "themes"}`}
+  items={shown.map((t) => ({ name: t.name, path: themePath(t.slug) }))}
+  faq={page === 1 ? questions : undefined}
+  trail={[
+    { name: "Families", path: "/families/" },
+    { name: family.name, path: base },
+    ...(page > 1
+      ? [{ name: "Page " + page, path: base + "page/" + page + "/" }]
+      : []),
+  ]}
 >
-  <nav class="detail-nav">
-    <a href="/families/">← Theme families</a>
-  </nav>
-  <Gallery family={Astro.params.family} page={page} home={false} />
+  <PageHeader title={page === 1 ? heading : heading + ", page " + page}>
+    <p class="lead">{lead}</p>
+    {page === 1 && (about || credit) && (
+      <p class="prose-note">
+        {about}
+        {credit && (
+          <>
+            {" "}
+            Upstream: <a href={credit.url}>{credit.name}</a>, under the{" "}
+            {credit.license}.
+          </>
+        )}
+      </p>
+    )}
+  </PageHeader>
+  <Gallery family={family.id} page={page} />
+  {related.length > 0 && (
+    <Section
+      title={`${family.name} in other collections`}
+      headingId="related-title"
+      count={String(related.length)}
+    >
+      <p class="band-body lead">
+        More {family.name} palettes from Open VSX, Tinted Theming and other
+        families.
+      </p>
+      <div class="card-grid">
+        {related.slice(0, 8).map((t) => (
+          <Card theme={t} />
+        ))}
+      </div>
+      {related.length > 8 && (
+        <div class="band-body">
+          <ul class="chip-grid">
+            {related.slice(8).map((t) => (
+              <li>
+                <a class="theme-chip" href={themePath(t.slug)}>
+                  <i class="match-chip" style={{ background: themeChip(t) }} />
+                  <span>{t.name}</span>
+                  <small>{t.mode}</small>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </Section>
+  )}
+  {page === 1 && (
+    <Section
+      title={`Questions about ${family.name} for Claude Code`}
+      headingId="faq-title"
+      body
+    >
+      <Faq questions={questions} />
+    </Section>
+  )}
 </Layout>

@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
 import { families, themes } from "../lib/catalog";
 import { installCommand, repo, themePath, type Theme } from "../lib/model";
+import { docs } from "../lib/seo";
 
 // The full reference for AI assistants and agents, in Markdown: how to install and apply a
 // theme, then every theme with its page, appearance, colors and install command.
@@ -8,7 +9,7 @@ import { installCommand, repo, themePath, type Theme } from "../lib/model";
 
 // Plugin descriptions open with a sentence naming the platforms; the rest describes the palette.
 const platformsSentence =
-  /^.*? for (?:Claude Code: the desktop and mobile apps, and the terminal \/theme picker|the Claude desktop and mobile apps)\.\s*/;
+  /^.*? for (?:Claude Code: the desktop (?:and mobile apps, and|app and) the terminal \/theme picker|the Claude desktop (?:and mobile apps|app))\.\s*/;
 
 const appearance = {
   Dark: "dark",
@@ -74,10 +75,21 @@ export const GET: APIRoute = ({ site }) => {
     "",
     "- Terminal: run `/reload-plugins` or start a new Claude Code session, then open `/theme` and select the palette. Plugin themes appear in `/theme` from Claude Code v2.1.118 and are read-only.",
     "- Desktop app: start a new session. The theme recolors the Claude desktop app and needs Claude Code v2.1.324 or later. Permission prompts keep their built-in colors. One theme colors the desktop app at a time, so uninstall the current theme before installing another.",
-    "- Remove a theme: run `claude plugin uninstall <slug>`, then start a new session.",
-    "- Built-in themes: Claude Code's `/theme` picker includes dark, light, dark-daltonized, light-daltonized, dark-ansi, light-ansi and auto. Installed palettes appear alongside them.",
+    "- Remove a theme: run `claude plugin uninstall <slug>`, then start a new session. If the desktop app keeps the colors, open Settings from the Code tab, search for code appearance and select Remove colors.",
+    "- Built-in themes: Claude Code's `/theme` picker includes dark, light, dark-daltonized, light-daltonized, dark-ansi, light-ansi and auto, which matches the terminal's light or dark background. Installed palettes appear alongside them.",
+    "- Custom themes: Claude Code reads JSON files in `~/.claude/themes/` with `name`, `base` and `overrides` fields (Claude Code v2.1.118 or later).",
     "",
-    `Full guide: ${url("/install/")}`,
+    `Guides: ${url("/guides/change-claude-code-theme/")} (how to change your Claude Code theme) and ${url("/install/")} (installation).`,
+    "",
+    `Animated backdrops: Anthropic's own theme-examples plugin (\`claude plugin install theme-examples@claude-plugins-official\`) paints one of 20 animated scenes behind the chat in the Claude desktop app. A session has one theme at a time, so use either a backdrop or a color theme from this library. Details: ${url("/guides/theme-examples-plugin/")}`,
+    "",
+    `Collections: desktop themes ${url("/desktop-themes/")}, terminal themes ${url("/terminal-themes/")}, dark themes ${url("/dark-themes/")}, light themes ${url("/light-themes/")}.`,
+    "",
+    "## Official Claude Code documentation",
+    "",
+    "Anthropic's documentation covers themes in full. Claude Themes is a community project, not affiliated with Anthropic.",
+    "",
+    ...Object.values(docs).map(({ label, url }) => `- [${label}](${url})`),
     "",
     "## Terminal color schemes",
     "",

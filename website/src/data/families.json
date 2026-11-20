@@ -1,0 +1,140 @@
+{
+  "andromeda": {
+    "intro": "A dark theme with a deep space-gray base and neon cyan, pink and yellow accents."
+  },
+  "atom-material": {
+    "intro": "A VS Code theme based on Atom's atom-material-ui and atom-material-syntax themes: a Material blue-gray base with bright accents."
+  },
+  "atom-one": {
+    "intro": "A VS Code theme based on Atom's One Dark syntax theme, with matching colors across the whole workbench on a gray-blue base. The library also includes its light counterpart, Atom One Light."
+  },
+  "aura": {
+    "intro": "A dark theme by Dalton Menezes with ports for many editors, terminals and apps: a near-black base with purple and mint accents. Includes Aura Soft Dark, on a softer, lighter base."
+  },
+  "ayu": {
+    "intro": "A bright color theme in three versions: Dark, on near-black; Mirage, a softer blue-gray; and Light, on white. All three share warm orange and yellow accents."
+  },
+  "catppuccin": {
+    "intro": "The VS Code port of Catppuccin, a pastel palette in four flavors: Latte, a light theme on a creamy base, and Frappé, Macchiato and Mocha, three dark themes that get progressively deeper."
+  },
+  "cobalt-next": {
+    "intro": "A blend of the Oceanic Next and Cobalt2 color schemes, with a navy-blue base and bright, modern accents. Includes Cobalt Next Dark and the quieter Cobalt Next Minimal."
+  },
+  "cobalt2": {
+    "intro": "Wes Bos's Cobalt2 theme for VS Code: a deep cobalt-blue base with bold yellow accents, plus hot pink, orange and green in the syntax colors."
+  },
+  "darcula": {
+    "intro": "A theme based on the Darcula theme from JetBrains IDEs, adjusted to fit VS Code: a warm charcoal base with orange and gold accents. Focused mainly on HTML, CSS and JavaScript."
+  },
+  "dracula": {
+    "intro": "Dracula for VS Code, a dark theme with a purple-gray base and bright, saturated accents. Also includes Dracula Soft, which uses gentler, less saturated colors."
+  },
+  "dracula-at-night": {
+    "intro": "A fork of the official Dracula theme with a darker flavor: Dracula's accent colors on a deeper, darker base."
+  },
+  "everforest": {
+    "intro": "A port of Everforest, a green-based color scheme designed to be warm and soft, with low contrast to be easy on the eyes. Includes a mossy dark version and a warm light version."
+  },
+  "fairyfloss": {
+    "intro": "A VS Code version of sailorhg's fairyfloss theme: soft purple backgrounds with pink, mint and lemon pastels."
+  },
+  "github": {
+    "intro": "GitHub's VS Code themes, made to match the appearance settings on github.com. Includes the Default, High Contrast and Colorblind themes in dark and light, Dark Dimmed, and the legacy GitHub Dark and Light."
+  },
+  "gruvbox": {
+    "intro": "A VS Code port of Gruvbox, the retro palette created by Pavel Pertsev, with warm, earthy colors. Includes all six variants: dark and light, each in medium, hard and soft contrast."
+  },
+  "gruvbox-material": {
+    "intro": "A port of Gruvbox Material, a modified Gruvbox that keeps the warm retro colors but softens the contrast to be easier on the eyes. Includes dark and light versions."
+  },
+  "halcyon": {
+    "intro": "A minimal, dark blue theme with soft purple, yellow, orange, green and cyan syntax colors. Its syntax and workbench colors are based on the Ayu Mirage theme."
+  },
+  "horizon": {
+    "intro": "A warm theme by Jonathan Olaleye in dark and light: Horizon pairs a dusky purple-gray base with warm sunset pinks, and Horizon Bright is the light version."
+  },
+  "houston": {
+    "intro": "A theme with cool blues, minty greens and soft purples on a deep space-blue base, featuring Houston, the mascot of the Astro web framework."
+  },
+  "kanagawa": {
+    "intro": "A VS Code port of the Kanagawa.nvim colorscheme by rebelot: an ink-blue dark theme with faded, muted wave, sakura and autumn tones."
+  },
+  "laserwave": {
+    "intro": "An 80s synthwave and outrun inspired theme, with hot pink, blue, aqua and violet on a dark purple-black base. Includes LaserWave High Contrast, built to WCAG AAA contrast."
+  },
+  "macos-modern": {
+    "intro": "Themes by David B. Waters styled to match native macOS as closely as possible. Includes Dark, Dark Civic and Light, which pair Xcode's syntax colors with macOS's gray window backgrounds."
+  },
+  "min": {
+    "intro": "A minimal theme that comes in dark and light: Min Dark on near-black and Min Light on white."
+  },
+  "monokai-night": {
+    "intro": "A dark, minimalistic Monokai-inspired theme by Fabio Spampinato: Monokai's accent colors on a darker, grayscale base, with unnecessary borders removed."
+  },
+  "moonlight": {
+    "intro": "A dark theme with bubblegum colors on a moonlit, deep indigo background. Includes both the original Moonlight and the refreshed Moonlight II."
+  },
+  "night-owl": {
+    "intro": "A deep ocean-blue theme for coding late at night, with colors chosen to stay accessible for people with colorblindness and in low light. Includes Light Owl, a daytime version balanced from the dark theme."
+  },
+  "noctis": {
+    "intro": "A collection of 11 themes, 8 dark and 3 light, using a balanced blend of warm and cold medium-contrast colors. Backgrounds range from dark cyan, azure, wine and violet to warm and cool light tones."
+  },
+  "nord": {
+    "intro": "The VS Code port of Nord, an arctic, north-bluish palette by Sven Greb: polar-night gray backgrounds with frosty blue and cyan accents."
+  },
+  "omni": {
+    "intro": "A dark theme with a deep purple-gray base and bright, colorful accents."
+  },
+  "one-dark-pro": {
+    "intro": "A VS Code take on Atom's One Dark theme, with soft red, green, yellow, blue and purple syntax colors on a gray-blue base. Includes the Flat, Darker, Mix and Night Flat variants."
+  },
+  "one-monokai": {
+    "intro": "A cross between the Monokai and One Dark themes: One Dark's gray-blue base with Monokai's vivid syntax colors."
+  },
+  "palenight": {
+    "intro": "A material-inspired theme by Olaolu Olawuyi, with juicy pastel accents on a soft indigo base. Includes Palenight (Mild Contrast), which gives the workbench a little more contrast."
+  },
+  "plastic": {
+    "intro": "A simple syntax and UI theme with dark UI elements and a small color palette to avoid visual overload: crisp, bright accents on dark gray."
+  },
+  "poimandres": {
+    "intro": "A minimal, frameless dark theme that uses color for meaning rather than variety, with soft teal and mint on a deep blue-gray base. Includes Poimandres Storm, a lighter version."
+  },
+  "radical": {
+    "intro": "A dark theme inspired by retro-futuristic design, with hot pink and electric teal on midnight purple, and pink-bordered peek views."
+  },
+  "rose-pine": {
+    "intro": "A muted theme with a dusky purple-black base and rose, gold and pine accents. Includes the main Rosé Pine, the softer, dark Rosé Pine Moon, and the light Rosé Pine Dawn."
+  },
+  "shades-of-purple": {
+    "intro": "A theme by Ahmad Awais built from bold shades of purple, with gold and pink highlights. Includes Shades of Purple (Super Dark), which puts the same accents on a much darker base."
+  },
+  "slack": {
+    "intro": "Themes inspired by Slack's default color themes, including an imagined dark version of the classic Aubergine. Also includes Dark Mode, Ochin, Hoth, and two themes for color blindness."
+  },
+  "sonokai": {
+    "intro": "A port of Sonokai, a Monokai Pro-based scheme with slightly lower contrast and vivid colors. Includes all six styles: Default, Atlantis, Andromeda, Shusia, Maia and Espresso."
+  },
+  "synthwave-84": {
+    "intro": "A retro theme influenced by the music and cover artwork of modern synthwave bands, with hot pink, cyan and yellow neon on a deep purple base."
+  },
+  "tokyo-night": {
+    "intro": "A dark theme that celebrates the lights of downtown Tokyo at night: deep navy backgrounds, soft blue and purple accents, and intentionally low-contrast UI. Includes the Storm and Light variants."
+  },
+  "vesper": {
+    "intro": "A peppermint and orange flavored dark theme: mint and warm orange accents on a black base."
+  },
+  "vitesse": {
+    "intro": "A calm, muted theme by Anthony Fu, based on GitHub's VS Code theme. Includes Vitesse Dark and Light, a Soft version of each, and Vitesse Black on true black."
+  },
+  "vscode": {
+    "intro": "The color themes that ship with VS Code, from Microsoft's Code - OSS repository: Dark and Light Modern, Dark+ and Light+, High Contrast, Monokai, Solarized, Abyss, Kimbie Dark, Tomorrow Night Blue and Quiet Light."
+  },
+  "vue": {
+    "intro": "A dark theme by Mario Rodeghiero inspired by Vue.js, with Vue's green and cyan plus pink, orange and yellow on a deep blue-gray base. Includes a high-contrast variant."
+  },
+  "winter-is-coming": {
+    "intro": "A theme by John Papa with bright, icy foreground colors, in three variants: Dark Blue on midnight blue, Dark Black on near-black, and a crisp Light theme co-authored by Brian Clark."
+  }
+}
