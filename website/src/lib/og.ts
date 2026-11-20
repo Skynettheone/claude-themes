@@ -17,8 +17,10 @@ const brand = {
   foreground: "#f1ebe2",
   accent: "#eba282",
 };
+// Build machines have no emoji font, so pictographs would show as empty boxes.
 const escape = (text: string) =>
   text
+    .replace(/\s*[\p{Extended_Pictographic}\u{FE0F}]/gu, "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
