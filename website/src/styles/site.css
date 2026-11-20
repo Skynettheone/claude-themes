@@ -645,31 +645,67 @@
   .menu summary::-webkit-details-marker {
     display: none;
   }
+  .menu .icon-close,
+  .menu[open] .icon-open {
+    display: none;
+  }
+  .menu[open] .icon-close {
+    display: block;
+  }
+  /* Phones: the menu opens as a full-width sheet under the header. The header's backdrop
+     filter makes it the fixed panel's containing block, so the panel sits at 100% of it. */
   .menu-panel {
-    position: absolute;
-    top: calc(100% + 8px);
+    position: fixed;
+    top: 100%;
     right: 0;
-    display: grid;
-    min-width: 220px;
-    padding: 6px;
-    border: 1px solid var(--border);
-    border-radius: calc(var(--radius) * 1.4);
-    background: var(--popover);
-    box-shadow: var(--shadow);
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - var(--nav-height));
+    padding: 20px var(--inset) 40px;
+    overflow-y: auto;
+    border-top: 1px solid var(--border);
+    background: var(--background);
+  }
+  .menu-label {
+    margin: 0 0 4px;
+    color: var(--muted-foreground);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .menu-label ~ .menu-label {
+    margin-top: 28px;
   }
   .menu-panel a {
-    padding: 9px 12px;
-    border-radius: calc(var(--radius) * 0.8);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 0;
+    color: var(--foreground);
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
     text-decoration-line: none;
   }
-  .menu-panel a:hover,
   .menu-panel a[aria-current] {
-    background: var(--muted);
-    color: var(--foreground);
+    color: var(--brand);
   }
-  .menu-panel hr {
-    margin: 6px 0;
-    border-top: 1px solid var(--border);
+  .menu-more a {
+    font-size: 17px;
+    letter-spacing: 0;
+  }
+  .menu-more svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    color: var(--muted-foreground);
+  }
+  .menu-more .menu-external {
+    width: 14px;
+    height: 14px;
+  }
+  .menu-open {
+    overflow: hidden;
   }
 
   /* ---------- Footer ---------- */
@@ -1418,7 +1454,7 @@
   @keyframes drop-in {
     from {
       opacity: 0;
-      transform: translateY(-4px) scale(0.98);
+      transform: translateY(-6px);
     }
   }
   .nav-links a,
@@ -1533,18 +1569,6 @@
     }
     .control {
       min-width: 0;
-    }
-    .menu-panel {
-      position: fixed;
-      top: calc(var(--nav-height) + 6px);
-      right: 8px;
-      left: 8px;
-      min-width: 0;
-      padding: 8px;
-    }
-    .menu-panel a {
-      padding: 12px 14px;
-      font-size: 16px;
     }
     /* Up to four variants share the full width equally. */
     .page-head-aside {

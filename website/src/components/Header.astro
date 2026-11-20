@@ -1,9 +1,14 @@
 ---
+import BookOpen from "@lucide/astro/icons/book-open";
+import ExternalLink from "@lucide/astro/icons/external-link";
 import Menu from "@lucide/astro/icons/menu";
+import Plus from "@lucide/astro/icons/plus";
 import Search from "@lucide/astro/icons/search";
+import X from "@lucide/astro/icons/x";
 import { buttonClass } from "@/lib/ui";
 import ThemeToggle from "@/components/islands/ThemeToggle";
 import Button from "@/components/site/Button.astro";
+import GithubMark from "@/components/site/GithubMark.astro";
 import Kbd from "@/components/site/Kbd.astro";
 import { navigation, repo, type Section } from "@/lib/model";
 interface Props {
@@ -50,19 +55,32 @@ const here = (id: Section) => (id === current ? "page" : undefined);
           class={buttonClass({ variant: "outline", size: "icon" })}
           aria-label="Menu"
         >
-          <Menu aria-hidden="true" />
+          <Menu class="icon-open" aria-hidden="true" />
+          <X class="icon-close" aria-hidden="true" />
         </summary>
         <nav class="menu-panel" aria-label="Main">
+          <p class="menu-label">Menu</p>
           {navigation.map((item) => (
             <a href={item.href} aria-current={here(item.id)}>
               {item.label}
             </a>
           ))}
-          <hr />
-          <a href="/contribute/" aria-current={here("contribute")}>
-            Add a theme
-          </a>
-          <a href={repo}>GitHub</a>
+          <p class="menu-label">More</p>
+          <div class="menu-more">
+            <a href="/contribute/" aria-current={here("contribute")}>
+              <Plus aria-hidden="true" />
+              Add a theme
+            </a>
+            <a href="/guides/change-claude-code-theme/">
+              <BookOpen aria-hidden="true" />
+              Change your Claude Code theme
+            </a>
+            <a href={repo}>
+              <GithubMark />
+              GitHub
+              <ExternalLink class="menu-external" aria-hidden="true" />
+            </a>
+          </div>
         </nav>
       </details>
     </div>
@@ -70,8 +88,12 @@ const here = (id: Section) => (id === current ? "page" : undefined);
 </header>
 
 <script>
-  // Close the phone menu after choosing a link, on Escape, or on a tap outside it.
+  // Close the phone menu after choosing a link, on Escape, or on a tap outside it. While it
+  // is open the page behind it doesn't scroll.
   const menu = document.querySelector<HTMLDetailsElement>(".menu")!;
+  menu.addEventListener("toggle", () =>
+    document.documentElement.classList.toggle("menu-open", menu.open),
+  );
   menu.addEventListener("click", (event) => {
     if ((event.target as Element).closest("a")) menu.open = false;
   });
