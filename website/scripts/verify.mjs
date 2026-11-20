@@ -141,6 +141,34 @@ assert.ok(
   ),
 );
 assert.ok(read("llms.txt").includes(productionOrigin + "/terminal-themes/"));
+assert.ok(
+  read("llms.txt").includes(productionOrigin + "/llms-full.txt"),
+  "llms.txt must link the full reference",
+);
+const fullReference = read("llms-full.txt");
+for (const { slug, family, terminal } of catalog) {
+  assert.ok(
+    fullReference.includes(`(${productionOrigin}/themes/${slug}/)`) &&
+      fullReference.includes(
+        `\`claude plugin install ${slug} --marketplace Skynettheone/claude-themes\``,
+      ),
+    "llms-full.txt is missing " + slug,
+  );
+  // llms-full.txt says every terminal palette ships these color schemes.
+  if (terminal)
+    for (const file of [
+      "alacritty.toml",
+      "ghostty",
+      "iterm2.itermcolors",
+      "kitty.conf",
+      "wezterm.toml",
+      "windows-terminal.json",
+    ])
+      assert.ok(
+        existsSync(join("..", "terminal", family, slug, file)),
+        "Missing terminal/" + family + "/" + slug + "/" + file,
+      );
+}
 const linkedTerminalSlugs = [
   ...read("terminal-themes/index.html").matchAll(
     /href="\/themes\/([^/]+)\/\?preview=terminal"/g,

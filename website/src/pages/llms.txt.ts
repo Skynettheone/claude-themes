@@ -18,6 +18,7 @@ export const GET: APIRoute = ({ site }) => {
     link("Browse theme families", "/families/"),
     link("Contribute a theme", "/contribute/"),
     link("Source repository", repo),
+    link("Full reference with every theme", "/llms-full.txt"),
     "",
     "## Families",
     "",
