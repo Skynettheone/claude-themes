@@ -76,7 +76,6 @@ export const GET: APIRoute = ({ site }) => {
     "- Desktop app: start a new session. The theme recolors the Claude desktop app and needs Claude Code v2.1.324 or later. Permission prompts keep their built-in colors. One theme colors the desktop app at a time, so uninstall the current theme before installing another.",
     "- Remove a theme: run `claude plugin uninstall <slug>`, then start a new session.",
     "- Built-in themes: Claude Code's `/theme` picker includes dark, light, dark-daltonized, light-daltonized, dark-ansi, light-ansi and auto. Installed palettes appear alongside them.",
-    "- VS Code and JetBrains: Claude Code in an editor uses the color theme selected in the editor.",
     "",
     `Full guide: ${url("/install/")}`,
     "",
