@@ -1527,6 +1527,14 @@
     .band-head {
       padding-top: 16px;
     }
+    /* A link button gets its own full-width row under the heading. */
+    .band-actions:has(> a) {
+      flex-basis: 100%;
+      margin-left: 0;
+    }
+    .band-actions > a {
+      width: 100%;
+    }
     /* The gallery's two switches share one row under its heading. */
     #archive .band-actions {
       display: grid;
