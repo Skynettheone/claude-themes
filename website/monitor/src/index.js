@@ -63,18 +63,67 @@ export async function checkSite() {
   return { paths, problems: results.flat() };
 }
 
+async function cloudflare(env, path) {
+  const response = await fetch("https://api.cloudflare.com/client/v4" + path, {
+    headers: { authorization: `Bearer ${env.CF_API_TOKEN}` },
+  });
+  const body = await response.json().catch(() => null);
+  if (!response.ok || !body?.success)
+    throw new Error(
+      `Cloudflare API ${path.split("/").at(-1)}: ${response.status}`,
+    );
+  return body.result;
+}
+
+// A Worker fetching its own domain skips Workers routed in front of it, so the page check
+// can't see one. This asks the account which Workers and routes exist instead.
+export async function checkAccount(env) {
+  if (!env.CF_API_TOKEN || !env.CF_ACCOUNT_ID || !env.CF_ZONE_ID)
+    return [
+      "Account check is not configured: CF_API_TOKEN, CF_ACCOUNT_ID or CF_ZONE_ID is missing",
+    ];
+  const allowedWorkers = new Set(
+    (env.ALLOWED_WORKERS ?? "").split(",").map((name) => name.trim()),
+  );
+  const allowedRoutes = new Set(
+    (env.ALLOWED_ROUTES ?? "")
+      .split(",")
+      .map((pattern) => pattern.trim())
+      .filter(Boolean),
+  );
+  try {
+    const [workers, routes] = await Promise.all([
+      cloudflare(env, `/accounts/${env.CF_ACCOUNT_ID}/workers/scripts`),
+      cloudflare(env, `/zones/${env.CF_ZONE_ID}/workers/routes`),
+    ]);
+    return [
+      ...workers
+        .filter((worker) => !allowedWorkers.has(worker.id))
+        .map((worker) => `Unknown Worker in the account: ${worker.id}`),
+      ...routes
+        .filter((route) => !allowedRoutes.has(route.pattern))
+        .map(
+          (route) =>
+            `Unknown Worker route: ${route.pattern} -> ${route.script ?? "none"}`,
+        ),
+    ];
+  } catch (error) {
+    return [`Account check failed: ${error.message}`];
+  }
+}
+
 async function alert(env, problems) {
   const host = new URL(known.origin).host;
   const message = [
     `From: Site monitor <${env.ALERT_FROM}>`,
     `To: ${env.ALERT_TO}`,
-    `Subject: Foreign script on ${host}`,
+    `Subject: Security alert for ${host}`,
     `Message-ID: <${crypto.randomUUID()}@${env.ALERT_FROM.split("@")[1]}>`,
     `Date: ${new Date().toUTCString()}`,
     "MIME-Version: 1.0",
     "Content-Type: text/plain; charset=utf-8",
     "",
-    `The live site ${known.origin} is serving something the build doesn't contain:`,
+    `The monitor for ${known.origin} found something unexpected:`,
     "",
     ...problems.slice(0, 20).map((problem) => "- " + problem),
     problems.length > 20 ? `...and ${problems.length - 20} more.` : "",
@@ -88,9 +137,10 @@ async function alert(env, problems) {
 
 export default {
   async scheduled(_controller, env) {
-    const { paths, problems } = await checkSite();
+    const [site, account] = await Promise.all([checkSite(), checkAccount(env)]);
+    const problems = [...account, ...site.problems];
     console.log(
-      `Checked ${paths.length} pages: ${problems.length} problem(s).`,
+      `Checked ${site.paths.length} pages and the account: ${problems.length} problem(s).`,
       ...problems,
     );
     if (problems.length) await alert(env, problems);

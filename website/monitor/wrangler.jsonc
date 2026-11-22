@@ -1,15 +1,26 @@
-// A scheduled Worker that checks the live site for scripts the build didn't produce and
-// emails an alert. It has no routes, so it never sits in front of the site.
+// A scheduled Worker that watches the live site and the Cloudflare account, and emails an
+// alert. It checks pages for scripts the build didn't produce, and the account for Workers
+// or Worker routes that aren't listed below. It has no routes of its own.
 // Deploy with `npm run deploy:monitor` after `npm run build`. Needs Email Routing on the
-// sender's domain and two secrets: ALERT_FROM (an address on that domain) and ALERT_TO
-// (a verified destination address).
+// sender's domain and these secrets:
+//   ALERT_FROM     an address on that domain
+//   ALERT_TO       a verified destination address
+//   CF_API_TOKEN   a read-only token: Account > Workers Scripts: Read, Zone > Workers Routes: Read
+//   CF_ACCOUNT_ID  the account to watch
+//   CF_ZONE_ID     the zone to watch
 {
   "name": "claude-themes-monitor",
   "main": "src/index.js",
   "compatibility_date": "2026-11-20",
   "workers_dev": false,
   "preview_urls": false,
-  "triggers": { "crons": ["*/30 * * * *"] },
+  "triggers": { "crons": ["*/10 * * * *"] },
   "send_email": [{ "name": "ALERT_EMAIL" }],
+  "vars": {
+    // Every Worker that should exist in the account, and every route that should exist
+    // on the zone. Anything else raises an alert.
+    "ALLOWED_WORKERS": "claude-themes,claude-themes-monitor",
+    "ALLOWED_ROUTES": "",
+  },
   "observability": { "enabled": true },
 }
