@@ -261,11 +261,33 @@ assert.deepEqual(
   "The custom domain must match the production origin",
 );
 assert.equal(wrangler.workers_dev, false, "Serve production on one host only");
-assert.ok(wrangler.previews, "Pull request preview builds need a previews block");
+assert.ok(
+  wrangler.previews,
+  "Pull request preview builds need a previews block",
+);
 assert.match(
   read("_headers"),
   /^\/_astro\/\*\r?\n\s+Cache-Control: public, max-age=31536000, immutable/m,
   "Missing long-lived caching for hashed assets",
+);
+// Security: every page carries a script policy, and no page may be framed.
+for (const page of ["index.html", "404.html", "install/index.html"]) {
+  const policy = read(page).match(
+    /<meta http-equiv="content-security-policy" content="([^"]+)"/i,
+  )?.[1];
+  assert.ok(policy, "Missing content security policy on " + page);
+  const scriptPolicy = policy.match(/script-src ([^;]+)/)?.[1] ?? "";
+  assert.ok(
+    scriptPolicy.includes("'sha256-") &&
+      !scriptPolicy.includes("'unsafe-inline'") &&
+      !scriptPolicy.includes("'unsafe-eval'"),
+    "Scripts must be allowed by hash only on " + page,
+  );
+}
+assert.match(
+  read("_headers"),
+  /^\/\*\r?\n(?:\s+.*\r?\n)*\s+Content-Security-Policy: frame-ancestors 'none'/m,
+  "Pages must refuse to be framed",
 );
 const files = readdirSync("dist", {
   recursive: true,

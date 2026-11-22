@@ -36,5 +36,30 @@ export default defineConfig({
       fallbacks: ["Georgia", "serif"],
     },
   ],
+  // Each page lists the hashes of its own scripts, so the browser refuses any script
+  // that wasn't part of the build.
+  security: {
+    csp: {
+      directives: [
+        "default-src 'self'",
+        "img-src 'self' data:",
+        "font-src 'self'",
+        "connect-src 'self' https://cloudflareinsights.com",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+      ],
+      scriptDirective: {
+        // Pagefind search runs WebAssembly; Cloudflare adds its analytics beacon.
+        resources: [
+          "'self'",
+          "'wasm-unsafe-eval'",
+          "https://static.cloudflareinsights.com",
+        ],
+      },
+      // Theme swatches set their colors with style attributes.
+      styleDirective: { resources: ["'self'", "'unsafe-inline'"] },
+    },
+  },
   vite: { plugins: [tailwind()] },
 });

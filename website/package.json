@@ -11,6 +11,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "verify": "node scripts/verify.mjs",
+    "check:live": "node scripts/check-live.mjs",
     "format": "prettier --write ."
   },
   "dependencies": {
