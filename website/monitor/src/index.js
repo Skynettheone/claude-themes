@@ -112,6 +112,55 @@ export async function checkAccount(env) {
   }
 }
 
+// Other sites to watch, from the WATCHED_SITES variable. Their pages are rendered per
+// request, so scripts can't be compared with a build: this checks where scripts load
+// from, that nothing is framed in, and that paths that must not exist stay gone.
+export async function checkWatchedSites(env) {
+  let sites;
+  try {
+    sites = JSON.parse(env.WATCHED_SITES || "[]");
+  } catch {
+    return ["WATCHED_SITES is not valid JSON"];
+  }
+  const checks = sites.flatMap((site) => {
+    const allowed = new Set([
+      new URL(site.origin).host,
+      ...(site.scriptHosts ?? []),
+    ]);
+    const pages = (site.pages ?? ["/"]).map(async (path) => {
+      const response = await fetch(site.origin + path, {
+        headers: { "user-agent": userAgent, "cache-control": "no-cache" },
+      });
+      if (!response.ok)
+        return [`${site.origin}${path}: returned ${response.status}`];
+      const html = await response.text();
+      const problems = [];
+      for (const [, src] of html.matchAll(
+        /<script\b[^>]*\bsrc=["']?([^"'\s>]+)/gi,
+      )) {
+        const host = new URL(src, site.origin).host;
+        if (!allowed.has(host))
+          problems.push(`${site.origin}${path}: script loaded from ${host}`);
+      }
+      if (/<(?:iframe|object|embed)\b/i.test(html))
+        problems.push(`${site.origin}${path}: page embeds a frame or object`);
+      return problems;
+    });
+    const gone = (site.gonePaths ?? []).map(async (path) => {
+      const response = await fetch(site.origin + path);
+      return response.status === 404
+        ? []
+        : [
+            `${site.origin}${path}: should not exist but returned ${response.status}`,
+          ];
+    });
+    return [...pages, ...gone].map((check) =>
+      check.catch((error) => [`${site.origin}: ${error.message}`]),
+    );
+  });
+  return (await Promise.all(checks)).flat();
+}
+
 async function alert(env, problems) {
   const host = new URL(known.origin).host;
   const message = [
@@ -137,10 +186,14 @@ async function alert(env, problems) {
 
 export default {
   async scheduled(_controller, env) {
-    const [site, account] = await Promise.all([checkSite(), checkAccount(env)]);
-    const problems = [...account, ...site.problems];
+    const [site, account, watched] = await Promise.all([
+      checkSite(),
+      checkAccount(env),
+      checkWatchedSites(env),
+    ]);
+    const problems = [...account, ...site.problems, ...watched];
     console.log(
-      `Checked ${site.paths.length} pages and the account: ${problems.length} problem(s).`,
+      `Checked ${site.paths.length} pages, the account and the watched sites: ${problems.length} problem(s).`,
       ...problems,
     );
     if (problems.length) await alert(env, problems);

@@ -8,6 +8,10 @@
 //   CF_API_TOKEN   a read-only token: Account > Workers Scripts: Read, Zone > Workers Routes: Read
 //   CF_ACCOUNT_ID  the account to watch
 //   CF_ZONE_ID     the zone to watch
+// Optional secret WATCHED_SITES: a JSON list of other sites to watch, each
+//   { "origin": "https://example.com", "pages": ["/"], "scriptHosts": [], "gonePaths": [] }
+// It alerts when a page loads a script from a host other than its own or scriptHosts,
+// embeds a frame, or when a path in gonePaths stops returning 404.
 {
   "name": "claude-themes-monitor",
   "main": "src/index.js",
