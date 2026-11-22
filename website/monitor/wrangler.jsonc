@@ -1,0 +1,15 @@
+// A scheduled Worker that checks the live site for scripts the build didn't produce and
+// emails an alert. It has no routes, so it never sits in front of the site.
+// Deploy with `npm run deploy:monitor` after `npm run build`. Needs Email Routing on the
+// sender's domain and two secrets: ALERT_FROM (an address on that domain) and ALERT_TO
+// (a verified destination address).
+{
+  "name": "claude-themes-monitor",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-20",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "send_email": [{ "name": "ALERT_EMAIL" }],
+  "observability": { "enabled": true },
+}

@@ -4,3 +4,4 @@ dist/
 .wrangler/
 .env
 !scripts/
+monitor/known-scripts.json
