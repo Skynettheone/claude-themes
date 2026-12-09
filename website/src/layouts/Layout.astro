@@ -71,7 +71,15 @@ const graph = [
           ...publisher,
           name: "Claude Themes",
           url: home,
-          logo: new URL("/favicon.png", home).href,
+          description:
+            "A community-maintained, open-source library of color themes for Claude Code.",
+          // Google asks for an organization logo of at least 112×112 pixels.
+          logo: {
+            "@type": "ImageObject",
+            url: new URL("/logo.png", home).href,
+            width: 512,
+            height: 512,
+          },
           sameAs: [repo],
         },
       ]
@@ -105,6 +113,7 @@ const graph = [
         url: subject.source,
         image: imageUrl,
         runtimePlatform: "Claude Code",
+        license: repo + "/blob/main/LICENSE",
         isAccessibleForFree: true,
         publisher,
       },
@@ -198,6 +207,7 @@ const graph = [
       title="Claude Themes for AI assistants"
     />
     <link rel="icon" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
     <Font cssVariable="--font-dm-sans" preload />
     <Font cssVariable="--font-lora" />
     <script is:inline>

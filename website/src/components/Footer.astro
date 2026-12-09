@@ -1,6 +1,7 @@
 ---
 import ExternalLink from "@lucide/astro/icons/external-link";
 import ThemeSwitch from "@/components/islands/ThemeSwitch";
+import PreferredSourceButton from "@/components/site/PreferredSourceButton.astro";
 import StarButton from "@/components/site/StarButton.astro";
 import { families, themes } from "@/lib/catalog";
 import { repo } from "@/lib/model";
@@ -64,7 +65,10 @@ const columns = [
           {themes.length} open-source themes in {families.length} families for
           Claude Code, in the desktop app and the terminal.
         </p>
-        <StarButton />
+        <div class="footer-actions">
+          <StarButton />
+          <PreferredSourceButton />
+        </div>
       </div>
       {columns.map((column) => (
         <nav class="footer-col" aria-label={column.title}>
