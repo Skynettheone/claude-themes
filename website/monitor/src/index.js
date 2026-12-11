@@ -2,6 +2,7 @@
 // didn't produce. known-scripts.json is written by scripts/build-monitor.mjs.
 import { EmailMessage } from "cloudflare:email";
 import known from "../known-scripts.json";
+import { pageScripts } from "../../scripts/page-scripts.mjs";
 
 const knownHashes = new Set(known.hashes);
 // Cloudflare adds its analytics beacon to every page at the edge.
@@ -13,6 +14,8 @@ const userAgent =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 // Each run checks a few pages, so a run stays within the free plan's limits.
 const pagesPerRun = 6;
+// How long to wait before trying a failed request again.
+const retryDelay = 5000;
 
 async function sha256(text) {
   const digest = await crypto.subtle.digest(
@@ -22,18 +25,30 @@ async function sha256(text) {
   return btoa(String.fromCharCode(...new Uint8Array(digest)));
 }
 
+// Fetches a URL, and tries once more after a pause when the connection drops or the
+// server answers with a 5xx, so a passing blip doesn't raise an alert.
+async function fetchSteady(url, init) {
+  try {
+    const response = await fetch(url, init);
+    if (response.status < 500) return response;
+  } catch {
+    // The second try below reports the error if it fails again.
+  }
+  await new Promise((resolve) => setTimeout(resolve, retryDelay));
+  return fetch(url, init);
+}
+
+const pageRequest = {
+  headers: { "user-agent": userAgent, "cache-control": "no-cache" },
+};
+
 async function checkPage(path) {
   const problems = [];
-  const response = await fetch(known.origin + path, {
-    headers: { "user-agent": userAgent, "cache-control": "no-cache" },
-  });
+  const response = await fetchSteady(known.origin + path, pageRequest);
   if (!(response.headers.get("content-type") ?? "").includes("text/html"))
     return [`${path}: expected an HTML page, got ${response.status}`];
   const html = await response.text();
-  for (const [, attributes, body] of html.matchAll(
-    /<script\b([^>]*)>([\s\S]*?)<\/script>/gi,
-  )) {
-    const src = attributes.match(/\bsrc=["']?([^"'\s>]+)/i)?.[1];
+  for (const { src, body } of pageScripts(html)) {
     if (src) {
       const host = new URL(src, known.origin).host;
       if (!allowedHosts.has(host))
@@ -128,16 +143,13 @@ export async function checkWatchedSites(env) {
       ...(site.scriptHosts ?? []),
     ]);
     const pages = (site.pages ?? ["/"]).map(async (path) => {
-      const response = await fetch(site.origin + path, {
-        headers: { "user-agent": userAgent, "cache-control": "no-cache" },
-      });
+      const response = await fetchSteady(site.origin + path, pageRequest);
       if (!response.ok)
         return [`${site.origin}${path}: returned ${response.status}`];
       const html = await response.text();
       const problems = [];
-      for (const [, src] of html.matchAll(
-        /<script\b[^>]*\bsrc=["']?([^"'\s>]+)/gi,
-      )) {
+      for (const { src } of pageScripts(html)) {
+        if (!src) continue;
         const host = new URL(src, site.origin).host;
         if (!allowed.has(host))
           problems.push(`${site.origin}${path}: script loaded from ${host}`);
@@ -147,7 +159,7 @@ export async function checkWatchedSites(env) {
       return problems;
     });
     const gone = (site.gonePaths ?? []).map(async (path) => {
-      const response = await fetch(site.origin + path);
+      const response = await fetchSteady(site.origin + path);
       return response.status === 404
         ? []
         : [
