@@ -25,7 +25,7 @@
   "vars": {
     // Every Worker that should exist in the account, and every route that should exist
     // on the zone. Anything else raises an alert.
-    "ALLOWED_WORKERS": "claude-themes,claude-themes-monitor",
+    "ALLOWED_WORKERS": "claude-themes,claude-themes-monitor,claude-gauge",
     "ALLOWED_ROUTES": "",
   },
   "observability": { "enabled": true },
