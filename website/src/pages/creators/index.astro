@@ -5,10 +5,41 @@ import CreatorCard from "@/components/creators/CreatorCard.astro";
 import Button from "@/components/site/Button.astro";
 import PageHeader from "@/components/site/PageHeader.astro";
 import Section from "@/components/site/Section.astro";
-import { creators, listingPath, listings } from "@/lib/creators";
-import { creatorPath } from "@/lib/creators";
+import {
+  creatorPath,
+  creators,
+  inMood,
+  listingPath,
+  listings,
+  moodPath,
+  moodsShown,
+} from "@/lib/creators";
+import Faq from "@/components/site/Faq.astro";
+import { moodPages } from "@/data/moods";
+import type { Question } from "@/lib/seo";
 import { moods } from "../../../scripts/creators/rules.mjs";
 import "@/styles/creators.css";
+const questions: Question[] = [
+  {
+    question: "How do I install an animated Claude Code theme?",
+    answer:
+      "Open the theme's page and follow the creator's steps, usually one command in a terminal. Then start a new local session in the Code tab of the Claude desktop app.",
+  },
+  {
+    question: "Do these themes work in the terminal?",
+    answer: `${listings.filter((l) => l.platforms.includes("terminal")).length} of them do. The rest draw a scene behind the chat, which only the Claude desktop app can show. Each page says where the theme works.`,
+  },
+  {
+    question: "Are these themes free?",
+    answer:
+      "You can install every theme listed here without paying. Each page shows the license its creator chose.",
+  },
+  {
+    question: "Are they safe to install?",
+    answer:
+      "A theme is code that runs with your permissions. Each page shows what an automatic check found it can access. That isn't a guarantee, so install only from people you trust.",
+  },
+];
 const word = (text: string) => text[0].toUpperCase() + text.slice(1);
 const usedMoods = moods.filter((m) =>
   listings.some((l) => l.moods.includes(m)),
@@ -51,16 +82,17 @@ const groups = [
 <Layout
   collection
   section="creators"
-  title="Animated Claude Code themes by creators | Claude Themes"
+  title="Animated Claude Code themes for the desktop app"
   description={`${listings.length} Claude Code themes made by ${creators.length} creators, from pixel-art harbors to rainy windows. See how each one looks, check what it can access and get it.`}
   image="/social/pages/creators.png"
   imageAlt="Claude Code themes made by creators"
   items={listings.map((l) => ({ name: l.name, path: listingPath(l) }))}
+  faq={questions}
   trail={[{ name: "Creators", path: "/creators/" }]}
 >
   <PageHeader
-    title="Themes by creators"
-    lead="Made and maintained by the people named on each one. You install from them, not from us."
+    title="Animated Claude Code themes"
+    lead="Moving scenes for the Claude desktop app, and a few terminal themes. Made and maintained by the people named on each one. You install from them, not from us."
   />
   <section class="band" id="creators-gallery" aria-label="Themes">
     <div class="creator-tools">
@@ -138,9 +170,28 @@ const groups = [
       ))}
     </ul>
   </Section>
+  <Section title="Browse by mood" headingId="moods-title">
+    <ul class="creator-list">
+      {moodsShown.map((mood) => (
+        <li>
+          <a href={moodPath(mood)}>
+            <strong>{moodPages[mood].title}</strong>
+            <small>{inMood(mood).length} themes</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+  <Section title="Questions" headingId="faq-title" body>
+    <Faq questions={questions} openFirst />
+  </Section>
   <Section title="More places to look" headingId="more-places" body>
     <p>
-      Anthropic's own{" "}
+      New to these? Read{" "}
+      <a href="/guides/animated-claude-code-themes/">
+        how animated themes work
+      </a>
+      . Anthropic's own{" "}
       <a href="/guides/theme-examples-plugin/">theme-examples plugin</a> has
       twenty animated scenes. If you'd like to make a theme,{" "}
       <a href="https://winchxyz.github.io/backdropkit/editor/">

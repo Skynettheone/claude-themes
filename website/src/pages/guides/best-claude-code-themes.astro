@@ -1,0 +1,227 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import Faq from "@/components/site/Faq.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { themes } from "@/lib/catalog";
+import { contrast } from "@/lib/color";
+import { listings, row } from "@/lib/creators";
+import { installCommand, themePath } from "@/lib/model";
+import { docs, type Question } from "@/lib/seo";
+import "@/styles/creators.css";
+// Picked by hand. The contrast figures are measured from each theme's own colors.
+const groups = [
+  {
+    id: "dark",
+    title: "Best dark themes",
+    more: { label: "All dark themes", href: "/dark-themes/" },
+    picks: [
+      [
+        "catppuccin-mocha",
+        "Soft pastels on a warm dark base. Easy on the eyes in long sessions.",
+      ],
+      [
+        "tokyo-night",
+        "Cool blues and purples. Calm, with clear syntax colors.",
+      ],
+      ["dracula", "Bright, saturated accents that make every color stand out."],
+      ["github-dark-default", "Neutral and familiar. It looks like GitHub."],
+      ["nord", "Muted arctic blues, for a quiet screen."],
+      ["gruvbox-dark-medium", "Warm, retro browns and oranges."],
+    ],
+  },
+  {
+    id: "light",
+    title: "Best light themes",
+    more: { label: "All light themes", href: "/light-themes/" },
+    picks: [
+      ["github-light-default", "Clean white with dark text, for bright rooms."],
+      ["catppuccin-latte", "A gentle light theme with pastel accents."],
+      ["rose-pine-dawn", "Cream paper and muted rose, softer than white."],
+      ["ayu-light", "Bright and simple, with orange accents."],
+    ],
+  },
+  {
+    id: "readable",
+    title: "Best for readability",
+    more: undefined,
+    picks: [
+      [
+        "github-dark-high-contrast",
+        "Near-white text on near-black, made for high contrast.",
+      ],
+      ["github-light-high-contrast", "The same idea on white."],
+      [
+        "github-dark-colorblind",
+        "Status and diff colors chosen for red-green color blindness.",
+      ],
+      ["github-light-colorblind", "The light version."],
+    ],
+  },
+].map((group) => ({
+  ...group,
+  picks: group.picks.flatMap(([slug, why]) =>
+    themes
+      .filter((t) => t.slug === slug)
+      .map((theme) => ({
+        theme,
+        why,
+        ratio: contrast(theme.colors[0], theme.colors[1]).toFixed(1),
+      })),
+  ),
+}));
+const [dark, light, readable] = groups.map((g) => g.picks[0].theme);
+const questions: Question[] = [
+  {
+    question: "What is the best Claude Code theme?",
+    answer: `There isn't one for everyone. ${dark.name} is our first pick for dark mode, ${light.name} for light mode, and ${readable.name} if you want high contrast. All of them are free.`,
+  },
+  {
+    question: "How do I install one of these themes?",
+    answer: `Run its command in a terminal, for example \`${installCommand(dark.slug)}\`. In the terminal, run /reload-plugins and pick it in /theme. In the Claude desktop app, start a new session.`,
+  },
+  {
+    question: "Which Claude Code themes are easiest to read?",
+    answer: `Look for a high contrast between text and background. ${readable.name} has a ratio of ${groups[2].picks[0].ratio}:1. The accessibility guideline WCAG asks for at least 4.5:1 for normal text.`,
+  },
+  {
+    question: "Which themes work for color blindness?",
+    answer:
+      "Claude Code has dark-daltonized and light-daltonized built in; choose them in /theme. In this library, GitHub Dark Colorblind and GitHub Light Colorblind also color the desktop app.",
+  },
+];
+---
+
+<Layout
+  section="themes"
+  title="Best Claude Code themes: dark, light and animated"
+  description="Our picks of the best Claude Code themes for dark mode, light mode, readability and animated desktop scenes, with measured contrast and install commands."
+  image="/social/pages/best.png"
+  imageAlt="The best Claude Code themes"
+  updated="2026-12-23"
+  faq={questions}
+  items={groups.flatMap((g) =>
+    g.picks.map(({ theme }) => ({
+      name: theme.name,
+      path: themePath(theme.slug),
+    })),
+  )}
+  trail={[
+    {
+      name: "Best Claude Code themes",
+      path: "/guides/best-claude-code-themes/",
+    },
+  ]}
+>
+  <PageHeader title="Best Claude Code themes">
+    <p class="lead">
+      For dark mode, start with <a href={themePath(dark.slug)}>{dark.name}</a>.
+      For light mode, try <a href={themePath(light.slug)}>{light.name}</a>. For
+      high contrast, use <a href={themePath(readable.slug)}>{readable.name}</a>.
+      If you want a moving scene in the desktop app, see{" "}
+      <a href="#animated">the animated picks</a>.
+    </p>
+    <p class="prose-note">
+      Updated December 23, 2026. These are our own picks from {themes.length}{" "}
+      color themes and {listings.length} themes by creators, not a vote or a
+      usage ranking. Contrast is measured between each theme's text and
+      background.
+    </p>
+  </PageHeader>
+  <Guide
+    toc={[
+      ...groups.map(({ id, title }) => ({ id, label: title })),
+      { id: "animated", label: "Best animated themes" },
+      { id: "choose", label: "How to choose" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    {groups.map((group) => (
+      <Section title={group.title} headingId={group.id} body>
+        <div class="pick-table">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Theme</th>
+                <th scope="col">Why</th>
+                <th scope="col">Contrast</th>
+              </tr>
+            </thead>
+            <tbody>
+              {group.picks.map(({ theme, why, ratio }) => (
+                <tr>
+                  <th scope="row">
+                    <a href={themePath(theme.slug)}>{theme.name}</a>
+                  </th>
+                  <td>{why}</td>
+                  <td>{ratio}:1</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>To install {group.picks[0].theme.name}:</p>
+        <CommandBlock command={installCommand(group.picks[0].theme.slug)} />
+        {group.more && (
+          <p>
+            <a href={group.more.href}>{group.more.label}</a>
+          </p>
+        )}
+      </Section>
+    ))}
+    <Section title="Best animated themes" headingId="animated">
+      <div class="card-grid cols-3">
+        {row.slice(0, 6).map((listing) => (
+          <CreatorCard listing={listing} />
+        ))}
+      </div>
+      <div class="band-body prose pick-note">
+        <p>
+          These are made by the creators named on them, and most are for the
+          Claude desktop app. See{" "}
+          <a href="/creators/">all {listings.length} themes</a>, or read{" "}
+          <a href="/guides/animated-claude-code-themes/">
+            how animated themes work
+          </a>
+          .
+        </p>
+      </div>
+    </Section>
+    <Section title="How to choose" headingId="choose" body>
+      <div class="prose">
+        <ul>
+          <li>
+            <strong>Match your editor.</strong> If you use a theme in VS Code,
+            pick the same one here so both windows feel alike.
+          </li>
+          <li>
+            <strong>Match your room.</strong> Light themes are easier in
+            daylight, dark ones in the evening.
+          </li>
+          <li>
+            <strong>Check diffs and errors.</strong> You read those most, so
+            look at the preview on the theme's page before you install.
+          </li>
+          <li>
+            <strong>Use one at a time in the desktop app.</strong> A new theme
+            replaces the old one. In the terminal you can install several and
+            switch in <code>/theme</code>.
+          </li>
+        </ul>
+      </div>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} openFirst />
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks
+        links={[docs.theme, docs.desktopColors, docs.installPlugins]}
+      />
+    </Section>
+  </Guide>
+</Layout>

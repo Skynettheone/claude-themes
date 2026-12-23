@@ -22,6 +22,7 @@ import {
   listingTitle,
   runsIn,
   sourceUrl,
+  stillPath,
 } from "@/lib/creators";
 import "@/styles/creators.css";
 export const getStaticPaths = (() =>
@@ -45,6 +46,7 @@ const desktop = listing.platforms.includes("desktop");
   description={listingDescription(listing)}
   image={`/social/creators/${listing.login}/${listing.slug}.png`}
   imageAlt={`${listing.name}, a Claude Code theme by ${by}`}
+  updated={listing.checked}
   subject={{
     name: listing.name,
     source: sourceUrl(listing),
@@ -52,6 +54,7 @@ const desktop = listing.platforms.includes("desktop");
     keywords: [listing.name, by, "Claude Code theme", ...listing.moods],
     creator: { name: by, url: creator.url ?? profile },
     repository: "https://github.com/" + listing.repo,
+    artwork: listing.hasStill ? stillPath(listing) : undefined,
     license:
       listing.license === "none"
         ? undefined

@@ -1,0 +1,211 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import DocsLinks from "@/components/site/DocsLinks.astro";
+import Faq from "@/components/site/Faq.astro";
+import Guide from "@/components/site/Guide.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { moodPages } from "@/data/moods";
+import {
+  creatorPath,
+  creators,
+  inMood,
+  listingPath,
+  listings,
+  moodPath,
+  moodsShown,
+  stage,
+} from "@/lib/creators";
+import { docs, type Question } from "@/lib/seo";
+import "@/styles/creators.css";
+// Facts follow Anthropic's documentation of backdrops and colors (see `docs` in lib/seo.ts).
+const official = "claude plugin install theme-examples@claude-plugins-official";
+const example =
+  stage.map((s) => s.listing).find((l) => l.install.command) ??
+  listings.find((l) => l.install.command)!;
+const desktop = listings.filter((l) => l.platforms.includes("desktop"));
+const questions: Question[] = [
+  {
+    question: "What is an animated Claude Code theme?",
+    answer:
+      "A plugin that draws a moving scene, called a backdrop, behind the conversation in the Code tab of the Claude desktop app. Many also change the app's colors to match.",
+  },
+  {
+    question: "Do animated themes work in the terminal?",
+    answer:
+      "No backdrop is drawn in the terminal. There, use /theme and a color theme instead. A few creators' themes are made for the terminal, and their pages say so.",
+  },
+  {
+    question: "How do I get an animated background in Claude Code?",
+    answer: `Update the Claude desktop app, run a theme's install command, such as \`${example.install.command}\`, and start a new local session in the Code tab.`,
+  },
+  {
+    question: "Why is my animated theme not moving?",
+    answer:
+      "Check reduced motion first, because the app then keeps scenes still. Turn it off in your system settings and set Motion to System in Settings > General. Then check that no other theme is on, since a session has one theme.",
+  },
+  {
+    question: "Can I use two themes at once?",
+    answer:
+      "No. A session has one theme. When a second plugin sets a backdrop or colors, it replaces the first.",
+  },
+  {
+    question: "Are animated themes safe?",
+    answer:
+      "They are code that runs with your permissions, not only pictures. Each page here lists what an automatic check found the theme can access. That isn't a guarantee, so install only from people you trust.",
+  },
+];
+---
+
+<Layout
+  section="creators"
+  title="Animated Claude Code themes: how to get one"
+  description="Put a moving scene behind Claude Code in the desktop app. How animated themes work, how to install one, what to do if it doesn't move, and where to find them."
+  image="/social/pages/animated.png"
+  imageAlt="Animated Claude Code themes: how to get one"
+  updated="2026-12-23"
+  faq={questions}
+  trail={[
+    { name: "Creators", path: "/creators/" },
+    {
+      name: "Animated themes guide",
+      path: "/guides/animated-claude-code-themes/",
+    },
+  ]}
+>
+  <PageHeader title="Animated Claude Code themes">
+    <p class="lead">
+      An animated theme draws a moving scene behind your conversation in the
+      Claude desktop app's Code tab. To get one, update the app, run the theme's
+      install command and start a new local session. This site shows{" "}
+      <a href="/creators/">{listings.length} themes</a> by {creators.length}{" "}
+      creators, and Anthropic has an{" "}
+      <a href="/guides/theme-examples-plugin/">example plugin</a> with twenty
+      more scenes.
+    </p>
+    <p class="prose-note">
+      Updated December 23, 2026. Based on the{" "}
+      <a href={docs.backdrop.url}>Claude Code documentation</a>.
+    </p>
+  </PageHeader>
+  <Guide
+    toc={[
+      { id: "install", label: "Install an animated theme" },
+      { id: "try", label: "Scenes to try" },
+      { id: "moods", label: "Find one by mood" },
+      { id: "fix", label: "If the scene doesn't show or move" },
+      { id: "off", label: "Switch or remove one" },
+      { id: "make", label: "Make your own" },
+      { id: "faq-title", label: "Questions" },
+      { id: "docs", label: "Official documentation" },
+    ]}
+  >
+    <Section title="Install an animated theme" headingId="install" body>
+      <div class="prose">
+        <ol>
+          <li>
+            Update the Claude desktop app. Themes that also change the app's
+            colors need Claude Code v2.1.324 or later in the Code tab.
+          </li>
+          <li>
+            Open a theme's page and check what it can access. Then run its
+            install command in a terminal. This one is{" "}
+            <a href={listingPath(example)}>{example.name}</a> by{" "}
+            <a href={creatorPath(example.login)}>{example.creator.name}</a>:
+            <CommandBlock command={example.install.command!} />
+          </li>
+          <li>
+            Start a new local session in the Code tab.
+            {example.install.then && (
+              <>
+                {" "}
+                For this theme, also type <code>{example.install.then}</code>.
+              </>
+            )}
+          </li>
+        </ol>
+        <p>
+          Some creators give the steps on their own page instead. The theme's
+          page here links to it.
+        </p>
+      </div>
+    </Section>
+    <Section title="Scenes to try" headingId="try">
+      <div class="card-grid cols-3">
+        {stage.map(({ listing }) => (
+          <CreatorCard listing={listing} />
+        ))}
+      </div>
+    </Section>
+    <Section title="Find one by mood" headingId="moods" body>
+      <ul class="theme-notes">
+        {moodsShown.map((mood) => (
+          <li>
+            <a href={moodPath(mood)}>{moodPages[mood].title} themes</a> (
+            {inMood(mood).length}). {moodPages[mood].intro}
+          </li>
+        ))}
+      </ul>
+    </Section>
+    <Section title="If the scene doesn't show or move" headingId="fix" body>
+      <div class="prose">
+        <ul>
+          <li>
+            <strong>Start a new local session.</strong> A theme is applied when
+            a session starts.
+          </li>
+          <li>
+            <strong>Use the desktop app.</strong> The terminal doesn't draw
+            backdrops. {desktop.length} of the {listings.length} themes here are
+            for the desktop app.
+          </li>
+          <li>
+            <strong>Check reduced motion.</strong> When your system asks for
+            less motion, scenes stay still. To see them move, turn that off in
+            your system settings and set <strong>Motion</strong> to{" "}
+            <strong>System</strong> in the app's Settings &gt; General.
+          </li>
+          <li>
+            <strong>Turn off other themes.</strong> A session has one theme, and
+            the last one to set a backdrop or colors wins.
+          </li>
+        </ul>
+      </div>
+    </Section>
+    <Section title="Switch or remove one" headingId="off" body>
+      <div class="prose">
+        <p>
+          Uninstall or disable the theme's plugin, then start a new session. If
+          its colors stay, open <strong>Settings</strong> from the Code tab,
+          search for <em>code appearance</em> and select{" "}
+          <strong>Remove colors</strong> (
+          <a href={docs.removeColors.url}>remove colors</a>). For a plain
+          palette without a scene, see{" "}
+          <a href="/desktop-themes/">desktop themes</a>.
+        </p>
+      </div>
+    </Section>
+    <Section title="Make your own" headingId="make" body>
+      <div class="prose">
+        <p>
+          Anthropic's example plugin is made to be read, copied and changed:
+        </p>
+        <CommandBlock command={official} />
+        <p>
+          When yours is ready, <a href="/contribute/">add it to this site</a>{" "}
+          with your name and a link to your repository.
+        </p>
+      </div>
+    </Section>
+    <Section title="Questions" headingId="faq-title" body>
+      <Faq questions={questions} openFirst />
+    </Section>
+    <Section title="Official documentation" headingId="docs" body>
+      <DocsLinks
+        links={[docs.backdrop, docs.desktopColors, docs.removeColors]}
+      />
+    </Section>
+  </Guide>
+</Layout>
