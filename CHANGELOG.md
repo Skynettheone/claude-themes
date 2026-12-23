@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.8.0 - 2026-12-23
 
 - Add a gallery of 83 themes by 13 other creators, most of them animated, with credit and
   links. Creators can add their own with one small file and a pull request, which is checked
