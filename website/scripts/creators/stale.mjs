@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { listFolders } from "./listings.mjs";
+import { parseCommand } from "./rules.mjs";
 import { licenseOf } from "./source.mjs";
 
 /**
@@ -95,22 +96,40 @@ const once = (path) => {
   return cache.get(path);
 };
 
+const textOf = (file) => Buffer.from(file.content, "base64").toString("utf8");
+
 /** @returns {Promise<Repo | undefined>} */
-export async function look({ repo, path, commit }) {
+export async function look({ repo, path, commit, install }) {
   const info = await once(repo);
   if (!info) return undefined;
+  const plugin = parseCommand(install?.command)?.plugin;
+  /** How the marketplace installs the theme, which can change while its folder doesn't. */
+  const entry = async (at) => {
+    const file = await once(
+      `${repo}/contents/.claude-plugin/marketplace.json?ref=${encodeURIComponent(at)}`,
+    );
+    if (!file) return "none";
+    try {
+      const { plugins, metadata } = JSON.parse(textOf(file));
+      return JSON.stringify([
+        plugins.filter((p) => p.name === plugin),
+        metadata?.pluginRoot,
+      ]);
+    } catch {
+      return "broken";
+    }
+  };
   const version = async (at) => {
     const query = new URLSearchParams({ sha: at, per_page: "1" });
     if (path) query.set("path", path);
-    return (await once(`${repo}/commits?${query}`))?.[0]?.sha;
+    const last = (await once(`${repo}/commits?${query}`))?.[0]?.sha;
+    return last && (plugin ? `${last} ${await entry(at)}` : last);
   };
   const license = await once(`${repo}/license`);
   return {
     name: info.full_name,
     archived: info.archived,
-    license: license
-      ? licenseOf(Buffer.from(license.content, "base64").toString("utf8"))
-      : "none",
+    license: license ? licenseOf(textOf(license)) : "none",
     checkedVersion: await version(commit),
     latestVersion: await version(info.default_branch),
   };

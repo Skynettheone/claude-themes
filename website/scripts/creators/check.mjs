@@ -13,10 +13,11 @@ import {
   readFileSync,
   readdirSync,
   rmSync,
+  statSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { join, resolve } from "node:path";
+import { join, relative, resolve } from "node:path";
 import { parseArgs, promisify } from "node:util";
 import { accessOf } from "./access.mjs";
 import {
@@ -26,7 +27,8 @@ import {
   strayFiles,
 } from "./listings.mjs";
 import { parseCommand } from "./rules.mjs";
-import { findSource, licenseOf } from "./source.mjs";
+import { filesIn, hiddenParts, linksIn, pluginsIn } from "./plugin.mjs";
+import { findSource, licenseFiles, licenseOf } from "./source.mjs";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -97,7 +99,11 @@ const checkout = ({ repo, commit }) =>
 
 async function unzip(file) {
   const folder = mkdtempSync(join(work, "zip-"));
-  await run("unzip", ["-q", "-o", file, "-d", folder], { timeout: 60_000 });
+  try {
+    await run("unzip", ["-q", "-o", file, "-d", folder], { timeout: 60_000 });
+  } catch {
+    throw new Problem("The theme's zip file can't be opened.");
+  }
   return folder;
 }
 async function download({ url, sha256 }) {
@@ -110,15 +116,23 @@ async function download({ url, sha256 }) {
   writeFileSync(file, bytes);
   return unzip(file);
 }
-/** The folder that holds .claude-plugin/plugin.json, at most two levels down. */
-function pluginIn(folder, depth = 2) {
-  if (existsSync(join(folder, ".claude-plugin/plugin.json"))) return folder;
-  if (!depth) return undefined;
-  for (const entry of readdirSync(folder, { withFileTypes: true }))
-    if (entry.isDirectory() && entry.name !== ".git") {
-      const found = pluginIn(join(folder, entry.name), depth - 1);
-      if (found) return found;
-    }
+/** The only plugin in a folder. */
+function pluginIn(folder) {
+  const found = pluginsIn(folder);
+  if (found.length > 1)
+    throw new Problem(
+      `There is more than one plugin there. Set "path" to the folder of this theme.`,
+    );
+  return found[0];
+}
+/** Links and other repositories inside a folder of a checkout, which has them as plain files. */
+async function linksAt(tree, folder) {
+  const { stdout } = await git(["ls-tree", "-r", "-z", "HEAD"], tree);
+  return stdout
+    .split("\0")
+    .filter((row) => /^(120000|160000) /.test(row))
+    .map((row) => row.slice(row.indexOf("\t") + 1))
+    .filter((name) => !folder || name.startsWith(folder + "/"));
 }
 
 const validate = (folder) =>
@@ -154,18 +168,25 @@ const validate = (folder) =>
 async function checkSource(listing, warnings) {
   const { data } = listing;
   const tree = await checkout(data);
-  const file = readdirSync(tree).find((name) =>
-    /^(licen[cs]e|copying)(\.\w+)?$/i.test(name),
+  const files = licenseFiles(
+    readdirSync(tree, { withFileTypes: true })
+      .filter((entry) => entry.isFile())
+      .map((entry) => entry.name),
   );
-  const found = file
-    ? licenseOf(readFileSync(join(tree, file), "utf8"))
-    : "none";
-  if (!found)
+  const found = files.map((name) =>
+    licenseOf(readFileSync(join(tree, name), "utf8")),
+  );
+  if (!files.length) found.push("none");
+  // Some repositories offer a choice, with one file for each license.
+  if (!found.includes(data.license)) {
+    if (found[0])
+      throw new Problem(
+        `"license" must be "${found[0]}", as in the repository.`,
+      );
     warnings.push(
-      `We don't recognize the text of ${file}. Check that it is ${data.license}.`,
+      `We don't recognize the text of ${files[0]}. Check that it is ${data.license}.`,
     );
-  else if (found !== data.license)
-    throw new Problem(`"license" must be "${found}", as in the repository.`);
+  }
 
   let folder;
   const parsed = parseCommand(data.install.command);
@@ -175,7 +196,15 @@ async function checkSource(listing, warnings) {
       throw new Problem(
         `${data.repo} has no .claude-plugin/marketplace.json, so the command can't work. Use "install.link".`,
       );
-    const source = findSource(JSON.parse(readFileSync(manifest, "utf8")), {
+    let marketplace;
+    try {
+      marketplace = JSON.parse(readFileSync(manifest, "utf8"));
+    } catch {
+      throw new Problem(
+        `.claude-plugin/marketplace.json in ${data.repo} isn't valid JSON.`,
+      );
+    }
+    const source = findSource(marketplace, {
       ...parsed,
       repo: data.repo,
       path: data.path,
@@ -192,14 +221,27 @@ async function checkSource(listing, warnings) {
       throw new Problem(
         `"path" ${data.path} isn't in ${data.repo} at that commit.`,
       );
-    folder = pluginIn(
-      path.endsWith(".zip") ? await cached(path, () => unzip(path)) : path,
-    );
+    const zipped = path.endsWith(".zip");
+    if (statSync(path).isDirectory() === zipped)
+      throw new Problem(`"path" must be the plugin's folder or its zip file.`);
+    folder = pluginIn(zipped ? await cached(path, () => unzip(path)) : path);
   }
   if (!folder || !existsSync(join(folder, ".claude-plugin/plugin.json")))
     throw new Problem(
       `Couldn't find a plugin there. Set "path" to the plugin's folder or zip file.`,
     );
+
+  // What was checked has to be what people install.
+  const inTree = !relative(tree, folder).startsWith("..");
+  const [link] = inTree
+    ? await linksAt(tree, relative(tree, folder))
+    : linksIn(folder);
+  if (link)
+    throw new Problem(
+      `${link} is a link to somewhere else. Replace it with the real file or folder.`,
+    );
+  const [hidden] = hiddenParts(folder, filesIn(folder));
+  if (hidden) throw new Problem(hidden);
 
   const access = accessOf(await validate(folder));
   if (access.join() !== [...data.access].join())
@@ -239,8 +281,11 @@ async function checkOne(folder) {
     try {
       await checkSource(listing, warnings);
     } catch (error) {
-      if (!(error instanceof Problem)) throw error;
-      problems.push(error.message);
+      problems.push(
+        error instanceof Problem
+          ? error.message
+          : `The check itself failed. The owner has to look at it: ${error.message}`,
+      );
     }
   return { folder, problems, warnings };
 }

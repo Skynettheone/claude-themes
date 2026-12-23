@@ -2,6 +2,11 @@
 
 const useLink =
   'Use "install.link" with a page that explains the steps instead of "install.command".';
+// Anything else in an entry, such as "hooks", would add code that isn't in the plugin's folder.
+const described = new Set(
+  `name displayName source description version author homepage repository license keywords
+   category tags`.split(/\s+/),
+);
 const clean = (folder) => folder.replace(/^\.\//, "").replace(/\/+$/, "");
 
 /**
@@ -11,9 +16,23 @@ const clean = (folder) => folder.replace(/^\.\//, "").replace(/\/+$/, "");
  * @returns {{ folder?: string, archive?: { url: string, sha256: string }, problem?: string }}
  */
 export function findSource(marketplace, { plugin, repo, path }) {
-  const entry = marketplace?.plugins?.find?.((p) => p.name === plugin);
+  const entries = Array.isArray(marketplace?.plugins)
+    ? marketplace.plugins.filter((p) => p?.name === plugin)
+    : [];
+  const [entry] = entries;
   if (!entry)
     return { problem: `${repo} has no plugin named "${plugin}". ${useLink}` };
+  if (entries.length > 1)
+    return { problem: `${repo} has more than one plugin named "${plugin}".` };
+  if (marketplace.metadata?.pluginRoot !== undefined)
+    return {
+      problem: `The marketplace of ${repo} uses "pluginRoot", which we can't follow. Write the full folder in "source", or ${useLink[0].toLowerCase() + useLink.slice(1)}`,
+    };
+  const extra = Object.keys(entry).filter((key) => !described.has(key));
+  if (extra.length)
+    return {
+      problem: `The marketplace entry of "${plugin}" sets ${extra.map((key) => `"${key}"`).join(", ")}. Move that into the plugin itself, so it can be checked.`,
+    };
   const { source } = entry;
   if (typeof source === "string" && !source.split("/").includes("..")) {
     const folder = clean(source === "." ? "./" : source);
@@ -25,6 +44,13 @@ export function findSource(marketplace, { plugin, repo, path }) {
     };
   }
   if (source?.source === "archive") {
+    const unknown = Object.keys(source).filter(
+      (key) => !["source", "url", "sha256"].includes(key),
+    );
+    if (unknown.length)
+      return {
+        problem: `The archive of "${plugin}" sets "${unknown[0]}", which we can't follow. ${useLink}`,
+      };
     let url;
     try {
       url = new URL(source.url);
@@ -56,6 +82,11 @@ const licenses = [
   [/Mozilla Public License Version 2\.0/i, "MPL-2.0"],
   [/CC0 1\.0 Universal/i, "CC0-1.0"],
   [/This is free and unencumbered software/i, "Unlicense"],
+  [/the Software is furnished to do so\. THE SOFTWARE/i, "MIT-0"],
+  [
+    /for any purpose with or without fee is hereby granted\. THE SOFTWARE/i,
+    "0BSD",
+  ],
   [
     /Permission is hereby granted, free of charge, to any person obtaining a copy of this software/i,
     "MIT",
@@ -74,3 +105,12 @@ const licenses = [
 /** The SPDX name of a license's text, or undefined when we don't recognize it. */
 export const licenseOf = (text) =>
   licenses.find(([pattern]) => pattern.test(text.replace(/\s+/g, " ")))?.[1];
+
+/** The license files of a repository, with its main one first. */
+export const licenseFiles = (names) =>
+  names
+    .filter((name) => /^(licen[cs]e|copying)([-_.].*)?$/i.test(name))
+    .sort(
+      (a, b) =>
+        Number(/[-_]/.test(a)) - Number(/[-_]/.test(b)) || a.localeCompare(b),
+    );

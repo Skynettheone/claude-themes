@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { compare, report } from "./stale.mjs";
+import { compare, look, report } from "./stale.mjs";
 
 const listing = {
   folder: "ada/tide",
@@ -47,3 +47,46 @@ test("the report groups listings and leaves out the ones that are fine", () => {
 });
 test("there is no report when everything is fine", () =>
   assert.equal(report([{ ...listing, result: "ok" }]), ""));
+
+test("a marketplace that sends people somewhere else counts as a change", async (t) => {
+  const answers = (entry) => (url) => {
+    const { pathname, searchParams } = new URL(url);
+    const file = (text) => ({ content: Buffer.from(text).toString("base64") });
+    if (pathname.endsWith("/license")) return file("CC0 1.0 Universal");
+    if (pathname.endsWith("/commits")) return [{ sha: "same" }];
+    if (pathname.endsWith("/marketplace.json"))
+      return file(
+        JSON.stringify({
+          plugins: [
+            { name: "carp", source: searchParams.get("ref") },
+            searchParams.get("ref") === "main"
+              ? entry
+              : { name: "koi", source: "./koi" },
+          ],
+        }),
+      );
+    return { full_name: "a/b", archived: false, default_branch: "main" };
+  };
+  const check = async (repo, entry) => {
+    const answer = answers(entry);
+    t.mock.method(globalThis, "fetch", async (url) =>
+      Response.json(answer(url)),
+    );
+    const data = {
+      repo,
+      path: "koi",
+      commit: "c",
+      license: "CC0-1.0",
+      install: {
+        command: `claude plugin install koi --marketplace ${repo}`,
+      },
+    };
+    const found = await look(data);
+    return compare(data, { ...found, name: repo });
+  };
+  assert.equal(await check("a/same", { name: "koi", source: "./koi" }), "ok");
+  assert.equal(
+    await check("a/moved", { name: "koi", source: "./other" }),
+    "changed",
+  );
+});

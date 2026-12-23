@@ -78,6 +78,12 @@ const cases = {
   "unknown access": [{ access: ["everything"] }, /access/],
   "no access": [{ access: [] }, /access/],
   "impossible date": [{ checked: "2026-13-40" }, /checked/],
+  "text that turns around": [{ name: "\u202Eevil" }, /"name"/],
+  "invisible text": [{ description: "\u200B" }, /"description"/],
+  "a second install": [
+    withCommand(good, "/plugin install other-plugin"),
+    /install\.then/,
+  ],
   "nothing to install": [{ install: {} }, /install/],
   "both a command and a link": [
     { install: { command: good, link: "https://example.com/" } },

@@ -31,10 +31,11 @@ function checkStyle(css, where) {
  * @returns {string[]}
  */
 export function checkSvg(source) {
+  // A comment that starts inside CDATA would hide what comes after it from the checks below.
+  if (/<!\[CDATA\[/.test(source)) return ["Remove the CDATA sections."];
   const text = source
     .replace(/^\uFEFF?\s*<\?xml\s[^?<>]*\?>/, "")
     .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<!\[CDATA\[|\]\]>/g, "")
     .trim();
   if (!/^<svg[\s>]/.test(text) || !/<\/svg>$/.test(text))
     return ["This file isn't an SVG picture."];
@@ -73,8 +74,11 @@ export function checkSvg(source) {
     if (rest.replace(attribute, "").replace(/\/$/, "").trim())
       problems.add(`Put every value of <${name}> in quotes.`);
   }
-  for (const [, css] of text.matchAll(/<style[^>]*>([\s\S]*?)<\/style\s*>/g))
+  for (const [, css] of text.matchAll(/<style[^>]*>([\s\S]*?)<\/style\s*>/g)) {
+    if (css.includes("&"))
+      problems.add("Remove the character codes in <style>.");
     for (const p of checkStyle(css, "<style>")) problems.add(p);
+  }
   if (/[<]/.test(text.replace(tag, "")))
     problems.add("Remove document types and instructions, such as <!DOCTYPE>.");
   return [...problems];

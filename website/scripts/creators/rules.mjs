@@ -51,14 +51,17 @@ const repoName = /^[\w.-]+\/[\w.-]+$/;
 const slugName = /^[a-z\d]+(?:-[a-z\d]+)*$/;
 const command =
   /^claude plugin install ([a-z\d][a-z\d-]*) --marketplace ([\w.-]+\/[\w.-]+)$/;
-const followUp = /^\/[a-z\d-]+(?: [a-z\d-]+){0,3}$/;
+// Not commands that install or change other things.
+const followUp =
+  /^\/(?!(?:plugins?|marketplace|mcp|hooks|permissions|allowed-tools|config|settings|add-dir)(?: |$))[a-z\d-]+(?: [a-z\d-]+){0,3}$/;
 
 const text = (max) => (value) =>
   typeof value === "string" &&
   value.trim() === value &&
   value.length > 0 &&
   value.length <= max &&
-  !/[\p{Cc}<>]/u.test(value);
+  // Invisible characters can hide or turn around text, except the one that joins emoji.
+  !/[\p{Cc}<>]|(?!\u200D)\p{Cf}/u.test(value);
 const oneOf = (options) => (value) => options.includes(value);
 const someOf = (options, max) => (value) =>
   Array.isArray(value) &&

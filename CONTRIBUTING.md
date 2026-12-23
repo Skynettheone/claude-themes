@@ -75,7 +75,7 @@ Pictures are optional. Without one, the site shows a card with your theme's name
 
 - `preview.webp` is a still of your scene: exactly 1280 x 800, up to 300 KB.
 - `preview.svg` makes it move: up to 200 KB, and it needs `preview.webp` beside it. It may hold
-  shapes and motion only, so no scripts, outside files or embedded pictures.
+  shapes and motion only, so no scripts, outside files, embedded pictures or CDATA sections.
 
 ### What it can access
 
@@ -100,6 +100,12 @@ prints the right line for you to copy.
 - Themes that patch the Claude app or add extensions to it
 - Copies of someone else's theme
 - Themes that hide what their code does
+
+So that people install exactly what was checked, a plugin also can't:
+
+- install other plugins through `dependencies`
+- contain links to other files or folders
+- get hooks or servers from its entry in `marketplace.json`; put them in the plugin itself
 
 ### Check it yourself
 

@@ -39,6 +39,12 @@ const refused = {
   "a style sheet instruction":
     '<?xml-stylesheet href="https://x.com/a.css"?>' + svg(""),
   "an animated link": svg('<set attributeName="href" to="https://x.com"/>'),
+  "a script between comment marks in CDATA": svg(
+    "<style><![CDATA[ <!-- ]]></style><script>alert(1)</script><style><![CDATA[ --> ]]></style>",
+  ),
+  "character codes in a style": svg(
+    '<style>@im&#112;ort "https://x.com/a.css";</style>',
+  ),
 };
 for (const [title, text] of Object.entries(refused))
   test(`${title} is refused`, () => {
