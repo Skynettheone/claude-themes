@@ -1,14 +1,18 @@
 <h1 align="center">Claude Themes</h1>
-<p align="center"><b>Claude Code themes for the terminal and the Claude desktop app.</b><br><!-- count -->908<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark, each installed with one command.</p>
+<p align="center"><b>Themes for Claude Code, in the desktop app and the terminal.</b><br><!-- count -->908<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark,<br>and a gallery of animated themes made by other creators.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/version-0.7.0-blue" alt="Version 0.7.0">
   <img src="https://img.shields.io/badge/themes-908-238636" alt="908 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>
-<p align="center"><b><a href="https://claude-themes.skynettheone.me">Browse every theme with previews at claude-themes.skynettheone.me</a></b></p>
-<p align="center"><a href="#browse-the-library">Browse</a> · <a href="#install-a-theme">Install</a> · <a href="#use-in-the-terminal">Terminal</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="CONTRIBUTING.md">Add a theme</a></p>
+<p align="center"><b><a href="https://claude-themes.skynettheone.me">See every theme at claude-themes.skynettheone.me</a></b></p>
+<p align="center"><a href="#animated-themes-by-creators">Animated themes</a> · <a href="#browse-the-library">Color themes</a> · <a href="#install-a-theme">Install</a> · <a href="#use-in-the-terminal">Terminal</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="#add-a-theme">Add yours</a></p>
 
+<p align="center">
+  <a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/koi-pond/"><img src="creators/perspicaciousguy/koi-pond/preview.svg" alt="Koi Pond, an animated Claude Code theme by PerspicaciousGuy: koi swimming between lily pads" width="880"></a><br>
+  <sub><a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/koi-pond/">Koi Pond</a> by <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">PerspicaciousGuy</a>, one of the animated themes in the creators' gallery</sub>
+</p>
 <p align="center">
   <img src="previews/catppuccin/catppuccin-mocha-desktop.svg" alt="Catppuccin Mocha Claude Code theme in the Claude desktop app" width="880">
 </p>
@@ -33,9 +37,52 @@ Want every terminal theme at once?
 claude plugin install terminal-themes --marketplace Skynettheone/claude-themes
 ```
 
+## Animated themes by creators
+
+Other people make themes for Claude Code too, most of them moving scenes behind the chat in
+the Claude desktop app. The [creators' gallery](https://claude-themes.skynettheone.me/creators/) shows them with their makers'
+names and links. You install each one from its creator, not from this repository.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/winchxyz/tide-line/"><img src="creators/winchxyz/tide-line/preview.webp" alt="Tide Line, a Claude Code theme by winchxyz"></a><br>
+      <b>Tide Line</b> by <a href="https://claude-themes.skynettheone.me/creators/winchxyz/">winchxyz</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/nocashflow/neon-rooftop/"><img src="creators/nocashflow/neon-rooftop/preview.webp" alt="Neon Rooftop, a Claude Code theme by nocashflow"></a><br>
+      <b>Neon Rooftop</b> by <a href="https://claude-themes.skynettheone.me/creators/nocashflow/">nocashflow</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/ktumsh/cherry-blossoms/"><img src="creators/ktumsh/cherry-blossoms/preview.webp" alt="Cherry Blossoms, a Claude Code theme by Ktumsh"></a><br>
+      <b>Cherry Blossoms</b> by <a href="https://claude-themes.skynettheone.me/creators/ktumsh/">Ktumsh</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/elad73/moondragon/"><img src="creators/elad73/moondragon/preview.webp" alt="Moondragon, a Claude Code theme by Elad73"></a><br>
+      <b>Moondragon</b> by <a href="https://claude-themes.skynettheone.me/creators/elad73/">Elad73</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/sileeex/forest-winter/"><img src="creators/sileeex/forest-winter/preview.webp" alt="Forest Winter, a Claude Code theme by sileeex"></a><br>
+      <b>Forest Winter</b> by <a href="https://claude-themes.skynettheone.me/creators/sileeex/">sileeex</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://claude-themes.skynettheone.me/creators/ishuagrawal/rainy-window/"><img src="creators/ishuagrawal/rainy-window/preview.webp" alt="Rainy Window, a Claude Code theme by ishuagrawal"></a><br>
+      <b>Rainy Window</b> by <a href="https://claude-themes.skynettheone.me/creators/ishuagrawal/">ishuagrawal</a>
+    </td>
+  </tr>
+</table>
+
+Each theme's page shows how to get it, its license, and what an automatic check found its
+code can access. That isn't a guarantee, so install only from people you trust. New to
+these? Read [how animated themes work](https://claude-themes.skynettheone.me/guides/animated-claude-code-themes/).
+
+**Made one?** [Add it](CONTRIBUTING.md#add-your-theme) with one small file and a pull request.
+
 ## About
 
-**Claude Themes** is an open-source collection of **Claude Code themes**:
+The color library is an open-source collection of **Claude Code themes**:
 <!-- count -->908<!-- /count --> color themes in <!-- families-count -->48<!-- /families-count --> families
 for the **Claude Code terminal** and the **Claude desktop app**,
 including Catppuccin, Tokyo Night,
@@ -51,15 +98,14 @@ themes from Open VSX. Each theme is a small
   diffs, status, borders and messages, and comes with a **matching color scheme** for
   Windows Terminal, iTerm2, Ghostty, kitty, Alacritty and WezTerm.
 
-There are dark, light, high-contrast and colorblind-friendly themes, and every theme is
-free under the MIT license.
-
-The website also shows **[animated themes by other creators](https://claude-themes.skynettheone.me/creators/)**,
-with their names and links. Those are installed from their creators, not from this repository.
+There are dark, light, high-contrast and colorblind-friendly themes, and every theme in the
+library is free under the MIT license. Not sure where to start? See
+[our picks](https://claude-themes.skynettheone.me/guides/best-claude-code-themes/).
 
 ## Contents
 
 - [Quick start](#quick-start)
+- [Animated themes by creators](#animated-themes-by-creators)
 - [About](#about)
 - [Browse the library](#browse-the-library)
 <!-- families:start -->
@@ -3864,7 +3910,8 @@ Popular, permissively licensed VS Code themes from Open VSX, picked by downloads
 
 ## Install a theme
 
-Pick a theme from the library and use its plugin name in place of `<theme>`.
+Pick a color theme from the library and use its plugin name in place of `<theme>`. For a
+creator's theme, follow the steps on its page in the [creators' gallery](https://claude-themes.skynettheone.me/creators/).
 
 <details open>
 <summary><b>Claude desktop app</b></summary>
@@ -3905,7 +3952,7 @@ it, or run `/reload-plugins` in an open session.
 
 ## Use in the terminal
 
-Every theme also works in Claude Code in a terminal.
+Almost every color theme also works in Claude Code in a terminal.
 
 1. Install a theme as above, or every terminal theme at once:
 
@@ -3947,6 +3994,8 @@ claude plugin update <theme>
 
 ## Where themes show
 
+This is about the color library. Animated scenes only show in the Claude desktop app.
+
 | Surface | Themes |
 | --- | --- |
 | Claude desktop app | Yes |
@@ -3956,6 +4005,17 @@ claude plugin update <theme>
 Permission prompts always keep the app's own look.
 
 ## FAQ
+
+<details>
+<summary><b>How do I get an animated background in Claude Code?</b></summary>
+
+<br>
+
+Pick a theme in the [creators' gallery](https://claude-themes.skynettheone.me/creators/), run its install command and
+start a new local session in the Code tab of the Claude desktop app. The terminal doesn't
+draw backdrops.
+
+</details>
 
 <details>
 <summary><b>How do I change the theme of the Claude desktop app?</b></summary>
@@ -4071,8 +4131,11 @@ extension panels keep their own colors.
 
 <br>
 
-They're free and open source under the MIT license. A theme only sets colors when a
-session starts: it reads nothing, sends nothing and needs no account.
+The color themes in this library are free and open source under the MIT license. They only
+set colors when a session starts: they read nothing, send nothing and need no account.
+
+Themes in the creators' gallery are made by other people, under their own licenses, and some
+can do more. Each one's page shows what its code can access.
 
 </details>
 
@@ -4088,4 +4151,7 @@ and how each theme is made.
 
 ## License
 
-[MIT](LICENSE)
+The color library and the website are under the [MIT license](LICENSE). Palettes belong to
+their original authors, and creators' themes and pictures to their creators. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for credits. Claude Themes is a community
+project, not affiliated with Anthropic.
