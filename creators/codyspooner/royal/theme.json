@@ -1,0 +1,33 @@
+{
+  "name": "Royal",
+  "description": "Royal purple with a starry banner and themed spinner words for the terminal.",
+  "creator": {
+    "name": "CodySpooner",
+    "github": "CodySpooner"
+  },
+  "collection": "Claude Code Themes by Xody",
+  "repo": "CodySpooner/ClaudeCodeThemes",
+  "path": "theme-pack",
+  "commit": "396a9668d9a88903bf6f71b7911bcc51c84f3105",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "terminal"
+  ],
+  "moods": [
+    "playful"
+  ],
+  "install": {
+    "command": "claude plugin install theme-pack --marketplace CodySpooner/ClaudeCodeThemes"
+  },
+  "access": [
+    "look",
+    "chat",
+    "files"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "previewShows": "app",
+  "addedBy": "library"
+}

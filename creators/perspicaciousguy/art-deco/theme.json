@@ -1,0 +1,30 @@
+{
+  "name": "Art Deco",
+  "description": "A 1920s deco poster: a gold sunburst over deep navy, stepped towers with gold-lined windows, concentric fan arcs and a shimmer of light crossing the gold.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/art-deco",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "retro"
+  ],
+  "install": {
+    "command": "claude plugin install art-deco --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

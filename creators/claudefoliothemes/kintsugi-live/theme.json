@@ -1,0 +1,32 @@
+{
+  "name": "Kintsugi Live",
+  "description": "A black glazed bowl mended with gold, its cracks lit by a drifting lamp.",
+  "creator": {
+    "name": "claudefoliothemes",
+    "github": "claudefoliothemes",
+    "url": "https://claudefolio.com/"
+  },
+  "collection": "ClaudeFolio",
+  "repo": "claudefoliothemes/claude-code-themes",
+  "commit": "0b48a8c12f4662be3343c9090316fed3f58637b2",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "focus",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install kintsugi-live --marketplace claudefoliothemes/claude-code-themes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "previewShows": "app",
+  "addedBy": "library"
+}

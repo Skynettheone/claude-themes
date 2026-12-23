@@ -1,0 +1,31 @@
+{
+  "name": "Autumn Forest",
+  "description": "A forest in autumn at golden dusk: trees in red, orange and gold, leaves spiraling down, slanting light and a carpet of fallen leaves.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/autumn-forest",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "seasonal",
+    "nature"
+  ],
+  "install": {
+    "command": "claude plugin install autumn-forest --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

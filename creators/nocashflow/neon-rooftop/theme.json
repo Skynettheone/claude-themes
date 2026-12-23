@@ -1,0 +1,33 @@
+{
+  "name": "Neon Rooftop",
+  "description": "Two mascots on a roof watching the moon while an ad blimp floats past.",
+  "creator": {
+    "name": "nocashflow",
+    "github": "nocashflow",
+    "url": "https://nocashflow.github.io/claude-cyberpunk-themes/"
+  },
+  "collection": "Cyberpunk Themes",
+  "repo": "nocashflow/claude-cyberpunk-themes",
+  "path": "plugins/cyberpunk-themes",
+  "commit": "97d567bc858780ebd926a5fd3553d86d57fff780",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "city",
+    "retro"
+  ],
+  "install": {
+    "command": "claude plugin install cyberpunk-themes --marketplace nocashflow/claude-cyberpunk-themes",
+    "then": "/neon rooftop"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

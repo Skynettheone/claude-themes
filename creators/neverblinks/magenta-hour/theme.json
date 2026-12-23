@@ -1,0 +1,33 @@
+{
+  "name": "Magenta Hour",
+  "description": "A synthwave Miami dusk: palms, a causeway and the sun going down over a violet bay.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/magenta-hour",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "retro",
+    "city"
+  ],
+  "install": {
+    "command": "claude plugin install magenta-hour --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

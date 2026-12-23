@@ -1,0 +1,33 @@
+{
+  "name": "Night Hearth",
+  "description": "A warm glow breathing in the corner of a dark, grainy screen.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/night-hearth",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "focus",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install night-hearth --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

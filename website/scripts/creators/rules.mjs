@@ -42,6 +42,7 @@ export const accessKinds = [
  * @property {string[]} access
  * @property {string} checked The day of the check, as YYYY-MM-DD.
  * @property {"license" | "creator"} [preview] Why the site may show the picture.
+ * @property {"scene" | "app"} [previewShows] Whether the picture already has a chat in it.
  * @property {"creator" | "library"} addedBy
  */
 
@@ -145,6 +146,11 @@ const fields = {
     false,
     oneOf(["license", "creator"]),
     '"license" if the license covers the artwork, or "creator" if the creator allows it',
+  ],
+  previewShows: [
+    false,
+    oneOf(["scene", "app"]),
+    '"scene" for the scene alone, or "app" if the picture already shows a chat',
   ],
   addedBy: [true, oneOf(["creator", "library"]), '"creator" or "library"'],
 };

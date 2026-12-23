@@ -1,0 +1,31 @@
+{
+  "name": "Forest Winter",
+  "description": "A winter forest at night with a fox by the campfire, falling snow and real constellations.",
+  "creator": {
+    "name": "sileeex",
+    "github": "sileeex"
+  },
+  "repo": "sileeex/claude-forest-winter",
+  "commit": "528f8afd8bfa249c25d75bd5760ee7b2d0153baf",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "calm",
+    "seasonal"
+  ],
+  "install": {
+    "command": "claude plugin install forest-winter --marketplace sileeex/claude-forest-winter"
+  },
+  "access": [
+    "look",
+    "session",
+    "chat"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

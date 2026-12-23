@@ -10,7 +10,9 @@ interface Props {
 }
 const { listing } = Astro.props;
 const motion = motionPath(listing);
-const desktop = listing.platforms.includes("desktop");
+// Our sample chat goes over a bare scene, not over a picture that already shows the app.
+const framed =
+  listing.platforms.includes("desktop") && listing.previewShows !== "app";
 ---
 
 <figure data-shot>
@@ -23,11 +25,11 @@ const desktop = listing.platforms.includes("desktop");
       height="800"
       alt={`${listing.name}, a Claude Code theme by ${listing.creator.name}`}
     />
-    {desktop && <AppFrame light={listing.appearance === "light"} />}
+    {framed && <AppFrame light={listing.appearance === "light"} />}
   </div>
   <figcaption class="shot-bar">
     <div class="shot-controls">
-      {desktop && (
+      {framed && (
         <div class="segments" role="group" aria-label="View">
           <button type="button" data-view="chat" aria-pressed="true">
             Behind a chat
@@ -47,7 +49,7 @@ const desktop = listing.platforms.includes("desktop");
     </div>
     <p>
       Artwork by {listing.creator.name}.
-      {desktop && " The chat is our illustration."}
+      {framed && " The chat is our illustration."}
     </p>
   </figcaption>
 </figure>

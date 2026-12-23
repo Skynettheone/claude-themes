@@ -1,0 +1,33 @@
+{
+  "name": "Ocean Road",
+  "description": "The Atlantic Ocean Road in Norway at dusk, with a cyclist riding across the sea.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/ocean-road",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "nature",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install ocean-road --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

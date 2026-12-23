@@ -1,0 +1,33 @@
+{
+  "name": "Galaxy",
+  "description": "A spiral galaxy whose arms grow outward as your chat fills up.",
+  "creator": {
+    "name": "Ktumsh",
+    "github": "Ktumsh"
+  },
+  "collection": "Claude Themes by Ktumsh",
+  "repo": "Ktumsh/claude-themes",
+  "commit": "e5eaf1d8255d8f8bc5144f01f682d5711163c955",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "space"
+  ],
+  "install": {
+    "command": "claude plugin install themes --marketplace Ktumsh/claude-themes",
+    "then": "/theme galaxia"
+  },
+  "access": [
+    "look",
+    "session",
+    "chat",
+    "files"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

@@ -100,6 +100,7 @@ const cases = {
     { license: "PolyForm-Noncommercial-1.0.0" },
     /preview.*creator/,
   ],
+  "unknown kind of picture": [{ previewShows: "poster" }, /previewShows/],
   "missing name": [{ name: undefined }, /name/],
   "wrong type": [{ moods: "calm" }, /moods/],
 };
@@ -113,6 +114,12 @@ for (const [title, [change, message]] of Object.entries(cases))
 test("the theme folder must be a plain name", () => {
   const problems = checkListing(valid(), { ...place, slug: "Tide_Line" });
   assert.match(problems.join(), /folder/);
+});
+test("a picture that already shows the app", () => {
+  assert.deepEqual(
+    checkListing({ ...valid(), previewShows: "app" }, place),
+    [],
+  );
 });
 test("a picture needs a reason", () => {
   const { preview, ...data } = valid();

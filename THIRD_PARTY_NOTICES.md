@@ -302,3 +302,40 @@ Each project is copyright its respective authors. Theme and product names are tr
 ## make-colors.js
 
 Each theme's desktop palette in `themes/*/*/hooks/register.ts` is the output of `makeColors`, the color helper shipped with Claude Code's plugin-authoring skill, computed when the library is built.
+
+## Creators' pictures
+
+The pictures in `creators/` belong to the people named here and are shown under the license of their
+repository. The themes themselves stay in those repositories.
+
+- **claudefoliothemes** (`creators/claudefoliothemes/`): https://github.com/claudefoliothemes/claude-code-themes, MIT License. Copyright (c) 2026 ClaudeFolio
+- **CodySpooner** (`creators/codyspooner/`): https://github.com/CodySpooner/ClaudeCodeThemes, MIT License. Copyright (c) 2026 Cody Spooner (Xody)
+- **deaneeth** (`creators/deaneeth/`): https://github.com/deaneeth/claude-code-ascii-wallpapers, MIT License. Copyright (c) 2026 deaneeth
+- **Elad73** (`creators/elad73/`): https://github.com/Elad73/claude-code-theme-moondragon, MIT License. Copyright (c) 2026 Elad73
+- **ishuagrawal** (`creators/ishuagrawal/`): https://github.com/ishuagrawal/claude-code-themes, MIT License. Copyright (c) 2026 Ishu Agrawal
+- **Ktumsh** (`creators/ktumsh/`): https://github.com/Ktumsh/claude-themes, MIT License. Copyright (c) 2026 Ktumsh
+- **nocashflow** (`creators/nocashflow/`): https://github.com/nocashflow/claude-cyberpunk-themes, MIT License. Copyright (c) 2026 nocashflow
+- **PerspicaciousGuy** (`creators/perspicaciousguy/`): https://github.com/PerspicaciousGuy/ClaudeCodeThemes, MIT License. Copyright (c) 2026 Perspicacious Guy
+- **sileeex** (`creators/sileeex/`): https://github.com/sileeex/claude-forest-winter, MIT License. Copyright (c) 2026 sileeex
+- **timothyouu** (`creators/timothyouu/`): https://github.com/timothyouu/claude-code-themes, Apache License 2.0. Copyright 2026 Timothy Ou
+- **winchxyz** (`creators/winchxyz/`): https://github.com/winchxyz/backdropkit, MIT License. Copyright (c) 2026 winchxyz
+
+The MIT License covers the pictures marked with it:
+
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+> associated documentation files (the "Software"), to deal in the Software without restriction,
+> including without limitation the rights to use, copy, modify, merge, publish, distribute,
+> sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or
+> substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+> NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+> NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+> DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+> OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The Apache License 2.0 is at https://www.apache.org/licenses/LICENSE-2.0. The pictures under it were
+resized and converted to WebP.

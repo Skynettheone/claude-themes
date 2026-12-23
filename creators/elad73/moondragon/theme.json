@@ -1,0 +1,33 @@
+{
+  "name": "Moondragon",
+  "description": "A moonlit dragon sanctuary, with a dashboard for context, usage limits, sessions and Git.",
+  "creator": {
+    "name": "Elad73",
+    "github": "Elad73"
+  },
+  "repo": "Elad73/claude-code-theme-moondragon",
+  "commit": "f03acc4a8b9a2591127beca9f6e0041a8576bcac",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "playful",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install moondragon --marketplace Elad73/claude-code-theme-moondragon"
+  },
+  "access": [
+    "look",
+    "session",
+    "chat",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}
