@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Add a gallery of 83 themes by 13 other creators, most of them animated, with credit and
+  links. Creators can add their own with one small file and a pull request, which is checked
+  automatically.
+- Add guides to the best Claude Code themes and to animated themes, and pages of creators'
+  themes by mood.
 - Launch the website at https://claude-themes.skynettheone.me. It previews every theme on
   desktop and in the terminal with its colors and install command, and has guides to
   changing the Claude Code theme and to Anthropic's theme-examples plugin.
