@@ -1,0 +1,33 @@
+{
+  "name": "Promenade",
+  "description": "The Brooklyn Bridge at dusk, with a cyclist riding toward the setting sun.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/promenade",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "city",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install promenade --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

@@ -1,0 +1,35 @@
+---
+import ArrowUp from "@lucide/astro/icons/arrow-up";
+// A drawing of a Claude Code session over a scene. It's decoration, so it's hidden from
+// assistive technology.
+interface Props {
+  light?: boolean;
+}
+const { light = false } = Astro.props;
+---
+
+<div
+  class:list={["app-frame", light && "is-light"]}
+  data-app
+  aria-hidden="true"
+>
+  <div class="app-side">
+    <span class="on">New session</span>
+    <b>Recents</b>
+    <span>Sticky header for docs</span>
+    <span>Fix flaky auth test</span>
+  </div>
+  <div class="app-chat">
+    <p class="glass mine">Make the docs header sticky</p>
+    <p class="glass reply">
+      I'll pin the header with <code>position: sticky</code>, then run the
+      tests.
+      <br />
+      <code>Edit src/styles/header.css +4 −1</code>
+    </p>
+    <p class="glass composer">
+      Reply to Claude…
+      <ArrowUp />
+    </p>
+  </div>
+</div>

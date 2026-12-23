@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
 import { families, themes } from "../lib/catalog";
 import { installCommand, repo, themePath, type Theme } from "../lib/model";
+import { licenseLabel, listingPath, listings, runsIn } from "../lib/creators";
 import { docs } from "../lib/seo";
 
 // The full reference for AI assistants and agents, in Markdown: how to install and apply a
@@ -107,7 +108,19 @@ export const GET: APIRoute = ({ site }) => {
     "",
     "### Can I make my own theme?",
     "",
-    `Yes. Claude Code reads custom themes from JSON files in \`~/.claude/themes/\` with \`name\`, \`base\` and \`overrides\` fields. To add a theme to this library, see ${url("/contribute/")}.`,
+    `Yes. Claude Code reads custom themes from JSON files in \`~/.claude/themes/\` with \`name\`, \`base\` and \`overrides\` fields. To list your own theme on this site, or request a color theme, see ${url("/contribute/")}.`,
+    "",
+    "## Themes by creators",
+    "",
+    "Made, hosted and maintained by the people named, not by Claude Themes. Install them from their creators. They are code that runs with the user's permissions: each page says what an automatic check found and which version it looked at, which is not a safety guarantee.",
+    "",
+    ...listings.map(
+      (l) =>
+        `- [${l.name}](${url(listingPath(l))}) by ${l.creator.name}: ${l.description} Works in: ${runsIn(l)}. License: ${licenseLabel(l)}. ` +
+        (l.install.command
+          ? `Install: \`${l.install.command}\`${l.install.then ? `, then type \`${l.install.then}\` in a session` : ""}`
+          : `Get it: ${l.install.link}`),
+    ),
     "",
     "## Themes by family",
     "",

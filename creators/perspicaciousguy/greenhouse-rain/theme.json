@@ -1,0 +1,31 @@
+{
+  "name": "Greenhouse Rain",
+  "description": "A glass greenhouse at dusk in the rain: streaks and drops running down the panes, big leaves and ferns swaying inside, warm hanging lamps and a drifting mist.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/greenhouse-rain",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "calm",
+    "nature"
+  ],
+  "install": {
+    "command": "claude plugin install greenhouse-rain --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

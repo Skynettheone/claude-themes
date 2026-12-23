@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { families, themes } from "@/lib/catalog";
+import { listingPath, listings } from "@/lib/creators";
 import { repo } from "@/lib/model";
 import { docs, familyHeading, palettes } from "@/lib/seo";
 
@@ -13,6 +14,7 @@ export const GET: APIRoute = ({ site }) => {
     "",
     "## Library",
     "",
+    link("Themes made by creators, many of them animated", "/creators/"),
     link("All Claude Code themes", "/"),
     link("Claude Code terminal themes", "/terminal-themes/"),
     link("Claude desktop themes", "/desktop-themes/"),
@@ -33,11 +35,19 @@ export const GET: APIRoute = ({ site }) => {
       "/guides/theme-examples-plugin/",
     ),
     link("Install and switch themes", "/install/"),
-    link("Contribute a theme", "/contribute/"),
+    link("Add your theme, or request a color theme", "/contribute/"),
     "",
     "## Official Claude Code documentation",
     "",
     ...Object.values(docs).map(({ label, url }) => `- [${label}](${url})`),
+    "",
+    "## Themes by creators",
+    "",
+    "These themes are made, hosted and maintained by the people named, not by Claude Themes.",
+    "",
+    ...listings.map((l) =>
+      link(`${l.name} by ${l.creator.name}`, listingPath(l)),
+    ),
     "",
     "## Families",
     "",

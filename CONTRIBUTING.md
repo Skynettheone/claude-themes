@@ -1,12 +1,141 @@
 # Contributing
 
-Claude Themes is a library of themes grouped into families. Each theme is one Claude Code
-plugin, made from a VS Code theme's own colors and listed in the marketplace file at
+There are two ways to add to Claude Themes:
+
+- **[Add your theme](#add-your-theme)** to the [creators' gallery](https://claude-themes.skynettheone.me/creators/).
+  It stays in your own repository. We show it with your name and send people to you.
+- **[Request a color theme](#request-a-color-theme)** for our own color library, which is made
+  from VS Code palettes.
+
+## Add your theme
+
+You need a Claude Code theme in a public GitHub repository, and one small file here.
+
+1. Create `creators/<your-github-login>/<your-theme>/theme.json`, all in lowercase. You can do
+   it [on GitHub](https://github.com/Skynettheone/claude-themes/new/main/creators), which makes
+   a fork for you.
+2. Copy this example and change it:
+
+   ```json
+   {
+     "name": "Tide Line",
+     "description": "A low view from the beach that follows your clock.",
+     "creator": { "name": "winchxyz", "github": "winchxyz" },
+     "repo": "winchxyz/backdropkit",
+     "path": "docs/themes/tide-line.zip",
+     "commit": "bfd77ac1f383dfc7724eca60c8420fd2c664b5c0",
+     "license": "MIT",
+     "motion": "animated",
+     "appearance": "both",
+     "platforms": ["desktop"],
+     "moods": ["calm", "nature"],
+     "install": { "link": "https://winchxyz.github.io/backdropkit/" },
+     "access": ["look", "session", "chat"],
+     "checked": "2026-12-23",
+     "preview": "creator",
+     "addedBy": "creator"
+   }
+   ```
+
+3. Add [a picture](#pictures) if you like.
+4. Open a pull request. Checks run on their own and say what to change if something is wrong.
+   Then a person looks at the theme before it goes live.
+
+### The fields
+
+| Field | What to write |
+| --- | --- |
+| `name` | The theme's name, up to 40 characters |
+| `description` | One sentence, up to 160 characters |
+| `creator` | Your `name` and `github` login, and a `url` if you have a site |
+| `collection` | Optional. The set the theme belongs to |
+| `repo` | Your repository, as `owner/name` |
+| `path` | The plugin's folder or zip file in the repository. Leave it out if the plugin is at the top |
+| `commit` | The full 40-character commit you want checked, from your main branch |
+| `license` | The license's [SPDX name](https://spdx.org/licenses/), such as `MIT`, or `none` |
+| `motion` | `animated` or `still` |
+| `appearance` | `dark`, `light` or `both` |
+| `platforms` | `desktop`, `terminal` or both |
+| `moods` | One to three of `calm`, `focus`, `nature`, `space`, `city`, `retro`, `playful`, `seasonal` |
+| `install` | Either `command` or `link`. See below |
+| `access` | What the theme's code can reach. See below |
+| `checked` | Today's date, as `2026-12-31` |
+| `preview` | Only with a picture: `creator` if you made it and let us show it, or `license` if the license covers it |
+| `previewShows` | Optional. `app` if the picture already has a chat in it, so we don't draw ours on top |
+| `addedBy` | `creator` |
+
+**Install.** If your repository is a plugin marketplace, use
+`{ "command": "claude plugin install <plugin> --marketplace <owner/name>" }`. If people also
+need to run a slash command afterward, add it as `"then": "/your-command"`. For any other
+steps, use `{ "link": "https://…" }` with a page that explains them.
+
+### Pictures
+
+Pictures are optional. Without one, the site shows a card with your theme's name.
+
+- `preview.webp` is a still of your scene: exactly 1280 x 800, up to 300 KB.
+- `preview.svg` makes it move: up to 200 KB, and it needs `preview.webp` beside it. It may hold
+  shapes and motion only, so no scripts, outside files, embedded pictures or CDATA sections.
+
+### What it can access
+
+A theme is code, so its page tells people what that code can reach. The check reads it with
+`claude plugin validate` and never runs it. If `access` is wrong or you aren't sure, the check
+prints the right line for you to copy.
+
+| Name | Meaning |
+| --- | --- |
+| `look` | Changes how Claude Code looks |
+| `session` | Sees session details, such as token use, model or folder name |
+| `chat` | Takes part in your chat, and could see or change what happens there |
+| `skills` | Adds skills, commands, agents or tools for Claude |
+| `files` | Reads files, settings or environment variables |
+| `run` | Writes files or runs programs |
+| `network` | Connects to the internet |
+| `unknown` | Part of it can't be read automatically, so we have to look at it first |
+
+### What we can't list
+
+- Characters, films, games or brands you don't own
+- Themes that patch the Claude app or add extensions to it
+- Copies of someone else's theme
+- Themes that hide what their code does
+
+So that people install exactly what was checked, a plugin also can't:
+
+- install other plugins through `dependencies`
+- contain links to other files or folders
+- get hooks or servers from its entry in `marketplace.json`; put them in the plugin itself
+
+### Check it yourself
+
+You need Node.js 22 or newer and Claude Code.
+
+```bash
+cd website
+npm ci
+npm run check:creators -- <your-github-login>/<your-theme>
+npm run dev
+```
+
+### Update your theme
+
+Open a pull request that changes `commit` and `checked`. Your page always links to your
+repository, so people get your latest version even before you do.
+
+### Correct or remove a listing
+
+Some themes here were added by us, with credit, because their license allows it. If one is
+yours, [open a request](https://github.com/Skynettheone/claude-themes/issues/new?template=listing.yml)
+or a pull request to take it over, correct it or remove it. You don't need to give a reason.
+
+## Request a color theme
+
+The color library is a set of themes grouped into families. Each one is a Claude Code plugin,
+made from a VS Code theme's own colors and listed in the marketplace file at
 `.claude-plugin/marketplace.json`.
 
-## Request a theme
-
-Open an issue with:
+[Open a request](https://github.com/Skynettheone/claude-themes/issues/new?template=color-theme.yml) with:
 
 - the theme's name and its VS Code Marketplace or Open VSX link,
 - which variants you'd like (for example dark and light),
@@ -18,7 +147,7 @@ missing licenses can't be added. base16 and base24 palettes are welcome too: add
 library on its next update. Variants that only change italics or borders aren't added
 separately, since their colors are the same.
 
-## How a theme is made
+## How a color theme is made
 
 - Dark themes are layered the way VS Code draws them: the darkest of the theme's sidebar,
   activity bar and editor colors becomes the window chrome, the editor color becomes the
@@ -60,7 +189,7 @@ worth browsing, a palette or an Open VSX theme is left out when:
   chat brightened or darkened, or more than three adjustments), or
 - its terminal colors don't pass the checks above.
 
-## A theme's files
+## A color theme's files
 
 ```
 themes/<family>/<theme>/
@@ -80,7 +209,7 @@ previews/<family>/
 packs/terminal-themes/ every terminal theme in one plugin
 ```
 
-## Try a theme before installing it
+## Try a color theme before installing it
 
 ```bash
 claude --plugin-dir themes/<family>/<theme>
@@ -92,10 +221,13 @@ open `/theme` and pick the theme.
 
 ## Report a problem
 
-Open an issue with the theme's plugin name, whether you use the desktop app
+For a color theme, open an issue with the theme's plugin name, whether you use the desktop app
 or the terminal (and which terminal app), and a screenshot of what looks wrong.
+
+For a creator's theme, ask in the creator's repository, which its page links to. If the listing
+itself is wrong, [tell us](https://github.com/Skynettheone/claude-themes/issues/new?template=listing.yml).
 
 ## Commits
 
 Use one-line [Conventional Commits](https://www.conventionalcommits.org/), such as
-`feat(themes): add solarized family` or `fix(noctis): raise muted text contrast`.
+`feat(creators): add tide line`, `feat(themes): add solarized family` or `fix(noctis): raise muted text contrast`.

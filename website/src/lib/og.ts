@@ -12,7 +12,7 @@ export const ogHeight = 630;
 
 const sans = "Arial, Liberation Sans, Helvetica, sans-serif";
 const serif = "Lora, Georgia, Times New Roman, serif";
-const brand = {
+export const brand = {
   background: "#24221f",
   foreground: "#f1ebe2",
   accent: "#eba282",
@@ -276,6 +276,8 @@ interface Card {
   tiles?: Theme[];
   /** A preview SVG from the repository, shown on the right. */
   preview?: string;
+  /** Any other picture to show on the right, already loaded. */
+  picture?: Buffer;
 }
 
 const tile = (
@@ -316,7 +318,8 @@ export async function renderCard(card: Card) {
   const muted = mix(foreground, background, 0.3);
   const line = mix(foreground, background, 0.82);
   const left = 72;
-  const side = card.preview || card.tiles ? 456 : ogWidth - left * 2;
+  const side =
+    card.preview || card.picture || card.tiles ? 456 : ogWidth - left * 2;
   const title = fitTitle(card.title, side);
   // Every card keeps a 72px margin on the top, bottom and left: the eyebrow's capitals start
   // 72px from the top, and the address ends 72px from the bottom.
@@ -363,7 +366,7 @@ export async function renderCard(card: Card) {
     `<text x="${left}" y="554" font-family="${sans}" font-size="19" fill="${muted}">claude-themes.skynettheone.me</text>`,
   ];
   const frame = { x: 576, y: 135, width: 576, height: 360 };
-  if (card.preview)
+  if (card.preview || card.picture)
     parts.push(
       `<rect x="${frame.x - 3}" y="${frame.y - 3}" width="${frame.width + 6}" height="${frame.height + 6}" rx="17" fill="${line}"/>`,
     );
@@ -376,15 +379,18 @@ export async function renderCard(card: Card) {
     });
   }
   const layers: OverlayOptions[] = [];
-  if (card.preview) {
+  if (card.preview || card.picture) {
     // Previews are 960 wide at 72 dpi; drawing them at the frame's width is faster and
     // sharper than drawing them full size and scaling down.
-    const image = await sharp(join(root, "." + card.preview), {
-      // Theme previews are 960 wide; theme-examples scenes are 1600 wide.
-      density:
-        (72 * frame.width) /
-        (card.preview.includes("/theme-examples/") ? 1600 : 960),
-    })
+    const source = card.picture
+      ? sharp(card.picture)
+      : sharp(join(root, "." + card.preview), {
+          // Theme previews are 960 wide; theme-examples scenes are 1600 wide.
+          density:
+            (72 * frame.width) /
+            (card.preview!.includes("/theme-examples/") ? 1600 : 960),
+        });
+    const image = await source
       .resize(frame.width, frame.height, {
         fit: "contain",
         background,
@@ -479,6 +485,7 @@ export const pageCard = (page: {
   terminal?: boolean;
   /** Any other SVG in the repository to show on the right, such as a backdrop scene. */
   image?: string;
+  picture?: Buffer;
 }) =>
   renderCard({
     ...(page.preview ? cardColors(page.preview) : brand),
@@ -486,6 +493,7 @@ export const pageCard = (page: {
     title: page.title,
     subtitle: [page.subtitle],
     tiles: page.tiles,
+    picture: page.picture,
     preview:
       page.image ??
       (page.preview &&

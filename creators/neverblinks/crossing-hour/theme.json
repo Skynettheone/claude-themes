@@ -1,0 +1,33 @@
+{
+  "name": "Crossing Hour",
+  "description": "Tower Bridge at sunset, with a cyclist, a red bus, boats and gulls.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/crossing-hour",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "city",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install crossing-hour --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Fractal Glass",
+  "description": "A blue glow drifting behind a pane of fluted glass.",
+  "creator": {
+    "name": "neverblinks",
+    "github": "neverblinks"
+  },
+  "collection": "Backdrops",
+  "repo": "neverblinks/backdrops",
+  "path": "plugins/fractal-glass",
+  "commit": "e71b0ad139eb422bec3714cbd6cc149ed18febce",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "focus",
+    "calm"
+  ],
+  "install": {
+    "command": "claude plugin install fractal-glass --marketplace neverblinks/backdrops"
+  },
+  "access": [
+    "look",
+    "session",
+    "files",
+    "run"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

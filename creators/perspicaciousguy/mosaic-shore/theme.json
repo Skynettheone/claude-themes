@@ -1,0 +1,31 @@
+{
+  "name": "Mosaic Shore",
+  "description": "A Roman-style tile mosaic: a golden sun with rays over scalloped blue waves, two fish and a navy border, made of small tesserae with dark grout.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/mosaic-shore",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "light",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "playful",
+    "nature"
+  ],
+  "install": {
+    "command": "claude plugin install mosaic-shore --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

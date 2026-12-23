@@ -1,0 +1,31 @@
+{
+  "name": "Clockwork Orrery",
+  "description": "A brass orrery in a night study: five planets ride their arms around a glowing sun beside a turning gear train, a swinging pendulum clock.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/clockwork-orrery",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "retro",
+    "space"
+  ],
+  "install": {
+    "command": "claude plugin install clockwork-orrery --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

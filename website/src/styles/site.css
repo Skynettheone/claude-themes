@@ -474,7 +474,14 @@
     user-select: all;
   }
   .command [data-copy] {
+    position: relative;
     color: var(--muted-foreground);
+  }
+  /* An easier target for a finger. */
+  .command [data-copy]::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
   }
   .command .done,
   .command[data-copied] .idle {
@@ -953,73 +960,14 @@
     gap: 16px;
   }
 
-  /* ---------- Featured strip ---------- */
-
-  .feature-viewport {
-    overflow: hidden;
-    border-top: 1px solid var(--border);
-  }
-  .edition {
-    display: flex;
-    touch-action: pan-y pinch-zoom;
-  }
-  .print {
-    flex: 0 0 25%;
-    border-inline-end: 1px solid var(--border);
-  }
-  .print .preview-frame {
-    aspect-ratio: 1.56;
-    container-type: inline-size;
-    color: var(--letter);
-    background: var(--mat);
-  }
-  .print .preview-frame::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 20%;
-    right: -14%;
-    width: 63%;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: repeating-radial-gradient(
-      circle,
-      transparent 0 7%,
-      var(--ink-color) 7.5% 8%,
-      transparent 8.5% 11%
-    );
-    opacity: 0.55;
-  }
-  .print-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 5px;
-    padding: 6% 5% 0;
-  }
-  .print-heading strong {
-    font: 500 clamp(18px, 8cqw, 29px) / 1.15 var(--font-heading);
-    letter-spacing: -0.05em;
-  }
-  .print-heading small {
-    color: inherit;
-    font: 11px var(--font-mono);
-  }
-  .print .card-image {
-    position: absolute;
-    top: 31%;
-    left: 8%;
-    width: 91%;
-    height: auto;
-    transform: rotate(-4deg);
-    box-shadow: 0 6px 16px #1d192738;
-  }
-  .print:nth-child(even) .card-image {
-    transform: rotate(3deg);
-  }
-
   /* ---------- Gallery toolbar, pager and empty state ---------- */
 
+  .gallery-intro {
+    max-width: 72ch;
+    margin-top: -6px;
+    padding: 0 var(--inset) 16px;
+    color: var(--muted-foreground);
+  }
   .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -1028,8 +976,8 @@
     padding: 0 var(--inset) 16px;
   }
   .toolbar .search {
-    flex: 1;
-    min-width: 220px;
+    flex: 1 1 220px;
+    min-width: 220px !important;
     width: auto;
   }
   .control {
@@ -1534,9 +1482,6 @@
     .menu {
       display: block;
     }
-    .print {
-      flex-basis: 50%;
-    }
     .card-grid {
       --cols: 2;
     }
@@ -1556,9 +1501,6 @@
   @media (max-width: 620px) {
     .brand span {
       font-size: 17px;
-    }
-    .print {
-      flex-basis: 86%;
     }
     .band-head {
       padding-top: 16px;
@@ -1599,7 +1541,7 @@
     }
     .toolbar .search {
       grid-column: 1 / -1;
-      min-width: 0;
+      min-width: 0 !important;
     }
     .toolbar .search .quick-trigger {
       display: none;
@@ -1633,8 +1575,9 @@
       gap: 4px;
       font-size: var(--text-xs);
     }
-    #rows.card-grid {
-      --cols: 1;
+    #rows .cell-caption {
+      gap: 6px;
+      padding-inline: 8px;
     }
     .compact .cell-caption {
       grid-template-columns: minmax(0, 1fr) auto 56px;
@@ -1663,5 +1606,18 @@
       transition: none;
       animation: none;
     }
+  }
+}
+
+/* The narrowest screens have room for the name or the logo, not both, and
+   long button labels wrap. */
+@media (max-width: 310px) {
+  .brand img {
+    display: none;
+  }
+  .band-actions > a {
+    height: auto;
+    padding-block: 6px;
+    white-space: normal;
   }
 }

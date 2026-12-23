@@ -1,0 +1,33 @@
+{
+  "name": "Deep Net",
+  "description": "Blue cyberspace with a wireframe grid and a small floating platform.",
+  "creator": {
+    "name": "nocashflow",
+    "github": "nocashflow",
+    "url": "https://nocashflow.github.io/claude-cyberpunk-themes/"
+  },
+  "collection": "Cyberpunk Themes",
+  "repo": "nocashflow/claude-cyberpunk-themes",
+  "path": "plugins/cyberpunk-themes",
+  "commit": "97d567bc858780ebd926a5fd3553d86d57fff780",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "retro",
+    "focus"
+  ],
+  "install": {
+    "command": "claude plugin install cyberpunk-themes --marketplace nocashflow/claude-cyberpunk-themes",
+    "then": "/neon net"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

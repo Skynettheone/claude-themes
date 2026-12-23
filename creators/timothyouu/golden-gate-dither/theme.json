@@ -1,0 +1,33 @@
+{
+  "name": "Golden Gate Dither",
+  "description": "The Golden Gate Bridge in dots, with drifting clouds and matching light and dark palettes.",
+  "creator": {
+    "name": "timothyouu",
+    "github": "timothyouu"
+  },
+  "repo": "timothyouu/claude-code-themes",
+  "path": "themes/golden-gate-dither",
+  "commit": "69e1260651d2ea9b5278eb0088ad0012c2006605",
+  "license": "Apache-2.0",
+  "motion": "animated",
+  "appearance": "both",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "city",
+    "focus"
+  ],
+  "install": {
+    "command": "claude plugin install golden-gate-dither --marketplace timothyouu/claude-code-themes"
+  },
+  "access": [
+    "look",
+    "session",
+    "chat",
+    "skills"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

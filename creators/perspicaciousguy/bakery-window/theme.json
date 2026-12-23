@@ -1,0 +1,31 @@
+{
+  "name": "Bakery Window",
+  "description": "A bakery shopfront in the morning: shelves of warm bread with rising steam, striped awnings, a swinging pretzel sign.",
+  "creator": {
+    "name": "PerspicaciousGuy",
+    "github": "PerspicaciousGuy",
+    "url": "https://perspicaciousguy.github.io/ClaudeCodeThemes/"
+  },
+  "repo": "PerspicaciousGuy/ClaudeCodeThemes",
+  "path": "themes/bakery-window",
+  "commit": "75f321661cd2f760042d5d2791a216f3ec796cca",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "light",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "playful",
+    "city"
+  ],
+  "install": {
+    "command": "claude plugin install bakery-window --marketplace PerspicaciousGuy/ClaudeCodeThemes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

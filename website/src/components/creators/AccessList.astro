@@ -1,0 +1,46 @@
+---
+import CircleHelp from "@lucide/astro/icons/circle-question-mark";
+import FolderOpen from "@lucide/astro/icons/folder-open";
+import Gauge from "@lucide/astro/icons/gauge";
+import Globe from "@lucide/astro/icons/globe";
+import MessageSquare from "@lucide/astro/icons/message-square";
+import Palette from "@lucide/astro/icons/palette";
+import SquareTerminal from "@lucide/astro/icons/square-terminal";
+import Wrench from "@lucide/astro/icons/wrench";
+import { accessText, checkedOn, type Listing } from "@/lib/creators";
+interface Props {
+  listing: Listing;
+}
+const { listing } = Astro.props;
+const icons: Record<string, typeof Gauge> = {
+  look: Palette,
+  session: Gauge,
+  chat: MessageSquare,
+  skills: Wrench,
+  files: FolderOpen,
+  run: SquareTerminal,
+  network: Globe,
+  unknown: CircleHelp,
+};
+---
+
+<ul class="access-list">
+  {listing.access.map((kind) => {
+    const Icon = icons[kind];
+    return (
+      <li data-access={kind}>
+        <Icon aria-hidden="true" />
+        <span>
+          {accessText[kind].title}
+          <small>{accessText[kind].note}</small>
+        </span>
+      </li>
+    );
+  })}
+</ul>
+<p>
+  Checked automatically on{" "}
+  <time datetime={listing.checked}>{checkedOn(listing)}</time>, at version{" "}
+  <code>{listing.commit.slice(0, 7)}</code>. The creator may have changed it
+  since. This isn't a safety guarantee, so install only from people you trust.
+</p>

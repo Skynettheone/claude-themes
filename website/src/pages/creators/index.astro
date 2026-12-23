@@ -1,0 +1,157 @@
+---
+import Search from "@lucide/astro/icons/search";
+import Layout from "@/layouts/Layout.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import Button from "@/components/site/Button.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { creators, listingPath, listings } from "@/lib/creators";
+import { creatorPath } from "@/lib/creators";
+import { moods } from "../../../scripts/creators/rules.mjs";
+import "@/styles/creators.css";
+const word = (text: string) => text[0].toUpperCase() + text.slice(1);
+const usedMoods = moods.filter((m) =>
+  listings.some((l) => l.moods.includes(m)),
+);
+// A switch only helps when both sides have something to show.
+const groups = [
+  {
+    key: "look",
+    label: "Appearance",
+    options: [
+      ["", "Any"],
+      ["light", "Light"],
+      ["dark", "Dark"],
+    ],
+    show: true,
+  },
+  {
+    key: "motion",
+    label: "Motion",
+    options: [
+      ["", "Any"],
+      ["animated", "Animated"],
+      ["still", "Still"],
+    ],
+    show: new Set(listings.map((l) => l.motion)).size > 1,
+  },
+  {
+    key: "runs",
+    label: "Works in",
+    options: [
+      ["", "Any app"],
+      ["desktop", "Desktop"],
+      ["terminal", "Terminal"],
+    ],
+    show: listings.some((l) => l.platforms.includes("terminal")),
+  },
+].filter((g) => g.show);
+---
+
+<Layout
+  collection
+  section="creators"
+  title="Animated Claude Code themes by creators | Claude Themes"
+  description={`${listings.length} Claude Code themes made by ${creators.length} creators, from pixel-art harbors to rainy windows. See how each one looks, check what it can access and get it.`}
+  image="/social/pages/creators.png"
+  imageAlt="Claude Code themes made by creators"
+  items={listings.map((l) => ({ name: l.name, path: listingPath(l) }))}
+  trail={[{ name: "Creators", path: "/creators/" }]}
+>
+  <PageHeader
+    title="Themes by creators"
+    lead="Made and maintained by the people named on each one. You install from them, not from us."
+  />
+  <section class="band" id="creators-gallery" aria-label="Themes">
+    <div class="creator-tools">
+      <div class="chips" role="group" aria-label="Mood" data-filter="mood">
+        <button type="button" value="" aria-pressed="true">
+          All
+        </button>
+        {usedMoods.map((m) => (
+          <button type="button" value={m} aria-pressed="false">
+            {word(m)}
+          </button>
+        ))}
+      </div>
+      <div class="creator-search">
+        <Search aria-hidden="true" />
+        <input
+          type="search"
+          name="q"
+          placeholder="Search by theme or creator"
+          aria-label="Search by theme or creator"
+          autocomplete="off"
+        />
+      </div>
+      {groups.map((group) => (
+        <div
+          class="segments"
+          role="group"
+          aria-label={group.label}
+          data-filter={group.key}
+        >
+          {group.options.map(([value, label]) => (
+            <button
+              type="button"
+              value={value}
+              aria-pressed={value === "" ? "true" : "false"}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      ))}
+      <output class="count" id="creator-count">
+        {listings.length} themes
+      </output>
+    </div>
+    <div class="card-grid cols-3">
+      {listings.map((l, i) => (
+        <CreatorCard listing={l} eager={i < 3} />
+      ))}
+    </div>
+    <div class="empty" id="creator-empty" hidden>
+      <p>No themes match these filters.</p>
+      <Button size="sm" id="creator-clear">
+        Clear filters
+      </Button>
+    </div>
+  </section>
+  <Section
+    title="Creators"
+    headingId="creators-title"
+    count={String(creators.length)}
+  >
+    <ul class="creator-list">
+      {creators.map((c) => (
+        <li>
+          <a href={creatorPath(c.login)}>
+            <strong>{c.name}</strong>
+            <small>
+              {c.listings.length === 1
+                ? c.listings[0].name
+                : c.listings.length + " themes"}
+            </small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+  <Section title="More places to look" headingId="more-places" body>
+    <p>
+      Anthropic's own{" "}
+      <a href="/guides/theme-examples-plugin/">theme-examples plugin</a> has
+      twenty animated scenes. If you'd like to make a theme,{" "}
+      <a href="https://winchxyz.github.io/backdropkit/editor/">
+        Backdrop Kit's editor
+      </a>{" "}
+      by winchxyz runs in your browser, and you can{" "}
+      <a href="/contribute/">add your theme here</a>.
+    </p>
+  </Section>
+</Layout>
+
+<script>
+  import "@/scripts/creator-filters";
+</script>

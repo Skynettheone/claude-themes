@@ -1,0 +1,29 @@
+{
+  "name": "LeWell",
+  "description": "A pixel-art companion that walks through a Christmas village or a city tour while Claude works.",
+  "creator": {
+    "name": "kimthangk",
+    "github": "kimthangk"
+  },
+  "repo": "kimthangk/claude-theme-lewell",
+  "commit": "3944df464ffdd1503310912ccc560020a4e02f01",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "playful",
+    "seasonal"
+  ],
+  "install": {
+    "command": "claude plugin install lewell-theme --marketplace kimthangk/claude-theme-lewell"
+  },
+  "access": [
+    "look",
+    "chat"
+  ],
+  "checked": "2026-12-23",
+  "addedBy": "library"
+}

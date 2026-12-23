@@ -11,9 +11,10 @@ export interface Theme {
 export const pageSize = 24;
 export const repo = "https://github.com/Skynettheone/claude-themes";
 export type Section =
-  "themes" | "families" | "terminal" | "install" | "contribute";
+  "creators" | "themes" | "families" | "terminal" | "install" | "contribute";
 export const navigation: { id: Section; label: string; href: string }[] = [
-  { id: "themes", label: "Themes", href: "/#archive" },
+  { id: "creators", label: "Creators", href: "/creators/" },
+  { id: "themes", label: "Color library", href: "/#archive" },
   { id: "families", label: "Families", href: "/families/" },
   { id: "terminal", label: "Terminal", href: "/terminal-themes/" },
   { id: "install", label: "Install", href: "/install/" },

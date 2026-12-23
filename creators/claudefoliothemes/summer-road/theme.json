@@ -1,0 +1,32 @@
+{
+  "name": "Summer Road",
+  "description": "A seaside road under towering summer clouds.",
+  "creator": {
+    "name": "claudefoliothemes",
+    "github": "claudefoliothemes",
+    "url": "https://claudefolio.com/"
+  },
+  "collection": "ClaudeFolio",
+  "repo": "claudefoliothemes/claude-code-themes",
+  "commit": "0b48a8c12f4662be3343c9090316fed3f58637b2",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "light",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "nature",
+    "seasonal"
+  ],
+  "install": {
+    "command": "claude plugin install summer-road --marketplace claudefoliothemes/claude-code-themes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "previewShows": "app",
+  "addedBy": "library"
+}

@@ -1,0 +1,74 @@
+---
+import Pause from "@lucide/astro/icons/pause";
+import Play from "@lucide/astro/icons/play";
+import {
+  appearanceLabel,
+  creatorPath,
+  listingPath,
+  motionPath,
+  smallStillPath,
+  type Listing,
+} from "@/lib/creators";
+import "@/styles/creators.css";
+interface Props {
+  listing: Listing;
+  /** Load the picture right away, for cards near the top of a page. */
+  eager?: boolean;
+}
+const { listing, eager = false } = Astro.props;
+const motion = motionPath(listing);
+const by = listing.creator.name;
+---
+
+<article
+  class="creator-card"
+  data-card
+  data-moods={listing.moods.join(" ")}
+  data-look={listing.appearance}
+  data-motion={listing.motion}
+  data-runs={listing.platforms.join(" ")}
+  data-words={[listing.name, by, listing.login, listing.collection].join(" ")}
+>
+  <div class="preview-frame">
+    {listing.hasStill ? (
+      <img
+        src={smallStillPath(listing)}
+        data-still={motion && smallStillPath(listing)}
+        data-moving={motion}
+        width="640"
+        height="400"
+        alt=""
+        loading={eager ? "eager" : "lazy"}
+      />
+    ) : (
+      <div class="type-card">
+        <span>{listing.name}</span>
+        <small>
+          No picture<span> here. See it on the creator's page.</span>
+        </small>
+      </div>
+    )}
+    {motion && (
+      <button type="button" class="play">
+        <Play class="when-still" aria-hidden="true" />
+        <Pause class="when-moving" aria-hidden="true" />
+        <span class="sr">
+          <span data-verb>Play</span> {listing.name}
+        </span>
+      </button>
+    )}
+  </div>
+  <div class="creator-caption">
+    <a class="creator-theme" href={listingPath(listing)}>
+      {listing.name}
+    </a>
+    <small class="mode">{appearanceLabel[listing.appearance]}</small>
+    <p class="by">
+      by <a href={creatorPath(listing.login)}>{by}</a>
+    </p>
+  </div>
+</article>
+
+<script>
+  import "@/scripts/creator-cards";
+</script>

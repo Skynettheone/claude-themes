@@ -22,6 +22,10 @@ interface Props {
     source: string;
     description: string;
     keywords: string[];
+    /** Set for a theme someone else made: they get the credit in structured data. */
+    creator?: { name: string; url: string };
+    repository?: string;
+    license?: string;
   };
   /** The themes a collection page lists, in order. */
   items?: { name: string; path: string }[];
@@ -109,13 +113,17 @@ const graph = [
         name: subject.name,
         description: subject.description,
         keywords: subject.keywords.join(", "),
-        codeRepository: repo,
+        codeRepository: subject.repository ?? repo,
         url: subject.source,
         image: imageUrl,
         runtimePlatform: "Claude Code",
-        license: repo + "/blob/main/LICENSE",
         isAccessibleForFree: true,
-        publisher,
+        ...(subject.creator
+          ? {
+              author: { "@type": "Person", ...subject.creator },
+              ...(subject.license && { license: subject.license }),
+            }
+          : { license: repo + "/blob/main/LICENSE", publisher }),
       },
     }),
     ...(items && {
@@ -234,11 +242,12 @@ const graph = [
         .quick-trigger,
         .toolbar,
         .band-actions,
+        .creator-tools,
+        .play,
+        .shot-controls,
+        .stage-picks,
         [data-copy] {
           display: none !important;
-        }
-        .feature-viewport {
-          overflow-x: auto;
         }
       </style>
     </noscript>

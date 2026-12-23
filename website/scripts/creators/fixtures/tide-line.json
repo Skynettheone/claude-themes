@@ -1,0 +1,90 @@
+{
+  "success": true,
+  "contents": [
+    {
+      "type": "hooks",
+      "wasm": [],
+      "modules": [
+        {
+          "module": "./register.tsx",
+          "uses": {
+            "events": [
+              "session.start",
+              "ui.render",
+              "session.measure",
+              "turn.complete",
+              "command.run"
+            ],
+            "calls": [
+              "clock.every",
+              "clock.now",
+              "command.register",
+              "session.id",
+              "session.usage",
+              "store.delete",
+              "store.get",
+              "store.keys",
+              "store.set",
+              "theme.clear",
+              "theme.set",
+              "ui.invalidate",
+              "ui.resolve",
+              "ui.status",
+              "ui.toast"
+            ],
+            "env": {
+              "reads": [],
+              "writes": []
+            },
+            "state": {
+              "reads": [],
+              "writes": []
+            },
+            "hosts": {
+              "named": [],
+              "unread": []
+            },
+            "registers": {
+              "command": ["tide-line-off", "tide-line-on", "tide-line-time"],
+              "tool": [],
+              "agent": [],
+              "unread": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "provides": {
+    "modules": [
+      {
+        "path": "hooks/register.tsx"
+      }
+    ],
+    "hooks": [],
+    "mcpServers": [],
+    "lspServers": [],
+    "monitors": [],
+    "skills": [],
+    "commands": [],
+    "agents": [],
+    "outputStyles": [],
+    "themes": [],
+    "workflows": [],
+    "bin": []
+  },
+  "hosts": {
+    "named": [],
+    "unread": []
+  },
+  "runs": {
+    "mcpServerEnv": [],
+    "mcpHeadersHelpers": [],
+    "mcpBundlesNotListed": [],
+    "lspServerEnv": [],
+    "skillHooks": [],
+    "inlineShell": [],
+    "subagentStatusLine": [],
+    "optionDefaults": []
+  }
+}

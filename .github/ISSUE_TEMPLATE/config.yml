@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Add your theme
+    url: https://github.com/Skynettheone/claude-themes/blob/main/CONTRIBUTING.md#add-your-theme
+    about: Themes are added with one small file and a pull request.

@@ -1,0 +1,30 @@
+{
+  "name": "Rainy Window",
+  "description": "A room on a rainy day in halftone dots, with a record spinning and lamps glowing. Afternoon in light mode, night in dark.",
+  "creator": {
+    "name": "ishuagrawal",
+    "github": "ishuagrawal"
+  },
+  "repo": "ishuagrawal/claude-code-themes",
+  "path": "themes/rainy-window",
+  "commit": "ae7d9d6d9fb98b2409d26d405dfbc230f2be864a",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "both",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "calm",
+    "focus"
+  ],
+  "install": {
+    "command": "claude plugin install rainy-window --marketplace ishuagrawal/claude-code-themes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

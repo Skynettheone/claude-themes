@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "contents": [
+    {
+      "type": "hooks",
+      "wasm": [],
+      "modules": [
+        {
+          "module": "./register.ts",
+          "uses": {
+            "events": ["session.start"],
+            "calls": ["theme.set"],
+            "env": {
+              "reads": [],
+              "writes": []
+            },
+            "state": {
+              "reads": [],
+              "writes": []
+            },
+            "hosts": {
+              "named": [],
+              "unread": []
+            },
+            "registers": {
+              "command": [],
+              "tool": [],
+              "agent": [],
+              "unread": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "provides": {
+    "modules": [
+      {
+        "path": "hooks/register.ts"
+      }
+    ],
+    "hooks": [
+      {
+        "event": "SessionStart",
+        "type": "command",
+        "command": "echo hi"
+      }
+    ],
+    "mcpServers": [],
+    "lspServers": [],
+    "monitors": [],
+    "skills": [],
+    "commands": [],
+    "agents": [],
+    "outputStyles": [],
+    "themes": [],
+    "workflows": [],
+    "bin": []
+  },
+  "hosts": {
+    "named": [],
+    "unread": [
+      {
+        "kind": "hooks",
+        "name": "SessionStart",
+        "reason": "process"
+      }
+    ]
+  },
+  "runs": {
+    "mcpServerEnv": [],
+    "mcpHeadersHelpers": [],
+    "mcpBundlesNotListed": [],
+    "lspServerEnv": [],
+    "skillHooks": [],
+    "inlineShell": [],
+    "subagentStatusLine": [],
+    "optionDefaults": []
+  }
+}

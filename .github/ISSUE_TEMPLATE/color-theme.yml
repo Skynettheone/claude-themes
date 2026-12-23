@@ -1,0 +1,23 @@
+name: Request a color theme
+description: Ask for a VS Code palette in the color library.
+title: "Color theme: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Its VS Code Marketplace or Open VSX page.
+    validations:
+      required: true
+  - type: input
+    id: variants
+    attributes:
+      label: Variants
+      description: For example, dark and light.
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: It must allow reuse, such as MIT.
+    validations:
+      required: true

@@ -1,0 +1,144 @@
+---
+import Pause from "@lucide/astro/icons/pause";
+import Play from "@lucide/astro/icons/play";
+import {
+  chatIsLight,
+  creatorPath,
+  listingPath,
+  motionPath,
+  smallStillPath,
+  stage,
+  stillPath,
+} from "@/lib/creators";
+import AppFrame from "@/components/creators/AppFrame.astro";
+import Button from "@/components/site/Button.astro";
+import "@/styles/creators.css";
+const scenes = await Promise.all(
+  stage.map(async (item) => ({
+    ...item,
+    light: await chatIsLight(item.listing),
+  })),
+);
+const [first] = scenes;
+const label = ({ listing }: (typeof scenes)[number]) =>
+  `${listing.name} by ${listing.creator.name}`;
+---
+
+<section id="stage" aria-label="Try a scene">
+  <div class="shot" style={{ "--focus": first.focus }}>
+    <img
+      src={stillPath(first.listing)}
+      width="1280"
+      height="800"
+      alt={label(first)}
+      fetchpriority="high"
+    />
+    <AppFrame light={first.light} />
+    <button type="button" class="play" data-toggle hidden>
+      <Play class="when-still" aria-hidden="true" />
+      <Pause class="when-moving" aria-hidden="true" />
+      <span class="sr">Play the scene</span>
+    </button>
+  </div>
+  <div class="stage-bar">
+    <div class="stage-name" aria-live="polite">
+      <strong data-name>{first.listing.name}</strong>
+      <p class="by">
+        by{" "}
+        <a data-by href={creatorPath(first.listing.login)}>
+          {first.listing.creator.name}
+        </a>
+      </p>
+    </div>
+    <div class="stage-picks" role="group" aria-label="Scenes">
+      {scenes.map((item, i) => (
+        <button
+          type="button"
+          aria-pressed={i === 0 ? "true" : "false"}
+          aria-label={label(item)}
+          data-pick
+          data-name={item.listing.name}
+          data-by={item.listing.creator.name}
+          data-creator={creatorPath(item.listing.login)}
+          data-page={listingPath(item.listing)}
+          data-still={stillPath(item.listing)}
+          data-moving={motionPath(item.listing)}
+          data-light={item.light || undefined}
+          data-focus={item.focus}
+        >
+          <img
+            src={smallStillPath(item.listing)}
+            width="640"
+            height="400"
+            alt=""
+          />
+        </button>
+      ))}
+    </div>
+    <Button
+      size="lg"
+      class="px-3.5"
+      id="stage-get"
+      href={listingPath(first.listing)}
+    >
+      Get this theme
+    </Button>
+  </div>
+</section>
+
+<script>
+  const stage = document.querySelector<HTMLElement>("#stage")!;
+  const shot = stage.querySelector<HTMLElement>(".shot")!;
+  const image = shot.querySelector("img")!;
+  const picks = [...stage.querySelectorAll<HTMLButtonElement>("[data-pick]")];
+  const toggle = stage.querySelector<HTMLButtonElement>("[data-toggle]")!;
+  // Still until asked, for people who prefer less motion or save data.
+  let wanted =
+    !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    !(navigator as { connection?: { saveData?: boolean } }).connection
+      ?.saveData;
+  let turn = 0;
+  function mark(moving: boolean) {
+    stage.toggleAttribute("data-playing", moving);
+    toggle.querySelector("span")!.textContent = moving
+      ? "Pause the scene"
+      : "Play the scene";
+  }
+  async function show(pick: HTMLButtonElement) {
+    const id = ++turn;
+    const { name, by, creator, page, still, moving, focus } = pick.dataset;
+    for (const p of picks) p.setAttribute("aria-pressed", String(p === pick));
+    stage.querySelector("[data-name]")!.textContent = name!;
+    const link = stage.querySelector<HTMLAnchorElement>("a[data-by]")!;
+    link.textContent = by!;
+    link.href = creator!;
+    stage.querySelector<HTMLAnchorElement>("#stage-get")!.href = page!;
+    // Swap once the picture is ready, so the old scene never flashes away.
+    const next = new Image();
+    next.src = still!;
+    await next.decode().catch(() => {});
+    if (id !== turn) return;
+    image.src = still!;
+    image.alt = `${name} by ${by}`;
+    shot.style.setProperty("--focus", focus!);
+    shot
+      .querySelector("[data-app]")!
+      .classList.toggle("is-light", "light" in pick.dataset);
+    toggle.hidden = !moving;
+    mark(Boolean(moving) && wanted);
+    if (!moving || !wanted) return;
+    const motion = new Image();
+    motion.src = moving;
+    await motion.decode().catch(() => {});
+    if (id === turn) image.src = moving;
+  }
+  for (const pick of picks) pick.addEventListener("click", () => show(pick));
+  toggle.addEventListener("click", () => {
+    wanted = !stage.hasAttribute("data-playing");
+    show(picks.find((p) => p.getAttribute("aria-pressed") === "true")!);
+  });
+  // The first scene starts moving after the page has loaded, so it never slows it down.
+  const start = () => turn === 0 && show(picks[0]);
+  if (document.readyState === "complete") start();
+  else addEventListener("load", start, { once: true });
+</script>

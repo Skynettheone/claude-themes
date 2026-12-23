@@ -2,36 +2,21 @@
 import { themePath, previewPath, type Theme } from "@/lib/model";
 interface Props {
   theme: Theme;
-  /** Featured specimens: a colored mat with the name set inside the artwork. */
-  art?: { mat: string; letter: string; ink: string };
   /** Always show the terminal preview instead of following the platform switch. */
   terminal?: boolean;
   /** A short line under the name. */
   note?: string;
 }
-const { theme, art, terminal = false, note } = Astro.props;
+const { theme, terminal = false, note } = Astro.props;
 const desktop = previewPath(theme);
 const fixed = terminal && theme.terminal;
 ---
 
 <a
-  class:list={["theme-cell", art ? "print" : "row"]}
+  class="theme-cell row"
   href={themePath(theme.slug) + (fixed ? "?preview=terminal" : "")}
-  style={
-    art && {
-      "--mat": art.mat,
-      "--letter": art.letter,
-      "--ink-color": art.ink,
-    }
-  }
 >
   <span class="preview-frame">
-    {art && (
-      <span class="print-heading">
-        <strong>{theme.name}</strong>
-        <small class="mode">{theme.mode}</small>
-      </span>
-    )}
     <img
       class="card-image"
       src={fixed ? previewPath(theme, "terminal") : desktop}
@@ -42,22 +27,20 @@ const fixed = terminal && theme.terminal;
       width="960"
       height="600"
       alt=""
-      loading={art ? "eager" : "lazy"}
+      loading="lazy"
     />
   </span>
-  {!art && (
-    <span class="cell-caption">
-      <strong title={theme.name}>{theme.name}</strong>
-      <small class="mode" data-desktop-only={!theme.terminal || undefined}>
-        <span>{theme.mode}</span>
-        {!theme.terminal && <span class="desktop-fallback">Desktop only</span>}
-      </small>
-      <span class="ribbon" aria-hidden="true">
-        {theme.colors.map((color) => (
-          <i style={{ background: color }} />
-        ))}
-      </span>
-      {note && <span class="note">{note}</span>}
+  <span class="cell-caption">
+    <strong title={theme.name}>{theme.name}</strong>
+    <small class="mode" data-desktop-only={!theme.terminal || undefined}>
+      <span>{theme.mode}</span>
+      {!theme.terminal && <span class="desktop-fallback">Desktop only</span>}
+    </small>
+    <span class="ribbon" aria-hidden="true">
+      {theme.colors.map((color) => (
+        <i style={{ background: color }} />
+      ))}
     </span>
-  )}
+    {note && <span class="note">{note}</span>}
+  </span>
 </a>

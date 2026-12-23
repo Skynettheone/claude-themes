@@ -1,0 +1,33 @@
+{
+  "name": "Canyon",
+  "description": "Drawn in moving text characters: red stone and a river.",
+  "creator": {
+    "name": "deaneeth",
+    "github": "deaneeth"
+  },
+  "collection": "ASCII Wallpapers",
+  "repo": "deaneeth/claude-code-ascii-wallpapers",
+  "commit": "8d408c8cb246e474342ec6d99325ce2547f75466",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "nature"
+  ],
+  "install": {
+    "command": "claude plugin install ascii-wallpaper-collection --marketplace deaneeth/claude-code-ascii-wallpapers",
+    "then": "/wallpaper canyon"
+  },
+  "access": [
+    "look",
+    "session",
+    "chat",
+    "skills"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "addedBy": "library"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Paper Mountains Live",
+  "description": "A sundown valley cut from layers of colored paper.",
+  "creator": {
+    "name": "claudefoliothemes",
+    "github": "claudefoliothemes",
+    "url": "https://claudefolio.com/"
+  },
+  "collection": "ClaudeFolio",
+  "repo": "claudefoliothemes/claude-code-themes",
+  "commit": "0b48a8c12f4662be3343c9090316fed3f58637b2",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "light",
+  "platforms": [
+    "desktop"
+  ],
+  "moods": [
+    "calm",
+    "nature"
+  ],
+  "install": {
+    "command": "claude plugin install paper-mountains-live --marketplace claudefoliothemes/claude-code-themes"
+  },
+  "access": [
+    "look"
+  ],
+  "checked": "2026-12-23",
+  "preview": "license",
+  "previewShows": "app",
+  "addedBy": "library"
+}
