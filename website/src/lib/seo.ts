@@ -220,6 +220,8 @@ export const socialPages: Record<
     preview?: Theme;
     terminal?: boolean;
     image?: string;
+    /** A picture file in the repository. */
+    picture?: string;
   }
 > = {
   home: {
@@ -227,6 +229,12 @@ export const socialPages: Record<
     title: `${themes.length} Claude Code themes`,
     subtitle: "Catppuccin, Dracula, Tokyo Night, Nord and hundreds more",
     tiles: sampler(themes),
+  },
+  creators: {
+    eyebrow: "Themes by creators",
+    title: "Animated Claude Code themes",
+    subtitle: "See each one move, and get it from the person who made it",
+    picture: "creators/winchxyz/tide-line/preview.webp",
   },
   "terminal-themes": {
     eyebrow: "Claude Code terminal themes",

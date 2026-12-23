@@ -1,0 +1,94 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import ExternalLink from "@lucide/astro/icons/external-link";
+import Layout from "@/layouts/Layout.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import Button from "@/components/site/Button.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import {
+  creatorDescription,
+  creatorPath,
+  creators,
+  creatorTitle,
+  listingPath,
+} from "@/lib/creators";
+import { repo } from "@/lib/model";
+import "@/styles/creators.css";
+export const getStaticPaths = (() =>
+  creators.map((creator) => ({
+    params: { login: creator.login },
+    props: { creator },
+  }))) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { creator } = Astro.props;
+const sets = [...new Set(creator.listings.flatMap((l) => l.collection ?? []))];
+const count = creator.listings.length;
+---
+
+<Layout
+  collection
+  section="creators"
+  title={creatorTitle(creator)}
+  description={creatorDescription(creator)}
+  image={`/social/creators/${creator.login}.png`}
+  imageAlt={`Claude Code themes by ${creator.name}`}
+  items={creator.listings.map((l) => ({ name: l.name, path: listingPath(l) }))}
+  trail={[
+    { name: "Creators", path: "/creators/" },
+    { name: creator.name, path: creatorPath(creator.login) },
+  ]}
+>
+  <PageHeader
+    title={creator.name}
+    lead={
+      sets.length
+        ? `Maker of ${new Intl.ListFormat("en").format(sets)}. These themes live in ${creator.name}'s own repository.`
+        : `These themes live in ${creator.name}'s own repository.`
+    }
+  >
+    <div slot="aside" class="aside-links">
+      {creator.url && (
+        <Button size="lg" class="px-3.5" href={creator.url}>
+          Website
+          <ExternalLink aria-hidden="true" />
+        </Button>
+      )}
+      <Button
+        size="lg"
+        class="px-3.5"
+        href={"https://github.com/" + creator.github}
+      >
+        GitHub
+        <ExternalLink aria-hidden="true" />
+      </Button>
+    </div>
+  </PageHeader>
+  <Section
+    title="Themes"
+    headingId="themes-title"
+    count={count + (count === 1 ? " theme" : " themes")}
+  >
+    <div class="card-grid cols-3">
+      {creator.listings.map((l, i) => (
+        <CreatorCard listing={l} eager={i < 3} />
+      ))}
+    </div>
+  </Section>
+  <p class="band listing-owner">
+    Are you {creator.name}?
+    <a
+      href={
+        repo +
+        "/issues/new?" +
+        new URLSearchParams({
+          template: "listing.yml",
+          title: `Listing: ${creator.github}`,
+          listing: `creators/${creator.login}`,
+        })
+      }
+    >
+      Correct or remove your listings
+    </a>
+  </p>
+</Layout>

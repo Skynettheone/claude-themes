@@ -1,0 +1,80 @@
+---
+import Pause from "@lucide/astro/icons/pause";
+import Play from "@lucide/astro/icons/play";
+import { motionPath, stillPath, type Listing } from "@/lib/creators";
+import AppFrame from "@/components/creators/AppFrame.astro";
+import Button from "@/components/site/Button.astro";
+import "@/styles/creators.css";
+interface Props {
+  listing: Listing;
+}
+const { listing } = Astro.props;
+const motion = motionPath(listing);
+const desktop = listing.platforms.includes("desktop");
+---
+
+<figure data-shot>
+  <div class="shot">
+    <img
+      src={stillPath(listing)}
+      data-still={stillPath(listing)}
+      data-moving={motion}
+      width="1280"
+      height="800"
+      alt={`${listing.name}, a Claude Code theme by ${listing.creator.name}`}
+    />
+    {desktop && <AppFrame light={listing.appearance === "light"} />}
+  </div>
+  <figcaption class="shot-bar">
+    <div class="shot-controls">
+      {desktop && (
+        <div class="segments" role="group" aria-label="View">
+          <button type="button" data-view="chat" aria-pressed="true">
+            Behind a chat
+          </button>
+          <button type="button" data-view="scene" aria-pressed="false">
+            Scene only
+          </button>
+        </div>
+      )}
+      {motion && (
+        <Button data-pause size="lg" class="px-3.5">
+          <Play class="when-still" aria-hidden="true" />
+          <Pause class="when-moving" aria-hidden="true" />
+          <span>Play</span>
+        </Button>
+      )}
+    </div>
+    <p>
+      Artwork by {listing.creator.name}.
+      {desktop && " The chat is our illustration."}
+    </p>
+  </figcaption>
+</figure>
+
+<script>
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  for (const shot of document.querySelectorAll<HTMLElement>("[data-shot]")) {
+    const image = shot.querySelector("img")!;
+    const pause = shot.querySelector<HTMLButtonElement>("[data-pause]");
+    const move = (moving: boolean) => {
+      image.src = moving ? image.dataset.moving! : image.dataset.still!;
+      shot.toggleAttribute("data-playing", moving);
+      pause!.querySelector("span")!.textContent = moving ? "Pause" : "Play";
+    };
+    if (pause) {
+      pause.addEventListener("click", () =>
+        move(!shot.hasAttribute("data-playing")),
+      );
+      if (!calm.matches) move(true);
+    }
+    const views = shot.querySelectorAll<HTMLButtonElement>("[data-view]");
+    for (const view of views)
+      view.addEventListener("click", () => {
+        for (const other of views)
+          other.setAttribute("aria-pressed", String(other === view));
+        shot.querySelector<HTMLElement>("[data-app]")!.hidden =
+          view.dataset.view === "scene";
+      });
+  }
+</script>

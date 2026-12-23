@@ -1,0 +1,171 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import ExternalLink from "@lucide/astro/icons/external-link";
+import Layout from "@/layouts/Layout.astro";
+import AccessList from "@/components/creators/AccessList.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import Shot from "@/components/creators/Shot.astro";
+import Button from "@/components/site/Button.astro";
+import CommandBlock from "@/components/site/CommandBlock.astro";
+import GithubMark from "@/components/site/GithubMark.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import {
+  appearanceLabel,
+  correctionUrl,
+  creatorOf,
+  creatorPath,
+  licenseLabel,
+  listingDescription,
+  listingPath,
+  listings,
+  listingTitle,
+  runsIn,
+  sourceUrl,
+} from "@/lib/creators";
+import "@/styles/creators.css";
+export const getStaticPaths = (() =>
+  listings.map((listing) => ({
+    params: { login: listing.login, theme: listing.slug },
+    props: { listing },
+  }))) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { listing } = Astro.props;
+const creator = creatorOf(listing);
+const by = creator.name;
+const { install } = listing;
+const more = creator.listings.filter((l) => l !== listing);
+const profile = "https://github.com/" + creator.github;
+const desktop = listing.platforms.includes("desktop");
+---
+
+<Layout
+  section="creators"
+  title={listingTitle(listing)}
+  description={listingDescription(listing)}
+  image={`/social/creators/${listing.login}/${listing.slug}.png`}
+  imageAlt={`${listing.name}, a Claude Code theme by ${by}`}
+  subject={{
+    name: listing.name,
+    source: sourceUrl(listing),
+    description: listing.description,
+    keywords: [listing.name, by, "Claude Code theme", ...listing.moods],
+    creator: { name: by, url: creator.url ?? profile },
+    repository: "https://github.com/" + listing.repo,
+    license:
+      listing.license === "none"
+        ? undefined
+        : "https://spdx.org/licenses/" + listing.license + ".html",
+  }}
+  trail={[
+    { name: "Creators", path: "/creators/" },
+    { name: by, path: creatorPath(listing.login) },
+    { name: listing.name, path: listingPath(listing) },
+  ]}
+>
+  <article data-pagefind-ignore>
+    <PageHeader title={listing.name}>
+      <p class="lead">
+        by <a href={creatorPath(listing.login)}>{by}</a>
+        {listing.collection && `, from ${listing.collection}`}.{" "}
+        {listing.description}
+      </p>
+      <Button slot="aside" size="lg" class="px-3.5" href={sourceUrl(listing)}>
+        View source
+        <ExternalLink aria-hidden="true" />
+      </Button>
+    </PageHeader>
+    {listing.hasStill ? (
+      <Shot listing={listing} />
+    ) : (
+      <p class="no-picture">
+        There's no picture here because we don't have permission to show the
+        artwork. See it on the creator's page.
+      </p>
+    )}
+    <div class="band listing-columns">
+      <section aria-labelledby="get">
+        <h2 id="get">Get this theme</h2>
+        {install.command ? (
+          <>
+            <p>Run this in your terminal. It installs straight from {by}.</p>
+            <CommandBlock command={install.command} />
+            {install.then ? (
+              <>
+                <p>Then type this in a new Claude Code session:</p>
+                <CommandBlock command={install.then} />
+              </>
+            ) : (
+              <p>
+                {desktop
+                  ? "Then start a new session in the Claude desktop app."
+                  : "Then start a new Claude Code session and pick it in /theme."}
+              </p>
+            )}
+          </>
+        ) : (
+          <>
+            <p>
+              {by} shares this theme from their own page, with the steps to
+              install it.
+            </p>
+            <div class="page-actions">
+              <Button
+                variant="primary"
+                size="lg"
+                class="px-3.5"
+                href={install.link}
+              >
+                Get it from {by}
+                <ExternalLink aria-hidden="true" />
+              </Button>
+            </div>
+          </>
+        )}
+        <dl class="listing-facts">
+          <dt>Creator</dt>
+          <dd>
+            <a href={profile}>{creator.github}</a> on GitHub
+          </dd>
+          <dt>Repository</dt>
+          <dd>
+            <a href={"https://github.com/" + listing.repo}>{listing.repo}</a>
+          </dd>
+          <dt>License</dt>
+          <dd>{licenseLabel(listing)}</dd>
+          <dt>Works in</dt>
+          <dd>{runsIn(listing)}</dd>
+          <dt>Appearance</dt>
+          <dd>{appearanceLabel[listing.appearance]}</dd>
+        </dl>
+      </section>
+      <section aria-labelledby="access">
+        <h2 id="access">What it can access</h2>
+        <AccessList listing={listing} />
+      </section>
+    </div>
+    <p class="band listing-owner">
+      <GithubMark />
+      {listing.addedBy === "creator"
+        ? `Added by ${by}.`
+        : "Added by Claude Themes."}
+      <a href={correctionUrl(listing)}>
+        {listing.addedBy === "creator"
+          ? "Correct or remove this listing"
+          : "Is this yours? Claim, correct or remove it"}
+      </a>
+    </p>
+  </article>
+  {more.length > 0 && (
+    <Section title={"More by " + by} headingId="more-title">
+      <Button slot="actions" href={creatorPath(listing.login)}>
+        See all
+      </Button>
+      <div class="card-grid">
+        {more.slice(0, 4).map((l) => (
+          <CreatorCard listing={l} />
+        ))}
+      </div>
+    </Section>
+  )}
+</Layout>

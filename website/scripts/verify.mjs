@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { productionOrigin } from "../site.mjs";
+import { listFolders, readListing } from "./creators/listings.mjs";
 
 const read = (path) => readFileSync(join("dist", path), "utf8");
 const decode = (html) =>
@@ -158,6 +159,75 @@ for (const { name, source } of expected) {
   assert.ok(html.includes("/tree/main/" + source.slice(2)));
   assert.ok(existsSync(join("dist/social", name + ".png")));
 }
+// Creators' themes: every page credits its creator, says what the theme can access, and links
+// to a way to correct or remove it.
+const listings = listFolders("..").map((folder) => readListing("..", folder));
+assert.ok(listings.length > 0, "No creator themes");
+const accessTitles = {
+  look: "Changes how Claude Code looks",
+  session: "Sees session details",
+  chat: "Takes part in your chat",
+  skills: "Adds tools or skills",
+  files: "Reads files or settings",
+  run: "Writes files or runs programs",
+  network: "Uses the network",
+  unknown: "Couldn't check everything",
+};
+for (const { login, slug, data, files } of listings) {
+  const path = `/creators/${login}/${slug}/`;
+  assert.ok(pages.has(path), "Unreachable " + path);
+  const html = read(path + "index.html");
+  const shown = decode(html);
+  for (const [what, text] of Object.entries({
+    creator: ">" + data.creator.name + "</a>",
+    profile: `href="https://github.com/${data.creator.github}"`,
+    repository: `href="https://github.com/${data.repo}"`,
+    source: `href="https://github.com/${data.repo}/tree/${data.commit}`,
+    license: data.license === "none" ? "No license given" : data.license,
+    version: data.commit.slice(0, 7),
+    "correction link": "template=listing.yml",
+    "safety note": "isn't a safety guarantee",
+    install: data.install.command ?? data.install.link,
+  }))
+    assert.ok(shown.includes(text), `Missing ${what} on ${path}`);
+  assert.deepEqual(
+    [...html.matchAll(/data-access="(\w+)"/g)].map((match) => match[1]),
+    data.access,
+    "Wrong access on " + path,
+  );
+  for (const kind of data.access)
+    assert.ok(shown.includes(accessTitles[kind]), `Missing ${kind} on ${path}`);
+  assert.ok(
+    !html.includes("Skynettheone/claude-themes</code>"),
+    path + " must not offer our own marketplace",
+  );
+  const media = `dist/creator-media/${login}/${slug}`;
+  for (const [file, ends] of [
+    ["preview.webp", [".webp", "-small.webp"]],
+    ["preview.svg", [".svg"]],
+  ])
+    for (const end of ends)
+      assert.equal(
+        existsSync(media + end),
+        files.includes(file),
+        `Wrong pictures for ${path}`,
+      );
+}
+// Every card names its creator, wherever it appears.
+for (const url of pages)
+  for (const [card] of read(url + "index.html").matchAll(
+    /<article class="creator-card"[\s\S]*?<\/article>/g,
+  ))
+    assert.match(
+      card,
+      /by\s*<a href="\/creators\/[^"/]+\/"[^>]*>[^<]+<\/a>/,
+      "A card without its creator on " + url,
+    );
+assert.match(
+  read("_headers"),
+  /^\/creator-media\/\*\r?\n\s+Content-Security-Policy: default-src 'none';[^\n]*sandbox/m,
+  "Creators' pictures must not be able to run scripts",
+);
 assert.ok(existsSync("dist/pagefind/pagefind.js"));
 const locations = (xml) =>
   [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1]));
@@ -295,5 +365,5 @@ const files = readdirSync("dist", {
 }).filter((entry) => entry.isFile()).length;
 assert.ok(files <= 20000, "Workers Free static asset file limit exceeded");
 console.log(
-  `Verified ${catalog.length} themes, ${pages.size} reachable pages, and ${files} published files.`,
+  `Verified ${catalog.length} themes, ${listings.length} creator themes, ${pages.size} reachable pages, and ${files} published files.`,
 );
