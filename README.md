@@ -10,8 +10,8 @@
 <p align="center"><a href="#animated-themes-by-creators">Animated themes</a> · <a href="#browse-the-library">Color themes</a> · <a href="#install-a-theme">Install</a> · <a href="#use-in-the-terminal">Terminal</a> · <a href="#switch-or-remove-a-theme">Switch or remove</a> · <a href="#faq">FAQ</a> · <a href="#add-a-theme">Add yours</a></p>
 
 <p align="center">
-  <a href="https://claude-themes.skynettheone.me/creators/winchxyz/tide-line/"><img src="creators/winchxyz/tide-line/preview.svg" alt="Tide Line, an animated Claude Code theme by winchxyz: the sun setting over a pixel-art sea" width="880"></a><br>
-  <sub><a href="https://claude-themes.skynettheone.me/creators/winchxyz/tide-line/">Tide Line</a> by <a href="https://github.com/winchxyz/backdropkit">winchxyz</a>, one of the animated themes in the creators' gallery</sub>
+  <a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/koi-pond/"><img src="creators/perspicaciousguy/koi-pond/preview.svg" alt="Koi Pond, an animated Claude Code theme by PerspicaciousGuy: koi swimming between lily pads" width="880"></a><br>
+  <sub><a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/koi-pond/">Koi Pond</a> by <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">PerspicaciousGuy</a>, one of the animated themes in the creators' gallery</sub>
 </p>
 <p align="center">
   <img src="previews/catppuccin/catppuccin-mocha-desktop.svg" alt="Catppuccin Mocha Claude Code theme in the Claude desktop app" width="880">
@@ -46,12 +46,12 @@ names and links. You install each one from its creator, not from this repository
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/koi-pond/"><img src="creators/perspicaciousguy/koi-pond/preview.webp" alt="Koi Pond, a Claude Code theme by PerspicaciousGuy"></a><br>
-      <b>Koi Pond</b> by <a href="https://claude-themes.skynettheone.me/creators/perspicaciousguy/">PerspicaciousGuy</a>
+      <a href="https://claude-themes.skynettheone.me/creators/winchxyz/tide-line/"><img src="creators/winchxyz/tide-line/preview.webp" alt="Tide Line, a Claude Code theme by winchxyz"></a><br>
+      <b>Tide Line</b> by <a href="https://claude-themes.skynettheone.me/creators/winchxyz/">winchxyz</a>
     </td>
     <td align="center" width="33%">
-      <a href="https://claude-themes.skynettheone.me/creators/winchxyz/lavender-slope/"><img src="creators/winchxyz/lavender-slope/preview.webp" alt="Lavender Slope, a Claude Code theme by winchxyz"></a><br>
-      <b>Lavender Slope</b> by <a href="https://claude-themes.skynettheone.me/creators/winchxyz/">winchxyz</a>
+      <a href="https://claude-themes.skynettheone.me/creators/nocashflow/neon-rooftop/"><img src="creators/nocashflow/neon-rooftop/preview.webp" alt="Neon Rooftop, a Claude Code theme by nocashflow"></a><br>
+      <b>Neon Rooftop</b> by <a href="https://claude-themes.skynettheone.me/creators/nocashflow/">nocashflow</a>
     </td>
     <td align="center" width="33%">
       <a href="https://claude-themes.skynettheone.me/creators/ktumsh/cherry-blossoms/"><img src="creators/ktumsh/cherry-blossoms/preview.webp" alt="Cherry Blossoms, a Claude Code theme by Ktumsh"></a><br>
