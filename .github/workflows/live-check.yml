@@ -2,7 +2,7 @@ name: Live site check
 # Builds the site and confirms the live pages run only scripts from that build.
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '41 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
