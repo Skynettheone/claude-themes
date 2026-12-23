@@ -15,21 +15,28 @@ import { licenseOf } from "./source.mjs";
  * @property {string} [license] As in a listing, or undefined when we don't recognize it.
  * @property {string} [checkedVersion] The last change to the theme when it was checked.
  * @property {string} [latestVersion] The last change to the theme now.
+ * @property {string} [checkedEntry] How the marketplace installed it when it was checked.
+ * @property {string} [latestEntry] How the marketplace installs it now.
  */
 
 /**
  * The most important difference between a listing and its repository.
- * @param {{ repo: string, license: string }} listing
+ * @param {{ repo: string, license: string, checked: string }} listing
  * @param {Repo} [repo] Undefined when it isn't public anymore.
+ * @param {Date} [now]
  * @returns {"ok" | "gone" | "moved" | "archived" | "relicensed" | "changed"}
  */
-export function compare(listing, repo) {
+export function compare(listing, repo, now = new Date()) {
   if (!repo) return "gone";
   if (repo.name.toLowerCase() !== listing.repo.toLowerCase()) return "moved";
   if (repo.archived) return "archived";
   if (repo.license && repo.license !== listing.license) return "relicensed";
-  if (!repo.checkedVersion || repo.checkedVersion !== repo.latestVersion)
+  if (!repo.checkedVersion || repo.checkedEntry !== repo.latestEntry)
     return "changed";
+  // Some creators update every day, and each page shows when it was checked, so an ordinary
+  // update can wait.
+  const days = (now.getTime() - Date.parse(listing.checked)) / 86_400_000;
+  if (repo.checkedVersion !== repo.latestVersion && days > 30) return "changed";
   return "ok";
 }
 
@@ -122,8 +129,7 @@ export async function look({ repo, path, commit, install }) {
   const version = async (at) => {
     const query = new URLSearchParams({ sha: at, per_page: "1" });
     if (path) query.set("path", path);
-    const last = (await once(`${repo}/commits?${query}`))?.[0]?.sha;
-    return last && (plugin ? `${last} ${await entry(at)}` : last);
+    return (await once(`${repo}/commits?${query}`))?.[0]?.sha;
   };
   const license = await once(`${repo}/license`);
   return {
@@ -132,6 +138,10 @@ export async function look({ repo, path, commit, install }) {
     license: license ? licenseOf(textOf(license)) : "none",
     checkedVersion: await version(commit),
     latestVersion: await version(info.default_branch),
+    ...(plugin && {
+      checkedEntry: await entry(commit),
+      latestEntry: await entry(info.default_branch),
+    }),
   };
 }
 
