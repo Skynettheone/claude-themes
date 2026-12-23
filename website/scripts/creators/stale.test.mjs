@@ -4,7 +4,12 @@ import { compare, look, report } from "./stale.mjs";
 
 const listing = {
   folder: "ada/tide",
-  data: { repo: "ada/themes", license: "MIT", commit: "a".repeat(40) },
+  data: {
+    repo: "ada/themes",
+    license: "MIT",
+    commit: "a".repeat(40),
+    checked: "2026-01-01",
+  },
 };
 const same = {
   name: "ada/themes",
@@ -29,6 +34,21 @@ test("letter case in a repository's name isn't a move", () =>
   assert.equal(compare(listing.data, { ...same, name: "Ada/Themes" }), "ok"));
 test("a license we can't recognize isn't reported as a change", () =>
   assert.equal(compare(listing.data, { ...same, license: undefined }), "ok"));
+test("an ordinary update waits until the check is a month old", () => {
+  const updated = { ...same, latestVersion: "2" };
+  const at = (day) => compare(listing.data, updated, new Date(day));
+  assert.equal(at("2026-01-31"), "ok");
+  assert.equal(at("2026-02-01"), "changed");
+});
+test("a new place to install from is reported right away", () =>
+  assert.equal(
+    compare(
+      listing.data,
+      { ...same, checkedEntry: "./koi", latestEntry: "./other" },
+      new Date("2026-01-02"),
+    ),
+    "changed",
+  ));
 test("a rewritten history counts as a change", () =>
   assert.equal(
     compare(listing.data, { ...same, checkedVersion: undefined }),
@@ -77,6 +97,7 @@ test("a marketplace that sends people somewhere else counts as a change", async 
       path: "koi",
       commit: "c",
       license: "CC0-1.0",
+      checked: new Date().toISOString().slice(0, 10),
       install: {
         command: `claude plugin install koi --marketplace ${repo}`,
       },
