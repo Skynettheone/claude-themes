@@ -9,7 +9,8 @@ const columns = [
   {
     title: "Browse",
     links: [
-      { label: "All themes", href: "/#archive" },
+      { label: "Themes by creators", href: "/creators/" },
+      { label: "Color library", href: "/#archive" },
       { label: "Theme families", href: "/families/" },
       { label: "Terminal themes", href: "/terminal-themes/" },
       { label: "Desktop themes", href: "/desktop-themes/" },
@@ -29,8 +30,12 @@ const columns = [
         label: "Theme examples plugin",
         href: "/guides/theme-examples-plugin/",
       },
-      { label: "Contribute a theme", href: "/contribute/" },
-      { label: "Request a theme", href: repo + "/issues/new", external: true },
+      { label: "Add your theme", href: "/contribute/" },
+      {
+        label: "Request a color theme",
+        href: repo + "/issues/new?template=color-theme.yml",
+        external: true,
+      },
     ],
   },
   {
@@ -38,7 +43,7 @@ const columns = [
     links: [
       { label: "Source code", href: repo, external: true },
       {
-        label: "Palette credits",
+        label: "Credits",
         href: repo + "/blob/main/THIRD_PARTY_NOTICES.md",
         external: true,
       },
@@ -62,8 +67,8 @@ const columns = [
           <span>Claude Themes</span>
         </a>
         <p>
-          {themes.length} open-source themes in {families.length} families for
-          Claude Code, in the desktop app and the terminal.
+          Animated themes by creators, and {themes.length} open-source color
+          themes for Claude Code in {families.length} families.
         </p>
         <div class="footer-actions">
           <StarButton />
@@ -93,8 +98,9 @@ const columns = [
     </div>
     <div class="footer-bottom">
       <p>
-        MIT licensed. Each palette belongs to its original authors. A community
-        project, not affiliated with Anthropic.
+        MIT licensed. Each palette belongs to its original authors, and each
+        creator's theme and artwork to its creator. A community project, not
+        affiliated with Anthropic.
       </p>
       <ThemeSwitch client:idle />
     </div>

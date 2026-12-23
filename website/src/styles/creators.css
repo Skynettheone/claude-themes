@@ -27,7 +27,15 @@
   gap: 1px 10px;
   padding: 3px 12px 13px;
 }
-/* The theme's link covers the card; the creator's link and the play button sit above it. */
+/* The theme's link covers the card. The picture sits above it but lets clicks through, so
+   only the play button and the creator's link take their own. */
+.creator-card .preview-frame {
+  z-index: 1;
+  pointer-events: none;
+}
+.creator-card .play {
+  pointer-events: auto;
+}
 .creator-theme {
   overflow: hidden;
   color: var(--foreground);
@@ -520,11 +528,196 @@
     padding-inline: 14px;
   }
 }
+@media (max-width: 310px) {
+  .band-head:has(+ .card-grid .creator-card) {
+    flex-wrap: wrap;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .creator-card,
   .play,
   .segments button,
   .chips button {
     transition: none;
+  }
+}
+
+/* ---------- Homepage ---------- */
+
+.cover.opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  align-items: end;
+  gap: 14px 56px;
+  padding-block: clamp(32px, 4.4vw, 56px) clamp(24px, 3vw, 34px);
+  text-align: start;
+}
+.cover.opening h1 {
+  font-size: clamp(46px, 6vw, 80px);
+}
+.cover.opening .lead {
+  margin-top: 0;
+}
+.cover.opening .page-actions {
+  justify-content: start;
+  margin-top: 18px;
+}
+.cover.opening .page-actions a {
+  height: 38px;
+  padding-inline: 16px;
+}
+.stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px var(--inset) 16px;
+}
+.stage-name {
+  flex: 1;
+  min-width: 0;
+}
+.stage-name strong {
+  font: 500 21px/1.2 var(--font-heading);
+  letter-spacing: -0.03em;
+}
+.stage-picks {
+  display: flex;
+  gap: 8px;
+}
+.stage-picks button {
+  width: 76px;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  border-radius: 7px;
+  opacity: 0.74;
+  transition: opacity 150ms ease;
+}
+.stage-picks button:hover,
+.stage-picks button[aria-pressed="true"] {
+  opacity: 1;
+}
+.stage-picks button[aria-pressed="true"] {
+  outline: 2px solid var(--foreground);
+  outline-offset: 2px;
+}
+.stage-picks button:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.stage-picks img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.make-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.make-columns > section {
+  padding: 28px var(--inset) 34px;
+}
+.make-columns > section + section {
+  border-inline-start: 1px solid var(--border);
+}
+.make-columns p {
+  max-width: 46ch;
+  margin: 10px 0 18px;
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 860px) {
+  .stage-bar {
+    flex-wrap: wrap;
+    gap: 14px 12px;
+  }
+  .stage-picks {
+    order: 3;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    width: 100%;
+  }
+  .stage-picks button {
+    width: auto;
+  }
+}
+@media (max-width: 620px) {
+  /* Only the opening is centered. Its two buttons stay on one line, each as wide as its label. */
+  .cover.opening {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    text-align: center;
+  }
+  .cover.opening h1 {
+    font-size: clamp(36px, 12.2vw, 58px);
+    white-space: nowrap;
+  }
+  .cover.opening .lead {
+    max-width: 34ch;
+    font-size: 16px;
+    text-wrap: balance;
+  }
+  .cover.opening .page-actions {
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .cover.opening .page-actions a {
+    height: 42px;
+    padding-inline: clamp(11px, 4.6vw, 20px);
+    font-size: clamp(12.5px, 3.7vw, 14.5px);
+  }
+  .stage-picks button {
+    aspect-ratio: 1;
+    border-radius: 9px;
+  }
+  .make-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .make-columns > section + section {
+    border-block-start: 1px solid var(--border);
+    border-inline-start: 0;
+  }
+}
+
+/* ---------- Contribute page ---------- */
+
+.listing-steps {
+  display: grid;
+  gap: 20px;
+  margin: 18px 0 26px;
+  counter-reset: step;
+}
+.listing-steps li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 3px 10px;
+  counter-increment: step;
+}
+.listing-steps li::before {
+  content: counter(step);
+  grid-row: 1 / 3;
+  color: var(--brand);
+  font: 500 26px/1 var(--font-heading);
+}
+.listing-file {
+  padding: 16px 18px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--muted);
+  font: 12px/1.6 var(--font-mono);
+}
+.make-columns ul {
+  display: grid;
+  gap: 7px;
+  margin-top: 10px;
+  padding-left: 18px;
+  color: var(--muted-foreground);
+  list-style: disc;
+}
+@media (max-width: 620px) {
+  .listing-file {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
   }
 }

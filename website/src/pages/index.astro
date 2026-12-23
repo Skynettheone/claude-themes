@@ -1,16 +1,18 @@
 ---
-import ArrowDown from "@lucide/astro/icons/arrow-down";
 import ArrowRight from "@lucide/astro/icons/arrow-right";
+import ExternalLink from "@lucide/astro/icons/external-link";
 import Layout from "@/layouts/Layout.astro";
-import Featured from "@/components/Featured.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import Stage from "@/components/creators/Stage.astro";
 import Gallery from "@/components/Gallery.astro";
 import Button from "@/components/site/Button.astro";
 import Faq from "@/components/site/Faq.astro";
 import Section from "@/components/site/Section.astro";
-import StarButton from "@/components/site/StarButton.astro";
 import { families, themes } from "@/lib/catalog";
 import { installCommand, pageSize, themeChip, themePath } from "@/lib/model";
 import { palettes, type Question } from "@/lib/seo";
+import { creators, find, listings } from "@/lib/creators";
+import { rowPicks } from "@/data/creator-picks";
 const terminal = themes.filter((t) => t.terminal).length;
 const count = (id: string) => themes.filter((t) => t.family === id).length;
 // Well-known palettes people search for by name, each linking to its family or palette page.
@@ -49,7 +51,17 @@ const shelf = [
 const questions: Question[] = [
   {
     question: "What is Claude Themes?",
-    answer: `Claude Themes is a free, open-source library of ${themes.length} color themes for Claude Code in ${families.length} families. Each theme is a Claude Code plugin that recolors the Claude desktop app and adds a palette to the /theme picker in the terminal. It is a community project, not affiliated with Anthropic.`,
+    answer: `Claude Themes is a place to find themes for Claude Code. It has a free, open-source library of ${themes.length} color themes in ${families.length} families, and shows ${listings.length} themes made by ${creators.length} other creators. It is a community project, not affiliated with Anthropic.`,
+  },
+  {
+    question: "Who makes the animated themes?",
+    answer:
+      "The creators named on each one. They keep their theme in their own repository, and you install it from them. If your work is listed here, you can claim, correct or remove it from the theme's page.",
+  },
+  {
+    question: "Are creators' themes safe?",
+    answer:
+      "Themes are code that runs with your permissions. Each creator's theme page shows what an automatic check found and which version it looked at. That isn't a guarantee, so install only from people you trust.",
   },
   {
     question: "How do I change the Claude Code theme?",
@@ -58,54 +70,67 @@ const questions: Question[] = [
   {
     question: "Do the themes work in the Claude desktop app?",
     answer:
-      "Yes. Every theme recolors the Claude desktop app after you start a new session. Desktop colors need Claude Code v2.1.324 or later, and one theme colors the app at a time.",
+      "Yes. Every theme in the color library recolors the Claude desktop app after you start a new session. Most creators' themes are made for the desktop app too, and each page says where it works. Desktop colors need Claude Code v2.1.324 or later, and one theme colors the app at a time.",
   },
   {
-    question: "Which themes are included?",
+    question: "Which color themes are included?",
     answer: `Catppuccin, Dracula, Tokyo Night, GitHub, Nord, Rosé Pine, Kanagawa, Gruvbox and more established families, plus ${count("community")} popular VS Code themes from Open VSX and ${count("tinted")} base16 and base24 palettes from Tinted Theming.`,
   },
   {
     question: "Are the themes free?",
     answer:
-      "Yes. The library is MIT licensed and only includes palettes under permissive licenses: MIT, Apache-2.0, ISC, BSD, CC0 or Unlicense.",
+      "Yes. The color library is MIT licensed and only includes palettes under permissive licenses: MIT, Apache-2.0, ISC, BSD, CC0 or Unlicense.",
   },
   {
     question: "Can I use the same colors in my terminal app?",
-    answer: `Yes. ${terminal} themes include matching color schemes for Alacritty, Ghostty, iTerm2, Kitty, WezTerm and Windows Terminal.`,
+    answer: `Yes. ${terminal} themes in the color library include matching color schemes for Alacritty, Ghostty, iTerm2, Kitty, WezTerm and Windows Terminal.`,
   },
 ];
 ---
 
 <Layout
   collection
-  section="themes"
   title={`Claude Themes: ${themes.length} Claude Code themes for desktop & terminal`}
-  description={`Browse ${themes.length} free, open-source Claude Code themes like Catppuccin, Dracula, Tokyo Night and Nord. Preview each on desktop and terminal, then install it.`}
+  description={`Animated Claude Code themes by ${creators.length} creators, and ${themes.length} free color themes like Catppuccin, Dracula and Nord for the desktop app and terminal.`}
   items={themes
     .slice(0, pageSize)
     .map((t) => ({ name: t.name, path: themePath(t.slug) }))}
   faq={questions}
 >
-  <section class="cover">
+  <section class="cover opening">
     <h1>
       Claude <em>Themes</em>
     </h1>
-    <p class="lead">
-      Explore {themes.length} open-source Claude Code themes across{" "}
-      <a href="/families/">{families.length} families</a>. Find your palette for
-      the <a href="/desktop-themes/">Claude desktop app</a> and the{" "}
-      <a href="/terminal-themes/">terminal</a>.
-    </p>
-    <div class="page-actions">
-      <Button variant="primary" href="#archive">
-        Browse {themes.length} themes
-        <ArrowDown aria-hidden="true" />
-      </Button>
-      <StarButton />
+    <div>
+      <p class="lead">
+        Give Claude Code a new look. Animated scenes made by creators, and{" "}
+        {themes.length} color themes for the desktop app and terminal.
+      </p>
+      <div class="page-actions">
+        <Button variant="primary" size="lg" href="/creators/">
+          Animated themes
+        </Button>
+        <Button size="lg" href="#archive">
+          Color themes
+        </Button>
+      </div>
     </div>
   </section>
-  <Featured />
-  <Gallery heading="All themes" />
+  <Stage />
+  <Section title="Animated by creators" headingId="creators-title">
+    <Button slot="actions" href="/creators/">
+      See all
+    </Button>
+    <div class="card-grid">
+      {rowPicks.map(find).map((listing) => (
+        <CreatorCard listing={listing} />
+      ))}
+    </div>
+  </Section>
+  <Gallery
+    heading="Color library"
+    intro="Our own collection: popular VS Code palettes, made to work in the desktop app and the terminal."
+  />
   <Section title="Find a palette" headingId="palettes-title">
     <ul class="family-grid">
       {shelf.map((item) => (
@@ -125,6 +150,33 @@ const questions: Question[] = [
       ))}
     </ul>
   </Section>
+  <div class="band make-columns">
+    <section aria-labelledby="made-title">
+      <h2 id="made-title">Made a theme?</h2>
+      <p>
+        List it here with your name and a link to your repository. It takes one
+        small file and a pull request.
+      </p>
+      <Button variant="primary" size="lg" class="px-3.5" href="/contribute/">
+        Add your theme
+      </Button>
+    </section>
+    <section aria-labelledby="make-title">
+      <h2 id="make-title">Want to make one?</h2>
+      <p>
+        Backdrop Kit, by winchxyz, has a free editor that runs in your browser
+        and exports a working theme.
+      </p>
+      <Button
+        size="lg"
+        class="px-3.5"
+        href="https://winchxyz.github.io/backdropkit/editor/"
+      >
+        Open the editor
+        <ExternalLink aria-hidden="true" />
+      </Button>
+    </section>
+  </div>
   <Section title="Questions" headingId="faq-title" body>
     <Button slot="actions" size="sm" href="/guides/change-claude-code-theme/">
       How to change your Claude Code theme

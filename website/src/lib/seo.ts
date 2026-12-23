@@ -291,9 +291,8 @@ export const socialPages: Record<
   },
   contribute: {
     eyebrow: "Contribute",
-    title: "Add a theme to Claude Themes",
-    subtitle:
-      "Open-source and MIT licensed. Port a permissively licensed palette.",
+    title: "Add your Claude Code theme",
+    subtitle: "It stays in your repository. We show it with your name.",
     tiles: sampler(themes).slice(6),
   },
   ...Object.fromEntries(

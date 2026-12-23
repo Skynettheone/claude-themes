@@ -223,6 +223,29 @@ for (const url of pages)
       /by\s*<a href="\/creators\/[^"/]+\/"[^>]*>[^<]+<\/a>/,
       "A card without its creator on " + url,
     );
+// The homepage leads with creators, credits every one, and shares the row fairly.
+const homepage = read("index.html");
+const cardCreators = [
+  ...homepage.matchAll(
+    /class="creator-card"[\s\S]*?by\s*<a href="\/creators\/([^"/]+)\/"/g,
+  ),
+].map((match) => match[1]);
+assert.equal(cardCreators.length, 8, "The homepage shows eight creator themes");
+for (const login of cardCreators)
+  assert.ok(
+    cardCreators.filter((other) => other === login).length <= 2,
+    `Too many homepage themes from ${login}`,
+  );
+for (const [pick] of homepage.matchAll(/<button[^>]*data-pick[^>]*>/g))
+  assert.match(pick, /data-by="[^"]+"/, "A scene without its creator");
+assert.ok(
+  homepage.indexOf('id="stage"') < homepage.indexOf('id="archive"'),
+  "Creators' themes come before the color library",
+);
+assert.match(
+  homepage,
+  new RegExp(`id="results"[^>]*>\\s*${catalog.length} themes`),
+);
 assert.match(
   read("_headers"),
   /^\/creator-media\/\*\r?\n\s+Content-Security-Policy: default-src 'none';[^\n]*sandbox/m,

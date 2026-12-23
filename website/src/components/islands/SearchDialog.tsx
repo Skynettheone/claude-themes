@@ -8,7 +8,9 @@ import {
   LayersIcon,
   LayoutGridIcon,
   SearchIcon,
+  SparklesIcon,
   SquareTerminalIcon,
+  UserIcon,
 } from "lucide-react";
 import type { ReactNode } from "react";
 import {
@@ -24,7 +26,11 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Kbd, KbdGroup } from "@/components/ui/kbd";
-import { loadCatalog } from "@/lib/clientCatalog";
+import {
+  loadCatalog,
+  loadCreators,
+  type CreatorIndex,
+} from "@/lib/clientCatalog";
 import { fold, themeChip, themePath, type Theme } from "@/lib/model";
 import { shortcutLabel } from "@/lib/shortcut";
 
@@ -38,7 +44,13 @@ let index: Promise<SearchIndex> | undefined;
 const pages: { label: string; href: string; icon: ReactNode; terms: string }[] =
   [
     {
-      label: "All themes",
+      label: "Themes by creators",
+      href: "/creators/",
+      icon: <SparklesIcon />,
+      terms: "creators community animated scenes backdrops gallery",
+    },
+    {
+      label: "Color library",
       href: "/#archive",
       icon: <LayoutGridIcon />,
       terms: "all themes library gallery browse",
@@ -62,10 +74,10 @@ const pages: { label: string; href: string; icon: ReactNode; terms: string }[] =
       terms: "install setup uninstall remove switch help",
     },
     {
-      label: "Contribute a theme",
+      label: "Add your theme",
       href: "/contribute/",
       icon: <GitPullRequestIcon />,
-      terms: "contribute add request new theme",
+      terms: "contribute add request new theme submit pull",
     },
   ];
 
@@ -146,6 +158,10 @@ export default function SearchDialog() {
   const [query, setQuery] = useState("");
   const [themes, setThemes] = useState<Theme[]>([]);
   const [hits, setHits] = useState<Theme[]>([]);
+  const [creatorIndex, setCreatorIndex] = useState<CreatorIndex>({
+    themes: [],
+    creators: [],
+  });
   const [failed, setFailed] = useState(false);
   const returnTo = useRef<HTMLElement | null>(null);
 
@@ -183,6 +199,8 @@ export default function SearchDialog() {
   useEffect(() => {
     if (!open || themes.length) return;
     loadCatalog().then(setThemes, () => setFailed(true));
+    // Creators' themes are a bonus here, so search still works without them.
+    loadCreators().then(setCreatorIndex, () => {});
   }, [open, themes.length]);
 
   useEffect(() => {
@@ -214,6 +232,21 @@ export default function SearchDialog() {
   const familyHits = term
     ? families.filter((f) => fold(f.name).includes(term)).slice(0, 4)
     : [];
+  const matches = (text: string) =>
+    term.split(/\s+/).every((word) => fold(text).includes(word));
+  const creatorThemeHits = term
+    ? creatorIndex.themes
+        .filter((t) => matches(`${t.name} ${t.by} ${t.terms}`))
+        .toSorted(
+          (a, b) =>
+            Number(fold(b.name).startsWith(term)) -
+            Number(fold(a.name).startsWith(term)),
+        )
+        .slice(0, 6)
+    : [];
+  const creatorHits = term
+    ? creatorIndex.creators.filter((c) => matches(c.name)).slice(0, 3)
+    : [];
   const pageHits = term
     ? pages.filter((p) => fold(p.label + " " + p.terms).includes(term))
     : pages;
@@ -223,13 +256,22 @@ export default function SearchDialog() {
     ? "theme:" + themeHits[0].slug
     : familyHits[0]
       ? "family:" + familyHits[0].id
-      : pageHits[0]
-        ? "page:" + pageHits[0].href
-        : "";
+      : creatorThemeHits[0]
+        ? "creator-theme:" + creatorThemeHits[0].path
+        : creatorHits[0]
+          ? "creator:" + creatorHits[0].path
+          : pageHits[0]
+            ? "page:" + pageHits[0].href
+            : "";
   const [selected, setSelected] = useState("");
   useEffect(() => setSelected(first), [first]);
   const nothing =
-    term && !themeHits.length && !familyHits.length && !pageHits.length;
+    term &&
+    !themeHits.length &&
+    !familyHits.length &&
+    !creatorThemeHits.length &&
+    !creatorHits.length &&
+    !pageHits.length;
 
   return (
     <Dialog
@@ -246,8 +288,8 @@ export default function SearchDialog() {
       >
         <DialogTitle className="sr-only">Search themes</DialogTitle>
         <DialogDescription className="sr-only">
-          Find a theme, family or page. Use the arrow keys to choose and Enter
-          to open.
+          Find a theme, creator, family or page. Use the arrow keys to choose
+          and Enter to open.
         </DialogDescription>
         <Command
           shouldFilter={false}
@@ -261,7 +303,7 @@ export default function SearchDialog() {
             <CommandPrimitive.Input
               value={query}
               onValueChange={setQuery}
-              placeholder="Search themes, families and pages…"
+              placeholder="Search themes, creators and pages…"
               className="h-12 w-full min-w-0 bg-transparent text-sm outline-hidden placeholder:text-muted-foreground"
             />
             <button
@@ -286,7 +328,9 @@ export default function SearchDialog() {
               </p>
             )}
             {themeHits.length > 0 && (
-              <CommandGroup heading={term ? "Themes" : "Recommended themes"}>
+              <CommandGroup
+                heading={term ? "Color library" : "Recommended themes"}
+              >
                 {themeHits.map((t) => (
                   <Row
                     key={t.slug}
@@ -309,6 +353,34 @@ export default function SearchDialog() {
                     icon={<LayersIcon />}
                     label={f.name}
                     meta={f.count + (f.count === 1 ? " theme" : " themes")}
+                  />
+                ))}
+              </CommandGroup>
+            )}
+            {creatorThemeHits.length > 0 && (
+              <CommandGroup heading="Themes by creators">
+                {creatorThemeHits.map((t) => (
+                  <Row
+                    key={t.path}
+                    value={"creator-theme:" + t.path}
+                    href={t.path}
+                    icon={<SparklesIcon />}
+                    label={t.name}
+                    meta={"by " + t.by}
+                  />
+                ))}
+              </CommandGroup>
+            )}
+            {creatorHits.length > 0 && (
+              <CommandGroup heading="Creators">
+                {creatorHits.map((c) => (
+                  <Row
+                    key={c.path}
+                    value={"creator:" + c.path}
+                    href={c.path}
+                    icon={<UserIcon />}
+                    label={c.name}
+                    meta={c.count + (c.count === 1 ? " theme" : " themes")}
                   />
                 ))}
               </CommandGroup>

@@ -13,7 +13,7 @@
     "verify": "node scripts/verify.mjs",
     "check:live": "node scripts/check-live.mjs",
     "deploy": "npx wrangler deploy && npm run deploy:monitor",
-    "deploy:monitor":"node scripts/build-monitor.mjs && npx wrangler deploy --config monitor/wrangler.jsonc",
+    "deploy:monitor": "node scripts/build-monitor.mjs && npx wrangler deploy --config monitor/wrangler.jsonc",
     "test": "node --test \"scripts/creators/*.test.mjs\"",
     "check:creators": "node scripts/creators/check.mjs",
     "format": "prettier --write ."
@@ -28,7 +28,6 @@
     "class-variance-authority": "^0.7.1",
     "cmdk": "^1.1.1",
     "cn": "^0.5.2",
-    "embla-carousel": "^8.6.0",
     "lucide-react": "^1.76.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

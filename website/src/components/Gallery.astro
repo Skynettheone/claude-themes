@@ -15,8 +15,10 @@ interface Props {
   family?: string;
   /** Shown as the section heading when the page has no title of its own. */
   heading?: string;
+  /** A sentence under the heading. */
+  intro?: string;
 }
-const { page = 1, family, heading } = Astro.props;
+const { page = 1, family, heading, intro } = Astro.props;
 const group = families.find((f) => f.id === family);
 const items = group?.themes ?? themes;
 const total = Math.ceil(items.length / pageSize);
@@ -38,6 +40,7 @@ const pagerLink = buttonClass({ variant: "outline", size: "sm" });
     <PlatformToggle client:load />
     <LayoutToggle client:load />
   </Fragment>
+  {intro && <p class="gallery-intro">{intro}</p>}
   <GalleryFilters
     client:load
     placeholder={

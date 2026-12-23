@@ -8,6 +8,7 @@ import {
   strayFiles,
 } from "../../scripts/creators/listings.mjs";
 import type { ListingData } from "../../scripts/creators/rules.mjs";
+import { rowPicks, stagePicks } from "@/data/creator-picks";
 import { root } from "@/lib/catalog";
 import { repo } from "@/lib/model";
 import { fit, pageTitle } from "@/lib/seo";
@@ -35,23 +36,27 @@ const all: Listing[] = listFolders(root).map((folder: string) => {
   };
 });
 
-/** One theme from each creator in turn, so no one fills the first rows. Pictures come first. */
+const picks = [...stagePicks.map(([id]) => id), ...rowPicks];
+const pickOf = (l: Listing) => {
+  const place = picks.indexOf(l.login + "/" + l.slug);
+  return place < 0 ? picks.length : place;
+};
+/** One theme from each creator in turn, so no one fills the first rows. Picks lead. */
 function dealt(list: Listing[]) {
-  const seen = new Map<string, number>();
-  const turn = new Map<Listing, number>();
-  for (const l of list.toSorted(
-    (a, b) => Number(b.hasStill) - Number(a.hasStill),
-  )) {
-    const n = seen.get(l.login) ?? 0;
-    turn.set(l, n);
-    seen.set(l.login, n + 1);
-  }
-  return list.toSorted(
-    (a, b) =>
-      Number(b.hasStill) - Number(a.hasStill) ||
-      turn.get(a)! - turn.get(b)! ||
-      a.login.localeCompare(b.login, "en"),
-  );
+  const best = (own: Listing[]) => Math.min(...own.map(pickOf));
+  const own = [...Map.groupBy(list, (l) => l.login).values()]
+    .map((theirs) =>
+      theirs.toSorted(
+        (a, b) =>
+          Number(b.hasStill) - Number(a.hasStill) || pickOf(a) - pickOf(b),
+      ),
+    )
+    .sort((a, b) => best(a) - best(b));
+  const order: Listing[] = [];
+  for (let turn = 0; order.length < list.length; turn++)
+    order.push(...own.flatMap((theirs) => theirs[turn] ?? []));
+  // Themes without a picture go last.
+  return order.sort((a, b) => Number(b.hasStill) - Number(a.hasStill));
 }
 export const listings = dealt(all);
 export const find = (id: string) => {
