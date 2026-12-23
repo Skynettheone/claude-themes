@@ -11,6 +11,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "verify": "node scripts/verify.mjs",
+    "test:browsers": "node scripts/browser.mjs",
     "check:live": "node scripts/check-live.mjs",
     "deploy": "npx wrangler deploy && npm run deploy:monitor",
     "deploy:monitor": "node scripts/build-monitor.mjs && npx wrangler deploy --config monitor/wrangler.jsonc",
