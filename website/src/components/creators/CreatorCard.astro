@@ -7,6 +7,7 @@ import {
   listingPath,
   motionPath,
   smallStillPath,
+  tinyStillPath,
   type Listing,
 } from "@/lib/creators";
 import "@/styles/creators.css";
@@ -33,7 +34,8 @@ const by = listing.creator.name;
     {listing.hasStill ? (
       <img
         src={smallStillPath(listing)}
-        data-still={motion && smallStillPath(listing)}
+        srcset={`${tinyStillPath(listing)} 480w, ${smallStillPath(listing)} 640w`}
+        sizes="(max-width: 620px) 160px, (max-width: 860px) 46vw, 400px"
         data-moving={motion}
         width="640"
         height="400"

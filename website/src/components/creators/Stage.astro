@@ -6,7 +6,7 @@ import {
   creatorPath,
   listingPath,
   motionPath,
-  smallStillPath,
+  tinyStillPath,
   stage,
   stillPath,
 } from "@/lib/creators";
@@ -67,9 +67,9 @@ const label = ({ listing }: (typeof scenes)[number]) =>
           data-focus={item.focus}
         >
           <img
-            src={smallStillPath(item.listing)}
-            width="640"
-            height="400"
+            src={tinyStillPath(item.listing)}
+            width="480"
+            height="300"
             alt=""
           />
         </button>

@@ -119,6 +119,8 @@ const media = ({ login, slug }: Listing, end: string) =>
 export const stillPath = (l: Listing) => media(l, ".webp");
 /** A lighter still for cards and small screens. */
 export const smallStillPath = (l: Listing) => media(l, ".small.webp");
+/** The lightest still, for phones and thumbnails. */
+export const tinyStillPath = (l: Listing) => media(l, ".tiny.webp");
 export const motionPath = (l: Listing) =>
   l.hasMotion ? media(l, ".svg") : undefined;
 /** Whether our sample chat should be the light one, so it stays readable over the picture. */

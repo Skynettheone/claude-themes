@@ -5,11 +5,18 @@ const partsOf = (card: Element) => ({
   image: card.querySelector<HTMLImageElement>("img[data-moving]"),
   button: card.querySelector<HTMLButtonElement>(".play"),
 });
+const stills = new WeakMap<HTMLImageElement, [string, string]>();
 function set(card: Element, moving: boolean) {
   const { image, button } = partsOf(card);
   if (!image || !button) return;
-  const source = moving ? image.dataset.moving! : image.dataset.still!;
-  if (image.getAttribute("src") !== source) image.src = source;
+  // The stills come from srcset, which wins over src while it is there.
+  if (moving && image.srcset) {
+    stills.set(image, [image.src, image.srcset]);
+    image.removeAttribute("srcset");
+    image.src = image.dataset.moving!;
+  } else if (!moving && !image.srcset) {
+    [image.src, image.srcset] = stills.get(image)!;
+  }
   card.toggleAttribute("data-playing", moving);
 }
 /** Started with its button, so it keeps moving until the button stops it. */
