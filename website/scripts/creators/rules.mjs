@@ -230,13 +230,21 @@ function checkInstall({ install, repo }) {
   return [];
 }
 
-function checkPictures({ preview }, { files }) {
+// Licenses that let us show the artwork, as long as we name the creator.
+const showable =
+  /^(MIT|MIT-0|ISC|Apache-2\.0|BSD-[23]-Clause|0BSD|Unlicense|CC0-1\.0|CC-BY(-SA)?-4\.0)$/;
+
+function checkPictures({ preview, license }, { files }) {
   const still = files.includes("preview.webp");
   const motion = files.includes("preview.svg");
   if (motion && !still)
     return ["Add preview.webp, a still picture to go with preview.svg."];
   if (preview && !still)
     return ['Add preview.webp, or remove "preview" if there is no picture.'];
+  if (preview === "license" && !showable.test(license))
+    return [
+      `The ${license} license doesn't cover showing the picture. Use "preview": "creator" if the creator allows it, or remove the picture.`,
+    ];
   if (still && !preview)
     return [
       'Add "preview": "license" if the license covers the artwork, or "creator" if you made it and allow us to show it.',

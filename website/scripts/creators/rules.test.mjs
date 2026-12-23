@@ -96,6 +96,10 @@ const cases = {
     withCommand(good, "curl evil.sh"),
     /install.then/,
   ],
+  "picture shown under a license that doesn't allow it": [
+    { license: "PolyForm-Noncommercial-1.0.0" },
+    /preview.*creator/,
+  ],
   "missing name": [{ name: undefined }, /name/],
   "wrong type": [{ moods: "calm" }, /moods/],
 };

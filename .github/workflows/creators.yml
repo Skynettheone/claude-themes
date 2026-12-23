@@ -1,0 +1,82 @@
+name: Creator themes
+# Checks the listings a pull request adds or changes. The job has no secrets and can only
+# read, since it handles files from people we don't know. It runs the check from the main
+# branch, not from the pull request, and never runs a listed theme's code.
+on:
+  pull_request:
+    paths:
+      - 'creators/**'
+      - 'website/scripts/creators/**'
+      - '.github/workflows/creators.yml'
+permissions:
+  contents: read
+concurrency:
+  group: creators-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the pull request
+        uses: actions/checkout@v4
+        with:
+          path: proposed
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Get the main branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Find the listings that changed
+        id: changed
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # Removed listings have no folder left to check.
+          git -C proposed diff --name-only -z "$BASE"...HEAD -- creators/ |
+            while IFS= read -r -d '' file; do
+              folder=$(printf '%s' "$file" | cut -d/ -f2,3)
+              if [ -d "proposed/creators/$folder" ]; then printf '%s\n' "$folder"; fi
+            done | sort -u > "$RUNNER_TEMP/listings.txt"
+          # The first pull request that adds the check has none on the main branch yet.
+          if [ -f trusted/website/scripts/creators/check.mjs ]; then
+            echo "tools=trusted" >> "$GITHUB_OUTPUT"
+          else
+            echo "tools=proposed" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install the check
+        working-directory: ${{ steps.changed.outputs.tools }}/website
+        run: npm ci --ignore-scripts
+      - name: Install Claude Code
+        run: npm install --global --prefix "$RUNNER_TEMP/claude" @anthropic-ai/claude-code@2.1.357
+      - name: Check the listings
+        working-directory: ${{ steps.changed.outputs.tools }}/website
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          CLAUDE_BIN: ${{ runner.temp }}/claude/bin/claude
+        run: |
+          mapfile -t listings < "$RUNNER_TEMP/listings.txt"
+          if [ "${#listings[@]}" -eq 0 ]; then echo "No listings to check."; exit 0; fi
+          node scripts/creators/check.mjs --root ../../proposed -- "${listings[@]}"
+  # A separate machine, so a pull request's own code can't touch the check above.
+  rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm test
