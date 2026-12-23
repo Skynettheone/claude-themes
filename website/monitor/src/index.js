@@ -1,8 +1,10 @@
 // Checks the live site on a schedule and emails when a page runs a script the build
 // didn't produce. known-scripts.json is written by scripts/build-monitor.mjs.
 import { EmailMessage } from "cloudflare:email";
+import creators from "../known-creators.json";
 import known from "../known-scripts.json";
 import { pageScripts } from "../../scripts/page-scripts.mjs";
+import { checkCreators } from "./creators.js";
 
 const knownHashes = new Set(known.hashes);
 // Cloudflare adds its analytics beacon to every page at the edge.
@@ -173,23 +175,35 @@ export async function checkWatchedSites(env) {
   return (await Promise.all(checks)).flat();
 }
 
-async function alert(env, problems) {
-  const host = new URL(known.origin).host;
+const host = new URL(known.origin).host;
+const securityAlert = {
+  subject: `Security alert for ${host}`,
+  intro: `The monitor for ${known.origin} found something unexpected:`,
+  advice: "Check Workers Routes and the audit log in the Cloudflare dashboard.",
+};
+const creatorsAlert = {
+  subject: `Creators' themes to look at on ${host}`,
+  intro: "These listed repositories changed since they were checked:",
+  advice:
+    'Listings are in creators/ in the repository. For the full report, run the workflow "Creator themes report" from the Actions tab.',
+};
+
+async function alert(env, problems, { subject, intro, advice }) {
   const message = [
     `From: Site monitor <${env.ALERT_FROM}>`,
     `To: ${env.ALERT_TO}`,
-    `Subject: Security alert for ${host}`,
+    `Subject: ${subject}`,
     `Message-ID: <${crypto.randomUUID()}@${env.ALERT_FROM.split("@")[1]}>`,
     `Date: ${new Date().toUTCString()}`,
     "MIME-Version: 1.0",
     "Content-Type: text/plain; charset=utf-8",
     "",
-    `The monitor for ${known.origin} found something unexpected:`,
+    intro,
     "",
     ...problems.slice(0, 20).map((problem) => "- " + problem),
     problems.length > 20 ? `...and ${problems.length - 20} more.` : "",
     "",
-    "Check Workers Routes and the audit log in the Cloudflare dashboard.",
+    advice,
   ].join("\r\n");
   await env.ALERT_EMAIL.send(
     new EmailMessage(env.ALERT_FROM, env.ALERT_TO, message),
@@ -197,7 +211,21 @@ async function alert(env, problems) {
 }
 
 export default {
-  async scheduled(_controller, env) {
+  async scheduled(controller, env) {
+    // One run a day is for the creators' repositories instead, so that each run stays within
+    // the free plan's number of requests.
+    const time = new Date(controller.scheduledTime);
+    if (time.getUTCHours() === 6 && time.getUTCMinutes() === 10) {
+      const problems = await checkCreators(creators, time, (url, init) =>
+        fetchSteady(url, { ...init, headers: { "user-agent": userAgent } }),
+      );
+      console.log(
+        `Checked creators' repositories: ${problems.length} problem(s).`,
+        ...problems,
+      );
+      if (problems.length) await alert(env, problems, creatorsAlert);
+      return;
+    }
     const [site, account, watched] = await Promise.all([
       checkSite(),
       checkAccount(env),
@@ -208,7 +236,7 @@ export default {
       `Checked ${site.paths.length} pages, the account and the watched sites: ${problems.length} problem(s).`,
       ...problems,
     );
-    if (problems.length) await alert(env, problems);
+    if (problems.length) await alert(env, problems, securityAlert);
   },
   fetch() {
     return new Response("Not found", { status: 404 });

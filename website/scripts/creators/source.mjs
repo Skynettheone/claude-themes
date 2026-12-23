@@ -114,3 +114,26 @@ export const licenseFiles = (names) =>
       (a, b) =>
         Number(/[-_]/.test(a)) - Number(/[-_]/.test(b)) || a.localeCompare(b),
     );
+
+/**
+ * How a marketplace installs a plugin, as text to compare. Its version and descriptions are
+ * left out, since they change with every update.
+ * @param {string | undefined} text The marketplace.json, if there is one.
+ * @param {string} plugin
+ */
+export function installEntry(text, plugin) {
+  if (text === undefined) return "none";
+  try {
+    const { plugins, metadata } = JSON.parse(text);
+    const entries = plugins
+      .filter((entry) => entry.name === plugin)
+      .map((entry) =>
+        Object.entries(entry).filter(
+          ([key]) => key === "source" || !described.has(key),
+        ),
+      );
+    return JSON.stringify([entries, metadata?.pluginRoot]);
+  } catch {
+    return "broken";
+  }
+}

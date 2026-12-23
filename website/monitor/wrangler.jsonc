@@ -1,6 +1,7 @@
 // A scheduled Worker that watches the live site and the Cloudflare account, and emails an
 // alert. It checks pages for scripts the build didn't produce, and the account for Workers
-// or Worker routes that aren't listed below. It has no routes of its own.
+// or Worker routes that aren't listed below. Once a day it also looks at some of the
+// creators' repositories, each once a week. It has no routes of its own.
 // It compares pages against the build it was deployed with, so it is deployed with every
 // site deploy: Cloudflare's build does it through scripts/deploy-monitor.mjs. By hand, after
 // `npm run build`, `npm run deploy` deploys the site and then this Worker, and
