@@ -1,0 +1,68 @@
+{
+  "success": true,
+  "contents": [
+    {
+      "type": "hooks",
+      "wasm": [],
+      "modules": [
+        {
+          "module": "./register.tsx",
+          "uses": {
+            "events": ["session.start", "ui.render"],
+            "calls": ["theme.set", "ui.resolve", "ui.status", "ui.toast"],
+            "env": {
+              "reads": [],
+              "writes": []
+            },
+            "state": {
+              "reads": [],
+              "writes": []
+            },
+            "hosts": {
+              "named": [],
+              "unread": []
+            },
+            "registers": {
+              "command": [],
+              "tool": [],
+              "agent": [],
+              "unread": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "provides": {
+    "modules": [
+      {
+        "path": "hooks/register.tsx"
+      }
+    ],
+    "hooks": [],
+    "mcpServers": [],
+    "lspServers": [],
+    "monitors": [],
+    "skills": [],
+    "commands": [],
+    "agents": [],
+    "outputStyles": [],
+    "themes": [],
+    "workflows": [],
+    "bin": []
+  },
+  "hosts": {
+    "named": [],
+    "unread": []
+  },
+  "runs": {
+    "mcpServerEnv": [],
+    "mcpHeadersHelpers": [],
+    "mcpBundlesNotListed": [],
+    "lspServerEnv": [],
+    "skillHooks": [],
+    "inlineShell": [],
+    "subagentStatusLine": [],
+    "optionDefaults": []
+  }
+}

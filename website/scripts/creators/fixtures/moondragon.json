@@ -1,0 +1,177 @@
+{
+  "success": true,
+  "contents": [
+    {
+      "type": "hooks",
+      "wasm": [],
+      "modules": [
+        {
+          "module": "./register.tsx",
+          "uses": {
+            "events": [
+              "session.start",
+              "command.run",
+              "session.measure",
+              "session.state",
+              "session.compact",
+              "turn.complete",
+              "tool.call",
+              "session.end",
+              "ui.render"
+            ],
+            "calls": [
+              "agent.list",
+              "clock.after",
+              "clock.every",
+              "clock.now",
+              "command.register",
+              "env.get",
+              "fs.list",
+              "fs.read",
+              "process.run",
+              "session.id",
+              "session.model",
+              "session.repo",
+              "session.surfaces",
+              "session.usage",
+              "state.get",
+              "state.set",
+              "store.get",
+              "store.set",
+              "theme.clear",
+              "theme.set",
+              "ui.close",
+              "ui.log",
+              "ui.open",
+              "ui.resolve",
+              "ui.status"
+            ],
+            "env": {
+              "reads": ["HOME", "USERPROFILE"],
+              "writes": []
+            },
+            "state": {
+              "reads": [
+                {
+                  "plugin": "moondragon",
+                  "key": "agents"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "git"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "live"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "prefs"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "sessions"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "usage"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "view"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "work"
+                }
+              ],
+              "writes": [
+                {
+                  "plugin": "moondragon",
+                  "key": "agents"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "git"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "live"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "prefs"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "sessions"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "usage"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "view"
+                },
+                {
+                  "plugin": "moondragon",
+                  "key": "work"
+                }
+              ]
+            },
+            "hosts": {
+              "named": [],
+              "unread": []
+            },
+            "registers": {
+              "command": ["moondragon"],
+              "tool": [],
+              "agent": [],
+              "unread": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "provides": {
+    "modules": [
+      {
+        "path": "hooks/register.tsx"
+      }
+    ],
+    "hooks": [],
+    "mcpServers": [],
+    "lspServers": [],
+    "monitors": [],
+    "skills": [],
+    "commands": [],
+    "agents": [],
+    "outputStyles": [],
+    "themes": [],
+    "workflows": [],
+    "bin": []
+  },
+  "hosts": {
+    "named": [],
+    "unread": [
+      {
+        "kind": "modules",
+        "name": "hooks/register.tsx",
+        "reason": "process"
+      }
+    ]
+  },
+  "runs": {
+    "mcpServerEnv": [],
+    "mcpHeadersHelpers": [],
+    "mcpBundlesNotListed": [],
+    "lspServerEnv": [],
+    "skillHooks": [],
+    "inlineShell": [],
+    "subagentStatusLine": [],
+    "optionDefaults": [],
+    "entries": []
+  }
+}

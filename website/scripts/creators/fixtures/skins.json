@@ -1,0 +1,333 @@
+{
+  "success": true,
+  "contents": [
+    {
+      "type": "hooks",
+      "wasm": [],
+      "modules": [
+        {
+          "module": "./register.tsx",
+          "uses": {
+            "events": [
+              "engine.create",
+              "skins.markdown",
+              "session.start",
+              "classic.SessionStart",
+              "ui.invalidate",
+              "turn.start",
+              "config.set",
+              "session.append",
+              "session.measure",
+              "turn.complete",
+              "tool.call",
+              "command.run",
+              "ui.render",
+              "prompt.compose"
+            ],
+            "calls": [
+              "clock.after",
+              "clock.every",
+              "clock.now",
+              "clock.sleep",
+              "command.register",
+              "command.run",
+              "config.list",
+              "env.get",
+              "fs.read",
+              "http.fetch",
+              "process.run",
+              "session.cwd",
+              "session.id",
+              "session.usage",
+              "skinCode.draws",
+              "state.get",
+              "state.set",
+              "store.get",
+              "store.set",
+              "tool.register",
+              "ui.copy",
+              "ui.log",
+              "ui.open",
+              "ui.resolve",
+              "ui.toast"
+            ],
+            "env": {
+              "reads": [
+                "CI",
+                "COLORFGBG",
+                "FORCE_HYPERLINK",
+                "KONSOLE_VERSION",
+                "SKINS_THEME",
+                "TERM",
+                "TERM_PROGRAM",
+                "TERM_PROGRAM_VERSION",
+                "TMUX",
+                "VTE_VERSION",
+                "WT_SESSION"
+              ],
+              "writes": []
+            },
+            "state": {
+              "reads": [
+                {
+                  "plugin": "skins",
+                  "key": "command"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "compacting"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "countdowns"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "custom"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "disclosure"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "duration"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "editing"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "folds"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "frame"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "images"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "isLight"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "lastReply"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "pinned"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "prefs"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "quiet"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "settle"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "showAll"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "startedAt"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "storedAt"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "timeFormat"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "touched"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "turns"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "usage"
+                }
+              ],
+              "writes": [
+                {
+                  "plugin": "skins",
+                  "key": "command"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "compacting"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "countdowns"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "custom"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "disclosure"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "duration"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "editing"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "folds"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "frame"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "images"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "isLight"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "lastReply"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "pinned"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "prefs"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "quiet"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "settle"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "showAll"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "startedAt"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "storedAt"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "timeFormat"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "touched"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "turns"
+                },
+                {
+                  "plugin": "skins",
+                  "key": "usage"
+                }
+              ]
+            },
+            "hosts": {
+              "named": [],
+              "unread": ["http.fetch"]
+            },
+            "registers": {
+              "command": ["skin"],
+              "tool": [],
+              "agent": [],
+              "unread": ["command.register", "tool.register"]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "provides": {
+    "modules": [
+      {
+        "path": "hooks/register.tsx"
+      }
+    ],
+    "hooks": [],
+    "mcpServers": [],
+    "lspServers": [],
+    "monitors": [],
+    "skills": ["skins:skin-designer"],
+    "commands": [],
+    "agents": [],
+    "outputStyles": [],
+    "themes": [],
+    "workflows": [],
+    "bin": []
+  },
+  "hosts": {
+    "named": [
+      {
+        "host": "raw.githubusercontent.com",
+        "sources": [
+          {
+            "type": "declared"
+          }
+        ]
+      }
+    ],
+    "unread": [
+      {
+        "kind": "modules",
+        "name": "hooks/register.tsx",
+        "reason": "process"
+      },
+      {
+        "kind": "skills",
+        "name": "skins:skin-designer",
+        "reason": "process"
+      },
+      {
+        "kind": "modules",
+        "name": "hooks/register.tsx",
+        "reason": "url"
+      }
+    ]
+  },
+  "runs": {
+    "mcpServerEnv": [],
+    "mcpHeadersHelpers": [],
+    "mcpBundlesNotListed": [],
+    "lspServerEnv": [],
+    "skillHooks": [],
+    "inlineShell": [],
+    "subagentStatusLine": [],
+    "optionDefaults": [],
+    "entries": []
+  }
+}
