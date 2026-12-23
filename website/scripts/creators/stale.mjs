@@ -6,7 +6,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { listFolders } from "./listings.mjs";
 import { parseCommand } from "./rules.mjs";
-import { licenseOf } from "./source.mjs";
+import { installEntry, licenseOf } from "./source.mjs";
 
 /**
  * @typedef {object} Repo What GitHub says about a listing's repository now.
@@ -115,16 +115,7 @@ export async function look({ repo, path, commit, install }) {
     const file = await once(
       `${repo}/contents/.claude-plugin/marketplace.json?ref=${encodeURIComponent(at)}`,
     );
-    if (!file) return "none";
-    try {
-      const { plugins, metadata } = JSON.parse(textOf(file));
-      return JSON.stringify([
-        plugins.filter((p) => p.name === plugin),
-        metadata?.pluginRoot,
-      ]);
-    } catch {
-      return "broken";
-    }
+    return installEntry(file && textOf(file), plugin);
   };
   const version = async (at) => {
     const query = new URLSearchParams({ sha: at, per_page: "1" });

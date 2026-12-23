@@ -1,15 +1,15 @@
-name: Creator themes weekly check
+name: Creator themes report
 # Compares each listing with its repository and keeps one issue here up to date with what
 # changed. It never writes to the creators' repositories or runs their code.
+# The site monitor watches for serious changes every week and sends an email. Run this one
+# from the Actions tab for the full report, with ordinary updates and archived repositories.
 on:
-  schedule:
-    - cron: '23 5 * * 1'
   workflow_dispatch:
 permissions:
   contents: read
   issues: write
 concurrency:
-  group: creators-weekly
+  group: creators-report
 jobs:
   compare:
     runs-on: ubuntu-latest
