@@ -44,8 +44,8 @@ const questions: Question[] = [
 <Layout
   collection
   section="themes"
-  title={pageTitle(`${themes.length} Claude desktop themes`)}
-  description={`Recolor the Claude desktop app with ${themes.length} open-source themes, from Catppuccin and Rosé Pine to GitHub and Nord. Install one with a single command.`}
+  title={pageTitle("Claude desktop app themes: change its colors")}
+  description={`Change the Claude desktop app's theme: run one command and start a new session. ${themes.length} free color themes, from Catppuccin and Dracula to GitHub and Nord.`}
   image="/social/pages/desktop-themes.png"
   imageAlt={`${themes.length} themes for the Claude desktop app`}
   items={picks.map((t) => ({ name: t.name, path: themePath(t.slug) }))}
@@ -53,7 +53,7 @@ const questions: Question[] = [
   trail={[{ name: "Desktop themes", path: "/desktop-themes/" }]}
 >
   <PageHeader
-    title="Claude desktop themes"
+    title="Claude desktop app themes"
     lead={`Recolor the Claude desktop app with any of ${themes.length} themes. Each one is a Claude Code plugin: install it with one command, then start a new session.`}
   />
   <Guide
@@ -87,8 +87,8 @@ const questions: Question[] = [
         <p>
           Want an animated scene behind the chat instead? Anthropic's{" "}
           <a href="/guides/theme-examples-plugin/">theme-examples plugin</a> has
-          twenty. A session uses one theme at a time, so pick a backdrop or a
-          color theme.
+          twenty, and creators have made <a href="/creators/">many more</a>. A
+          session uses one theme at a time, so pick a backdrop or a color theme.
         </p>
       </div>
     </Section>

@@ -10,6 +10,7 @@ import {
 } from "../../scripts/creators/listings.mjs";
 import type { ListingData } from "../../scripts/creators/rules.mjs";
 import { rowPicks, stagePicks } from "@/data/creator-picks";
+import { moodPages } from "@/data/moods";
 import { root } from "@/lib/catalog";
 import { repo } from "@/lib/model";
 import { fit, pageTitle } from "@/lib/seo";
@@ -111,6 +112,13 @@ export const creators: Creator[] = [
 export const creatorOf = (listing: Listing) =>
   creators.find((c) => c.login === listing.login)!;
 
+/** Moods with enough themes for a page of their own. */
+export const inMood = (mood: string) =>
+  listings.filter((l) => l.moods.includes(mood));
+export const moodsShown = Object.keys(moodPages).filter(
+  (mood) => inMood(mood).length >= 4,
+);
+export const moodPath = (mood: string) => `/animated-themes/${mood}/`;
 export const creatorPath = (login: string) => `/creators/${login}/`;
 export const listingPath = ({ login, slug }: Listing) =>
   `/creators/${login}/${slug}/`;

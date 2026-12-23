@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
 import { families, themes } from "@/lib/catalog";
-import { listingPath, listings } from "@/lib/creators";
+import { moodPages } from "@/data/moods";
+import { listingPath, listings, moodPath, moodsShown } from "@/lib/creators";
 import { repo } from "@/lib/model";
 import { docs, familyHeading, palettes } from "@/lib/seo";
 
@@ -10,7 +11,7 @@ export const GET: APIRoute = ({ site }) => {
   const lines = [
     "# Claude Themes",
     "",
-    `> A community-maintained library of ${themes.length} Claude Code themes in ${families.length} families. Each theme page lists its supported platforms, previews, colors, install command, and plugin source.`,
+    `> A free, community-maintained library of ${themes.length} color themes for Claude Code in ${families.length} families, plus ${listings.length} mostly animated themes by other creators, shown with credit and installed from them. Not affiliated with Anthropic. Each theme page lists its supported platforms, previews, colors, install command, and plugin source.`,
     "",
     "## Library",
     "",
@@ -31,6 +32,14 @@ export const GET: APIRoute = ({ site }) => {
       "/guides/change-claude-code-theme/",
     ),
     link(
+      "Best Claude Code themes: picks for dark, light, readability and animation",
+      "/guides/best-claude-code-themes/",
+    ),
+    link(
+      "Animated Claude Code themes: how they work and how to install one",
+      "/guides/animated-claude-code-themes/",
+    ),
+    link(
       "Anthropic's theme-examples plugin: 20 animated desktop backdrops",
       "/guides/theme-examples-plugin/",
     ),
@@ -45,6 +54,9 @@ export const GET: APIRoute = ({ site }) => {
     "",
     "These themes are made, hosted and maintained by the people named, not by Claude Themes.",
     "",
+    ...moodsShown.map((mood) =>
+      link(`${moodPages[mood].title} themes`, moodPath(mood)),
+    ),
     ...listings.map((l) =>
       link(`${l.name} by ${l.creator.name}`, listingPath(l)),
     ),

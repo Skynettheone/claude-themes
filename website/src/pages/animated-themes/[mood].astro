@@ -1,0 +1,76 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import Layout from "@/layouts/Layout.astro";
+import CreatorCard from "@/components/creators/CreatorCard.astro";
+import Button from "@/components/site/Button.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import Section from "@/components/site/Section.astro";
+import { moodPages } from "@/data/moods";
+import {
+  creatorPath,
+  inMood,
+  listingPath,
+  moodPath,
+  moodsShown,
+} from "@/lib/creators";
+import { fit, pageTitle } from "@/lib/seo";
+import "@/styles/creators.css";
+// One page for each mood, so a kind of scene can be found and linked to. /creators/ has the
+// filters.
+export const getStaticPaths = (() =>
+  moodsShown.map((mood) => ({
+    params: { mood },
+    props: { mood, listings: inMood(mood) },
+  }))) satisfies GetStaticPaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { mood, listings } = Astro.props;
+const { title, plural, intro } = moodPages[mood];
+const heading = `${title} themes for Claude Code`;
+const makers = new Set(listings.map((l) => l.login)).size;
+---
+
+<Layout
+  collection
+  section="creators"
+  title={pageTitle(heading)}
+  description={fit([
+    `${listings.length} ${plural} themes for Claude Code by ${makers} creators.`,
+    `Includes ${new Intl.ListFormat("en").format(listings.slice(0, 3).map((l) => l.name))}.`,
+    "See how each looks and where to get it.",
+  ])}
+  image="/social/pages/creators.png"
+  imageAlt="Claude Code themes made by creators"
+  items={listings.map((l) => ({ name: l.name, path: listingPath(l) }))}
+  trail={[
+    { name: "Creators", path: "/creators/" },
+    { name: title, path: moodPath(mood) },
+  ]}
+>
+  <PageHeader title={heading} lead={intro} />
+  <section class="band" aria-label="Themes">
+    <div class="card-grid cols-3">
+      {listings.map((l, i) => (
+        <CreatorCard listing={l} eager={i < 3} />
+      ))}
+    </div>
+  </section>
+  <Section title="What each one shows" headingId="about" body>
+    <ul class="theme-notes">
+      {listings.map((l) => (
+        <li>
+          <a href={listingPath(l)}>{l.name}</a> by{" "}
+          <a href={creatorPath(l.login)}>{l.creator.name}</a>. {l.description}
+        </li>
+      ))}
+    </ul>
+  </Section>
+  <Section title="Other moods" headingId="moods" body>
+    <div class="page-actions">
+      {moodsShown
+        .filter((other) => other !== mood)
+        .map((other) => (
+          <Button href={moodPath(other)}>{moodPages[other].title}</Button>
+        ))}
+    </div>
+  </Section>
+</Layout>

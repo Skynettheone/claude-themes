@@ -1,0 +1,45 @@
+name: Tell search engines
+# After a launch, tells the search engines that use IndexNow which pages changed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'website/src/**'
+      - 'website/public/**'
+      - 'creators/**'
+      - 'themes/**'
+      - 'previews/**'
+permissions:
+  contents: read
+  checks: read
+concurrency:
+  group: index-now
+jobs:
+  tell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Wait for Cloudflare to launch this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for _ in $(seq 60); do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/check-runs" \
+              --jq '[.check_runs[] | select(.name == "Workers Builds: claude-themes")][0].conclusion // ""')
+            if [ "$result" = success ]; then exit 0; fi
+            if [ -n "$result" ]; then echo "The launch ended with: $result"; exit 1; fi
+            sleep 20
+          done
+          echo "The launch took too long."; exit 1
+      - name: Send the changed pages
+        working-directory: website
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: git diff --name-only "$BEFORE" "$GITHUB_SHA" | node scripts/index-now.mjs

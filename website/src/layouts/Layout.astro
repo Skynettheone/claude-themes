@@ -26,9 +26,13 @@ interface Props {
     creator?: { name: string; url: string };
     repository?: string;
     license?: string;
+    /** The creator's own picture, if we may show it. */
+    artwork?: string;
   };
   /** The themes a collection page lists, in order. */
   items?: { name: string; path: string }[];
+  /** The day a guide was last checked, as YYYY-MM-DD. */
+  updated?: string;
   /** Questions answered on the page, for FAQ structured data. */
   faq?: Question[];
   /** The main navigation item this page belongs to. */
@@ -46,6 +50,7 @@ const {
   items,
   faq,
   section,
+  updated,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const preview =
@@ -97,6 +102,7 @@ const graph = [
     inLanguage: "en",
     isPartOf: website,
     publisher,
+    ...(updated && { dateModified: updated }),
     primaryImageOfPage: {
       "@type": "ImageObject",
       url: imageUrl,
@@ -115,7 +121,17 @@ const graph = [
         keywords: subject.keywords.join(", "),
         codeRepository: subject.repository ?? repo,
         url: subject.source,
-        image: imageUrl,
+        image:
+          subject.artwork && subject.creator
+            ? {
+                "@type": "ImageObject",
+                contentUrl: new URL(subject.artwork, home).href,
+                creditText: subject.creator.name,
+                creator: { "@type": "Person", ...subject.creator },
+                ...(subject.license && { license: subject.license }),
+                acquireLicensePage: subject.source,
+              }
+            : imageUrl,
         runtimePlatform: "Claude Code",
         isAccessibleForFree: true,
         ...(subject.creator

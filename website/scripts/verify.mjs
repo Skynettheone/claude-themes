@@ -274,6 +274,9 @@ const expectedImages = catalog.flatMap((t) =>
       ".svg",
   ),
 );
+for (const folder of listFolders(".."))
+  if (readListing("..", folder).files.includes("preview.webp"))
+    expectedImages.push(`${productionOrigin}/creator-media/${folder}.webp`);
 assert.deepEqual(new Set(images), new Set(expectedImages));
 for (const sitemap of locations(read("sitemap-index.xml"))) {
   assert.equal(sitemap.origin, productionOrigin);

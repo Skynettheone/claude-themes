@@ -11,7 +11,7 @@ export const GET: APIRoute = ({ params, props }) =>
   pageCard({
     ...props.card,
     picture:
-      params.page === "creators" && stage.length
+      ["creators", "animated"].includes(params.page!) && stage.length
         ? readPicture(stage[0].listing, "preview.webp")
         : undefined,
   });

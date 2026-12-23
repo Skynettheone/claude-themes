@@ -273,6 +273,17 @@ export const socialPages: Record<
     preview: find("tokyo-night"),
     terminal: true,
   },
+  best: {
+    eyebrow: "Guide",
+    title: "Best Claude Code themes",
+    subtitle: "Our picks for dark mode, light mode, readability and animation",
+    preview: find("catppuccin-mocha"),
+  },
+  animated: {
+    eyebrow: "Guide",
+    title: "Animated Claude Code themes",
+    subtitle: "How to put a moving scene behind Claude Code in the desktop app",
+  },
   "theme-examples": {
     eyebrow: "Official Anthropic plugin",
     title: "The theme-examples plugin for Claude Code",

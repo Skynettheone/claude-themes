@@ -49,6 +49,7 @@ const lead =
     ? `${count} ${family.name} ${count === 1 ? "theme" : "themes"} for the Claude desktop app and the Claude Code terminal.`
     : `${family.name} themes for Claude Code, page ${page}.`;
 const description = fit([
+  ...(page > 1 ? [`Page ${page}.`] : []),
   `${count} ${family.name} ${count === 1 ? "theme" : "themes"} for Claude Code${
     count <= 6 ? ": " + names(family.themes) : ""
   }.`,

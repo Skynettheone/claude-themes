@@ -753,3 +753,50 @@
     overflow-wrap: anywhere;
   }
 }
+
+/* ---------- Lists and tables in guides ---------- */
+
+.theme-notes {
+  display: grid;
+  gap: 9px;
+  max-width: 78ch;
+  color: var(--muted-foreground);
+}
+.theme-notes a {
+  color: var(--foreground);
+}
+.pick-table {
+  overflow-x: auto;
+}
+.pick-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.pick-table :is(th, td) {
+  padding: 10px 14px 10px 0;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+.pick-table thead th {
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+.pick-table tbody th {
+  min-width: 128px;
+  font-weight: 600;
+}
+.pick-table td {
+  color: var(--muted-foreground);
+}
+.pick-table td:last-child {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.pick-table + p {
+  margin-top: 18px;
+}
+.pick-note {
+  padding-top: 18px;
+}
