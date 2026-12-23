@@ -54,6 +54,9 @@ themes from Open VSX. Each theme is a small
 There are dark, light, high-contrast and colorblind-friendly themes, and every theme is
 free under the MIT license.
 
+The website also shows **[animated themes by other creators](https://claude-themes.skynettheone.me/creators/)**,
+with their names and links. Those are installed from their creators, not from this repository.
+
 ## Contents
 
 - [Quick start](#quick-start)
@@ -4075,9 +4078,13 @@ session starts: it reads nothing, sends nothing and needs no account.
 
 ## Add a theme
 
-The library keeps growing from official theme packages and shared palettes. To ask for a theme, open an issue with its VS Code
-Marketplace or Open VSX link. [CONTRIBUTING.md](CONTRIBUTING.md) explains which themes can
-be added and how each one is made.
+**Made your own theme?** Add it to the [creators' gallery](https://claude-themes.skynettheone.me/creators/)
+with one small file and a pull request. It stays in your repository, and we show it with your
+name and send people to you. See [Add your theme](CONTRIBUTING.md#add-your-theme).
+
+**Want a VS Code palette in the color library?** [Send us its link](https://github.com/Skynettheone/claude-themes/issues/new?template=color-theme.yml).
+[CONTRIBUTING.md](CONTRIBUTING.md#request-a-color-theme) explains which palettes can be added
+and how each theme is made.
 
 ## License
 

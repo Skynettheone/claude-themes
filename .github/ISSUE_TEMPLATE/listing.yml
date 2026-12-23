@@ -1,0 +1,26 @@
+name: Correct or remove a listing
+description: A creator's theme is yours, has wrong details or should come down.
+title: "Listing: "
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Which listing?
+      description: The theme or creator, or a link to the page.
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What should we do?
+      options:
+        - Correct something
+        - Remove it
+        - Mark it as mine
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What to change. To remove your own work, you don't need to give a reason.
