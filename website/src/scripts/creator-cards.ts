@@ -12,8 +12,8 @@ function set(card: Element, moving: boolean) {
   if (image.getAttribute("src") !== source) image.src = source;
   card.toggleAttribute("data-playing", moving);
 }
-const isPinned = (card: Element) =>
-  partsOf(card).button?.getAttribute("aria-pressed") === "true";
+/** Started with its button, so it keeps moving until the button stops it. */
+const isPinned = (card: Element) => card.hasAttribute("data-pinned");
 
 for (const card of document.querySelectorAll("[data-card]")) {
   const { button } = partsOf(card);
@@ -36,7 +36,10 @@ for (const card of document.querySelectorAll("[data-card]")) {
   });
   button.addEventListener("click", () => {
     const pinned = !isPinned(card);
-    button.setAttribute("aria-pressed", String(pinned));
+    card.toggleAttribute("data-pinned", pinned);
+    button.querySelector("[data-verb]")!.textContent = pinned
+      ? "Pause"
+      : "Play";
     set(card, pinned);
   });
 }

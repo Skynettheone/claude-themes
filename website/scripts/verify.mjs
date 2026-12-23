@@ -203,7 +203,7 @@ for (const { login, slug, data, files } of listings) {
   );
   const media = `dist/creator-media/${login}/${slug}`;
   for (const [file, ends] of [
-    ["preview.webp", [".webp", "-small.webp"]],
+    ["preview.webp", [".webp", ".small.webp"]],
     ["preview.svg", [".svg"]],
   ])
     for (const end of ends)

@@ -65,12 +65,16 @@
 }
 .creator-caption .by {
   grid-column: 1 / -1;
+  margin-block: -4px;
   overflow: hidden;
+  padding-block: 4px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+/* Padding makes the name easier to tap without moving anything. */
 .creator-caption .by a {
   position: relative;
+  padding-block: 5px;
   z-index: 1;
 }
 .type-card {
@@ -120,8 +124,33 @@
   fill: currentColor;
   filter: drop-shadow(0 0 2px rgb(0 0 0 / 0.5));
 }
-.creator-card[data-playing] .play:not(:focus-visible) {
+/* Out of the way while the pointer plays a card; a card started by its button keeps it. */
+.creator-card[data-playing]:not([data-pinned]) .play:not(:focus-visible) {
   opacity: 0;
+}
+.when-moving,
+.creator-card[data-pinned] .when-still,
+[data-shot][data-playing] .when-still,
+#stage[data-playing] .when-still {
+  display: none;
+}
+.creator-card[data-pinned] .when-moving,
+[data-shot][data-playing] .when-moving,
+#stage[data-playing] .when-moving {
+  display: block;
+}
+#stage .play {
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+}
+#stage .play svg {
+  width: 11px;
+  height: 11px;
+}
+.play .when-moving {
+  margin-left: 0;
 }
 
 /* ---------- Large scene ---------- */
@@ -133,6 +162,10 @@
   overflow: hidden;
   border-radius: 10px;
   background: var(--muted);
+}
+/* A picture that already shows the app is shown whole. */
+.shot.is-whole {
+  aspect-ratio: 8 / 5;
 }
 .shot > img {
   position: absolute;
@@ -155,11 +188,11 @@
 }
 .app-side {
   padding: 16px 14px;
-  background: rgb(12 12 24 / 0.46);
+  background: rgb(12 12 24 / 0.66);
   backdrop-filter: blur(16px);
 }
 .is-light .app-side {
-  background: rgb(255 255 255 / 0.6);
+  background: rgb(255 255 255 / 0.76);
 }
 .app-side span,
 .app-side b {
@@ -173,7 +206,6 @@
   margin-top: 12px;
   font-size: 11px;
   font-weight: 500;
-  opacity: 0.75;
 }
 .app-side .on {
   border-radius: 7px;
@@ -193,7 +225,7 @@
 .glass {
   padding: 12px 15px;
   border-radius: 13px;
-  background: rgb(12 12 24 / 0.56);
+  background: rgb(12 12 24 / 0.68);
   backdrop-filter: blur(16px);
 }
 .is-light .glass {
@@ -239,10 +271,6 @@
   align-items: center;
   gap: 10px;
 }
-[data-shot]:not([data-playing]) .when-moving,
-[data-shot][data-playing] .when-still {
-  display: none;
-}
 
 /* ---------- Switches and chips ---------- */
 
@@ -256,6 +284,7 @@
 }
 .segments button,
 .chips button {
+  position: relative;
   flex: none;
   height: 28px;
   padding: 0 12px;
@@ -267,6 +296,11 @@
   transition:
     color 150ms ease,
     background-color 150ms ease;
+}
+.segments button::after {
+  content: "";
+  position: absolute;
+  inset: -7px 0;
 }
 .chips button {
   height: 32px;
@@ -412,10 +446,9 @@
   border-top: 1px solid var(--border);
 }
 .creator-list a {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
+  display: grid;
+  align-content: start;
+  gap: 1px;
   height: 100%;
   padding: 14px var(--inset);
   border-inline-end: 1px solid var(--border);
@@ -431,7 +464,6 @@
   overflow-wrap: anywhere;
 }
 .creator-list small {
-  flex: none;
   color: var(--muted-foreground);
 }
 
@@ -486,7 +518,7 @@
   .type-card {
     padding: 10px 12px;
   }
-  .type-card small {
+  .type-card small span {
     display: none;
   }
   .play {

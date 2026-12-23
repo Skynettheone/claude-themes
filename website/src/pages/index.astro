@@ -11,8 +11,7 @@ import Section from "@/components/site/Section.astro";
 import { families, themes } from "@/lib/catalog";
 import { installCommand, pageSize, themeChip, themePath } from "@/lib/model";
 import { palettes, type Question } from "@/lib/seo";
-import { creators, find, listings } from "@/lib/creators";
-import { rowPicks } from "@/data/creator-picks";
+import { creators, listings, row } from "@/lib/creators";
 const terminal = themes.filter((t) => t.terminal).length;
 const count = (id: string) => themes.filter((t) => t.family === id).length;
 // Well-known palettes people search for by name, each linking to its family or palette page.
@@ -122,7 +121,7 @@ const questions: Question[] = [
       See all
     </Button>
     <div class="card-grid">
-      {rowPicks.map(find).map((listing) => (
+      {row.map((listing) => (
         <CreatorCard listing={listing} />
       ))}
     </div>

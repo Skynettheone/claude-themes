@@ -3,7 +3,6 @@ import { Command as CommandPrimitive } from "cmdk";
 import {
   ArrowRightIcon,
   BookOpenIcon,
-  FileTextIcon,
   GitPullRequestIcon,
   LayersIcon,
   LayoutGridIcon,
@@ -81,16 +80,22 @@ const pages: { label: string; href: string; icon: ReactNode; terms: string }[] =
     },
   ];
 
+/** How well a name matches: whole, from its start, from a word's start, anywhere, not at all. */
+function rankOf(name: string, term: string) {
+  const text = fold(name);
+  if (text === term) return 0;
+  if (text.startsWith(term)) return 1;
+  if (text.includes(" " + term)) return 2;
+  return text.includes(term) ? 3 : 4;
+}
 /** Name and slug matches first, then Pagefind's full-text hits. */
 async function findThemes(query: string, themes: Theme[]) {
   const term = fold(query);
-  const rank = (t: Theme) =>
-    fold(t.name) === term ? 0 : fold(t.name).startsWith(term) ? 1 : 2;
   const exact = themes
     .filter((t) =>
       fold(t.name + " " + t.slug + " " + t.familyName).includes(term),
     )
-    .sort((a, b) => rank(a) - rank(b));
+    .sort((a, b) => rankOf(a.name, term) - rankOf(b.name, term));
   if (import.meta.env.DEV || exact.length >= 8) return exact;
   try {
     const path = "/pagefind/pagefind.js";
@@ -120,19 +125,14 @@ function Chip({ theme }: { theme: Theme }) {
   );
 }
 
-function Row({
-  value,
-  href,
-  icon,
-  label,
-  meta,
-}: {
+interface RowProps {
   value: string;
   href: string;
   icon: ReactNode;
   label: string;
   meta?: string;
-}) {
+}
+function Row({ value, href, icon, label, meta }: RowProps) {
   return (
     <CommandItem
       value={value}
@@ -237,11 +237,7 @@ export default function SearchDialog() {
   const creatorThemeHits = term
     ? creatorIndex.themes
         .filter((t) => matches(`${t.name} ${t.by} ${t.terms}`))
-        .toSorted(
-          (a, b) =>
-            Number(fold(b.name).startsWith(term)) -
-            Number(fold(a.name).startsWith(term)),
-        )
+        .toSorted((a, b) => rankOf(a.name, term) - rankOf(b.name, term))
         .slice(0, 6)
     : [];
   const creatorHits = term
@@ -251,27 +247,71 @@ export default function SearchDialog() {
     ? pages.filter((p) => fold(p.label + " " + p.terms).includes(term))
     : pages;
   const themeHits = term ? hits.slice(0, 8) : themes.slice(0, 6);
+  const groups: { heading: string; rows: (RowProps & { rank: number })[] }[] = [
+    {
+      heading: term ? "Color library" : "Recommended themes",
+      rows: themeHits.map((t) => ({
+        value: "theme:" + t.slug,
+        href: themePath(t.slug),
+        icon: <Chip theme={t} />,
+        label: t.name,
+        meta: t.familyName,
+        rank: rankOf(t.name, term),
+      })),
+    },
+    {
+      heading: "Families",
+      rows: familyHits.map((f) => ({
+        value: "family:" + f.id,
+        href: "/families/" + f.id + "/",
+        icon: <LayersIcon />,
+        label: f.name,
+        meta: f.count + (f.count === 1 ? " theme" : " themes"),
+        rank: rankOf(f.name, term),
+      })),
+    },
+    {
+      heading: "Themes by creators",
+      rows: creatorThemeHits.map((t) => ({
+        value: "creator-theme:" + t.path,
+        href: t.path,
+        icon: <SparklesIcon />,
+        label: t.name,
+        meta: "by " + t.by,
+        rank: rankOf(t.name, term),
+      })),
+    },
+    {
+      heading: "Creators",
+      rows: creatorHits.map((c) => ({
+        value: "creator:" + c.path,
+        href: c.path,
+        icon: <UserIcon />,
+        label: c.name,
+        meta: c.count + (c.count === 1 ? " theme" : " themes"),
+        rank: rankOf(c.name, term),
+      })),
+    },
+    {
+      heading: "Pages",
+      rows: pageHits.map((p) => ({
+        value: "page:" + p.href,
+        href: p.href,
+        icon: p.icon,
+        label: p.label,
+        rank: 5,
+      })),
+    },
+  ];
+  // The group with the best match leads. Otherwise they keep the order above.
+  const shown = groups
+    .filter((group) => group.rows.length)
+    .toSorted((a, b) => a.rows[0].rank - b.rows[0].rank);
   // Results arrive asynchronously, so keep the highlight on the first one.
-  const first = themeHits[0]
-    ? "theme:" + themeHits[0].slug
-    : familyHits[0]
-      ? "family:" + familyHits[0].id
-      : creatorThemeHits[0]
-        ? "creator-theme:" + creatorThemeHits[0].path
-        : creatorHits[0]
-          ? "creator:" + creatorHits[0].path
-          : pageHits[0]
-            ? "page:" + pageHits[0].href
-            : "";
+  const first = shown[0]?.rows[0].value ?? "";
   const [selected, setSelected] = useState("");
   useEffect(() => setSelected(first), [first]);
-  const nothing =
-    term &&
-    !themeHits.length &&
-    !familyHits.length &&
-    !creatorThemeHits.length &&
-    !creatorHits.length &&
-    !pageHits.length;
+  const nothing = term && !shown.length;
 
   return (
     <Dialog
@@ -327,77 +367,13 @@ export default function SearchDialog() {
                 Catppuccin or Nord.
               </p>
             )}
-            {themeHits.length > 0 && (
-              <CommandGroup
-                heading={term ? "Color library" : "Recommended themes"}
-              >
-                {themeHits.map((t) => (
-                  <Row
-                    key={t.slug}
-                    value={"theme:" + t.slug}
-                    href={themePath(t.slug)}
-                    icon={<Chip theme={t} />}
-                    label={t.name}
-                    meta={t.familyName}
-                  />
+            {shown.map(({ heading, rows }) => (
+              <CommandGroup key={heading} heading={heading}>
+                {rows.map(({ rank: _, ...row }) => (
+                  <Row key={row.value} {...row} />
                 ))}
               </CommandGroup>
-            )}
-            {familyHits.length > 0 && (
-              <CommandGroup heading="Families">
-                {familyHits.map((f) => (
-                  <Row
-                    key={f.id}
-                    value={"family:" + f.id}
-                    href={"/families/" + f.id + "/"}
-                    icon={<LayersIcon />}
-                    label={f.name}
-                    meta={f.count + (f.count === 1 ? " theme" : " themes")}
-                  />
-                ))}
-              </CommandGroup>
-            )}
-            {creatorThemeHits.length > 0 && (
-              <CommandGroup heading="Themes by creators">
-                {creatorThemeHits.map((t) => (
-                  <Row
-                    key={t.path}
-                    value={"creator-theme:" + t.path}
-                    href={t.path}
-                    icon={<SparklesIcon />}
-                    label={t.name}
-                    meta={"by " + t.by}
-                  />
-                ))}
-              </CommandGroup>
-            )}
-            {creatorHits.length > 0 && (
-              <CommandGroup heading="Creators">
-                {creatorHits.map((c) => (
-                  <Row
-                    key={c.path}
-                    value={"creator:" + c.path}
-                    href={c.path}
-                    icon={<UserIcon />}
-                    label={c.name}
-                    meta={c.count + (c.count === 1 ? " theme" : " themes")}
-                  />
-                ))}
-              </CommandGroup>
-            )}
-            {pageHits.length > 0 && (
-              <CommandGroup heading="Pages">
-                {pageHits.map((p) => (
-                  <Row
-                    key={p.href}
-                    value={"page:" + p.href}
-                    href={p.href}
-                    icon={p.icon ?? <FileTextIcon />}
-                    label={p.label}
-                  />
-                ))}
-              </CommandGroup>
-            )}
+            ))}
           </CommandList>
           <div className="flex items-center gap-4 border-t border-border px-4 py-2.5 text-xs text-muted-foreground">
             <span className="flex items-center gap-1.5">

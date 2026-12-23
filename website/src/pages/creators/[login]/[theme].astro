@@ -79,8 +79,11 @@ const desktop = listing.platforms.includes("desktop");
       <Shot listing={listing} />
     ) : (
       <p class="no-picture">
-        There's no picture here because we don't have permission to show the
-        artwork. See it on the creator's page.
+        There's no picture of this theme here.{" "}
+        <a href={install.link ?? "https://github.com/" + listing.repo}>
+          See it on {by}'s page
+        </a>
+        .
       </p>
     )}
     <div class="band listing-columns">
@@ -106,8 +109,8 @@ const desktop = listing.platforms.includes("desktop");
         ) : (
           <>
             <p>
-              {by} shares this theme from their own page, with the steps to
-              install it.
+              {by} shares this theme on their own page. Find {listing.name}{" "}
+              there and follow the steps.
             </p>
             <div class="page-actions">
               <Button

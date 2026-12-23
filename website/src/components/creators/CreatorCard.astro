@@ -1,4 +1,5 @@
 ---
+import Pause from "@lucide/astro/icons/pause";
 import Play from "@lucide/astro/icons/play";
 import {
   appearanceLabel,
@@ -42,13 +43,18 @@ const by = listing.creator.name;
     ) : (
       <div class="type-card">
         <span>{listing.name}</span>
-        <small>No picture here. See it on the creator's page.</small>
+        <small>
+          No picture<span> here. See it on the creator's page.</span>
+        </small>
       </div>
     )}
     {motion && (
-      <button type="button" class="play" aria-pressed="false">
-        <Play aria-hidden="true" />
-        <span class="sr">Play {listing.name}</span>
+      <button type="button" class="play">
+        <Play class="when-still" aria-hidden="true" />
+        <Pause class="when-moving" aria-hidden="true" />
+        <span class="sr">
+          <span data-verb>Play</span> {listing.name}
+        </span>
       </button>
     )}
   </div>

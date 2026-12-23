@@ -13,7 +13,7 @@ export const getStaticPaths = (() =>
     });
     return [
       ...(listing.hasStill
-        ? [route(".webp", "still"), route("-small.webp", "small")]
+        ? [route(".webp", "still"), route(".small.webp", "small")]
         : []),
       ...(listing.hasMotion ? [route(".svg", "motion")] : []),
     ];

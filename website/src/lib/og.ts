@@ -2,7 +2,6 @@
 // which Linux build machines draw with the metric-compatible Liberation Sans, so the widths
 // below wrap each line the same way on every machine.
 import sharp, { type OverlayOptions } from "sharp";
-import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { groupOf, root } from "@/lib/catalog";
 import { contrast, mix } from "@/lib/color";
@@ -486,8 +485,7 @@ export const pageCard = (page: {
   terminal?: boolean;
   /** Any other SVG in the repository to show on the right, such as a backdrop scene. */
   image?: string;
-  /** A picture file in the repository. */
-  picture?: string;
+  picture?: Buffer;
 }) =>
   renderCard({
     ...(page.preview ? cardColors(page.preview) : brand),
@@ -495,7 +493,7 @@ export const pageCard = (page: {
     title: page.title,
     subtitle: [page.subtitle],
     tiles: page.tiles,
-    picture: page.picture ? readFileSync(join(root, page.picture)) : undefined,
+    picture: page.picture,
     preview:
       page.image ??
       (page.preview &&

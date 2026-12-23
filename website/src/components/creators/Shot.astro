@@ -1,7 +1,12 @@
 ---
 import Pause from "@lucide/astro/icons/pause";
 import Play from "@lucide/astro/icons/play";
-import { motionPath, stillPath, type Listing } from "@/lib/creators";
+import {
+  chatIsLight,
+  motionPath,
+  stillPath,
+  type Listing,
+} from "@/lib/creators";
 import AppFrame from "@/components/creators/AppFrame.astro";
 import Button from "@/components/site/Button.astro";
 import "@/styles/creators.css";
@@ -16,7 +21,7 @@ const framed =
 ---
 
 <figure data-shot>
-  <div class="shot">
+  <div class:list={["shot", !framed && "is-whole"]}>
     <img
       src={stillPath(listing)}
       data-still={stillPath(listing)}
@@ -25,7 +30,7 @@ const framed =
       height="800"
       alt={`${listing.name}, a Claude Code theme by ${listing.creator.name}`}
     />
-    {framed && <AppFrame light={listing.appearance === "light"} />}
+    {framed && <AppFrame light={await chatIsLight(listing)} />}
   </div>
   <figcaption class="shot-bar">
     <div class="shot-controls">
@@ -50,12 +55,17 @@ const framed =
     <p>
       Artwork by {listing.creator.name}.
       {framed && " The chat is our illustration."}
+      {!motion &&
+        listing.motion === "animated" &&
+        " It moves in Claude Code. We only have a still picture."}
     </p>
   </figcaption>
 </figure>
 
 <script>
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const saving = (navigator as { connection?: { saveData?: boolean } })
+    .connection?.saveData;
   for (const shot of document.querySelectorAll<HTMLElement>("[data-shot]")) {
     const image = shot.querySelector("img")!;
     const pause = shot.querySelector<HTMLButtonElement>("[data-pause]");
@@ -68,7 +78,7 @@ const framed =
       pause.addEventListener("click", () =>
         move(!shot.hasAttribute("data-playing")),
       );
-      if (!calm.matches) move(true);
+      if (!calm.matches && !saving) move(true);
     }
     const views = shot.querySelectorAll<HTMLButtonElement>("[data-view]");
     for (const view of views)

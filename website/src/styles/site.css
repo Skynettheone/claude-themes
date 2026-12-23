@@ -474,7 +474,14 @@
     user-select: all;
   }
   .command [data-copy] {
+    position: relative;
     color: var(--muted-foreground);
+  }
+  /* An easier target for a finger. */
+  .command [data-copy]::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
   }
   .command .done,
   .command[data-copied] .idle {
@@ -969,8 +976,8 @@
     padding: 0 var(--inset) 16px;
   }
   .toolbar .search {
-    flex: 1;
-    min-width: 220px;
+    flex: 1 1 220px;
+    min-width: 220px !important;
     width: auto;
   }
   .control {
@@ -1534,7 +1541,7 @@
     }
     .toolbar .search {
       grid-column: 1 / -1;
-      min-width: 0;
+      min-width: 0 !important;
     }
     .toolbar .search .quick-trigger {
       display: none;

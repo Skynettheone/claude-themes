@@ -2,6 +2,7 @@
 // creator's repository; this site holds only the listing and, where allowed, a picture.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import sharp from "sharp";
 import {
   listFolders,
   readListing,
@@ -59,11 +60,34 @@ function dealt(list: Listing[]) {
   return order.sort((a, b) => Number(b.hasStill) - Number(a.hasStill));
 }
 export const listings = dealt(all);
-export const find = (id: string) => {
-  const listing = listings.find((l) => l.login + "/" + l.slug === id);
-  if (!listing) throw new Error("No listing at creators/" + id);
-  return listing;
-};
+/**
+ * The themes picked by hand that can still be shown, topped up from the rest. A creator can take
+ * a theme or its picture down at any time, and that must never break a page.
+ */
+function chosen(ids: string[], taken: Listing[] = []) {
+  const shown = listings.filter((l) => l.hasStill && !taken.includes(l));
+  const found = ids.flatMap(
+    (id) => shown.find((l) => `${l.login}/${l.slug}` === id) ?? [],
+  );
+  for (const l of shown) {
+    if (found.length >= ids.length) break;
+    const own = found.filter((other) => other.login === l.login);
+    if (!found.includes(l) && own.length < 2) found.push(l);
+  }
+  return found;
+}
+/** The scenes on the homepage, and the part of each to keep in view on a phone. */
+export const stage = chosen(stagePicks.map(([id]) => id)).map((listing) => ({
+  listing,
+  focus:
+    stagePicks.find(([id]) => id === `${listing.login}/${listing.slug}`)?.[1] ??
+    "50%",
+}));
+/** The cards under them. */
+export const row = chosen(
+  rowPicks,
+  stage.map((s) => s.listing),
+);
 
 export interface Creator {
   login: string;
@@ -94,9 +118,18 @@ const media = ({ login, slug }: Listing, end: string) =>
   `/creator-media/${login}/${slug}${end}`;
 export const stillPath = (l: Listing) => media(l, ".webp");
 /** A lighter still for cards and small screens. */
-export const smallStillPath = (l: Listing) => media(l, "-small.webp");
+export const smallStillPath = (l: Listing) => media(l, ".small.webp");
 export const motionPath = (l: Listing) =>
   l.hasMotion ? media(l, ".svg") : undefined;
+/** Whether our sample chat should be the light one, so it stays readable over the picture. */
+export async function chatIsLight(l: Listing) {
+  if (l.appearance !== "both") return l.appearance === "light";
+  const { channels } = await sharp(readPicture(l, "preview.webp"))
+    .resize(64, 40)
+    .stats();
+  const [r, g, b] = channels.map((channel) => channel.mean / 255);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.55;
+}
 export const readPicture = (l: Listing, file: string) =>
   readFileSync(join(root, "creators", l.login, l.slug, file));
 
