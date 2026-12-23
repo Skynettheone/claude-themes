@@ -34,7 +34,8 @@ jobs:
         run: npm run stale:creators -- "$RUNNER_TEMP/report.md"
       - name: Update the issue
         run: |
-          issue=$(gh issue list --state open --app github-actions --json number,title \
+          issue=$(gh api --method GET "repos/$GH_REPO/issues" \
+            -f state=open -f creator='github-actions[bot]' -f per_page=100 \
             --jq '[.[] | select(.title == env.TITLE)][0].number // empty')
           if [ -s "$RUNNER_TEMP/report.md" ]; then
             if [ -n "$issue" ]; then
