@@ -1,0 +1,36 @@
+name: Browsers
+# Tries the built site in Chromium, Firefox and WebKit, the engine of Safari.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - 'website/**'
+      - '.github/workflows/browsers.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - name: Install the browsers
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browsers" playwright@1.63.0
+          "$RUNNER_TEMP/browsers/node_modules/.bin/playwright" install --with-deps chromium firefox webkit
+      - run: node scripts/browser.mjs
+        env:
+          NODE_PATH: ${{ runner.temp }}/browsers/node_modules

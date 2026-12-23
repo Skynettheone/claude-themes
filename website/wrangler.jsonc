@@ -5,6 +5,8 @@
 {
   "name": "claude-themes",
   "compatibility_date": "2026-11-20",
+  // Deploys the monitor first on a launch, so it knows this build. See the script.
+  "build": { "command": "node scripts/deploy-monitor.mjs" },
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page",

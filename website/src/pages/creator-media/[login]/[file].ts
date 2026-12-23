@@ -4,7 +4,7 @@ import { listings, readPicture, type Listing } from "@/lib/creators";
 
 // Creators' pictures, served from this site because its policy allows no others. public/_headers
 // stops anything here from running a script.
-type Props = { listing: Listing; kind: "still" | "small" | "motion" };
+type Props = { listing: Listing; kind: "still" | "small" | "tiny" | "motion" };
 export const getStaticPaths = (() =>
   listings.flatMap((listing) => {
     const route = (end: string, kind: Props["kind"]) => ({
@@ -13,7 +13,11 @@ export const getStaticPaths = (() =>
     });
     return [
       ...(listing.hasStill
-        ? [route(".webp", "still"), route(".small.webp", "small")]
+        ? [
+            route(".webp", "still"),
+            route(".small.webp", "small"),
+            route(".tiny.webp", "tiny"),
+          ]
         : []),
       ...(listing.hasMotion ? [route(".svg", "motion")] : []),
     ];
@@ -27,7 +31,11 @@ export const GET: APIRoute<Props> = async ({ props: { listing, kind } }) => {
   const image =
     kind === "still"
       ? still
-      : await sharp(still).resize(640, 400).webp({ quality: 78 }).toBuffer();
+      : await (
+          kind === "small"
+            ? sharp(still).resize(640, 400).webp({ quality: 78 })
+            : sharp(still).resize(480, 300).webp({ quality: 70 })
+        ).toBuffer();
   return new Response(new Uint8Array(image), {
     headers: { "Content-Type": "image/webp" },
   });

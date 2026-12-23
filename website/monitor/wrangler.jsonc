@@ -1,9 +1,10 @@
 // A scheduled Worker that watches the live site and the Cloudflare account, and emails an
 // alert. It checks pages for scripts the build didn't produce, and the account for Workers
 // or Worker routes that aren't listed below. It has no routes of its own.
-// It compares pages against the build it was deployed with, so deploy it with every site
-// deploy: after `npm run build`, `npm run deploy` deploys the site and then this Worker,
-// and `npm run deploy:monitor` deploys this Worker alone.
+// It compares pages against the build it was deployed with, so it is deployed with every
+// site deploy: Cloudflare's build does it through scripts/deploy-monitor.mjs. By hand, after
+// `npm run build`, `npm run deploy` deploys the site and then this Worker, and
+// `npm run deploy:monitor` deploys this Worker alone.
 // Needs Email Routing on the sender's domain and these secrets:
 //   ALERT_FROM     an address on that domain
 //   ALERT_TO       a verified destination address
