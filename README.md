@@ -2,7 +2,7 @@
 <p align="center"><b>Themes for Claude Code, in the desktop app and the terminal.</b><br><!-- count -->908<!-- /count --> color themes, from Catppuccin and Dracula to Tokyo Night and GitHub Dark,<br>and a gallery of animated themes made by other creators.</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/version-0.7.0-blue" alt="Version 0.7.0">
+  <img src="https://img.shields.io/badge/version-0.8.0-blue" alt="Version 0.8.0">
   <img src="https://img.shields.io/badge/themes-908-238636" alt="908 themes">
   <img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-d97757" alt="Claude Code plugin marketplace">
 </p>

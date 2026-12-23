@@ -1,6 +1,6 @@
 {
   "name": "slack-dark-mode",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Slack Dark Mode for Claude Code: the desktop app and the terminal /theme picker. Slack's own dark mode.",
   "author": {
     "name": "Skynettheone",
