@@ -1,0 +1,21 @@
+{
+  "name": "Neon City",
+  "description": "A rainy city where searchlights and a billboard eye follow your cursor and windows light up as the context fills.",
+  "creator": { "name": "Lawbster", "github": "lawbsterdev" },
+  "collection": "ASCII Scenes",
+  "repo": "lawbsterdev/ascii-scenes",
+  "commit": "e02ed3e49c70928af9a781227b4908fa29019afc",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": ["desktop"],
+  "moods": ["city"],
+  "install": {
+    "command": "claude plugin install ascii-scenes --marketplace lawbsterdev/ascii-scenes",
+    "then": "/scene city"
+  },
+  "access": ["look", "session", "chat"],
+  "checked": "2026-12-28",
+  "preview": "creator",
+  "addedBy": "creator"
+}

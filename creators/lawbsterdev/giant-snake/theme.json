@@ -1,0 +1,21 @@
+{
+  "name": "Giant Snake",
+  "description": "A snake on an old brick wall that slides to your cursor, rears up and strikes when you click.",
+  "creator": { "name": "Lawbster", "github": "lawbsterdev" },
+  "collection": "ASCII Scenes",
+  "repo": "lawbsterdev/ascii-scenes",
+  "commit": "e02ed3e49c70928af9a781227b4908fa29019afc",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": ["desktop"],
+  "moods": ["nature", "playful"],
+  "install": {
+    "command": "claude plugin install ascii-scenes --marketplace lawbsterdev/ascii-scenes",
+    "then": "/scene snake"
+  },
+  "access": ["look", "session", "chat"],
+  "checked": "2026-12-28",
+  "preview": "creator",
+  "addedBy": "creator"
+}

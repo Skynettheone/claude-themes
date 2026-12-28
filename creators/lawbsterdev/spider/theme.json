@@ -1,0 +1,21 @@
+{
+  "name": "Spider",
+  "description": "A green spider in a wide web that runs to your cursor and spins more thread with every tool call.",
+  "creator": { "name": "Lawbster", "github": "lawbsterdev" },
+  "collection": "ASCII Scenes",
+  "repo": "lawbsterdev/ascii-scenes",
+  "commit": "e02ed3e49c70928af9a781227b4908fa29019afc",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": ["desktop"],
+  "moods": ["playful"],
+  "install": {
+    "command": "claude plugin install ascii-scenes --marketplace lawbsterdev/ascii-scenes",
+    "then": "/scene spider"
+  },
+  "access": ["look", "session", "chat"],
+  "checked": "2026-12-28",
+  "preview": "creator",
+  "addedBy": "creator"
+}

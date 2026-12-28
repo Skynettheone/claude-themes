@@ -1,0 +1,21 @@
+{
+  "name": "Night Forest",
+  "description": "A stag that watches your cursor beside a glowing tree, with light running through it on every tool call.",
+  "creator": { "name": "Lawbster", "github": "lawbsterdev" },
+  "collection": "ASCII Scenes",
+  "repo": "lawbsterdev/ascii-scenes",
+  "commit": "e02ed3e49c70928af9a781227b4908fa29019afc",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": ["desktop"],
+  "moods": ["calm", "nature"],
+  "install": {
+    "command": "claude plugin install ascii-scenes --marketplace lawbsterdev/ascii-scenes",
+    "then": "/scene forest"
+  },
+  "access": ["look", "session", "chat"],
+  "checked": "2026-12-28",
+  "preview": "creator",
+  "addedBy": "creator"
+}
