@@ -1,0 +1,21 @@
+{
+  "name": "Deep Sea",
+  "description": "An anglerfish, a jellyfish and a shoal of fish that circles your cursor and scatters when you click.",
+  "creator": { "name": "Lawbster", "github": "lawbsterdev" },
+  "collection": "ASCII Scenes",
+  "repo": "lawbsterdev/ascii-scenes",
+  "commit": "e02ed3e49c70928af9a781227b4908fa29019afc",
+  "license": "MIT",
+  "motion": "animated",
+  "appearance": "dark",
+  "platforms": ["desktop"],
+  "moods": ["nature"],
+  "install": {
+    "command": "claude plugin install ascii-scenes --marketplace lawbsterdev/ascii-scenes",
+    "then": "/scene sea"
+  },
+  "access": ["look", "session", "chat"],
+  "checked": "2026-12-28",
+  "preview": "creator",
+  "addedBy": "creator"
+}
